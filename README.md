@@ -56,6 +56,36 @@ editorial entry, following the existing JSONL record format.
 
 ## Recreate the input list
 
+### Ornagai candidates
+
+`data/candidates/ornagai-v2.jsonl` is a headword-only candidate list from the
+2010 Ornagai V2 sample database. It preserves source spellings, including
+affixes, duplicates of words with different casing, and annotations; inclusion
+does not mean a candidate is a suitable learner headword. The first line records
+source hashes and the Wiktionary snapshot. Each following line records exact and
+casefolded headword presence in the English Wiktextract dump. A match does not
+establish matching senses or Burmese translations. This list does not feed the
+release builder automatically.
+
+The Unicode-converted Ornagai definitions are available locally in the ignored
+`.private/ornagai-unicode-review.csv`; they need human review and are not model
+input. The original archive and review database remain in the local backup.
+Given that backup and the matching raw Wiktextract dump, recreate the candidates:
+
+```sh
+python3 -m src.ornagai_candidates \
+  --review-db ../english-myanmar-dictionaries-backup/.private/master-review-verified.db \
+  --ornagai-archive ../english-myanmar-dictionaries-backup/.private/ornagai-dictionary2.sql.zip \
+  --wiktionary-dump ../english-myanmar-dictionaries-backup/.cache/raw-wiktextract-data.jsonl.gz \
+  --dump-date 2026-10-01 --output dist/ornagai-candidates.jsonl
+```
+
+The script checks the review database's recorded archive hash and refuses to
+overwrite the output. See [DATA-LICENSES.md](DATA-LICENSES.md) before sharing
+the candidate list or any source data.
+
+### Wiktionary pilot
+
 Download the compressed English-language edition raw JSONL from
 [Kaikki's raw downloads](https://kaikki.org/dictionary/rawdata.html) to `.cache/`.
 Check the dump date on that page; the current file is not necessarily the pilot's

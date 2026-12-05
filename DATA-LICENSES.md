@@ -11,3 +11,14 @@ their copyright status and distribution terms have not been decided. Do not
 assume that model output is exclusively owned or free of third-party rights.
 No license is asserted for the pilot dataset as a whole. Resolve the intended
 release terms before publishing.
+
+The Ornagai V2 candidate list contains only headwords, not definitions. The
+[upstream repository](https://github.com/saturngod/ornagai-V2) includes an
+[MIT license](https://github.com/saturngod/ornagai-V2/blob/master/License),
+Copyright (c) 2010 Htain Lin Shwe; we record MIT as the license published by
+Ornagai. The repository also identifies MZ Dictionary as a source, so the MIT
+label does not independently establish rights in every upstream contribution.
+The [upstream notice](data/candidates/licenses/ornagai-v2-MIT.txt) accompanies
+the candidate list; preserve it when distributing applicable material.
+The converted definitions are local review material and must not be committed
+or submitted in model prompts under this repository's current rules.
