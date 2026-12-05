@@ -1,0 +1,345 @@
+{
+  "source": "English Wiktionary via Wiktextract / Kaikki",
+  "source_url": "https://kaikki.org/dictionary/rawdata.html",
+  "dump_date": "2026-10-01",
+  "dump_sha256": "5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291",
+  "extract_sha256": "077f4905576a0b567f1121809fb3b2d56ea4229930c48b7ac91aa3304235ee2e",
+  "selection": "hand-picked everyday and ambiguous headwords present in the Burmese-translation extract; not a frequency ranking",
+  "headwords": [
+    {
+      "headword": "water",
+      "entries": [
+        {
+          "headword": "water",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/water"
+        }
+      ]
+    },
+    {
+      "headword": "hello",
+      "entries": [
+        {
+          "headword": "hello",
+          "pos": "intj",
+          "url": "https://en.wiktionary.org/wiki/hello"
+        }
+      ]
+    },
+    {
+      "headword": "love",
+      "entries": [
+        {
+          "headword": "love",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/love"
+        },
+        {
+          "headword": "love",
+          "pos": "verb",
+          "url": "https://en.wiktionary.org/wiki/love"
+        }
+      ]
+    },
+    {
+      "headword": "help",
+      "entries": [
+        {
+          "headword": "help",
+          "pos": "intj",
+          "url": "https://en.wiktionary.org/wiki/help"
+        },
+        {
+          "headword": "help",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/help"
+        },
+        {
+          "headword": "help",
+          "pos": "verb",
+          "url": "https://en.wiktionary.org/wiki/help"
+        }
+      ]
+    },
+    {
+      "headword": "food",
+      "entries": [
+        {
+          "headword": "food",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/food"
+        }
+      ]
+    },
+    {
+      "headword": "eat",
+      "entries": [
+        {
+          "headword": "eat",
+          "pos": "verb",
+          "url": "https://en.wiktionary.org/wiki/eat"
+        }
+      ]
+    },
+    {
+      "headword": "drink",
+      "entries": [
+        {
+          "headword": "drink",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/drink"
+        },
+        {
+          "headword": "drink",
+          "pos": "verb",
+          "url": "https://en.wiktionary.org/wiki/drink"
+        }
+      ]
+    },
+    {
+      "headword": "go",
+      "entries": [
+        {
+          "headword": "go",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/go"
+        },
+        {
+          "headword": "go",
+          "pos": "verb",
+          "url": "https://en.wiktionary.org/wiki/go"
+        }
+      ]
+    },
+    {
+      "headword": "come",
+      "entries": [
+        {
+          "headword": "come",
+          "pos": "verb",
+          "url": "https://en.wiktionary.org/wiki/come"
+        }
+      ]
+    },
+    {
+      "headword": "house",
+      "entries": [
+        {
+          "headword": "house",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/house"
+        }
+      ]
+    },
+    {
+      "headword": "mother",
+      "entries": [
+        {
+          "headword": "mother",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/mother"
+        }
+      ]
+    },
+    {
+      "headword": "father",
+      "entries": [
+        {
+          "headword": "father",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/father"
+        }
+      ]
+    },
+    {
+      "headword": "friend",
+      "entries": [
+        {
+          "headword": "friend",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/friend"
+        }
+      ]
+    },
+    {
+      "headword": "good",
+      "entries": [
+        {
+          "headword": "good",
+          "pos": "adj",
+          "url": "https://en.wiktionary.org/wiki/good"
+        }
+      ]
+    },
+    {
+      "headword": "bad",
+      "entries": [
+        {
+          "headword": "bad",
+          "pos": "adj",
+          "url": "https://en.wiktionary.org/wiki/bad"
+        }
+      ]
+    },
+    {
+      "headword": "day",
+      "entries": [
+        {
+          "headword": "day",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/day"
+        }
+      ]
+    },
+    {
+      "headword": "night",
+      "entries": [
+        {
+          "headword": "night",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/night"
+        }
+      ]
+    },
+    {
+      "headword": "book",
+      "entries": [
+        {
+          "headword": "book",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/book"
+        }
+      ]
+    },
+    {
+      "headword": "work",
+      "entries": [
+        {
+          "headword": "work",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/work"
+        },
+        {
+          "headword": "work",
+          "pos": "verb",
+          "url": "https://en.wiktionary.org/wiki/work"
+        }
+      ]
+    },
+    {
+      "headword": "money",
+      "entries": [
+        {
+          "headword": "money",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/money"
+        }
+      ]
+    },
+    {
+      "headword": "bank",
+      "entries": [
+        {
+          "headword": "bank",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/bank"
+        }
+      ]
+    },
+    {
+      "headword": "run",
+      "entries": [
+        {
+          "headword": "run",
+          "pos": "verb",
+          "url": "https://en.wiktionary.org/wiki/run"
+        }
+      ]
+    },
+    {
+      "headword": "time",
+      "entries": [
+        {
+          "headword": "time",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/time"
+        }
+      ]
+    },
+    {
+      "headword": "name",
+      "entries": [
+        {
+          "headword": "name",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/name"
+        }
+      ]
+    },
+    {
+      "headword": "school",
+      "entries": [
+        {
+          "headword": "school",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/school"
+        }
+      ]
+    },
+    {
+      "headword": "thank",
+      "entries": [
+        {
+          "headword": "thank",
+          "pos": "verb",
+          "url": "https://en.wiktionary.org/wiki/thank"
+        }
+      ]
+    },
+    {
+      "headword": "please",
+      "entries": [
+        {
+          "headword": "please",
+          "pos": "adv",
+          "url": "https://en.wiktionary.org/wiki/please"
+        }
+      ]
+    },
+    {
+      "headword": "yes",
+      "entries": [
+        {
+          "headword": "yes",
+          "pos": "particle",
+          "url": "https://en.wiktionary.org/wiki/yes"
+        }
+      ]
+    },
+    {
+      "headword": "no",
+      "entries": [
+        {
+          "headword": "no",
+          "pos": "noun",
+          "url": "https://en.wiktionary.org/wiki/no"
+        },
+        {
+          "headword": "no",
+          "pos": "particle",
+          "url": "https://en.wiktionary.org/wiki/no"
+        }
+      ]
+    },
+    {
+      "headword": "where",
+      "entries": [
+        {
+          "headword": "where",
+          "pos": "adv",
+          "url": "https://en.wiktionary.org/wiki/where"
+        }
+      ]
+    }
+  ]
+}

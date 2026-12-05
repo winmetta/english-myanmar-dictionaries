@@ -1,0 +1,154 @@
+"""Build the pilot SQLite dictionary from versioned JSON source records."""
+import argparse
+from contextlib import closing
+import hashlib
+import json
+import sqlite3
+from pathlib import Path
+from src.import_single import validate_response
+
+
+def validate_identity(record, word_set, ids, number):
+    entry, explanation = record['entry'], record['explanation']
+    word, index = entry['headword'], entry['sense_index']
+    if word not in word_set or record['id'] in ids:
+        raise ValueError(f'Missing headword source or duplicate ID on line {number}')
+    ids.add(record['id'])
+    if record['id'] != f'{word.encode("utf-8").hex()}-{index}':
+        raise ValueError(f'Invalid entry ID on line {number}')
+    if (explanation['headword'], explanation['sense_index']) != (word, index):
+        raise ValueError(f'Mismatched explanation on line {number}')
+
+
+def validate_envelope(record, number):
+    explanation = record['explanation']
+    envelope_text = record['response_envelope_original']
+    if hashlib.sha256(envelope_text.encode('utf-8')).hexdigest() != record['response_envelope_sha256']:
+        raise ValueError(f'Envelope checksum mismatch on line {number}')
+    raw = explanation['raw_response']
+    if hashlib.sha256(raw.encode('utf-8')).hexdigest() != explanation['response_sha256']:
+        raise ValueError(f'Response checksum mismatch on line {number}')
+    result = json.loads(raw)
+    envelope = json.loads(envelope_text)
+    answer = envelope.get('response', '').strip()
+    if answer.startswith('```json') and answer.endswith('```'):
+        answer = answer[7:-3].strip()
+    if envelope.get('status') != 'SUCCESS' or json.loads(answer) != result:
+        raise ValueError(f'Envelope differs from response on line {number}')
+    if record['request']['requested_model'] != explanation['model']:
+        raise ValueError(f'Requested model differs on line {number}')
+    return result
+
+
+def validate_editorial(record, result, number):
+    entry, explanation = record['entry'], record['explanation']
+    prompt = record['request']['prompt']
+    try:
+        requested = json.loads(prompt.rsplit('\n\nInput: ', 1)[1])
+    except (IndexError, json.JSONDecodeError) as error:
+        raise ValueError(f'Cannot read original request on line {number}') from error
+    validate_response(requested, result)
+    if requested['headword'] != entry['headword']:
+        raise ValueError(f'Request headword differs on line {number}')
+    if not isinstance(entry['review_status'], str) or not entry['review_status'].strip():
+        raise ValueError(f'Missing entry review status on line {number}')
+    if (requested['part_of_speech'], requested['english_sense']) != (entry['part_of_speech'], entry['english_sense']) and entry['review_status'] == 'unreviewed':
+        raise ValueError(f'Edited English sense needs an editorial review status on line {number}')
+    original = (result['burmese_sense'], result['burmese_translation'], result['usage_note'])
+    current = (explanation['burmese_sense'], explanation['suggested_translation'], explanation['usage_note'])
+    status = explanation['review_status']
+    edited = dict(result, burmese_sense=current[0], burmese_translation=current[1], usage_note=current[2])
+    validate_response(requested,edited)
+    if not isinstance(status, str) or not status.strip():
+        raise ValueError(f'Missing explanation review status on line {number}')
+    if current != original and status == 'unreviewed':
+        raise ValueError(f'Edited explanation needs an editorial review status on line {number}')
+
+
+def load_records(directory):
+    directory = Path(directory)
+    metadata = json.loads((directory/'source-metadata.json').read_text(encoding='utf-8'))
+    if metadata.get('format') != 'english-myanmar-source-v1':
+        raise ValueError('Unsupported source format')
+    headwords = json.loads((directory/'pilot-headwords.json').read_text(encoding='utf-8'))['headwords']
+    word_set = {item['headword'] for item in headwords}
+    if len(word_set) != len(headwords):
+        raise ValueError('Duplicate source headwords')
+    initial = (directory/'runs'/'pilot-response.json').read_bytes()
+    if hashlib.sha256(initial).hexdigest() != metadata['metadata']['response_sha256']:
+        raise ValueError('Original pilot response checksum mismatch')
+    files = sorted((directory/'entries').glob('*.jsonl'))
+    if not files:
+        raise ValueError('No entry source files')
+    records, ids = [], set()
+    lines = (line for path in files for line in path.read_text(encoding='utf-8').splitlines())
+    for number, line in enumerate(lines,1):
+        record = json.loads(line)
+        validate_identity(record, word_set, ids, number)
+        result = validate_envelope(record, number)
+        validate_editorial(record, result, number)
+        records.append(record)
+    return metadata, headwords, records
+
+
+
+def source_digest(directory):
+    directory = Path(directory)
+    files = [directory/'source-metadata.json', directory/'pilot-headwords.json',
+             directory/'pilot-prompt.txt', directory/'runs'/'pilot-response.json',
+             directory/'runs'/'pilot-agy-generated-envelope.json']
+    files.extend(sorted((directory/'entries').glob('*.jsonl')))
+    digest = hashlib.sha256()
+    for path in sorted(files):
+        name = path.relative_to(directory).as_posix().encode('utf-8')
+        digest.update(name + b'\0' + hashlib.sha256(path.read_bytes()).digest())
+    return digest.hexdigest()
+
+
+def build(directory, output):
+    metadata, headwords, records = load_records(directory)
+    output = Path(output)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open('xb'):
+        pass
+    try:
+        with closing(sqlite3.connect(output)) as db, db:
+            db.executescript('''CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+            CREATE TABLE headwords (headword TEXT PRIMARY KEY, source_json TEXT NOT NULL);
+            CREATE TABLE entries (headword TEXT NOT NULL, sense_index INTEGER NOT NULL,
+              part_of_speech TEXT NOT NULL, english_sense TEXT NOT NULL, burmese_translation TEXT NOT NULL,
+              original_translation TEXT NOT NULL, review_status TEXT NOT NULL, original_english_sense TEXT,
+              usage_note TEXT, PRIMARY KEY(headword,sense_index));
+            CREATE TABLE source_provenance (headword TEXT NOT NULL, sense_index INTEGER NOT NULL,
+              request_json TEXT NOT NULL, envelope_text TEXT NOT NULL, envelope_sha256 TEXT NOT NULL,
+              PRIMARY KEY(headword,sense_index), FOREIGN KEY(headword,sense_index) REFERENCES entries(headword,sense_index));
+            CREATE TABLE sense_explanations (headword TEXT NOT NULL, sense_index INTEGER NOT NULL,
+              burmese_sense TEXT, suggested_translation TEXT, usage_note TEXT NOT NULL,
+              response_sha256 TEXT NOT NULL, raw_response TEXT NOT NULL, model TEXT NOT NULL,
+              review_status TEXT NOT NULL, PRIMARY KEY(headword,sense_index),
+              FOREIGN KEY(headword,sense_index) REFERENCES entries(headword,sense_index));''')
+            db.execute('PRAGMA foreign_keys=ON')
+            db.executemany('INSERT INTO meta VALUES (?,?)',metadata['metadata'].items())
+            db.executemany('INSERT INTO meta VALUES (?,?)', [('source_records_sha256',source_digest(directory)),('source_records_format','english-myanmar-source-v1')])
+            db.executemany('INSERT INTO headwords VALUES (?,?)',[(item['headword'],json.dumps(item,ensure_ascii=False)) for item in headwords])
+            for item in records:
+                e, x = item['entry'], item['explanation']
+                db.execute('INSERT INTO entries VALUES (?,?,?,?,?,?,?,?,?)',tuple(e[k] for k in ('headword','sense_index','part_of_speech','english_sense','burmese_translation','original_translation','review_status','original_english_sense','usage_note')))
+                db.execute('INSERT INTO source_provenance VALUES (?,?,?,?,?)', (e['headword'],e['sense_index'],json.dumps(item['request'],ensure_ascii=False),item['response_envelope_original'],item['response_envelope_sha256']))
+                db.execute('INSERT INTO sense_explanations VALUES (?,?,?,?,?,?,?,?,?)',tuple(x[k] for k in ('headword','sense_index','burmese_sense','suggested_translation','usage_note','response_sha256','raw_response','model','review_status')))
+            if db.execute('PRAGMA foreign_key_check').fetchone():
+                raise ValueError('Source contains unmatched explanations')
+    except BaseException:
+        output.unlink(missing_ok=True)
+        raise
+    return len(records)
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--data',type=Path,default=Path('data'))
+    p.add_argument('--output',type=Path,required=True)
+    a=p.parse_args()
+    print(f'Built {build(a.data,a.output)} senses in {a.output}')
+
+if __name__ == '__main__': main()

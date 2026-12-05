@@ -1,0 +1,139 @@
+# English–Myanmar dictionary
+
+A source-attributed English-to-Burmese dictionary drafted with Gemini for human
+review. The first pilot has 30 English headwords and 53 senses. It is unreviewed
+and is not ready for learners or publication. The requested English variety is
+American English (`en-US`); neither that label nor the Burmese text has been
+independently verified.
+
+## Data and distribution
+
+The Git repository contains the source input list, JSONL dictionary records,
+prompts, scripts and tests.
+SQLite databases are kept out of Git history. Like
+[pali-myanmar-dictionaries](https://github.com/winmetta/pali-myanmar-dictionaries),
+a future GitHub Release can carry a compressed `.db.zst`, `manifest.json`,
+`SHA256SUMS` and release notes. No release has been published. The current local
+candidate is `dist/pilot-from-json.db`; earlier databases remain under `dist/`.
+JSONL source records are tracked; full JSON exports of SQLite are local previews.
+
+The original English headwords in `data/pilot-headwords.json` were selected
+from English Wiktionary via Wiktextract / Kaikki. Each word has a Wiktionary
+link, and the file records the source dump date and SHA-256. This list is a
+hand-picked pilot, not a frequency list or the complete English Wiktionary.
+The model saw English headwords and later English senses; it did not receive
+Burmese definitions from the older dictionaries. The source records and SQLite database retain source references, original pilot
+entries, editorial notes, AI responses and review statuses. See [DATA-LICENSES.md](DATA-LICENSES.md) before distribution.
+
+## Build the SQLite database from source records
+
+`data/entries/pilot.jsonl` holds one record per English sense. Each retains the
+editorial entry, original translation, explanation, raw model response, requested
+model, response checksums and the Antigravity response envelope. The input list
+and source metadata live in `data/pilot-headwords.json` and
+`data/source-metadata.json`; the original initial response and envelope are in
+`data/runs/`. The exact full CLI request was not captured for the pilot: the
+per-sense request strings are marked as reconstructions, and the original initial
+prompt is preserved separately. Do not present reconstructed requests or requested
+model IDs as independently verified execution records.
+
+```sh
+python3 -m src.build_dictionary --data data --output dist/dictionary.db
+python3 -m src.package_release --database dist/dictionary.db \
+  --output dist/release-review
+```
+
+The builder reads every `.jsonl` file in `data/entries/`, checks identifiers,
+response checksums and matching sense inputs, and refuses to overwrite an output.
+Each new headword must also have source information in `data/pilot-headwords.json`.
+Keep original model responses separate from editorial corrections, retain explicit
+review status and verify raw material for private information before adding it.
+Edit the explanation fields while retaining `raw_response` and its checksum;
+set a non-`unreviewed` editorial status when the values differ from the original.
+Generation from a new run stores the exact submitted prompt in a `.request.txt`
+file. New records must preserve that request and response envelope alongside the
+editorial entry, following the existing JSONL record format.
+
+## Recreate the input list
+
+Download the compressed English-language edition raw JSONL from
+[Kaikki's raw downloads](https://kaikki.org/dictionary/rawdata.html) to `.cache/`.
+Check the dump date on that page; the current file is not necessarily the pilot's
+2026-10-01 snapshot. Different snapshots can produce different results.
+
+```sh
+python3 -m src.pilot_from_dump --dump .cache/raw-wiktextract-data.jsonl.gz \
+  --dump-date 2026-10-01 --output dist/pilot-headwords-rebuilt.json
+```
+
+This scans the full dump for the 30 predefined words with Burmese translations,
+records its checksum and links, and does not copy definitions into the output.
+The earlier `src.pilot` also supports an existing Wiktextract SQLite extract,
+but it is not required for a fresh clone. The original selected list is tracked.
+
+## Generate and review
+
+`src.prompt` builds a single-sense prompt; the English sense must be provided
+independently. It requests a Burmese equivalent, Burmese sense explanation,
+and an English usage note. No automatic sense selection is implemented.
+
+```sh
+python3 -m src.prompt --headword bank --part-of-speech noun \
+  --english-sense 'a business that keeps and lends money' \
+  --output dist/bank-prompt.txt
+```
+
+For an approved run, `src.generate_senses` submits one sense at a time to the
+signed-in Antigravity CLI. It binds each new response directory to the source
+checksum, requested model and prompt version. It reuses completed responses and
+existing envelopes; an invalid envelope stops the run without submitting another
+request. Preserve that envelope and choose a new response directory if a retry
+is necessary. Existing pilot responses predate manifests and cannot be resumed
+as a new run; their raw text is retained in the source records. The requested
+model is not proof of the model actually served.
+
+```sh
+python3 -m src.generate_senses --source dist/input-review.db \
+  --responses dist/new-run --model MODEL_ID
+python3 -m src.import_single --source dist/input-review.db \
+  --responses dist/new-run --model MODEL_ID --output dist/new-review.db
+```
+
+The generator and importer skip senses that already have explanations; existing
+responses and corrections remain unchanged. The importer verifies the run
+manifest and exact sense inputs, records each run in `generation_runs`, keeps
+the old database unchanged, and marks new explanations unreviewed. Before cloud
+runs follow the workspace's account, billing and approval rules. The prior
+Antigravity pilot incurred substantial agent-context overhead; assess quota and
+cost before using this approach at scale. The validator checks output structure,
+not accuracy or complete Unicode correctness. A Burmese speaker must review it.
+
+To create a local JSON preview, run:
+
+```sh
+python3 -m src.export_json --database dist/new-review.db --output dist/preview.json
+```
+
+## Prepare a release candidate
+
+Install `zstd` with the workspace tool manager if unavailable. To package a
+review candidate without overwriting an existing directory:
+
+```sh
+python3 -m src.package_release --database dist/dictionary.db \
+  --output dist/release-pilot-review
+```
+
+The package includes a manifest with counts and checksums. The current candidate
+is unreviewed and its data license has not been determined; it must not be
+published as a verified dictionary. Publishing a GitHub Release is a production
+change and requires explicit approval for the concrete release.
+
+## Verify
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+GitHub Actions runs `checks`; Dependabot checks GitHub Actions monthly. No
+runtime or package versions are pinned in this repository.

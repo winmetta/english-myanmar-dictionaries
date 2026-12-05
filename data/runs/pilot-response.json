@@ -1,0 +1,409 @@
+{
+  "entries": [
+    {
+      "headword": "water",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "a clear liquid that falls as rain and is needed for drinking and washing",
+          "burmese_translation": "ရေ"
+        },
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to pour water onto plants or soil",
+          "burmese_translation": "ရေလောင်းသည်"
+        }
+      ]
+    },
+    {
+      "headword": "hello",
+      "senses": [
+        {
+          "part_of_speech": "interjection",
+          "english_sense": "used as a greeting when meeting someone or answering the phone",
+          "burmese_translation": "မင်္ဂလာပါ"
+        }
+      ]
+    },
+    {
+      "headword": "love",
+      "senses": [
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to feel strong affection for someone",
+          "burmese_translation": "ချစ်သည်"
+        },
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to like or enjoy something very much",
+          "burmese_translation": "အလွန်နှစ်သက်သည်"
+        },
+        {
+          "part_of_speech": "noun",
+          "english_sense": "a strong feeling of affection",
+          "burmese_translation": "အချစ်"
+        }
+      ]
+    },
+    {
+      "headword": "help",
+      "senses": [
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to make it easier for someone to do something; to assist",
+          "burmese_translation": "ကူညီသည်"
+        },
+        {
+          "part_of_speech": "noun",
+          "english_sense": "assistance given to someone",
+          "burmese_translation": "အကူအညီ"
+        }
+      ]
+    },
+    {
+      "headword": "food",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "things that people or animals eat",
+          "burmese_translation": "အစားအစာ"
+        }
+      ]
+    },
+    {
+      "headword": "eat",
+      "senses": [
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to put food into your mouth, chew it, and swallow it",
+          "burmese_translation": "စားသည်"
+        }
+      ]
+    },
+    {
+      "headword": "drink",
+      "senses": [
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to take liquid into your mouth and swallow it",
+          "burmese_translation": "သောက်သည်"
+        },
+        {
+          "part_of_speech": "noun",
+          "english_sense": "a liquid that you can drink",
+          "burmese_translation": "သောက်စရာ"
+        }
+      ]
+    },
+    {
+      "headword": "go",
+      "senses": [
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to move or travel from one place to another",
+          "burmese_translation": "သွားသည်"
+        },
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to leave a place",
+          "burmese_translation": "ထွက်သွားသည်"
+        }
+      ]
+    },
+    {
+      "headword": "come",
+      "senses": [
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to move toward the speaker or a particular place",
+          "burmese_translation": "လာသည်"
+        },
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to arrive at a place",
+          "burmese_translation": "ရောက်လာသည်"
+        }
+      ]
+    },
+    {
+      "headword": "house",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "a building where people live",
+          "burmese_translation": "အိမ်"
+        }
+      ]
+    },
+    {
+      "headword": "mother",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "a female parent",
+          "burmese_translation": "အမေ"
+        }
+      ]
+    },
+    {
+      "headword": "father",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "a male parent",
+          "burmese_translation": "အဖေ"
+        }
+      ]
+    },
+    {
+      "headword": "friend",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "a person you know well and like, who is not in your family",
+          "burmese_translation": "သူငယ်ချင်း"
+        }
+      ]
+    },
+    {
+      "headword": "good",
+      "senses": [
+        {
+          "part_of_speech": "adjective",
+          "english_sense": "of high quality or pleasant",
+          "burmese_translation": "ကောင်းသော"
+        },
+        {
+          "part_of_speech": "adjective",
+          "english_sense": "skilled or able to do something well",
+          "burmese_translation": "တော်သော"
+        },
+        {
+          "part_of_speech": "adjective",
+          "english_sense": "behaving in a polite, kind, or morally right way",
+          "burmese_translation": "လိမ္မာသော"
+        }
+      ]
+    },
+    {
+      "headword": "bad",
+      "senses": [
+        {
+          "part_of_speech": "adjective",
+          "english_sense": "unpleasant, harmful, or of low quality",
+          "burmese_translation": "ဆိုးသော"
+        },
+        {
+          "part_of_speech": "adjective",
+          "english_sense": "not skilled at something",
+          "burmese_translation": "ညံ့သော"
+        }
+      ]
+    },
+    {
+      "headword": "day",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "a period of 24 hours",
+          "burmese_translation": "ရက်"
+        },
+        {
+          "part_of_speech": "noun",
+          "english_sense": "the time when it is light outside, between sunrise and sunset",
+          "burmese_translation": "နေ့"
+        }
+      ]
+    },
+    {
+      "headword": "night",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "the time when it is dark outside and most people sleep",
+          "burmese_translation": "ည"
+        }
+      ]
+    },
+    {
+      "headword": "book",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "a set of printed pages fastened together inside a cover",
+          "burmese_translation": "စာအုပ်"
+        },
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to arrange to have a seat, room, or ticket at a later time",
+          "burmese_translation": "ကြိုတင်စာရင်းသွင်းသည်"
+        }
+      ]
+    },
+    {
+      "headword": "work",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "a job or activity that you do to earn money",
+          "burmese_translation": "အလုပ်"
+        },
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to do a job or task",
+          "burmese_translation": "အလုပ်လုပ်သည်"
+        },
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to function or operate properly",
+          "burmese_translation": "အလုပ်ဖြစ်သည်"
+        }
+      ]
+    },
+    {
+      "headword": "money",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "coins or paper notes used to buy things",
+          "burmese_translation": "ပိုက်ဆံ"
+        }
+      ]
+    },
+    {
+      "headword": "bank",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "a business that keeps and lends money",
+          "burmese_translation": "ဘဏ်"
+        },
+        {
+          "part_of_speech": "noun",
+          "english_sense": "the land along the edge of a river or lake",
+          "burmese_translation": "ကမ်းပါး"
+        }
+      ]
+    },
+    {
+      "headword": "run",
+      "senses": [
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to move quickly on foot, faster than walking",
+          "burmese_translation": "ပြေးသည်"
+        },
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to manage or operate a business or organization",
+          "burmese_translation": "ဦးစီးလုပ်ကိုင်သည်"
+        },
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to flow, such as water from a faucet",
+          "burmese_translation": "စီးဆင်းသည်"
+        }
+      ]
+    },
+    {
+      "headword": "time",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "what is measured in seconds, minutes, hours, and days",
+          "burmese_translation": "အချိန်"
+        },
+        {
+          "part_of_speech": "noun",
+          "english_sense": "an occasion when something happens",
+          "burmese_translation": "အကြိမ်"
+        }
+      ]
+    },
+    {
+      "headword": "name",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "the word or words by which a person, place, or thing is called",
+          "burmese_translation": "နာမည်"
+        },
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to give a name to someone or something",
+          "burmese_translation": "နာမည်ပေးသည်"
+        }
+      ]
+    },
+    {
+      "headword": "school",
+      "senses": [
+        {
+          "part_of_speech": "noun",
+          "english_sense": "a place where children or students go to learn",
+          "burmese_translation": "ကျောင်း"
+        }
+      ]
+    },
+    {
+      "headword": "thank",
+      "senses": [
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to tell someone that you are grateful for something they did",
+          "burmese_translation": "ကျေးဇူးတင်ကြောင်းပြောသည်"
+        }
+      ]
+    },
+    {
+      "headword": "please",
+      "senses": [
+        {
+          "part_of_speech": "adverb",
+          "english_sense": "used as a polite way to ask for something",
+          "burmese_translation": "ကျေးဇူးပြု၍"
+        },
+        {
+          "part_of_speech": "verb",
+          "english_sense": "to make someone feel happy or satisfied",
+          "burmese_translation": "စိတ်ကျေနပ်စေသည်"
+        }
+      ]
+    },
+    {
+      "headword": "yes",
+      "senses": [
+        {
+          "part_of_speech": "adverb",
+          "english_sense": "used to agree or give a positive answer",
+          "burmese_translation": "ဟုတ်ကဲ့"
+        }
+      ]
+    },
+    {
+      "headword": "no",
+      "senses": [
+        {
+          "part_of_speech": "adverb",
+          "english_sense": "used to give a negative answer or to disagree",
+          "burmese_translation": "မဟုတ်ပါ"
+        },
+        {
+          "part_of_speech": "determiner",
+          "english_sense": "not any; zero",
+          "burmese_translation": "မရှိသော"
+        }
+      ]
+    },
+    {
+      "headword": "where",
+      "senses": [
+        {
+          "part_of_speech": "adverb",
+          "english_sense": "in or to what place or position",
+          "burmese_translation": "ဘယ်မှာ"
+        }
+      ]
+    }
+  ]
+}

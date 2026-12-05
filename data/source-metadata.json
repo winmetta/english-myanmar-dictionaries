@@ -1,0 +1,18 @@
+{
+  "format": "english-myanmar-source-v1",
+  "metadata": {
+    "model": "gemini-4-hydrogen-low",
+    "response_sha256": "876a59a1767c73bd5b30cee1a5f53b893cdf47fa62c92c0c700c340a3d9877cc",
+    "pilot_sha256": "34840e55e0ce61adb9437637b0ec0373b2aa57d76b8de28b6c0cdab7d2148bf7",
+    "source": "English Wiktionary via Wiktextract / Kaikki",
+    "dump_date": "2026-10-01",
+    "dump_sha256": "5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291",
+    "review_status": "unreviewed",
+    "original_database_sha256": "665a3a1d5190246cd039990a951a2765d11e97348b2892437ec88c0d31a9360e",
+    "revision": "Editorial review draft; not native-speaker verified",
+    "explanation_source_sha256": "cce07b1611a07e8d810c6b71a8856f68340dd703873fe695b87cfd0f40dd6c74",
+    "requested_english_variety": "en-US; model output not independently verified"
+  },
+  "request_provenance": "Original full requests were not captured; per-sense prompts below are reconstructed from recorded inputs and the historical prompt template. Original Gemini responses and envelopes are retained.",
+  "initial_request_provenance": "The pilot prompt text is retained in data/pilot-prompt.txt. The complete original CLI request was not captured."
+}
