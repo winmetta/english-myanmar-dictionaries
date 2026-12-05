@@ -107,6 +107,24 @@ but it is not required for a fresh clone. The original selected list is tracked.
 independently. It requests a Burmese equivalent, Burmese sense explanation,
 and an English usage note. No automatic sense selection is implemented.
 
+`data/batches/daily-us-001.json` is a manually selected next batch of 30
+everyday headwords, with one independently written English sense apiece. All
+are exact headword matches in both Ornagai and the recorded Wiktionary dump;
+the list is not a frequency ranking. It excludes the original pilot headwords.
+The English senses and resulting Burmese output require review. Prepare its
+local SQLite input, without generating any model responses, with:
+
+```sh
+python3 -m src.prepare_batch --batch data/batches/daily-us-001.json \
+  --output dist/daily-us-001-input.db
+```
+
+This file can be supplied to `src.generate_senses` and `src.import_single`
+after an approved run. These commands retain the requests and responses in the
+run directory and review database. They do not yet convert a new batch into
+versioned JSONL source records or merge it into the release database; that
+separate step must preserve the response provenance and editorial reviews.
+
 ```sh
 python3 -m src.prompt --headword bank --part-of-speech noun \
   --english-sense 'a business that keeps and lends money' \
