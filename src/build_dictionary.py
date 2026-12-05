@@ -5,6 +5,7 @@ import hashlib
 import json
 import sqlite3
 from pathlib import Path
+from urllib.parse import quote
 from src.import_single import validate_response
 
 
@@ -74,6 +75,23 @@ def load_records(directory):
     word_set = {item['headword'] for item in headwords}
     if len(word_set) != len(headwords):
         raise ValueError('Duplicate source headwords')
+    candidate_file = directory/'candidates'/'ornagai-v2.jsonl'
+    with candidate_file.open(encoding='utf-8') as stream:
+        candidate_metadata = json.loads(next(stream))['metadata']
+        candidates = {item['headword']: item for item in map(json.loads, stream)}
+    for path in sorted((directory/'batches').glob('*.json')):
+        batch = json.loads(path.read_text(encoding='utf-8'))
+        for sense in batch['senses']:
+            word = sense['headword']
+            if word not in word_set:
+                if not candidates.get(word, {}).get('wiktionary_exact'):
+                    raise ValueError(f'Batch headword lacks exact source match: {word}')
+                headwords.append({'headword': word, 'batch_id': batch['batch_id'],
+                    'url': 'https://en.wiktionary.org/wiki/' + quote(word.replace(' ', '_'), safe=''),
+                    'ornagai_url': candidate_metadata['source_url'],
+                    'ornagai_archive_sha256': candidate_metadata['archive_sha256'],
+                    'wiktionary_dump_sha256': candidate_metadata['wiktionary_dump_sha256']})
+                word_set.add(word)
     initial = (directory/'runs'/'pilot-response.json').read_bytes()
     if hashlib.sha256(initial).hexdigest() != metadata['metadata']['response_sha256']:
         raise ValueError('Original pilot response checksum mismatch')
@@ -84,6 +102,14 @@ def load_records(directory):
     lines = (line for path in files for line in path.read_text(encoding='utf-8').splitlines())
     for number, line in enumerate(lines,1):
         record = json.loads(line)
+        source = record['request'].get('input_metadata')
+        if source and 'batch_id' in source:
+            batch_files = list((directory/'batches').glob('*.json'))
+            matches = [path for path in batch_files if hashlib.sha256(path.read_bytes()).hexdigest() == source['batch_sha256']]
+            if len(matches) != 1 or json.loads(matches[0].read_text(encoding='utf-8'))['batch_id'] != source['batch_id']:
+                raise ValueError(f'Original batch metadata mismatch on line {number}')
+            if (source['wiktionary_dump_sha256'], source['ornagai_archive_sha256']) != (candidate_metadata['wiktionary_dump_sha256'], candidate_metadata['archive_sha256']):
+                raise ValueError(f'Original source snapshots differ on line {number}')
         validate_identity(record, word_set, ids, number)
         result = validate_envelope(record, number)
         validate_editorial(record, result, number)
@@ -98,6 +124,8 @@ def source_digest(directory):
              directory/'pilot-prompt.txt', directory/'runs'/'pilot-response.json',
              directory/'runs'/'pilot-agy-generated-envelope.json']
     files.extend(sorted((directory/'entries').glob('*.jsonl')))
+    files.extend(sorted((directory/'batches').glob('*.json')))
+    files.extend(sorted((directory/'candidates').glob('*.jsonl')))
     digest = hashlib.sha256()
     for path in sorted(files):
         name = path.relative_to(directory).as_posix().encode('utf-8')
@@ -116,8 +144,8 @@ def build(directory, output):
             db.executescript('''CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
             CREATE TABLE headwords (headword TEXT PRIMARY KEY, source_json TEXT NOT NULL);
             CREATE TABLE entries (headword TEXT NOT NULL, sense_index INTEGER NOT NULL,
-              part_of_speech TEXT NOT NULL, english_sense TEXT NOT NULL, burmese_translation TEXT NOT NULL,
-              original_translation TEXT NOT NULL, review_status TEXT NOT NULL, original_english_sense TEXT,
+              part_of_speech TEXT NOT NULL, english_sense TEXT NOT NULL, burmese_translation TEXT,
+              original_translation TEXT, review_status TEXT NOT NULL, original_english_sense TEXT,
               usage_note TEXT, PRIMARY KEY(headword,sense_index));
             CREATE TABLE source_provenance (headword TEXT NOT NULL, sense_index INTEGER NOT NULL,
               request_json TEXT NOT NULL, envelope_text TEXT NOT NULL, envelope_sha256 TEXT NOT NULL,

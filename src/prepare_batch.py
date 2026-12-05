@@ -9,7 +9,7 @@ from urllib.parse import quote
 
 
 def load_batch(batch_path, candidates_path, pilot_path):
-    def validate_senses(senses, candidates, existing):
+    def validate_senses(senses, candidates, existing, batch_id):
         seen = set()
         if not isinstance(senses, list) or not senses:
             raise ValueError('Batch must contain senses')
@@ -17,24 +17,39 @@ def load_batch(batch_path, candidates_path, pilot_path):
             if any(not isinstance(sense.get(k), str) or not sense[k].strip() for k in ('headword', 'part_of_speech', 'english_sense')):
                 raise ValueError('Every sense needs a headword, part of speech and English sense')
             word = sense['headword']
-            if word.casefold() in seen or word.casefold() in existing:
-                raise ValueError(f'Duplicate or existing pilot headword: {word}')
+            identity = (word.casefold(), sense['part_of_speech'], sense['english_sense'])
+            if identity in seen or (identity in existing and existing[identity][0] != batch_id):
+                raise ValueError(f'Duplicate or existing sense: {word}')
             if not candidates.get(word, {}).get('wiktionary_exact'):
                 raise ValueError(f'Candidate is not an exact Ornagai and Wiktionary match: {word}')
-            seen.add(word.casefold())
+            seen.add(identity)
 
     batch = json.loads(Path(batch_path).read_text(encoding='utf-8'))
     lines = Path(candidates_path).read_text(encoding='utf-8').splitlines()
     metadata = json.loads(lines[0])['metadata']
     candidates = {item['headword']: item for item in map(json.loads, lines[1:])}
-    pilot = json.loads(Path(pilot_path).read_text(encoding='utf-8'))
-    existing = {item['headword'].casefold() for item in pilot['headwords']}
-    validate_senses(batch['senses'], candidates, existing)
+    existing = {}
+    for path in sorted((Path(pilot_path).parent/'entries').glob('*.jsonl')):
+        for line in path.read_text(encoding='utf-8').splitlines():
+            record = json.loads(line)
+            request = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
+            identity = (request['headword'].casefold(), request['part_of_speech'], request['english_sense'])
+            existing[identity] = (record['request'].get('input_metadata', {}).get('batch_id'), record['entry']['sense_index'])
+    validate_senses(batch['senses'], candidates, existing, batch['batch_id'])
     return batch, metadata
 
 
 def build(batch_path, candidates_path, pilot_path, output):
     batch, source = load_batch(batch_path, candidates_path, pilot_path)
+    next_index, prior_senses = {}, {}
+    for path in sorted((Path(pilot_path).parent/'entries').glob('*.jsonl')):
+        for line in path.read_text(encoding='utf-8').splitlines():
+            entry = json.loads(line)['entry']
+            record = json.loads(line)
+            request = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
+            word = entry['headword']
+            next_index[word] = max(next_index.get(word, 0), entry['sense_index'] + 1)
+            prior_senses[(word.casefold(), request['part_of_speech'], request['english_sense'])] = entry['sense_index']
     output = Path(output)
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open('xb'):
@@ -58,7 +73,10 @@ def build(batch_path, candidates_path, pilot_path, output):
                     'wiktionary_dump_sha256': source['wiktionary_dump_sha256'],
                     'ornagai_archive_sha256': source['archive_sha256']}
                 db.execute('INSERT INTO headwords VALUES (?,?)', (word, json.dumps(provenance)))
-                db.execute('INSERT INTO entries VALUES (?,?,?,?)', (word, 0, sense['part_of_speech'], sense['english_sense']))
+                identity = (word.casefold(), sense['part_of_speech'], sense['english_sense'])
+                index = prior_senses.get(identity, next_index.get(word, 0))
+                db.execute('INSERT INTO entries VALUES (?,?,?,?)', (word, index, sense['part_of_speech'], sense['english_sense']))
+                next_index[word] = max(next_index.get(word, 0), index + 1)
     except BaseException:
         output.unlink(missing_ok=True)
         raise

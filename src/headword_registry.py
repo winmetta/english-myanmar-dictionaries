@@ -1,0 +1,100 @@
+"""Build a local headword and sense registry from versioned source files."""
+import argparse
+from contextlib import closing
+import json
+import sqlite3
+from pathlib import Path
+from src.build_dictionary import load_records, source_digest
+
+
+def build(data, output):
+    def add_candidates(db):
+        for item in candidates:
+            word = item['headword']
+            db.execute('INSERT OR IGNORE INTO headwords VALUES (?)', (word,))
+            db.execute('INSERT INTO headword_sources VALUES (?,?,?,?)',
+                (word, 'ornagai', 'exact', metadata['archive_sha256']))
+            if item['wiktionary_casefold']:
+                kind = 'exact' if item['wiktionary_exact'] else 'casefold'
+                db.execute('INSERT INTO headword_sources VALUES (?,?,?,?)',
+                    (word, 'wiktionary', kind, metadata['wiktionary_dump_sha256']))
+
+    def add_pilot(db):
+        pilot_snapshot = json.loads((data/'pilot-headwords.json').read_text(encoding='utf-8'))['dump_sha256']
+        for item in pilot:
+            word = item['headword']
+            db.execute('INSERT OR IGNORE INTO headwords VALUES (?)', (word,))
+            db.execute('INSERT OR IGNORE INTO headword_sources VALUES (?,?,?,?)',
+                (word, 'wiktionary', 'exact', pilot_snapshot))
+
+    def add_records(db):
+        lookup = {}
+        for record in records:
+            e, x = record['entry'], record['explanation']
+            word, index = e['headword'], e['sense_index']
+            request = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
+            lookup[(word, request['part_of_speech'], request['english_sense'])] = index
+            db.execute('INSERT OR IGNORE INTO headwords VALUES (?)', (word,))
+            batch_id = record['request'].get('input_metadata', {}).get('batch_id')
+            db.execute('INSERT INTO senses VALUES (?,?,?,?,?,?,?,?)',
+                (word, index, e['part_of_speech'], e['english_sense'], 'generated',
+                 e['review_status'], x['review_status'], batch_id))
+        return lookup
+
+    def add_batches(db, lookup):
+        for batch in batches:
+            batch_id = batch['batch_id']
+            for sense in batch['senses']:
+                word, pos, meaning = (sense[k] for k in ('headword', 'part_of_speech', 'english_sense'))
+                db.execute('INSERT OR IGNORE INTO headwords VALUES (?)', (word,))
+                index = lookup.get((word, pos, meaning))
+                state = 'generated' if index is not None else 'selected'
+                db.execute('INSERT INTO batch_senses VALUES (?,?,?,?,?,?)',
+                    (batch_id, word, pos, meaning, state, index))
+
+    data, output = Path(data), Path(output)
+    _, pilot, records = load_records(data)
+    candidates_path = data / 'candidates' / 'ornagai-v2.jsonl'
+    with candidates_path.open(encoding='utf-8') as stream:
+        metadata = json.loads(next(stream))['metadata']
+        candidates = [json.loads(line) for line in stream]
+    batches = [json.loads(path.read_text(encoding='utf-8')) for path in sorted((data/'batches').glob('*.json'))]
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open('xb'):
+        pass
+    try:
+        with closing(sqlite3.connect(output)) as db, db:
+            db.executescript('''CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+                CREATE TABLE headwords (headword TEXT PRIMARY KEY);
+                CREATE TABLE headword_sources (headword TEXT NOT NULL, source TEXT NOT NULL,
+                    match_type TEXT NOT NULL, snapshot TEXT NOT NULL,
+                    PRIMARY KEY(headword, source));
+                CREATE TABLE senses (headword TEXT NOT NULL, sense_index INTEGER NOT NULL,
+                    part_of_speech TEXT NOT NULL, english_sense TEXT NOT NULL,
+                    processing_status TEXT NOT NULL, entry_review_status TEXT NOT NULL,
+                    explanation_review_status TEXT NOT NULL, batch_id TEXT,
+                    PRIMARY KEY(headword, sense_index));
+                CREATE TABLE batch_senses (batch_id TEXT NOT NULL, headword TEXT NOT NULL,
+                    part_of_speech TEXT NOT NULL, english_sense TEXT NOT NULL,
+                    processing_status TEXT NOT NULL, sense_index INTEGER,
+                    PRIMARY KEY(batch_id, headword, part_of_speech, english_sense));''')
+            db.execute('INSERT INTO meta VALUES (?,?)', ('source_records_sha256', source_digest(data)))
+            add_candidates(db)
+            add_pilot(db)
+            add_batches(db, add_records(db))
+    except BaseException:
+        output.unlink(missing_ok=True)
+        raise
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--data', type=Path, default=Path('data'))
+    parser.add_argument('--output', type=Path, required=True)
+    args = parser.parse_args()
+    build(args.data, args.output)
+    print(f'Built registry: {args.output}')
+
+
+if __name__ == '__main__':
+    main()

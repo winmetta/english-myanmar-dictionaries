@@ -32,9 +32,23 @@ class PrepareBatchTests(unittest.TestCase):
             path = Path(directory) / 'batch.json'
             for word in ('water', 'invented-not-a-match'):
                 batch['senses'][0]['headword'] = word
+                if word == 'water':
+                    records = [json.loads(line) for line in Path('data/entries/pilot.jsonl').read_text(encoding='utf-8').splitlines()]
+                    record = next(item for item in records if item['entry']['headword'] == 'water')
+                    request = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
+                    batch['senses'][0].update(request)
                 path.write_text(json.dumps(batch), encoding='utf-8')
                 with self.assertRaises(ValueError):
                     load_batch(path, 'data/candidates/ornagai-v2.jsonl', 'data/pilot-headwords.json')
+
+    def test_new_sense_for_existing_headword_has_new_index(self):
+        batch = {'batch_id':'new-sense', 'senses':[{'headword':'water', 'part_of_speech':'verb', 'english_sense':'to give water to a plant'}]}
+        with tempfile.TemporaryDirectory() as directory:
+            path, output = Path(directory)/'batch.json', Path(directory)/'input.db'
+            path.write_text(json.dumps(batch), encoding='utf-8')
+            build(path, 'data/candidates/ornagai-v2.jsonl', 'data/pilot-headwords.json', output)
+            with closing(sqlite3.connect(output)) as db:
+                self.assertGreater(db.execute('SELECT sense_index FROM entries').fetchone()[0], 0)
 
 
 if __name__ == '__main__':

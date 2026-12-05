@@ -45,7 +45,8 @@ python3 -m src.package_release --database dist/dictionary.db \
 
 The builder reads every `.jsonl` file in `data/entries/`, checks identifiers,
 response checksums and matching sense inputs, and refuses to overwrite an output.
-Each new headword must also have source information in `data/pilot-headwords.json`.
+New batch headwords obtain source information from their batch and the Ornagai
+candidate file; the builder verifies their exact Wiktionary match.
 Keep original model responses separate from editorial corrections, retain explicit
 review status and verify raw material for private information before adding it.
 Edit the explanation fields while retaining `raw_response` and its checksum;
@@ -120,10 +121,35 @@ python3 -m src.prepare_batch --batch data/batches/daily-us-001.json \
 ```
 
 This file can be supplied to `src.generate_senses` and `src.import_single`
-after an approved run. These commands retain the requests and responses in the
-run directory and review database. They do not yet convert a new batch into
-versioned JSONL source records or merge it into the release database; that
-separate step must preserve the response provenance and editorial reviews.
+after an approved run. Archive the imported results into a new source file:
+
+```sh
+python3 -m src.archive_batch --database dist/new-review.db \
+  --output data/entries/new-batch.jsonl
+```
+
+This preserves exact captured requests and envelopes alongside the original
+response and review status. The builder consumes these source records. The
+30 results from `daily-us-001` have been archived in
+`data/entries/daily-us-001.jsonl`; the originals also remain in the local run.
+
+### Headword registry
+
+Build an index of the versioned source files for local review:
+
+```sh
+python3 -m src.headword_registry --data data --output dist/headword-registry.db
+```
+
+`headwords` lists exact source spellings; `headword_sources` records source,
+snapshot hash and exact or casefold match. `senses` records generated senses
+and their separate entry and explanation review statuses. `batch_senses` tracks
+selected inputs and whether a matching generated source record exists. Status
+reflects versioned records only: an unarchived local response is not counted as
+generated. Casefold matches do not establish identical case or senses. The
+registry covers the Ornagai candidates, the pilot and batches, not the entire
+Wiktionary extract. A headword without a generated sense is not evidence that
+all possible senses are missing or complete.
 
 ```sh
 python3 -m src.prompt --headword bank --part-of-speech noun \

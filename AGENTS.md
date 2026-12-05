@@ -55,11 +55,12 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   before retrying within the authorized scope. Check quota during longer runs.
 - Preserve the exact request, original response and envelope, hashes, model
   requested, input/source provenance and review status. Keep editorial changes
-  separate from original Gemini output. The batch importer currently creates a
-  local review database; it does not automatically create versioned JSONL
-  records or add new senses to the release database. Preserve the run directory
-  until those records are created and verified; do not claim a release includes
-  the batch before confirming it was built from those records.
+  separate from original Gemini output. The batch importer creates a local
+  review database; use `src.archive_batch` to create versioned JSONL records,
+  then build the release database from those records. Preserve the run directory
+  until the archived records are verified; do not claim a release includes the
+  batch before confirming it was built from those records. Build the local
+  registry with `src.headword_registry` to inspect versioned sense status.
 - Validate structure, Unicode and translation quality, and flag uncertain or
   unnatural results. Use the `burmese-pali-orthography` skill for Burmese text.
   Automated checks do not establish linguistic accuracy or complete Unicode

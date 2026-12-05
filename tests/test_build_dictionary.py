@@ -12,13 +12,14 @@ class BuildDictionaryTests(unittest.TestCase):
     def test_source_build_matches_pilot(self):
         with tempfile.TemporaryDirectory() as d:
             result=Path(d)/'pilot.db'
-            self.assertEqual(build('data',result),53)
+            self.assertEqual(build('data',result),83)
             with closing(sqlite3.connect(result)) as db:
                 self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0],'ok')
-                self.assertEqual(db.execute('SELECT count(*) FROM headwords').fetchone()[0],30)
-                self.assertEqual(db.execute('SELECT count(*) FROM source_provenance').fetchone()[0],53)
-                self.assertIn('reconstructed',db.execute('SELECT request_json FROM source_provenance LIMIT 1').fetchone()[0])
-                self.assertEqual(db.execute("SELECT count(*) FROM sense_explanations WHERE review_status='unreviewed'").fetchone()[0],53)
+                self.assertEqual(db.execute('SELECT count(*) FROM headwords').fetchone()[0],60)
+                self.assertEqual(db.execute('SELECT count(*) FROM source_provenance').fetchone()[0],83)
+                self.assertIn('reconstructed',db.execute("SELECT request_json FROM source_provenance WHERE headword='bad'").fetchone()[0])
+                self.assertIn('captured verbatim',db.execute("SELECT request_json FROM source_provenance WHERE headword='apple'").fetchone()[0])
+                self.assertEqual(db.execute("SELECT count(*) FROM sense_explanations WHERE review_status='unreviewed'").fetchone()[0],83)
             with self.assertRaises(FileExistsError): build('data',result)
 
     def test_editorial_correction_keeps_original_response(self):
