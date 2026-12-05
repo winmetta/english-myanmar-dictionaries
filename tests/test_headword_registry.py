@@ -1,3 +1,5 @@
+import gzip
+import hashlib
 import json
 import sqlite3
 import tempfile
@@ -10,10 +12,23 @@ from src.archive_batch import archive
 
 
 class RegistryTests(unittest.TestCase):
+    def fixture(self, directory):
+        data = Path(directory)/'data'
+        copytree('data', data)
+        path = data/'candidates'/'wiktionary-en-2026-10-01.jsonl.gz'
+        with gzip.open(path, 'wt', encoding='utf-8') as stream:
+            for word in ('apple', 'bank', 'a non-ornagai example'):
+                stream.write(json.dumps(word)+'\n')
+        meta_path = data/'candidates'/'wiktionary-en-2026-10-01.metadata.json'
+        meta = json.loads(meta_path.read_text())
+        meta['headwords_sha256'] = hashlib.sha256(path.read_bytes()).hexdigest()
+        meta['headword_count'] = 3
+        meta_path.write_text(json.dumps(meta))
+        return data
+
     def test_duplicate_selection_keeps_original_generation_batch(self):
         with tempfile.TemporaryDirectory() as directory:
-            data = Path(directory)/'data'
-            copytree('data', data)
+            data = self.fixture(directory)
             batch = json.loads((data/'batches'/'daily-us-001.json').read_text(encoding='utf-8'))
             batch['batch_id'] = 'later-batch'
             (data/'batches'/'later.json').write_text(json.dumps(batch), encoding='utf-8')
@@ -26,16 +41,18 @@ class RegistryTests(unittest.TestCase):
     def test_sources_and_generated_senses(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / 'registry.db'
-            build('data', output)
+            data = self.fixture(directory)
+            build(data, output)
             with closing(sqlite3.connect(output)) as db:
                 self.assertEqual(db.execute('PRAGMA integrity_check').fetchone()[0], 'ok')
                 self.assertEqual(db.execute('SELECT count(*) FROM senses').fetchone()[0], 83)
                 self.assertEqual(db.execute("SELECT count(*) FROM batch_senses WHERE processing_status='generated'").fetchone()[0], 30)
                 self.assertEqual(db.execute("SELECT count(*) FROM headword_sources WHERE headword='apple'").fetchone()[0], 2)
+                self.assertEqual(db.execute("SELECT source,match_type FROM headword_sources WHERE headword='a non-ornagai example'").fetchone(), ('wiktionary','exact'))
                 self.assertEqual(db.execute("SELECT processing_status,entry_review_status,explanation_review_status,batch_id FROM senses WHERE headword='apple'").fetchone(), ('generated','unreviewed','unreviewed','daily-us-001'))
                 self.assertEqual(db.execute("SELECT count(*) FROM senses WHERE headword='bad'").fetchone()[0], 2)
             with self.assertRaises(FileExistsError):
-                build('data', output)
+                build(data, output)
 
     def test_original_responses_and_request_are_preserved(self):
         path = Path('dist/daily-us-001-review.db')

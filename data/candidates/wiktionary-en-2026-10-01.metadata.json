@@ -1,0 +1,10 @@
+{
+  "source": "English Wiktionary via Kaikki/Wiktextract",
+  "source_url": "https://kaikki.org/dictionary/rawdata.html",
+  "dump_date": "2026-10-01",
+  "dump_sha256": "5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291",
+  "headwords_sha256": "0479b155dee22df4a4e8ded19663d526d29c2c9e6f766d8facdba7ab27a73e0c",
+  "headword_count": 1396110,
+  "format": "gzip-compressed JSON strings, one exact English headword per line",
+  "selection": "all English-language word values excluding blank strings; case-sensitive exact deduplication"
+}

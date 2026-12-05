@@ -1,6 +1,8 @@
 """Build a local headword and sense registry from versioned source files."""
 import argparse
 from contextlib import closing
+import gzip
+import hashlib
 import json
 import sqlite3
 from pathlib import Path
@@ -26,6 +28,28 @@ def build(data, output):
             db.execute('INSERT OR IGNORE INTO headwords VALUES (?)', (word,))
             db.execute('INSERT OR IGNORE INTO headword_sources VALUES (?,?,?,?)',
                 (word, 'wiktionary', 'exact', pilot_snapshot))
+
+    def add_wiktionary(db):
+        with wiktionary_path.open('rb') as stream:
+            digest = hashlib.file_digest(stream, 'sha256').hexdigest()
+        if digest != wiktionary_metadata['headwords_sha256']:
+            raise ValueError('Wiktionary headword checksum mismatch')
+        if wiktionary_metadata['dump_sha256'] != metadata['wiktionary_dump_sha256']:
+            raise ValueError('Wiktionary and Ornagai comparison snapshots differ')
+        count = 0
+        with gzip.open(wiktionary_path, 'rt', encoding='utf-8') as stream:
+            for line in stream:
+                word = json.loads(line)
+                if not isinstance(word, str) or not word:
+                    raise ValueError('Invalid Wiktionary headword')
+                db.execute('INSERT OR IGNORE INTO headwords VALUES (?)', (word,))
+                db.execute('''INSERT INTO headword_sources VALUES (?,?,?,?)
+                    ON CONFLICT(headword,source) DO UPDATE SET match_type=excluded.match_type,
+                    snapshot=excluded.snapshot''',
+                    (word, 'wiktionary', 'exact', wiktionary_metadata['dump_sha256']))
+                count += 1
+        if count != wiktionary_metadata['headword_count']:
+            raise ValueError('Wiktionary headword count mismatch')
 
     def add_records(db):
         lookup = {}
@@ -59,6 +83,8 @@ def build(data, output):
         metadata = json.loads(next(stream))['metadata']
         candidates = [json.loads(line) for line in stream]
     batches = [json.loads(path.read_text(encoding='utf-8')) for path in sorted((data/'batches').glob('*.json'))]
+    wiktionary_path = data/'candidates'/'wiktionary-en-2026-10-01.jsonl.gz'
+    wiktionary_metadata = json.loads((data/'candidates'/'wiktionary-en-2026-10-01.metadata.json').read_text(encoding='utf-8'))
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open('xb'):
         pass
@@ -79,8 +105,10 @@ def build(data, output):
                     processing_status TEXT NOT NULL, sense_index INTEGER,
                     PRIMARY KEY(batch_id, headword, part_of_speech, english_sense));''')
             db.execute('INSERT INTO meta VALUES (?,?)', ('source_records_sha256', source_digest(data)))
+            db.execute('INSERT INTO meta VALUES (?,?)', ('wiktionary_headwords_sha256', wiktionary_metadata['headwords_sha256']))
             add_candidates(db)
             add_pilot(db)
+            add_wiktionary(db)
             add_batches(db, add_records(db))
     except BaseException:
         output.unlink(missing_ok=True)

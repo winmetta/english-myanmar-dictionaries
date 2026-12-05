@@ -102,6 +102,23 @@ records its checksum and links, and does not copy definitions into the output.
 The earlier `src.pilot` also supports an existing Wiktextract SQLite extract,
 but it is not required for a fresh clone. The original selected list is tracked.
 
+The full English headword list is stored separately as
+`data/candidates/wiktionary-en-2026-10-01.jsonl.gz`. It contains JSON strings,
+one exact case-sensitive headword per line, with no definitions. Its companion
+metadata file records the dump date, source and checksums. Recreate it from the
+same dump with:
+
+```sh
+python3 -m src.wiktionary_headwords \
+  --dump ../english-myanmar-dictionaries-backup/.cache/raw-wiktextract-data.jsonl.gz \
+  --dump-date 2026-10-01 --output dist/wiktionary-en.jsonl.gz \
+  --metadata dist/wiktionary-en.metadata.json
+```
+
+The snapshot includes inflections, phrases, names and uncommon entries; it is
+not a list of common American English vocabulary. Keep Wiktionary attribution
+and applicable data terms described in [DATA-LICENSES.md](DATA-LICENSES.md).
+
 ## Generate and review
 
 `src.prompt` builds a single-sense prompt; the English sense must be provided
@@ -147,8 +164,9 @@ and their separate entry and explanation review statuses. `batch_senses` tracks
 selected inputs and whether a matching generated source record exists. Status
 reflects versioned records only: an unarchived local response is not counted as
 generated. Casefold matches do not establish identical case or senses. The
-registry covers the Ornagai candidates, the pilot and batches, not the entire
-Wiktionary extract. A headword without a generated sense is not evidence that
+registry covers the full English headword list in the dated Wiktionary extract,
+Ornagai candidates, the pilot and batches. A headword without a generated sense
+is not evidence that
 all possible senses are missing or complete.
 
 ```sh
