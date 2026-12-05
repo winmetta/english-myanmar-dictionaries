@@ -22,13 +22,13 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   organization and linked billing account under the workspace rules. Obtain
   the approvals those rules require. Never start an unapproved batch or
   automatically switch to paid overages when quota is exhausted.
-- By default choose the least expensive available Gemini model suitable for
-  the task, with low reasoning effort. Check current model availability and
-  pricing or quota consumption rather than assuming a model is cheapest.
+- Default to the least expensive available Gemini model and low reasoning
+  effort. Check current model availability and pricing or quota consumption
+  rather than assuming a model is cheapest.
   `gemini-4-hydrogen-low` was used for the pilots and is a practical low-effort
   starting point when comparative costs are unavailable, not a verified
-  cheapest model. Respect a user's requested model or effort; adjust for
-  translation quality when needed and report the choice. `agy models` lists
+  cheapest model. Use a different model or effort when the user specifies it;
+  report the choice and flag quality concerns for review. `agy models` lists
   model IDs; `agy --effort low` applies to a direct CLI session, while the
   existing batch generator passes `--model` only. Select a low-effort model ID
   with that generator. A requested ID does not prove which model was served.
@@ -66,3 +66,36 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   Automated checks do not establish linguistic accuracy or complete Unicode
   correctness. Keep generated entries unreviewed until a qualified Burmese
   speaker reviews them, and follow the workspace rules before publication.
+
+## Tracking headword and sense progress
+
+- The source pool is `data/candidates/`: the dated compressed Wiktionary
+  English headword list and the Ornagai candidate JSONL. Preserve source and
+  snapshot metadata. These lists include rare words and inflections; source
+  membership or a casefold match does not establish sense or translation.
+- Batch files in `data/batches/` record selected headwords and English senses;
+  `data/entries/*.jsonl` contains archived generated senses and their review
+  statuses. Track progress per sense, not merely per headword: a word can have
+  several meanings, and one generated sense does not complete the word.
+- Build a fresh local registry with `src.headword_registry` as in README. It
+  refuses to overwrite an existing
+  file; choose a new path, and keep SQLite out of Git. See README for the
+  registry tables and source-coverage limits. Rebuild after source records or
+  batch files change; an older registry does not update itself.
+- In the registry, `headword_sources` tracks source and match type, `senses`
+  tracks archived generated senses and their entry and explanation review
+  statuses, and `batch_senses` tracks selected senses and matches to archived
+  results. `generated` means a matching source record exists, not that the
+  translation is correct or approved for learners. A selected sense may have
+  been generated locally but not archived yet; inspect the run directory and
+  review database before describing it as unprocessed or resubmitting it.
+- For an interrupted run, the response directory's manifest binds the input,
+  model and prompt. The saved per-sense files track local progress and allow
+  the generator to reuse completed results. Import and verify the results,
+  archive them as JSONL, then rebuild the registry. Retain the originals and
+  distinguish an archived result from a native-speaker-reviewed result.
+- Before selecting a new batch, check existing archived senses and pending
+  batch/run files to avoid duplicate requests. `src.prepare_batch` checks
+  archived senses but currently requires exact Ornagai and Wiktionary matches;
+  it does not prepare Wiktionary-only candidates or automatically check every
+  pending run. Select and review English senses explicitly.
