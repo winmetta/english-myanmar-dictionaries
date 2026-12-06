@@ -85,8 +85,7 @@ class BatchRunnerTests(unittest.TestCase):
         generate.assert_called_once()
         importer.assert_called_once()
 
-    def test_multisense_end_to_end_and_uncertain_retry(self):
-        from src.build_dictionary import build
+    def create_multisense_fixture(self):
         self.patch.stop()
         data = self.root/'full-data'
         copytree('data', data)
@@ -113,6 +112,24 @@ class BatchRunnerTests(unittest.TestCase):
         registry = self.roots[0]/'batch-runner'/batch_id/'registry.db'
         with sqlite3.connect(registry) as db:
             self.assertEqual(db.execute('SELECT processing_status,sense_count FROM batch_headwords WHERE batch_id=?', (batch_id,)).fetchone(), ('generated', 2))
+        return data, batch_id, word, records
+
+    def test_multisense_archives_and_builds_with_editorial_changes(self):
+        from src.build_dictionary import build
+        data, batch_id, word, records = self.create_multisense_fixture()
+        build(data, self.root/'dictionary.db')
+        with sqlite3.connect(self.root/'dictionary.db') as db:
+            self.assertEqual(db.execute('SELECT count(*) FROM entries WHERE headword=?', (word,)).fetchone()[0], 2)
+        records[0]['explanation']['burmese_sense'] = '\u1019'
+        (data/'entries'/f'{batch_id}.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False)+'\n' for r in records))
+        with self.assertRaisesRegex(ValueError, 'editorial review status'):
+            build(data, self.root/'bad.db')
+        records[0]['explanation']['review_status'] = 'reviewed'
+        (data/'entries'/f'{batch_id}.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False)+'\n' for r in records))
+        build(data, self.root/'edited.db')
+
+    def test_legacy_senses_and_uncertain_requests_after_multisense(self):
+        data, batch_id, word, _ = self.create_multisense_fixture()
         from src.prepare_batch import build as prepare_legacy
         additional = data/'batches'/'additional-sense.json'
         additional.write_text(json.dumps({'batch_id':'additional-sense', 'senses':[{'headword':word, 'part_of_speech':'noun', 'english_sense':'a third meaning'}]}))
@@ -132,16 +149,11 @@ class BatchRunnerTests(unittest.TestCase):
         senses_path.write_text(json.dumps([{'headword': next_word, 'part_of_speech':'noun', 'english_sense':'a meaning'}]))
         legacy = batch_runner.make_batch(data, self.roots, 'legacy-after', senses_path)
         prepare_legacy(legacy, data/'candidates'/'ornagai-v2.jsonl', data/'pilot-headwords.json', self.root/'legacy.db', self.roots)
-        build(data, self.root/'dictionary.db')
-        with sqlite3.connect(self.root/'dictionary.db') as db:
-            self.assertEqual(db.execute('SELECT count(*) FROM entries WHERE headword=?', (word,)).fetchone()[0], 2)
-        records[0]['explanation']['burmese_sense'] = '\u1019'
-        (data/'entries'/f'{batch_id}.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False)+'\n' for r in records))
-        with self.assertRaisesRegex(ValueError, 'editorial review status'):
-            build(data, self.root/'bad.db')
-        records[0]['explanation']['review_status'] = 'reviewed'
-        (data/'entries'/f'{batch_id}.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False)+'\n' for r in records))
-        build(data, self.root/'edited.db')
+
+    def test_registry_matches_original_multi_sense_after_edit(self):
+        data, batch_id, word, records = self.create_multisense_fixture()
+        additional = data/'batches'/'additional-sense.json'
+        additional.write_text(json.dumps({'batch_id':'additional-sense', 'senses':[{'headword':word, 'part_of_speech':'noun', 'english_sense':'a third meaning'}]}))
         records[0]['entry']['english_sense'] = 'a third meaning'
         records[0]['entry']['review_status'] = 'reviewed'
         (data/'entries'/f'{batch_id}.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False)+'\n' for r in records))
@@ -152,6 +164,7 @@ class BatchRunnerTests(unittest.TestCase):
         with sqlite3.connect(self.root/'edited-registry.db') as db:
             statuses = dict(db.execute("SELECT batch_id, processing_status FROM batch_senses WHERE batch_id IN ('additional-sense', 'original-sense')"))
             self.assertEqual(statuses, {'additional-sense':'selected', 'original-sense':'generated'})
+
 
     def test_multisense_uncertain_request_is_not_retried(self):
         self.patch.stop()

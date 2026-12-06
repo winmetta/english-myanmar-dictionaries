@@ -1,7 +1,8 @@
-# English–Myanmar dictionary
+# English–Myanmar dictionary data
 
-A source-attributed English-to-Burmese dictionary drafted with Gemini for human
-review. The first pilot has 30 English headwords and 53 senses. It is unreviewed
+The [`english-myanmar-dictionary-data`](https://github.com/winmetta/english-myanmar-dictionary-data)
+repository builds a source-attributed English-to-Burmese dictionary drafted with
+Gemini for human review. The first pilot has 30 English headwords and 53 senses. It is unreviewed
 and is not ready for learners or publication. The requested English variety is
 American English (`en-US`); neither that label nor the Burmese text has been
 independently verified.
@@ -79,19 +80,53 @@ casefolded headword presence in the English Wiktextract dump. A match does not
 establish matching senses or Burmese translations. This list does not feed the
 release builder automatically.
 
-The Unicode-converted Ornagai definitions are available locally in the ignored
-`.private/ornagai-unicode-review.csv`; they need human review and are not model
-input. The original archive and review database remain in the local backup.
-Given that backup and the matching raw Wiktextract dump, recreate the candidates:
+The source files used to recreate the candidate list are local inputs; they
+are not needed to use the checked-in list. From the repository root, create the
+ignored cache and download the original Ornagai archive:
 
 ```sh
+mkdir -p .cache
+curl --fail --location \
+  https://raw.githubusercontent.com/saturngod/ornagai-V2/master/sample-database/dictionary2.sql.zip \
+  --output .cache/ornagai-dictionary2.sql.zip
+```
+
+The upstream file is [`dictionary2.sql.zip`](https://github.com/saturngod/ornagai-V2/tree/master/sample-database).
+To reproduce the checked-in candidates, its SHA-256 must be
+`79b7fe6d764d66e31f2b01a536615277e193c7032ec0f84a8fe3429998bddee1`.
+The upstream URL may change its contents; verify the checksum after downloading.
+
+The third input, `master-review-verified.db`, is a locally built private review
+database, **not an upstream download**. It contains source definitions with
+unresolved rights. Obtain an authorized copy of the database used for the
+original comparison from its custodian, and place it at
+`.cache/master-review-verified.db`. For example, if it is already on your
+computer, copy it from its actual location:
+
+```sh
+cp /path/to/master-review-verified.db .cache/master-review-verified.db
+```
+
+Keep it local and do not commit or publish it. The comparison requires its
+`ornagai` source hash to match the downloaded archive. The input database is not
+needed to build the dictionary from the checked-in JSONL records. If the
+original database is unavailable, the exact candidate list cannot be recreated
+using the command below; the archive and Wiktionary dump alone are insufficient.
+
+Download the matching Wiktionary dump as described in the next section, then
+verify the input checksums and recreate the candidates:
+
+```sh
+shasum -a 256 .cache/ornagai-dictionary2.sql.zip .cache/raw-wiktextract-data.jsonl.gz
 python3 -m src.ornagai_candidates \
-  --review-db ../english-myanmar-dictionaries-backup/.private/master-review-verified.db \
-  --ornagai-archive ../english-myanmar-dictionaries-backup/.private/ornagai-dictionary2.sql.zip \
-  --wiktionary-dump ../english-myanmar-dictionaries-backup/.cache/raw-wiktextract-data.jsonl.gz \
+  --review-db .cache/master-review-verified.db \
+  --ornagai-archive .cache/ornagai-dictionary2.sql.zip \
+  --wiktionary-dump .cache/raw-wiktextract-data.jsonl.gz \
   --dump-date 2026-10-01 --output dist/ornagai-candidates.jsonl
 ```
 
+For the checked-in snapshot, the Wiktionary dump SHA-256 must be
+`5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291`.
 The script checks the review database's recorded archive hash and refuses to
 overwrite the output. See [DATA-LICENSES.md](DATA-LICENSES.md) before sharing
 the candidate list or any source data.
@@ -99,9 +134,20 @@ the candidate list or any source data.
 ### Wiktionary pilot
 
 Download the compressed English-language edition raw JSONL from
-[Kaikki's raw downloads](https://kaikki.org/dictionary/rawdata.html) to `.cache/`.
-Check the dump date on that page; the current file is not necessarily the pilot's
-2026-10-01 snapshot. Different snapshots can produce different results.
+[Kaikki's raw downloads](https://kaikki.org/dictionary/rawdata.html). Check the
+dump date on that page before downloading; this URL serves a changing snapshot.
+Run from the repository root:
+
+```sh
+mkdir -p .cache
+curl --fail --location https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz \
+  --output .cache/raw-wiktextract-data.jsonl.gz
+```
+
+To reproduce the checked-in data, the download must match the 2026-10-01 dump
+and the SHA-256 above. A later download may differ even if the URL is unchanged;
+use the retained matching snapshot if the current download no longer matches.
+For a new snapshot, record its actual date and checksum and use new output paths.
 
 ```sh
 python3 -m src.pilot_from_dump --dump .cache/raw-wiktextract-data.jsonl.gz \
@@ -121,7 +167,7 @@ same dump with:
 
 ```sh
 python3 -m src.wiktionary_headwords \
-  --dump ../english-myanmar-dictionaries-backup/.cache/raw-wiktextract-data.jsonl.gz \
+  --dump .cache/raw-wiktextract-data.jsonl.gz \
   --dump-date 2026-10-01 --output dist/wiktionary-en.jsonl.gz \
   --metadata dist/wiktionary-en.metadata.json
 ```
