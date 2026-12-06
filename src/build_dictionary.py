@@ -106,7 +106,19 @@ def validate_batch_source(record, directory, candidate_metadata, wiki_metadata, 
             raise ValueError(f'Original Wiktionary headword snapshot differs on line {number}')
 
 
-def validate_groups(records):
+def validate_batch_coverage(grouped, batches, files):
+    archived_ids = {batch_id for _, batch_id in grouped} | {path.stem for path in files}
+    for batch in batches:
+        if 'headwords' not in batch or 'senses' in batch or batch['batch_id'] not in archived_ids:
+            continue
+        expected = {item['headword'] for item in batch['headwords']}
+        actual = {word for word, batch_id in grouped if batch_id == batch['batch_id']}
+        if actual != expected:
+            raise ValueError(f"Incomplete archived headwords for batch {batch['batch_id']}")
+
+
+
+def validate_groups(records, batches, files):
     grouped = {}
     for record in records:
         if 'response_sense_index' in record:
@@ -119,6 +131,7 @@ def validate_groups(records):
             raise ValueError('Inconsistent records for headword response')
         if sorted(r['response_sense_index'] for r in group) != list(range(len(json.loads(original)['senses']))):
             raise ValueError('Incomplete headword response records')
+    validate_batch_coverage(grouped, batches, files)
 
 
 def add_batch_sources(directory, batches, headwords, word_set):
@@ -168,7 +181,7 @@ def load_records(directory):
         result = validate_envelope(record, number)
         validate_editorial(record, result, number)
         records.append(record)
-    validate_groups(records)
+    validate_groups(records, batches, files)
     return metadata, headwords, records
 
 
