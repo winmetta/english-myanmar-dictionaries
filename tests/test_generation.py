@@ -23,8 +23,8 @@ class GenerationTests(unittest.TestCase):
                       'burmese_translation':'ရေ','burmese_sense':'အရည်','usage_note':''}
             (directory/'7761746572-0.envelope.json').write_text(json.dumps({'status':'SUCCESS','response':json.dumps(response,ensure_ascii=False)}),encoding='utf-8')
             with patch('src.generate_senses.subprocess.run', side_effect=AssertionError('unexpected request')):
-                run(source,directory,'model-a')
-                with self.assertRaises(ValueError): run(source,directory,'model-b')
+                run(source,directory,'model-a',data=root/'data',run_roots=[root])
+                with self.assertRaises(ValueError): run(source,directory,'model-b',data=root/'data',run_roots=[root])
             self.assertEqual(json.loads((directory/'7761746572-0.json').read_text())['burmese_sense'],'အရည်')
 
     def test_malformed_cli_stdout_is_preserved_without_retry(self):
@@ -34,8 +34,8 @@ class GenerationTests(unittest.TestCase):
                 db.execute('CREATE TABLE entries (headword TEXT,sense_index INTEGER,part_of_speech TEXT,english_sense TEXT)')
                 db.execute('INSERT INTO entries VALUES (?,?,?,?)',('water',0,'noun','liquid'))
             with patch('src.generate_senses.subprocess.run',return_value=Mock(returncode=0,stdout='not json')) as call:
-                with self.assertRaises(json.JSONDecodeError): run(source,directory,'model-a')
-                with self.assertRaises(json.JSONDecodeError): run(source,directory,'model-a')
+                with self.assertRaises(json.JSONDecodeError): run(source,directory,'model-a',data=root/'data',run_roots=[root])
+                with self.assertRaises(json.JSONDecodeError): run(source,directory,'model-a',data=root/'data',run_roots=[root])
                 self.assertEqual(call.call_count,1)
             self.assertEqual(json.loads((directory/'7761746572-0.process.json').read_text())['stdout'],'not json')
 

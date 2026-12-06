@@ -95,7 +95,10 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   archive them as JSONL, then rebuild the registry. Retain the originals and
   distinguish an archived result from a native-speaker-reviewed result.
 - Before selecting a new batch, check existing archived senses and pending
-  batch/run files to avoid duplicate requests. `src.prepare_batch` checks
-  archived senses but currently requires exact Ornagai and Wiktionary matches;
-  it does not prepare Wiktionary-only candidates or automatically check every
-  pending run. Select and review English senses explicitly.
+  batch/run files to avoid duplicate requests. Preparation and generation check
+  archived records, other batch files and `dist/` run requests; pass
+  `--run-root` for each additional run location. Missing run files or unlisted
+  locations cannot be checked. Matching uses normalized headword, part of
+  speech and English sense text; paraphrased senses still need human review.
+  Preparation currently requires exact Ornagai and Wiktionary matches. Select
+  and review English senses explicitly.

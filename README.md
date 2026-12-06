@@ -200,6 +200,26 @@ Antigravity pilot incurred substantial agent-context overhead; assess quota and
 cost before using this approach at scale. The validator checks output structure,
 not accuracy or complete Unicode correctness. A Burmese speaker must review it.
 
+Batch preparation and generation check archived source records, other batch
+files and saved `*.request.txt` files under `dist/` before submitting new
+requests. Generation also checks the response directory's parent, and holds a
+workspace lock so CLI runs do not submit concurrently. Pass `--run-root PATH`
+to both commands for each additional directory that holds local runs. Keep
+`data/entries/`, `data/batches/` and all local run roots available; the checks
+cannot detect runs stored elsewhere or removed files. A matching headword,
+part of speech and English sense is compared after Unicode normalization,
+casefolding and whitespace normalization. Paraphrased meanings are not detected
+automatically and still need editorial review. Conflicts stop the operation;
+resolve them by inspecting and preserving the existing records, rather than
+automatically retrying or deleting them.
+
+Resume an interrupted run with its original input, model and response directory.
+An existing response or saved process output is reused; a saved request without
+an outcome is treated as uncertain and stops instead of issuing another call.
+Rebuilding an already archived batch's input is allowed, but a fresh generation
+run for its archived senses is blocked. The registry counts archived results;
+local request files can represent an attempted request rather than a success.
+
 To create a local JSON preview, run:
 
 ```sh
