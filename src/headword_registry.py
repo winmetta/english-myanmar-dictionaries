@@ -73,7 +73,8 @@ def build(data, output):
             e, x = record['entry'], record['explanation']
             word, index = e['headword'], e['sense_index']
             request = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
-            original = record['entry'] if 'senses' in json.loads(x['raw_response']) else request
+            response = json.loads(x['raw_response'])
+            original = response['senses'][record['response_sense_index']] if 'senses' in response else request
             lookup[(word, original['part_of_speech'], original['english_sense'])] = index
             db.execute('INSERT OR IGNORE INTO headwords VALUES (?)', (word,))
             batch_id = record['request'].get('input_metadata', {}).get('batch_id')

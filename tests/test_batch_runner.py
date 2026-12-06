@@ -124,6 +124,16 @@ class BatchRunnerTests(unittest.TestCase):
         records[0]['explanation']['review_status'] = 'reviewed'
         (data/'entries'/f'{batch_id}.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False)+'\n' for r in records))
         build(data, self.root/'edited.db')
+        records[0]['entry']['english_sense'] = 'a third meaning'
+        records[0]['entry']['review_status'] = 'reviewed'
+        (data/'entries'/f'{batch_id}.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False)+'\n' for r in records))
+        original_batch = data/'batches'/'original-sense.json'
+        original_batch.write_text(json.dumps({'batch_id':'original-sense', 'senses':[{'headword':word, 'part_of_speech':'noun', 'english_sense':'first meaning'}]}))
+        from src.headword_registry import build as build_registry
+        build_registry(data, self.root/'edited-registry.db')
+        with sqlite3.connect(self.root/'edited-registry.db') as db:
+            statuses = dict(db.execute("SELECT batch_id, processing_status FROM batch_senses WHERE batch_id IN ('additional-sense', 'original-sense')"))
+            self.assertEqual(statuses, {'additional-sense':'selected', 'original-sense':'generated'})
 
     def test_multisense_uncertain_request_is_not_retried(self):
         self.patch.stop()
