@@ -138,15 +138,21 @@ python3 -m src.prepare_batch --batch data/batches/daily-us-001.json \
 ```
 
 This file can be supplied to `src.generate_senses` and `src.import_single`
-after an approved run. Archive the imported results into a new source file:
+after an approved run. A successful batch import automatically archives the
+responses and builds a fresh local registry, using new output paths:
 
 ```sh
-python3 -m src.archive_batch --database dist/new-review.db \
-  --output data/entries/new-batch.jsonl
+python3 -m src.import_single --source dist/input-review.db \
+  --responses dist/new-run --model MODEL_ID --output dist/new-review.db \
+  --archive data/entries/new-batch.jsonl --registry dist/new-registry.db
 ```
 
 This preserves exact captured requests and envelopes alongside the original
-response and review status. The builder consumes these source records. The
+response and review status. None of the three outputs may already exist. If
+registry building fails after archiving, keep the archive and review database;
+run `src.headword_registry` with a new output path to recover. If archiving
+fails, preserve the review database and run `src.archive_batch` manually after
+resolving the cause, then build a fresh registry. The builder consumes these source records. The
 30 results from `daily-us-001` have been archived in
 `data/entries/daily-us-001.jsonl`; the originals also remain in the local run.
 
@@ -188,7 +194,8 @@ model is not proof of the model actually served.
 python3 -m src.generate_senses --source dist/input-review.db \
   --responses dist/new-run --model MODEL_ID
 python3 -m src.import_single --source dist/input-review.db \
-  --responses dist/new-run --model MODEL_ID --output dist/new-review.db
+  --responses dist/new-run --model MODEL_ID --output dist/new-review.db \
+  --archive data/entries/new-batch.jsonl --registry dist/new-registry.db
 ```
 
 The generator and importer skip senses that already have explanations; existing

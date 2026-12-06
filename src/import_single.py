@@ -104,8 +104,49 @@ def main():
     p.add_argument('--responses', type=Path, required=True)
     p.add_argument('--model', required=True)
     p.add_argument('--output', type=Path, required=True)
+    p.add_argument('--archive', type=Path, help='New JSONL source file for a batch')
+    p.add_argument('--registry', type=Path, help='New local SQLite progress registry')
+    p.add_argument('--data', type=Path, default=Path('data'))
     a = p.parse_args()
-    import_results(a.source, a.responses, a.model, a.output)
+    with closing(sqlite3.connect(a.source.resolve().as_uri() + '?mode=ro', uri=True)) as db:
+        batch = db.execute("SELECT value FROM meta WHERE key='batch_id'").fetchone()
+    if batch or a.archive or a.registry:
+        if not a.archive or not a.registry:
+            p.error('Batch imports require both --archive and --registry')
+        import_batch(a.source, a.responses, a.model, (a.output, a.archive, a.registry), a.data)
+    else:
+        import_results(a.source, a.responses, a.model, a.output)
+
+
+def import_batch(source, responses, model, outputs, data):
+    """Import and archive a batch, then build a fresh local registry."""
+    from src.archive_batch import archive
+    from src.headword_registry import build
+
+    output, archive_path, registry = map(Path, outputs)
+    data = Path(data)
+    if output.suffix not in ('.db', '.sqlite') or registry.suffix not in ('.db', '.sqlite'):
+        raise ValueError('Review database and registry must use .db or .sqlite extensions')
+    if archive_path.parent.resolve() != (data / 'entries').resolve() or archive_path.suffix != '.jsonl':
+        raise ValueError('Archive must be a JSONL file directly under the data entries directory')
+    paths = (output, archive_path, registry)
+    if len({p.resolve() for p in paths}) != len(paths):
+        raise ValueError('Review database, archive and registry must be distinct files')
+    for path in paths:
+        if path.exists() or path.is_symlink():
+            raise FileExistsError(f'Output already exists: {path}')
+    import_results(source, responses, model, output)
+    try:
+        archive(output, archive_path)
+    except Exception as error:
+        raise RuntimeError(f'Review database saved at {output}, but archiving failed; '
+                           f'preserve it and recover with src.archive_batch: {error}') from error
+    try:
+        build(data, registry)
+    except Exception as error:
+        raise RuntimeError(f'Batch archived at {archive_path}, but registry build failed; '
+                           f'preserve the archive and rebuild the registry with src.headword_registry: {error}') from error
+    print(f'Imported review database: {output}\nArchived source records: {archive_path}\nBuilt registry: {registry}')
 
 if __name__ == '__main__':
     main()

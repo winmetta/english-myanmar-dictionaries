@@ -4,7 +4,8 @@ import tempfile
 import unittest
 from pathlib import Path
 from contextlib import closing
-from src.import_single import import_results, validate_response
+from unittest.mock import patch
+from src.import_single import import_batch, import_results, validate_response
 from src.run_manifest import initialize_manifest
 from src.export_json import export
 from src.prompt import make_prompt
@@ -30,6 +31,25 @@ class SingleSenseTests(unittest.TestCase):
                         {**self.result, 'burmese_sense':None}, {k:v for k,v in self.result.items() if k != 'burmese_sense'}):
             with self.assertRaises(ValueError): validate_response(self.expected, altered)
         validate_response(self.expected, {**self.result, 'burmese_sense':None, 'usage_note':'uncertain'})
+
+    def test_batch_preflight_and_registry_failure_preserve_outputs(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d); data = root/'data'; entries = data/'entries'; entries.mkdir(parents=True)
+            review = root/'review.db'; archive = entries/'batch.jsonl'; registry = root/'registry.db'
+            registry.write_text('existing', encoding='utf-8')
+            with patch('src.import_single.import_results') as importer:
+                with self.assertRaises(FileExistsError):
+                    import_batch('source', 'responses', 'model', (review, archive, registry), data)
+                importer.assert_not_called()
+            self.assertEqual(registry.read_text(encoding='utf-8'), 'existing')
+            registry = root/'fresh.db'
+            with patch('src.import_single.import_results', side_effect=lambda *args: review.write_text('review')), \
+                 patch('src.archive_batch.archive', side_effect=lambda *args: archive.write_text('records')), \
+                 patch('src.headword_registry.build', side_effect=ValueError('bad data')):
+                with self.assertRaisesRegex(RuntimeError, 'Batch archived.*registry build failed'):
+                    import_batch('source', 'responses', 'model', (review, archive, registry), data)
+            self.assertEqual(review.read_text(), 'review')
+            self.assertEqual(archive.read_text(), 'records')
 
     def test_incremental_import_keeps_existing_review(self):
         with tempfile.TemporaryDirectory() as d:

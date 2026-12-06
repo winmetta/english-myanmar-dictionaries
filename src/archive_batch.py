@@ -51,9 +51,15 @@ def archive(database, output):
         validate_identity(record, {word}, set(), index)
         validate_editorial(record, validate_envelope(record, index), index)
         records.append(record)
-    with Path(output).open('x', encoding='utf-8') as stream:
-        for record in records:
-            stream.write(json.dumps(record, ensure_ascii=False) + '\n')
+    output = Path(output)
+    with output.open('x', encoding='utf-8') as stream:
+        try:
+            for record in records:
+                stream.write(json.dumps(record, ensure_ascii=False) + '\n')
+            stream.flush()
+        except BaseException:
+            output.unlink(missing_ok=True)
+            raise
     return len(records)
 
 

@@ -56,8 +56,9 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
 - Preserve the exact request, original response and envelope, hashes, model
   requested, input/source provenance and review status. Keep editorial changes
   separate from original Gemini output. The batch importer creates a local
-  review database; use `src.archive_batch` to create versioned JSONL records,
-  then build the release database from those records. Preserve the run directory
+  review database; batch imports automatically archive JSONL and build a fresh
+  local registry using new paths. Build the release database from those records.
+  Preserve the run directory
   until the archived records are verified; do not claim a release includes the
   batch before confirming it was built from those records. Build the local
   registry with `src.headword_registry` to inspect versioned sense status.
