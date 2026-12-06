@@ -82,6 +82,15 @@ def validate_editorial(record, result, number):
         raise ValueError(f'Edited explanation needs an editorial review status on line {number}')
 
 
+def validate_multisense_batch(record, original_batch, source, number):
+    if 'headwords' in original_batch and 'senses' not in original_batch:
+        if record['entry']['headword'] not in {item['headword'] for item in original_batch['headwords']}:
+            raise ValueError(f'Record headword absent from batch on line {number}')
+        request_input = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
+        if request_input.get('max_senses') != original_batch['max_senses'] or record['request']['source_sha256'] != source['batch_sha256']:
+            raise ValueError(f'Request differs from original batch on line {number}')
+
+
 def validate_batch_source(record, directory, candidate_metadata, wiki_metadata, number):
     source = record['request'].get('input_metadata')
     if source and 'batch_id' in source:
@@ -90,12 +99,7 @@ def validate_batch_source(record, directory, candidate_metadata, wiki_metadata, 
         if len(matches) != 1 or json.loads(matches[0].read_text(encoding='utf-8'))['batch_id'] != source['batch_id']:
             raise ValueError(f'Original batch metadata mismatch on line {number}')
         original_batch = json.loads(matches[0].read_text(encoding='utf-8'))
-        if 'headwords' in original_batch and 'senses' not in original_batch:
-            if record['entry']['headword'] not in {item['headword'] for item in original_batch['headwords']}:
-                raise ValueError(f'Record headword absent from batch on line {number}')
-            request_input = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
-            if request_input.get('max_senses') != original_batch['max_senses'] or record['request']['source_sha256'] != source['batch_sha256']:
-                raise ValueError(f'Request differs from original batch on line {number}')
+        validate_multisense_batch(record, original_batch, source, number)
         if (source['wiktionary_dump_sha256'], source['ornagai_archive_sha256']) != (candidate_metadata['wiktionary_dump_sha256'], candidate_metadata['archive_sha256']):
             raise ValueError(f'Original source snapshots differ on line {number}')
         if 'wiktionary_headwords_sha256' in source and source['wiktionary_headwords_sha256'] != wiki_metadata['headwords_sha256']:

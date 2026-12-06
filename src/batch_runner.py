@@ -169,7 +169,7 @@ def run_batch(data, roots, batch_id, model):
     if source.exists():
         with closing(sqlite3.connect(source.resolve().as_uri()+'?mode=ro', uri=True)) as db:
             metadata = dict(db.execute('SELECT key,value FROM meta'))
-            actual = list(db.execute('SELECT headword,part_of_speech,english_sense FROM entries ORDER BY headword,sense_index'))
+            actual = sorted(db.execute('SELECT headword,part_of_speech,english_sense FROM entries'))
         batch = json.loads(batch_path.read_text(encoding='utf-8'))
         expected = sorted((s['headword'],s['part_of_speech'],s['english_sense']) for s in batch['senses'])
         if metadata.get('batch_sha256') != hashlib.sha256(batch_path.read_bytes()).hexdigest() or actual != expected:

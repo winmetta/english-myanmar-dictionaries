@@ -1,3 +1,4 @@
+import hashlib
 import json
 import sqlite3
 import tempfile
@@ -66,6 +67,23 @@ class BatchRunnerTests(unittest.TestCase):
             (run_dir/'review.db').touch()
             with self.assertRaises(FileExistsError):
                 batch_runner.run_batch(self.data,self.roots,'next','model')
+
+    def test_legacy_multi_sense_input_resumes_in_any_sense_order(self):
+        senses = [{'headword':'one', 'part_of_speech':'verb', 'english_sense':'z meaning'},
+                  {'headword':'one', 'part_of_speech':'noun', 'english_sense':'a meaning'}]
+        path = self.data/'batches'/'legacy.json'
+        path.write_text(json.dumps({'batch_id':'legacy', 'senses':senses}))
+        run_dir = self.roots[0]/'batch-runner'/'legacy'; run_dir.mkdir(parents=True)
+        with sqlite3.connect(run_dir/'input.db') as db:
+            db.execute('CREATE TABLE meta(key TEXT,value TEXT)')
+            db.execute('INSERT INTO meta VALUES (?,?)', ('batch_sha256', hashlib.sha256(path.read_bytes()).hexdigest()))
+            db.execute('CREATE TABLE entries(headword TEXT,sense_index INTEGER,part_of_speech TEXT,english_sense TEXT)')
+            for index, sense in enumerate(senses):
+                db.execute('INSERT INTO entries VALUES (?,?,?,?)', (sense['headword'], index, sense['part_of_speech'], sense['english_sense']))
+        with patch('src.batch_runner.generate') as generate, patch('src.batch_runner.import_batch') as importer:
+            batch_runner.run_batch(self.data, self.roots, 'legacy', 'model')
+        generate.assert_called_once()
+        importer.assert_called_once()
 
     def test_multisense_end_to_end_and_uncertain_retry(self):
         from src.build_dictionary import build
