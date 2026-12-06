@@ -48,7 +48,7 @@ def _run(source, directory, model, data, run_roots):
     check_conflicts(needs_request, [
         ('archived', {key:value[0] for key,value in archived(data).items()}),
         ('selected in another batch', pending_batches(data, metadata.get('batch_id'), metadata.get('batch_sha256'))),
-        ('requested in a local run', local_requests(run_roots, directory))])
+        ('requested in a local run', local_requests(run_roots, directory, data))])
     for number, (word, index, pos, sense) in enumerate(rows, 1):
         stem = f'{word.encode("utf-8").hex()}-{index}'
         result_file = directory / f'{stem}.json'

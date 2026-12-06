@@ -7,7 +7,7 @@ import sqlite3
 from pathlib import Path
 from urllib.parse import quote
 from src.headword_sources import resolve
-from src.progress import archived, check_conflicts, fields, local_requests, pending_batches
+from src.progress import archived, check_conflicts, fields, local_requests, original_fields, pending_batches
 
 
 def load_batch(batch_path, candidates_path, pilot_path, run_roots=None):
@@ -33,7 +33,7 @@ def load_batch(batch_path, candidates_path, pilot_path, run_roots=None):
     new_senses = [sense for sense in batch['senses'] if saved.get(fields(sense), (None, None))[1] != batch['batch_id']]
     check_conflicts(new_senses, [('archived', {key: value[0] for key,value in saved.items()}),
         ('selected in another batch', pending_batches(data, batch['batch_id'], digest)),
-        ('requested in a local run', local_requests(run_roots if run_roots is not None else [Path('dist')]))])
+        ('requested in a local run', local_requests(run_roots if run_roots is not None else [Path('dist')], data=data))])
     words = {item['headword'] for item in batch['senses']}
     metadata, wiki_metadata, wiktionary, ornagai = resolve(Path(pilot_path).parent, words, candidates_path)
     metadata = dict(metadata, _ornagai_matches=ornagai, _wiktionary_metadata=wiki_metadata)
@@ -41,8 +41,7 @@ def load_batch(batch_path, candidates_path, pilot_path, run_roots=None):
     for path in sorted((Path(pilot_path).parent/'entries').glob('*.jsonl')):
         for line in path.read_text(encoding='utf-8').splitlines():
             record = json.loads(line)
-            request = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
-            identity = fields(request)
+            identity = original_fields(record)
             existing[identity] = (record['request'].get('input_metadata', {}).get('batch_id'), record['entry']['sense_index'])
     validate_senses(batch['senses'], wiktionary, existing, batch['batch_id'])
     return batch, metadata
@@ -55,10 +54,9 @@ def build(batch_path, candidates_path, pilot_path, output, run_roots=None):
         for line in path.read_text(encoding='utf-8').splitlines():
             entry = json.loads(line)['entry']
             record = json.loads(line)
-            request = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
             word = entry['headword']
             next_index[word] = max(next_index.get(word, 0), entry['sense_index'] + 1)
-            prior_senses[fields(request)] = entry['sense_index']
+            prior_senses[original_fields(record)] = entry['sense_index']
     output = Path(output)
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open('xb'):

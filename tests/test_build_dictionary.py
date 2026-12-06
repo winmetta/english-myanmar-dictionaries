@@ -5,7 +5,7 @@ import unittest
 from contextlib import closing
 from pathlib import Path
 from shutil import copytree
-from src.build_dictionary import build
+from src.build_dictionary import build, validate_groups
 
 
 class BuildDictionaryTests(unittest.TestCase):
@@ -44,6 +44,17 @@ class BuildDictionaryTests(unittest.TestCase):
             item['explanation']['review_status']='unreviewed'
             lines[0]=json.dumps(item,ensure_ascii=False);path.write_text('\n'.join(lines)+'\n',encoding='utf-8')
             with self.assertRaisesRegex(ValueError,'editorial review status'): build(data,Path(d)/'invalid.db')
+
+    def test_missing_archived_headword_is_rejected_but_pending_batch_is_allowed(self):
+        batch = {'batch_id':'sample', 'headwords':[{'headword':'one'}, {'headword':'two'}]}
+        record = {'entry':{'headword':'one'}, 'request':{'input_metadata':{'batch_id':'sample'}},
+                  'explanation':{'raw_response':json.dumps({'senses':[{}]})},
+                  'response_sense_index':0, 'response_envelope_original':'envelope'}
+        with self.assertRaisesRegex(ValueError, 'Incomplete archived headwords'):
+            validate_groups([record], [batch], [Path('sample.jsonl')])
+        with self.assertRaisesRegex(ValueError, 'Incomplete archived headwords'):
+            validate_groups([], [batch], [Path('sample.jsonl')])
+        validate_groups([], [batch], [])
 
     def test_tampered_response_is_rejected(self):
         with tempfile.TemporaryDirectory() as d:

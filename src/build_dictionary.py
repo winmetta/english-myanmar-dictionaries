@@ -42,6 +42,20 @@ def validate_envelope(record, number):
     return result
 
 
+def original_sense(record, result, requested, number):
+    entry = record['entry']
+    if 'senses' in result:
+        from src.multisense import validate
+        senses = validate(requested['headword'], result, requested['max_senses'])
+        index = record.get('response_sense_index')
+        if (not isinstance(index, int) or isinstance(index, bool) or not 0 <= index < len(senses)
+                or index != entry['sense_index']):
+            raise ValueError(f'Invalid response sense index on line {number}')
+        result = dict(senses[index], headword=requested['headword'])
+        requested = {k: result[k] for k in ('headword', 'part_of_speech', 'english_sense')}
+    return result, requested
+
+
 def validate_editorial(record, result, number):
     entry, explanation = record['entry'], record['explanation']
     prompt = record['request']['prompt']
@@ -49,6 +63,7 @@ def validate_editorial(record, result, number):
         requested = json.loads(prompt.rsplit('\n\nInput: ', 1)[1])
     except (IndexError, json.JSONDecodeError) as error:
         raise ValueError(f'Cannot read original request on line {number}') from error
+    result, requested = original_sense(record, result, requested, number)
     validate_response(requested, result)
     if requested['headword'] != entry['headword']:
         raise ValueError(f'Request headword differs on line {number}')
@@ -67,21 +82,63 @@ def validate_editorial(record, result, number):
         raise ValueError(f'Edited explanation needs an editorial review status on line {number}')
 
 
-def load_records(directory):
-    directory = Path(directory)
-    metadata = json.loads((directory/'source-metadata.json').read_text(encoding='utf-8'))
-    if metadata.get('format') != 'english-myanmar-source-v1':
-        raise ValueError('Unsupported source format')
-    headwords = json.loads((directory/'pilot-headwords.json').read_text(encoding='utf-8'))['headwords']
-    word_set = {item['headword'] for item in headwords}
-    if len(word_set) != len(headwords):
-        raise ValueError('Duplicate source headwords')
-    batches = [json.loads(path.read_text(encoding='utf-8'))
-               for path in sorted((directory/'batches').glob('*.json'))]
-    batch_words = {sense['headword'] for batch in batches for sense in batch['senses']}
+def validate_multisense_batch(record, original_batch, source, number):
+    if 'headwords' in original_batch and 'senses' not in original_batch:
+        if record['entry']['headword'] not in {item['headword'] for item in original_batch['headwords']}:
+            raise ValueError(f'Record headword absent from batch on line {number}')
+        request_input = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
+        if request_input.get('max_senses') != original_batch['max_senses'] or record['request']['source_sha256'] != source['batch_sha256']:
+            raise ValueError(f'Request differs from original batch on line {number}')
+
+
+def validate_batch_source(record, directory, candidate_metadata, wiki_metadata, number):
+    source = record['request'].get('input_metadata')
+    if source and 'batch_id' in source:
+        batch_files = list((directory/'batches').glob('*.json'))
+        matches = [path for path in batch_files if hashlib.sha256(path.read_bytes()).hexdigest() == source['batch_sha256']]
+        if len(matches) != 1 or json.loads(matches[0].read_text(encoding='utf-8'))['batch_id'] != source['batch_id']:
+            raise ValueError(f'Original batch metadata mismatch on line {number}')
+        original_batch = json.loads(matches[0].read_text(encoding='utf-8'))
+        validate_multisense_batch(record, original_batch, source, number)
+        if (source['wiktionary_dump_sha256'], source['ornagai_archive_sha256']) != (candidate_metadata['wiktionary_dump_sha256'], candidate_metadata['archive_sha256']):
+            raise ValueError(f'Original source snapshots differ on line {number}')
+        if 'wiktionary_headwords_sha256' in source and source['wiktionary_headwords_sha256'] != wiki_metadata['headwords_sha256']:
+            raise ValueError(f'Original Wiktionary headword snapshot differs on line {number}')
+
+
+def validate_batch_coverage(grouped, batches, files):
+    archived_ids = {batch_id for _, batch_id in grouped} | {path.stem for path in files}
+    for batch in batches:
+        if 'headwords' not in batch or 'senses' in batch or batch['batch_id'] not in archived_ids:
+            continue
+        expected = {item['headword'] for item in batch['headwords']}
+        actual = {word for word, batch_id in grouped if batch_id == batch['batch_id']}
+        if actual != expected:
+            raise ValueError(f"Incomplete archived headwords for batch {batch['batch_id']}")
+
+
+
+def validate_groups(records, batches, files):
+    grouped = {}
+    for record in records:
+        if 'response_sense_index' in record:
+            key = (record['entry']['headword'], record['request']['input_metadata']['batch_id'])
+            group = grouped.setdefault(key, [])
+            group.append(record)
+    for group in grouped.values():
+        original = group[0]['explanation']['raw_response']
+        if any(r['explanation']['raw_response'] != original or r['response_envelope_original'] != group[0]['response_envelope_original'] or r['request'] != group[0]['request'] for r in group):
+            raise ValueError('Inconsistent records for headword response')
+        if sorted(r['response_sense_index'] for r in group) != list(range(len(json.loads(original)['senses']))):
+            raise ValueError('Incomplete headword response records')
+    validate_batch_coverage(grouped, batches, files)
+
+
+def add_batch_sources(directory, batches, headwords, word_set):
+    batch_words = {sense['headword'] for batch in batches for sense in batch.get('senses', batch.get('headwords', []))}
     candidate_metadata, wiki_metadata, wiktionary, ornagai = resolve(directory, batch_words)
     for batch in batches:
-        for sense in batch['senses']:
+        for sense in batch.get('senses', batch.get('headwords', [])):
             word = sense['headword']
             if word not in word_set:
                 if word not in wiktionary:
@@ -94,6 +151,21 @@ def load_records(directory):
                         ornagai_archive_sha256=candidate_metadata['archive_sha256'])
                 headwords.append(provenance)
                 word_set.add(word)
+    return candidate_metadata, wiki_metadata
+
+
+def load_records(directory):
+    directory = Path(directory)
+    metadata = json.loads((directory/'source-metadata.json').read_text(encoding='utf-8'))
+    if metadata.get('format') != 'english-myanmar-source-v1':
+        raise ValueError('Unsupported source format')
+    headwords = json.loads((directory/'pilot-headwords.json').read_text(encoding='utf-8'))['headwords']
+    word_set = {item['headword'] for item in headwords}
+    if len(word_set) != len(headwords):
+        raise ValueError('Duplicate source headwords')
+    batches = [json.loads(path.read_text(encoding='utf-8'))
+               for path in sorted((directory/'batches').glob('*.json'))]
+    candidate_metadata, wiki_metadata = add_batch_sources(directory, batches, headwords, word_set)
     initial = (directory/'runs'/'pilot-response.json').read_bytes()
     if hashlib.sha256(initial).hexdigest() != metadata['metadata']['response_sha256']:
         raise ValueError('Original pilot response checksum mismatch')
@@ -104,20 +176,12 @@ def load_records(directory):
     lines = (line for path in files for line in path.read_text(encoding='utf-8').splitlines())
     for number, line in enumerate(lines,1):
         record = json.loads(line)
-        source = record['request'].get('input_metadata')
-        if source and 'batch_id' in source:
-            batch_files = list((directory/'batches').glob('*.json'))
-            matches = [path for path in batch_files if hashlib.sha256(path.read_bytes()).hexdigest() == source['batch_sha256']]
-            if len(matches) != 1 or json.loads(matches[0].read_text(encoding='utf-8'))['batch_id'] != source['batch_id']:
-                raise ValueError(f'Original batch metadata mismatch on line {number}')
-            if (source['wiktionary_dump_sha256'], source['ornagai_archive_sha256']) != (candidate_metadata['wiktionary_dump_sha256'], candidate_metadata['archive_sha256']):
-                raise ValueError(f'Original source snapshots differ on line {number}')
-            if 'wiktionary_headwords_sha256' in source and source['wiktionary_headwords_sha256'] != wiki_metadata['headwords_sha256']:
-                raise ValueError(f'Original Wiktionary headword snapshot differs on line {number}')
+        validate_batch_source(record, directory, candidate_metadata, wiki_metadata, number)
         validate_identity(record, word_set, ids, number)
         result = validate_envelope(record, number)
         validate_editorial(record, result, number)
         records.append(record)
+    validate_groups(records, batches, files)
     return metadata, headwords, records
 
 
