@@ -1,0 +1,16 @@
+{
+  "source": "New General Service List 1.2 with basic statistics",
+  "authors": [
+    "Charles Browne",
+    "Brent Culligan",
+    "Joseph Phillips"
+  ],
+  "source_url": "https://www.newgeneralservicelist.com/new-general-service-list",
+  "download_url": "https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source_sha256": "2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44",
+  "records_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headword_count": 2809,
+  "rank_description": "SFI Rank in upstream statistics; derived records retain only lemma and rank"
+}

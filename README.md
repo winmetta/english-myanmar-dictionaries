@@ -58,6 +58,16 @@ editorial entry, following the existing JSONL record format.
 
 ## Recreate the input list
 
+### NGSL common-word priority
+
+`data/candidates/ngsl-1.2.jsonl` contains 2,809 headwords and their original
+SFI ranks from the NGSL 1.2 statistics file. Its metadata records attribution,
+license, upstream download and checksums. The list was reduced to headwords and
+ranks; see [DATA-LICENSES.md](DATA-LICENSES.md) for CC BY-SA 4.0 terms. The
+ranking is general English frequency, not a measure of American speech or of a
+particular sense's usefulness to Burmese learners. The publisher also provides
+52 supplementary unranked words, which are not included in this list.
+
 ### Ornagai candidates
 
 `data/candidates/ornagai-v2.jsonl` is a headword-only candidate list from the
@@ -181,6 +191,20 @@ registry covers the full English headword list in the dated Wiktionary extract,
 Ornagai candidates, the pilot and batches. A headword without a generated sense
 is not evidence that
 all possible senses are missing or complete.
+
+The `master_headwords` view includes the union of all source spellings and the
+NGSL rank where there is an exact match. Use an explicit ordering to put ranked
+common words first, followed by the remaining headwords alphabetically:
+
+```sql
+SELECT headword, ngsl_rank FROM master_headwords
+ORDER BY ngsl_rank IS NULL, ngsl_rank, headword;
+```
+
+NGSL-only spellings appear in this view but batch preparation still requires an
+exact Wiktionary headword. No casefolded spelling is silently treated as an
+exact source match. Registry databases are local and must be rebuilt after the
+source files change.
 
 ```sh
 python3 -m src.prompt --headword bank --part-of-speech noun \

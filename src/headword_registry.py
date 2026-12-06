@@ -10,6 +10,22 @@ from src.build_dictionary import load_records, source_digest
 
 
 def build(data, output):
+    def add_ngsl(db):
+        raw = ngsl_path.read_bytes()
+        if hashlib.sha256(raw).hexdigest() != ngsl_metadata['records_sha256']:
+            raise ValueError('NGSL headword checksum mismatch')
+        records = [json.loads(line) for line in raw.splitlines()]
+        if len(records) != ngsl_metadata['headword_count']:
+            raise ValueError('NGSL headword count mismatch')
+        for expected, record in enumerate(records, 1):
+            word, rank = record['headword'], record['rank']
+            if not isinstance(word, str) or not word or rank != expected:
+                raise ValueError('Invalid NGSL headword or rank')
+            db.execute('INSERT OR IGNORE INTO headwords VALUES (?)', (word,))
+            db.execute('INSERT INTO ngsl_ranks VALUES (?,?)', (word, rank))
+            db.execute('INSERT INTO headword_sources VALUES (?,?,?,?)',
+                (word, 'ngsl', 'exact', ngsl_metadata['source_sha256']))
+
     def add_candidates(db):
         for item in candidates:
             word = item['headword']
@@ -85,6 +101,8 @@ def build(data, output):
     batches = [json.loads(path.read_text(encoding='utf-8')) for path in sorted((data/'batches').glob('*.json'))]
     wiktionary_path = data/'candidates'/'wiktionary-en-2026-10-01.jsonl.gz'
     wiktionary_metadata = json.loads((data/'candidates'/'wiktionary-en-2026-10-01.metadata.json').read_text(encoding='utf-8'))
+    ngsl_path = data/'candidates'/'ngsl-1.2.jsonl'
+    ngsl_metadata = json.loads((data/'candidates'/'ngsl-1.2.metadata.json').read_text(encoding='utf-8'))
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open('xb'):
         pass
@@ -95,6 +113,10 @@ def build(data, output):
                 CREATE TABLE headword_sources (headword TEXT NOT NULL, source TEXT NOT NULL,
                     match_type TEXT NOT NULL, snapshot TEXT NOT NULL,
                     PRIMARY KEY(headword, source));
+                CREATE TABLE ngsl_ranks (headword TEXT PRIMARY KEY, rank INTEGER NOT NULL UNIQUE);
+                CREATE VIEW master_headwords AS
+                    SELECT h.headword, n.rank AS ngsl_rank
+                    FROM headwords h LEFT JOIN ngsl_ranks n ON n.headword=h.headword;
                 CREATE TABLE senses (headword TEXT NOT NULL, sense_index INTEGER NOT NULL,
                     part_of_speech TEXT NOT NULL, english_sense TEXT NOT NULL,
                     processing_status TEXT NOT NULL, entry_review_status TEXT NOT NULL,
@@ -109,6 +131,7 @@ def build(data, output):
             add_candidates(db)
             add_pilot(db)
             add_wiktionary(db)
+            add_ngsl(db)
             add_batches(db, add_records(db))
     except BaseException:
         output.unlink(missing_ok=True)

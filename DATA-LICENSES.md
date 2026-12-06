@@ -12,6 +12,15 @@ assume that model output is exclusively owned or free of third-party rights.
 No license is asserted for the pilot dataset as a whole. Resolve the intended
 release terms before publishing.
 
+The [New General Service List 1.2](https://www.newgeneralservicelist.com/new-general-service-list)
+by Charles Browne, Brent Culligan and Joseph Phillips is licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The candidate
+file retains only headwords and SFI ranks from the upstream statistics CSV;
+its metadata records the source, transformation and checksums. Preserve this
+attribution, license link and change notice when sharing the list or derived
+material. Consider the share-alike terms before distributing a combined dataset;
+the code's MIT license does not override the NGSL license.
+
 The Ornagai V2 candidate list contains only headwords, not definitions. The
 [upstream repository](https://github.com/saturngod/ornagai-V2) includes an
 [MIT license](https://github.com/saturngod/ornagai-V2/blob/master/License),

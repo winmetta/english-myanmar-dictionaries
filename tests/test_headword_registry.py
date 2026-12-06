@@ -28,6 +28,15 @@ class RegistryTests(unittest.TestCase):
         meta_path.write_text(json.dumps(meta))
         return data
 
+    def test_ngsl_checksum_mismatch_is_rejected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            data = self.fixture(directory)
+            path = data/'candidates'/'ngsl-1.2.jsonl'
+            with path.open('a', encoding='utf-8') as stream:
+                stream.write('{}\n')
+            with self.assertRaisesRegex(ValueError, 'NGSL headword checksum mismatch'):
+                build(data, Path(directory)/'registry.db')
+
     def test_duplicate_selection_keeps_original_generation_batch(self):
         with tempfile.TemporaryDirectory() as directory:
             data = self.fixture(directory)
@@ -51,6 +60,10 @@ class RegistryTests(unittest.TestCase):
                 self.assertEqual(db.execute("SELECT count(*) FROM batch_senses WHERE processing_status='generated'").fetchone()[0], 30)
                 self.assertEqual(db.execute("SELECT count(*) FROM headword_sources WHERE headword='apple'").fetchone()[0], 2)
                 self.assertEqual(db.execute("SELECT source,match_type FROM headword_sources WHERE headword='a non-ornagai example'").fetchone(), ('wiktionary','exact'))
+                self.assertEqual(db.execute("SELECT ngsl_rank FROM master_headwords WHERE headword='the'").fetchone(), (1,))
+                self.assertEqual(db.execute("SELECT source,match_type FROM headword_sources WHERE headword='the' AND source='ngsl'").fetchone(), ('ngsl','exact'))
+                self.assertEqual(db.execute('SELECT count(*) FROM ngsl_ranks').fetchone()[0], 2809)
+                self.assertEqual(db.execute('SELECT headword FROM master_headwords ORDER BY ngsl_rank IS NULL, ngsl_rank, headword LIMIT 1').fetchone(), ('the',))
                 self.assertEqual(db.execute("SELECT processing_status,entry_review_status,explanation_review_status,batch_id FROM senses WHERE headword='apple'").fetchone(), ('generated','unreviewed','unreviewed','daily-us-001'))
                 self.assertEqual(db.execute("SELECT count(*) FROM senses WHERE headword='bad'").fetchone()[0], 2)
             with self.assertRaises(FileExistsError):

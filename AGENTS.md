@@ -71,7 +71,8 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
 ## Tracking headword and sense progress
 
 - The source pool is `data/candidates/`: the dated compressed Wiktionary
-  English headword list and the Ornagai candidate JSONL. Preserve source and
+  English headword list, Ornagai candidates and ranked NGSL 1.2 headwords.
+  NGSL is CC BY-SA 4.0; retain its attribution and terms. Preserve source and
   snapshot metadata. These lists include rare words and inflections; source
   membership or a casefold match does not establish sense or translation.
 - Batch files in `data/batches/` record selected headwords and English senses;
@@ -90,6 +91,8 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   translation is correct or approved for learners. A selected sense may have
   been generated locally but not archived yet; inspect the run directory and
   review database before describing it as unprocessed or resubmitting it.
+  `master_headwords` and `ngsl_ranks` expose NGSL's original rank. Query with
+  explicit ordering as shown in README; rank does not prove a sense is useful.
 - For an interrupted run, the response directory's manifest binds the input,
   model and prompt. The saved per-sense files track local progress and allow
   the generator to reuse completed results. Import and verify the results,
