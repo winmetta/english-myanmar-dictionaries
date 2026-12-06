@@ -41,11 +41,11 @@ def build(database, archive, dump, dump_date, output):
     exact, folded = match_headwords(dump, words)
     metadata = {'source': 'Ornagai V2 sample database',
                 'source_url': 'https://github.com/saturngod/ornagai-V2/tree/master/sample-database',
-                'upstream_repository_license': 'MIT',
-                'upstream_license_url': 'https://github.com/saturngod/ornagai-V2/blob/master/License',
                 'archive_sha256': source[0], 'wiktionary_dump_date': dump_date,
                 'wiktionary_dump_sha256': sha256(dump),
-                'comparison': 'Exact and Unicode casefold matches against English-language Wiktextract headwords; no sense or translation comparison.'}
+                'comparison': 'Exact and Unicode casefold matches against English-language Wiktextract headwords; no sense or translation comparison.',
+                'upstream_repository_license': 'MIT',
+                'upstream_license_url': 'https://github.com/saturngod/ornagai-V2/blob/master/License'}
     output = Path(output)
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open('x', encoding='utf-8') as stream:

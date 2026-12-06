@@ -26,6 +26,17 @@ class OrnagaiCandidatesTests(unittest.TestCase):
                     stream.write(json.dumps(item) + '\n')
             self.assertEqual(build(database, archive, dump, '2026-10-01', output), (2, 0, 1))
             text = output.read_text(encoding='utf-8')
+            # The tracked header defines the original JSONL serialization order.
+            tracked_header = Path('data/candidates/ornagai-v2.jsonl').open(encoding='utf-8')
+            with tracked_header:
+                metadata = json.loads(next(tracked_header))['metadata']
+            metadata['archive_sha256'] = checksum
+            metadata['wiktionary_dump_date'] = '2026-10-01'
+            metadata['wiktionary_dump_sha256'] = hashlib.sha256(dump.read_bytes()).hexdigest()
+            expected = json.dumps({'metadata': metadata}, ensure_ascii=False) + '\n'
+            expected += json.dumps({'headword':'Water', 'wiktionary_exact':False, 'wiktionary_casefold':True}, ensure_ascii=False) + '\n'
+            expected += json.dumps({'headword':'missing', 'wiktionary_exact':False, 'wiktionary_casefold':False}, ensure_ascii=False) + '\n'
+            self.assertEqual(output.read_bytes(), expected.encode('utf-8'))
             self.assertNotIn('private', text)
             rows = [json.loads(line) for line in text.splitlines()]
             self.assertEqual(rows[1], {'headword': 'Water', 'wiktionary_exact': False, 'wiktionary_casefold': True})
