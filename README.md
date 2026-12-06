@@ -132,9 +132,50 @@ and applicable data terms described in [DATA-LICENSES.md](DATA-LICENSES.md).
 
 ## Generate and review
 
-`src.prompt` builds a single-sense prompt; the English sense must be provided
-independently. It requests a Burmese equivalent, Burmese sense explanation,
-and an English usage note. No automatic sense selection is implemented.
+### Ranked batch runner
+
+The runner reserves the next NGSL headwords in rank order, excluding words
+with archived senses, pending batches, saved local requests or other runner
+reservations. It deliberately selects at the headword level: an already-used
+word may have other senses that this first-pass runner leaves for later. Run
+from the repository root; each selection receives a new batch ID:
+
+```sh
+python3 -m src.batch_runner status
+batch_id=$(python3 -m src.batch_runner select --count 100)
+printf "%s\n" "$batch_id"
+```
+
+`data/selections/<batch-id>.json` records the reserved headwords and ranks.
+IDs are assigned automatically from the local date and a sequence number.
+Prepare the headword-only batch, then run it only after checking the account,
+service, model, quota, cost and required approvals:
+
+```sh
+python3 -m src.batch_runner prepare --batch "$batch_id"
+python3 -m src.batch_runner run --batch "$batch_id" --model MODEL_ID
+```
+
+The batch records the selection and source metadata, without supplied meanings.
+Each request asks Gemini for up to three distinct everyday American English
+senses and their Burmese translations and explanations. Results are unreviewed.
+The runner preserves the exact request, original complete response and envelope,
+including checksums, in one JSONL record per sense at
+`data/entries/<batch-id>.jsonl`. Each record points to its sense in the complete
+response and can be reviewed independently. It rebuilds a local registry at
+`dist/batch-runner/<batch-id>/registry.db`. Build the release database from
+these source records using `src.build_dictionary`; nothing is published.
+
+Resume with the same batch, model and response directory. A saved request with
+no process output is an uncertain attempt and stops without another request.
+Invalid output is preserved for investigation, not retried automatically. If the
+archive exists but registry building failed, preserve it and build a new registry
+with `src.headword_registry`. Keep all run directories and pass `--run-root PATH`
+before the subcommand for every additional run location: missing locations
+cannot be checked for duplicates. Existing single-sense batches remain supported;
+`prepare --senses FILE` retains the independently supplied legacy workflow.
+The registry's `batch_headwords` tracks these selections and archived sense
+counts; `batch_senses` continues to track legacy selected senses.
 
 Batch preparation accepts any exact headword in the recorded Wiktionary snapshot,
 including words absent from Ornagai. Ornagai is attributed only when its source

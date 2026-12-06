@@ -32,32 +32,28 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   model IDs; `agy --effort low` applies to a direct CLI session, while the
   existing batch generator passes `--model` only. Select a low-effort model ID
   with that generator. A requested ID does not prove which model was served.
-- Review the input headwords and their independently written English senses
-  first. Use everyday American English (`en-US`) unless the user asks
-  otherwise. Each request must describe exactly one sense, with its headword,
-  part of speech and English meaning. For a polysemous word, prepare separate
-  senses and requests; a batch is a group of these single-sense requests.
+- Review selected input headwords first. Use everyday American English (`en-US`)
+  unless the user asks otherwise. The ranked runner requests a few distinct
+  common senses per headword. Existing independently supplied single-sense
+  requests remain supported.
   Do not send private dictionary definitions or unrelated private material.
-- Use `src.prompt` for the structured prompt. Request a natural short Burmese
+- Use `src.multisense` for the ranked headword prompt; `src.prompt` supports legacy single-sense prompts. Request a natural short Burmese
   translation, a separate Burmese explanation of the supplied English sense,
   and a concise English usage note where appropriate. Use standard Myanmar
   Unicode, preserve the intended sense and register, and allow an explicit
   null and uncertainty note instead of guessing. Do not invent examples or
   pronunciation; add them only if requested and the schema supports them.
-- Prepare a batch input database with explicit source metadata, using an
-  available preparation tool. For a single word, use a one-sense input
-  database with the same workflow.
-  Run `src.generate_senses` with a fresh response directory and the chosen
-  model, then `src.import_single` into a new review database. See README for
-  commands. Do not overwrite prior inputs, outputs, requests or responses.
+- Use `src.batch_runner` to select ranked headwords and prepare a headword-only
+  batch with source metadata. For an approved run, use the runner with the chosen
+  model. Legacy single-sense inputs use `src.generate_senses` and `src.import_single`.
+  See README for commands. Do not overwrite prior inputs, outputs, requests or responses.
   Resume only with the same manifest, input, prompt and requested model; if a
   saved process output or envelope is invalid, preserve it and investigate
   before retrying within the authorized scope. Check quota during longer runs.
 - Preserve the exact request, original response and envelope, hashes, model
   requested, input/source provenance and review status. Keep editorial changes
-  separate from original Gemini output. The batch importer creates a local
-  review database; batch imports automatically archive JSONL and build a fresh
-  local registry using new paths. Build the release database from those records.
+  separate from original Gemini output. The runner archives JSONL and builds a fresh local registry; legacy batch imports
+  also create a local review database. Build the release database from those records.
   Preserve the run directory
   until the archived records are verified; do not claim a release includes the
   batch before confirming it was built from those records. Build the local
@@ -75,7 +71,7 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   NGSL is CC BY-SA 4.0; retain its attribution and terms. Preserve source and
   snapshot metadata. These lists include rare words and inflections; source
   membership or a casefold match does not establish sense or translation.
-- Batch files in `data/batches/` record selected headwords and English senses;
+- Batch files in `data/batches/` record selected headwords and, for legacy batches, English senses;
   `data/entries/*.jsonl` contains archived generated senses and their review
   statuses. Track progress per sense, not merely per headword: a word can have
   several meanings, and one generated sense does not complete the word.
@@ -86,8 +82,8 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   batch files change; an older registry does not update itself.
 - In the registry, `headword_sources` tracks source and match type, `senses`
   tracks archived generated senses and their entry and explanation review
-  statuses, and `batch_senses` tracks selected senses and matches to archived
-  results. `generated` means a matching source record exists, not that the
+  statuses, `batch_senses` tracks legacy selected senses, and `batch_headwords`
+  tracks multi-sense selections and archived counts. `generated` means a matching source record exists, not that the
   translation is correct or approved for learners. A selected sense may have
   been generated locally but not archived yet; inspect the run directory and
   review database before describing it as unprocessed or resubmitting it.
@@ -102,7 +98,8 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   batch/run files to avoid duplicate requests. Preparation and generation check
   archived records, other batch files and `dist/` run requests; pass
   `--run-root` for each additional run location. Missing run files or unlisted
-  locations cannot be checked. Matching uses normalized headword, part of
-  speech and English sense text; paraphrased senses still need human review.
+  locations cannot be checked. Multi-sense requests match normalized headwords;
+  single-sense requests match normalized headword, part of speech and English
+  sense text. Paraphrased senses still need human review.
   Preparation accepts exact Wiktionary headwords, including ones absent from
   Ornagai. Record Ornagai only for an exact spelling.

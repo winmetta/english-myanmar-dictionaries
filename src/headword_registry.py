@@ -73,7 +73,8 @@ def build(data, output):
             e, x = record['entry'], record['explanation']
             word, index = e['headword'], e['sense_index']
             request = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
-            lookup[(word, request['part_of_speech'], request['english_sense'])] = index
+            original = record['entry'] if 'senses' in json.loads(x['raw_response']) else request
+            lookup[(word, original['part_of_speech'], original['english_sense'])] = index
             db.execute('INSERT OR IGNORE INTO headwords VALUES (?)', (word,))
             batch_id = record['request'].get('input_metadata', {}).get('batch_id')
             db.execute('INSERT INTO senses VALUES (?,?,?,?,?,?,?,?)',
@@ -84,7 +85,12 @@ def build(data, output):
     def add_batches(db, lookup):
         for batch in batches:
             batch_id = batch['batch_id']
-            for sense in batch['senses']:
+            for item in batch.get('headwords', []):
+                word = item['headword']
+                db.execute('INSERT OR IGNORE INTO headwords VALUES (?)', (word,))
+                count = db.execute('SELECT count(*) FROM senses WHERE headword=? AND batch_id=?', (word, batch_id)).fetchone()[0]
+                db.execute('INSERT INTO batch_headwords VALUES (?,?,?,?)', (batch_id, word, 'generated' if count else 'selected', count))
+            for sense in batch.get('senses', []):
                 word, pos, meaning = (sense[k] for k in ('headword', 'part_of_speech', 'english_sense'))
                 db.execute('INSERT OR IGNORE INTO headwords VALUES (?)', (word,))
                 index = lookup.get((word, pos, meaning))
@@ -122,6 +128,8 @@ def build(data, output):
                     processing_status TEXT NOT NULL, entry_review_status TEXT NOT NULL,
                     explanation_review_status TEXT NOT NULL, batch_id TEXT,
                     PRIMARY KEY(headword, sense_index));
+                CREATE TABLE batch_headwords (batch_id TEXT NOT NULL, headword TEXT NOT NULL,
+                    processing_status TEXT NOT NULL, sense_count INTEGER NOT NULL, PRIMARY KEY(batch_id,headword));
                 CREATE TABLE batch_senses (batch_id TEXT NOT NULL, headword TEXT NOT NULL,
                     part_of_speech TEXT NOT NULL, english_sense TEXT NOT NULL,
                     processing_status TEXT NOT NULL, sense_index INTEGER,
