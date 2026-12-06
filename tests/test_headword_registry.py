@@ -16,13 +16,15 @@ class RegistryTests(unittest.TestCase):
         data = Path(directory)/'data'
         copytree('data', data)
         path = data/'candidates'/'wiktionary-en-2026-10-01.jsonl.gz'
+        batch = json.loads((data/'batches'/'daily-us-001.json').read_text(encoding='utf-8'))
+        words = {item['headword'] for item in batch['senses']} | {'bank', 'a non-ornagai example'}
         with gzip.open(path, 'wt', encoding='utf-8') as stream:
-            for word in ('apple', 'bank', 'a non-ornagai example'):
+            for word in sorted(words):
                 stream.write(json.dumps(word)+'\n')
         meta_path = data/'candidates'/'wiktionary-en-2026-10-01.metadata.json'
         meta = json.loads(meta_path.read_text())
         meta['headwords_sha256'] = hashlib.sha256(path.read_bytes()).hexdigest()
-        meta['headword_count'] = 3
+        meta['headword_count'] = len(words)
         meta_path.write_text(json.dumps(meta))
         return data
 

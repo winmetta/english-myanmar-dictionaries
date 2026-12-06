@@ -6,11 +6,12 @@ import json
 import sqlite3
 from pathlib import Path
 from urllib.parse import quote
+from src.headword_sources import resolve
 from src.progress import archived, check_conflicts, fields, local_requests, pending_batches
 
 
 def load_batch(batch_path, candidates_path, pilot_path, run_roots=None):
-    def validate_senses(senses, candidates, existing, batch_id):
+    def validate_senses(senses, wiktionary, existing, batch_id):
         seen = set()
         if not isinstance(senses, list) or not senses:
             raise ValueError('Batch must contain senses')
@@ -21,8 +22,8 @@ def load_batch(batch_path, candidates_path, pilot_path, run_roots=None):
             identity = fields(sense)
             if identity in seen or (identity in existing and existing[identity][0] != batch_id):
                 raise ValueError(f'Duplicate or existing sense: {word}')
-            if not candidates.get(word, {}).get('wiktionary_exact'):
-                raise ValueError(f'Candidate is not an exact Ornagai and Wiktionary match: {word}')
+            if word not in wiktionary:
+                raise ValueError(f'Headword is not an exact Wiktionary match: {word}')
             seen.add(identity)
 
     batch = json.loads(Path(batch_path).read_text(encoding='utf-8'))
@@ -33,9 +34,9 @@ def load_batch(batch_path, candidates_path, pilot_path, run_roots=None):
     check_conflicts(new_senses, [('archived', {key: value[0] for key,value in saved.items()}),
         ('selected in another batch', pending_batches(data, batch['batch_id'], digest)),
         ('requested in a local run', local_requests(run_roots if run_roots is not None else [Path('dist')]))])
-    lines = Path(candidates_path).read_text(encoding='utf-8').splitlines()
-    metadata = json.loads(lines[0])['metadata']
-    candidates = {item['headword']: item for item in map(json.loads, lines[1:])}
+    words = {item['headword'] for item in batch['senses']}
+    metadata, wiki_metadata, wiktionary, ornagai = resolve(Path(pilot_path).parent, words, candidates_path)
+    metadata = dict(metadata, _ornagai_matches=ornagai, _wiktionary_metadata=wiki_metadata)
     existing = {}
     for path in sorted((Path(pilot_path).parent/'entries').glob('*.jsonl')):
         for line in path.read_text(encoding='utf-8').splitlines():
@@ -43,7 +44,7 @@ def load_batch(batch_path, candidates_path, pilot_path, run_roots=None):
             request = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
             identity = fields(request)
             existing[identity] = (record['request'].get('input_metadata', {}).get('batch_id'), record['entry']['sense_index'])
-    validate_senses(batch['senses'], candidates, existing, batch['batch_id'])
+    validate_senses(batch['senses'], wiktionary, existing, batch['batch_id'])
     return batch, metadata
 
 
@@ -74,13 +75,17 @@ def build(batch_path, candidates_path, pilot_path, output, run_roots=None):
                 ('batch_sha256', checksum), ('requested_english_variety', 'en-US; model output not independently verified'),
                 ('wiktionary_dump_sha256', source['wiktionary_dump_sha256']),
                 ('ornagai_archive_sha256', source['archive_sha256'])])
+            if any(sense['headword'] not in source['_ornagai_matches'] for sense in batch['senses']):
+                db.execute('INSERT INTO meta VALUES (?,?)',
+                    ('wiktionary_headwords_sha256', source['_wiktionary_metadata']['headwords_sha256']))
             for sense in batch['senses']:
                 word = sense['headword']
-                provenance = {'ornagai': source['source_url'],
-                    'wiktionary': 'https://en.wiktionary.org/wiki/' + quote(word.replace(' ', '_'), safe=''),
-                    'wiktionary_dump_sha256': source['wiktionary_dump_sha256'],
-                    'ornagai_archive_sha256': source['archive_sha256']}
-                db.execute('INSERT INTO headwords VALUES (?,?)', (word, json.dumps(provenance)))
+                provenance = {'wiktionary': 'https://en.wiktionary.org/wiki/' + quote(word.replace(' ', '_'), safe=''),
+                    'wiktionary_dump_sha256': source['wiktionary_dump_sha256']}
+                if word in source['_ornagai_matches']:
+                    provenance = {'ornagai': source['source_url'], **provenance,
+                        'ornagai_archive_sha256': source['archive_sha256']}
+                db.execute('INSERT OR IGNORE INTO headwords VALUES (?,?)', (word, json.dumps(provenance)))
                 identity = fields(sense)
                 index = prior_senses.get(identity, next_index.get(word, 0))
                 db.execute('INSERT INTO entries VALUES (?,?,?,?)', (word, index, sense['part_of_speech'], sense['english_sense']))

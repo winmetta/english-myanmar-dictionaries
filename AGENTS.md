@@ -101,5 +101,5 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   `--run-root` for each additional run location. Missing run files or unlisted
   locations cannot be checked. Matching uses normalized headword, part of
   speech and English sense text; paraphrased senses still need human review.
-  Preparation currently requires exact Ornagai and Wiktionary matches. Select
-  and review English senses explicitly.
+  Preparation accepts exact Wiktionary headwords, including ones absent from
+  Ornagai. Record Ornagai only for an exact spelling.

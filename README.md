@@ -45,8 +45,9 @@ python3 -m src.package_release --database dist/dictionary.db \
 
 The builder reads every `.jsonl` file in `data/entries/`, checks identifiers,
 response checksums and matching sense inputs, and refuses to overwrite an output.
-New batch headwords obtain source information from their batch and the Ornagai
-candidate file; the builder verifies their exact Wiktionary match.
+New batch headwords obtain source information from their batch and the recorded
+Wiktionary snapshot; the builder verifies an exact Wiktionary match and records
+Ornagai separately when the same spelling occurs there.
 Keep original model responses separate from editorial corrections, retain explicit
 review status and verify raw material for private information before adding it.
 Edit the explanation fields while retaining `raw_response` and its checksum;
@@ -124,6 +125,12 @@ and applicable data terms described in [DATA-LICENSES.md](DATA-LICENSES.md).
 `src.prompt` builds a single-sense prompt; the English sense must be provided
 independently. It requests a Burmese equivalent, Burmese sense explanation,
 and an English usage note. No automatic sense selection is implemented.
+
+Batch preparation accepts any exact headword in the recorded Wiktionary snapshot,
+including words absent from Ornagai. Ornagai is attributed only when its source
+contains the exact spelling; casefolded matches do not establish an exact match.
+Wiktionary matching is also case-sensitive: choose an actual spelling from the
+snapshot, rather than an arbitrary change in capitalization.
 
 `data/batches/daily-us-001.json` is a manually selected next batch of 30
 everyday headwords, with one independently written English sense apiece. All

@@ -7,6 +7,7 @@ import sqlite3
 from pathlib import Path
 from urllib.parse import quote
 from src.import_single import validate_response
+from src.headword_sources import resolve
 
 
 def validate_identity(record, word_set, ids, number):
@@ -75,22 +76,23 @@ def load_records(directory):
     word_set = {item['headword'] for item in headwords}
     if len(word_set) != len(headwords):
         raise ValueError('Duplicate source headwords')
-    candidate_file = directory/'candidates'/'ornagai-v2.jsonl'
-    with candidate_file.open(encoding='utf-8') as stream:
-        candidate_metadata = json.loads(next(stream))['metadata']
-        candidates = {item['headword']: item for item in map(json.loads, stream)}
-    for path in sorted((directory/'batches').glob('*.json')):
-        batch = json.loads(path.read_text(encoding='utf-8'))
+    batches = [json.loads(path.read_text(encoding='utf-8'))
+               for path in sorted((directory/'batches').glob('*.json'))]
+    batch_words = {sense['headword'] for batch in batches for sense in batch['senses']}
+    candidate_metadata, wiki_metadata, wiktionary, ornagai = resolve(directory, batch_words)
+    for batch in batches:
         for sense in batch['senses']:
             word = sense['headword']
             if word not in word_set:
-                if not candidates.get(word, {}).get('wiktionary_exact'):
+                if word not in wiktionary:
                     raise ValueError(f'Batch headword lacks exact source match: {word}')
-                headwords.append({'headword': word, 'batch_id': batch['batch_id'],
+                provenance = {'headword': word, 'batch_id': batch['batch_id'],
                     'url': 'https://en.wiktionary.org/wiki/' + quote(word.replace(' ', '_'), safe=''),
-                    'ornagai_url': candidate_metadata['source_url'],
-                    'ornagai_archive_sha256': candidate_metadata['archive_sha256'],
-                    'wiktionary_dump_sha256': candidate_metadata['wiktionary_dump_sha256']})
+                    'wiktionary_dump_sha256': candidate_metadata['wiktionary_dump_sha256']}
+                if word in ornagai:
+                    provenance.update(ornagai_url=candidate_metadata['source_url'],
+                        ornagai_archive_sha256=candidate_metadata['archive_sha256'])
+                headwords.append(provenance)
                 word_set.add(word)
     initial = (directory/'runs'/'pilot-response.json').read_bytes()
     if hashlib.sha256(initial).hexdigest() != metadata['metadata']['response_sha256']:
@@ -110,6 +112,8 @@ def load_records(directory):
                 raise ValueError(f'Original batch metadata mismatch on line {number}')
             if (source['wiktionary_dump_sha256'], source['ornagai_archive_sha256']) != (candidate_metadata['wiktionary_dump_sha256'], candidate_metadata['archive_sha256']):
                 raise ValueError(f'Original source snapshots differ on line {number}')
+            if 'wiktionary_headwords_sha256' in source and source['wiktionary_headwords_sha256'] != wiki_metadata['headwords_sha256']:
+                raise ValueError(f'Original Wiktionary headword snapshot differs on line {number}')
         validate_identity(record, word_set, ids, number)
         result = validate_envelope(record, number)
         validate_editorial(record, result, number)
@@ -126,6 +130,8 @@ def source_digest(directory):
     files.extend(sorted((directory/'entries').glob('*.jsonl')))
     files.extend(sorted((directory/'batches').glob('*.json')))
     files.extend(sorted((directory/'candidates').glob('*.jsonl')))
+    files.extend(sorted((directory/'candidates').glob('*.metadata.json')))
+    files.extend(sorted((directory/'candidates').glob('*.jsonl.gz')))
     digest = hashlib.sha256()
     for path in sorted(files):
         name = path.relative_to(directory).as_posix().encode('utf-8')
