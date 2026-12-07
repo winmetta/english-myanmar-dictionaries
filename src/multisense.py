@@ -49,3 +49,31 @@ def validate(headword, result, max_senses=3):
     for sense in senses:
         validate_sense(headword, sense, seen)
     return senses
+
+
+def make_batch_prompt(headwords, max_senses=3):
+    if not isinstance(headwords, list) or not headwords:
+        raise ValueError('Headwords must be a nonempty list')
+    for word in headwords:
+        make_prompt(word, max_senses)
+    keys = [fields({'headword': word, 'part_of_speech':'', 'english_sense':''})[0] for word in headwords]
+    if len(set(keys)) != len(keys):
+        raise ValueError('Duplicate headword in request')
+    return ('Answer directly with JSON. Do not use tools, create plans, read or change files. '
+            'For each supplied headword, draft up to the requested number of distinct common everyday '
+            'American English senses. Give part_of_speech, concise english_sense, natural short '
+            'burmese_translation, Burmese explanation as burmese_sense, and English usage_note. '
+            'Use standard Myanmar Unicode. Do not copy a dictionary, invent pronunciation or examples. '
+            'If uncertain, use null for the translation or explanation and explain in usage_note. '
+            'Return only a JSON array of objects with headword and senses; include every input headword '
+            'exactly once, in input order, with one to the maximum number of senses per headword.'
+            + '\n\nInput: ' + json.dumps({'headwords':headwords, 'max_senses':max_senses}, ensure_ascii=False))
+
+
+def validate_batch(headwords, result, max_senses=3):
+    make_batch_prompt(headwords, max_senses)
+    if not isinstance(result, list) or len(result) != len(headwords):
+        raise ValueError('Response must contain every headword exactly once')
+    for word, item in zip(headwords, result):
+        validate(word, item, max_senses)
+    return result

@@ -93,7 +93,11 @@ class BatchRunnerTests(unittest.TestCase):
         batch_id = selection.stem
         word = json.loads(selection.read_text())['headwords'][0]['headword']
         batch = batch_runner.make_batch(data, self.roots, batch_id)
-        self.assertNotIn('senses', json.loads(batch.read_text()))
+        # Simulate a batch prepared by the earlier per-headword workflow.
+        content = json.loads(batch.read_text())
+        content.pop('request_mode')
+        batch.write_text(json.dumps(content))
+        self.assertNotIn('senses', content)
         calls = []
         def fake(command, **kwargs):
             calls.append(command)
@@ -172,7 +176,10 @@ class BatchRunnerTests(unittest.TestCase):
         copy_baseline(data)
         selection = batch_runner.select(data, self.roots, None, 1)
         batch_id = selection.stem
-        batch_runner.make_batch(data, self.roots, batch_id)
+        batch = batch_runner.make_batch(data, self.roots, batch_id)
+        content = json.loads(batch.read_text())
+        content.pop('request_mode')
+        batch.write_text(json.dumps(content))
         with patch('src.multisense_run.subprocess.run', side_effect=TimeoutError('interrupted')) as fake:
             with self.assertRaises(TimeoutError):
                 batch_runner.run_batch(data, self.roots, batch_id, 'test-model')

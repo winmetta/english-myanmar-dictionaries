@@ -34,8 +34,8 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   with that generator. A requested ID does not prove which model was served.
 - Review selected input headwords first. Use everyday American English (`en-US`)
   unless the user asks otherwise. The ranked runner requests a few distinct
-  common senses per headword. Existing independently supplied single-sense
-  requests remain supported.
+  common senses per headword in one array request per new batch. Existing
+  per-headword and independently supplied single-sense requests remain supported.
   Do not send private dictionary definitions or unrelated private material.
 - Use `src.multisense` for the ranked headword prompt; `src.prompt` supports legacy single-sense prompts. Request a natural short Burmese
   translation, a separate Burmese explanation of the supplied English sense,
@@ -61,8 +61,8 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
 - Validate structure, Unicode and translation quality, and flag uncertain or
   unnatural results. Use the `burmese-pali-orthography` skill for Burmese text.
   Automated checks do not establish linguistic accuracy or complete Unicode
-  correctness. Keep generated entries unreviewed until a qualified Burmese
-  speaker reviews them, and follow the workspace rules before publication.
+  correctness. Keep generated entries unreviewed here; review takes place in a
+  separate web app. Follow workspace rules before publication.
 
 ## Tracking headword and sense progress
 

@@ -109,7 +109,8 @@ def validate_selection(data, batch_id):
 def batch_content(selection, batch_id, senses_path):
     if senses_path is None:
         return {'batch_id': batch_id, 'selection': selection['source'], 'ngsl_sha256': selection['ngsl_sha256'],
-                'headwords': selection['headwords'], 'english_variety': 'en-US', 'max_senses': 3}
+                'headwords': selection['headwords'], 'english_variety': 'en-US', 'max_senses': 3,
+                'request_mode': 'headword_array_v1'}
     senses = json.loads(Path(senses_path).read_text(encoding='utf-8'))
     if not isinstance(senses, list) or [s.get('headword') for s in senses] != [s['headword'] for s in selection['headwords']]:
         raise ValueError('Senses must cover the selected headwords exactly and in order')
@@ -138,8 +139,12 @@ def make_batch(data, roots, batch_id, senses_path=None):
 
 def run_multisense(data, roots, batch_path, model, run_dir):
     batch_id = batch_path.stem
-    from src.multisense_run import run
     from src.headword_registry import build
+    batch = json.loads(batch_path.read_text(encoding='utf-8'))
+    if batch.get('request_mode') == 'headword_array_v1':
+        from src.multiword_run import run
+    else:
+        from src.multisense_run import run
     archive = data/'entries'/f'{batch_id}.jsonl'
     registry = run_dir/'registry.db'
     if archive.exists() or registry.exists():

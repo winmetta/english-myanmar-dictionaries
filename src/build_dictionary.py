@@ -22,9 +22,15 @@ def validate_identity(record, word_set, ids, number):
         raise ValueError(f'Mismatched explanation on line {number}')
 
 
-def validate_envelope(record, number):
+def validate_envelope(record, number, data=None):
     explanation = record['explanation']
-    envelope_text = record['response_envelope_original']
+    reference = record.get('response_envelope_reference')
+    if reference is not None:
+        if data is None or Path(reference).name != reference:
+            raise ValueError(f'Invalid response envelope reference on line {number}')
+        envelope_text = (Path(data)/'runs'/reference).read_text(encoding='utf-8')
+    else:
+        envelope_text = record['response_envelope_original']
     if hashlib.sha256(envelope_text.encode('utf-8')).hexdigest() != record['response_envelope_sha256']:
         raise ValueError(f'Envelope checksum mismatch on line {number}')
     raw = explanation['raw_response']
@@ -35,7 +41,16 @@ def validate_envelope(record, number):
     answer = envelope.get('response', '').strip()
     if answer.startswith('```json') and answer.endswith('```'):
         answer = answer[7:-3].strip()
-    if envelope.get('status') != 'SUCCESS' or json.loads(answer) != result:
+    answer_result = json.loads(answer)
+    if reference is not None:
+        index = record.get('response_headword_index')
+        if not isinstance(index, int) or isinstance(index, bool) or not isinstance(answer_result, list) or not 0 <= index < len(answer_result):
+            raise ValueError(f'Invalid headword response index on line {number}')
+        requested = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
+        if len(answer_result) != len(requested['headwords']):
+            raise ValueError(f'Incomplete batch response on line {number}')
+        answer_result = answer_result[index]
+    if envelope.get('status') != 'SUCCESS' or answer_result != result:
         raise ValueError(f'Envelope differs from response on line {number}')
     if record['request']['requested_model'] != explanation['model']:
         raise ValueError(f'Requested model differs on line {number}')
@@ -46,12 +61,15 @@ def original_sense(record, result, requested, number):
     entry = record['entry']
     if 'senses' in result:
         from src.multisense import validate
-        senses = validate(requested['headword'], result, requested['max_senses'])
+        word = entry['headword'] if 'headwords' in requested else requested['headword']
+        if 'headwords' in requested and (record.get('response_headword_index') not in range(len(requested['headwords'])) or requested['headwords'][record['response_headword_index']] != word):
+            raise ValueError(f'Request headword differs on line {number}')
+        senses = validate(word, result, requested['max_senses'])
         index = record.get('response_sense_index')
         if (not isinstance(index, int) or isinstance(index, bool) or not 0 <= index < len(senses)
                 or index != entry['sense_index']):
             raise ValueError(f'Invalid response sense index on line {number}')
-        result = dict(senses[index], headword=requested['headword'])
+        result = dict(senses[index], headword=word)
         requested = {k: result[k] for k in ('headword', 'part_of_speech', 'english_sense')}
     return result, requested
 
@@ -87,6 +105,8 @@ def validate_multisense_batch(record, original_batch, source, number):
         if record['entry']['headword'] not in {item['headword'] for item in original_batch['headwords']}:
             raise ValueError(f'Record headword absent from batch on line {number}')
         request_input = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
+        if 'headwords' in request_input and request_input['headwords'] != [item['headword'] for item in original_batch['headwords']]:
+            raise ValueError(f'Request headwords differ from batch on line {number}')
         if request_input.get('max_senses') != original_batch['max_senses'] or record['request']['source_sha256'] != source['batch_sha256']:
             raise ValueError(f'Request differs from original batch on line {number}')
 
@@ -127,7 +147,7 @@ def validate_groups(records, batches, files):
             group.append(record)
     for group in grouped.values():
         original = group[0]['explanation']['raw_response']
-        if any(r['explanation']['raw_response'] != original or r['response_envelope_original'] != group[0]['response_envelope_original'] or r['request'] != group[0]['request'] for r in group):
+        if any(r['explanation']['raw_response'] != original or r.get('response_envelope_original') != group[0].get('response_envelope_original') or r.get('response_envelope_reference') != group[0].get('response_envelope_reference') or r['request'] != group[0]['request'] for r in group):
             raise ValueError('Inconsistent records for headword response')
         if sorted(r['response_sense_index'] for r in group) != list(range(len(json.loads(original)['senses']))):
             raise ValueError('Incomplete headword response records')
@@ -178,7 +198,7 @@ def load_records(directory):
         record = json.loads(line)
         validate_batch_source(record, directory, candidate_metadata, wiki_metadata, number)
         validate_identity(record, word_set, ids, number)
-        result = validate_envelope(record, number)
+        result = validate_envelope(record, number, directory)
         validate_editorial(record, result, number)
         records.append(record)
     validate_groups(records, batches, files)
@@ -192,6 +212,7 @@ def source_digest(directory):
              directory/'pilot-prompt.txt', directory/'runs'/'pilot-response.json',
              directory/'runs'/'pilot-agy-generated-envelope.json']
     files.extend(sorted((directory/'entries').glob('*.jsonl')))
+    files.extend(path for path in sorted((directory/'runs').glob('*-batch-envelope.json')))
     files.extend(sorted((directory/'batches').glob('*.json')))
     files.extend(sorted((directory/'candidates').glob('*.jsonl')))
     files.extend(sorted((directory/'candidates').glob('*.metadata.json')))
@@ -232,7 +253,7 @@ def build(directory, output):
             for item in records:
                 e, x = item['entry'], item['explanation']
                 db.execute('INSERT INTO entries VALUES (?,?,?,?,?,?,?,?,?)',tuple(e[k] for k in ('headword','sense_index','part_of_speech','english_sense','burmese_translation','original_translation','review_status','original_english_sense','usage_note')))
-                db.execute('INSERT INTO source_provenance VALUES (?,?,?,?,?)', (e['headword'],e['sense_index'],json.dumps(item['request'],ensure_ascii=False),item['response_envelope_original'],item['response_envelope_sha256']))
+                db.execute('INSERT INTO source_provenance VALUES (?,?,?,?,?)', (e['headword'],e['sense_index'],json.dumps(item['request'],ensure_ascii=False),(directory/'runs'/item['response_envelope_reference']).read_text(encoding='utf-8') if 'response_envelope_reference' in item else item['response_envelope_original'],item['response_envelope_sha256']))
                 db.execute('INSERT INTO sense_explanations VALUES (?,?,?,?,?,?,?,?,?)',tuple(x[k] for k in ('headword','sense_index','burmese_sense','suggested_translation','usage_note','response_sha256','raw_response','model','review_status')))
             if db.execute('PRAGMA foreign_key_check').fetchone():
                 raise ValueError('Source contains unmatched explanations')

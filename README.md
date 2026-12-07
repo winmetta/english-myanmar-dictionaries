@@ -203,18 +203,23 @@ python3 -m src.batch_runner run --batch "$batch_id" --model MODEL_ID
 ```
 
 The batch records the selection and source metadata, without supplied meanings.
-Each request asks Gemini for up to three distinct everyday American English
-senses and their Burmese translations and explanations. Results are unreviewed.
-The runner preserves the exact request, original complete response and envelope,
-including checksums, in one JSONL record per sense at
-`data/entries/<batch-id>.jsonl`. Each record points to its sense in the complete
-response and can be reviewed independently. It rebuilds a local registry at
+Each new batch makes one Gemini request containing all selected headwords and
+asks for a JSON array with up to three distinct everyday American English senses
+and Burmese translations and explanations for each word. Results are unreviewed;
+review happens in a separate web app. The runner stores the exact request and
+one JSONL record per sense at `data/entries/<batch-id>.jsonl`. The original
+complete response envelope is saved once in `data/runs/<batch-id>-batch-envelope.json`,
+with a checksum and headword/sense indexes in each record. It validates the
+entire array before archiving. Existing batches prepared without `request_mode`
+continue to use one request per headword. It rebuilds a local registry at
 `dist/batch-runner/<batch-id>/registry.db`. Build the release database from
 these source records using `src.build_dictionary`; nothing is published.
 
 Resume with the same batch, model and response directory. A saved request with
 no process output is an uncertain attempt and stops without another request.
-Invalid output is preserved for investigation, not retried automatically. If the
+Invalid, truncated or incomplete output is preserved for investigation, not retried automatically.
+A single large response may reach model output limits even when its input fits
+the context window; a failed request is not automatically split or resubmitted. If the
 archive exists but registry building failed, preserve it and build a new registry
 with `src.headword_registry`. Keep all run directories and pass `--run-root PATH`
 before the subcommand for every additional run location: missing locations
