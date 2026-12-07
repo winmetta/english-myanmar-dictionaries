@@ -1,0 +1,4009 @@
+{
+  "batch_id": "2026-12-06-008",
+  "source": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "attributive",
+      "ornagai_position": 2198
+    },
+    {
+      "headword": "attributively",
+      "ornagai_position": 2199
+    },
+    {
+      "headword": "attrition",
+      "ornagai_position": 2200
+    },
+    {
+      "headword": "attune",
+      "ornagai_position": 2201
+    },
+    {
+      "headword": "atypical",
+      "ornagai_position": 2202
+    },
+    {
+      "headword": "au fait",
+      "ornagai_position": 2203
+    },
+    {
+      "headword": "aubergine",
+      "ornagai_position": 2204
+    },
+    {
+      "headword": "auburn",
+      "ornagai_position": 2205
+    },
+    {
+      "headword": "auction",
+      "ornagai_position": 2206
+    },
+    {
+      "headword": "auctioned",
+      "ornagai_position": 2207
+    },
+    {
+      "headword": "auctioneer",
+      "ornagai_position": 2208
+    },
+    {
+      "headword": "auctioneers",
+      "ornagai_position": 2209
+    },
+    {
+      "headword": "auctioning",
+      "ornagai_position": 2210
+    },
+    {
+      "headword": "auctions",
+      "ornagai_position": 2211
+    },
+    {
+      "headword": "audacious",
+      "ornagai_position": 2212
+    },
+    {
+      "headword": "audaciously",
+      "ornagai_position": 2213
+    },
+    {
+      "headword": "audacity",
+      "ornagai_position": 2214
+    },
+    {
+      "headword": "audibility",
+      "ornagai_position": 2215
+    },
+    {
+      "headword": "audible",
+      "ornagai_position": 2216
+    },
+    {
+      "headword": "audibly",
+      "ornagai_position": 2217
+    },
+    {
+      "headword": "audiences",
+      "ornagai_position": 2219
+    },
+    {
+      "headword": "audio",
+      "ornagai_position": 2220
+    },
+    {
+      "headword": "audiovisual",
+      "ornagai_position": 2221
+    },
+    {
+      "headword": "audit",
+      "ornagai_position": 2222
+    },
+    {
+      "headword": "audition",
+      "ornagai_position": 2223
+    },
+    {
+      "headword": "auditor",
+      "ornagai_position": 2224
+    },
+    {
+      "headword": "auditoria",
+      "ornagai_position": 2225
+    },
+    {
+      "headword": "auditorium",
+      "ornagai_position": 2226
+    },
+    {
+      "headword": "auditoriums",
+      "ornagai_position": 2227
+    },
+    {
+      "headword": "auditors",
+      "ornagai_position": 2228
+    },
+    {
+      "headword": "auditory",
+      "ornagai_position": 2229
+    },
+    {
+      "headword": "audits",
+      "ornagai_position": 2230
+    },
+    {
+      "headword": "Aug",
+      "ornagai_position": 2231
+    },
+    {
+      "headword": "aught",
+      "ornagai_position": 2232
+    },
+    {
+      "headword": "augment",
+      "ornagai_position": 2233
+    },
+    {
+      "headword": "augmentation",
+      "ornagai_position": 2234
+    },
+    {
+      "headword": "augur",
+      "ornagai_position": 2235
+    },
+    {
+      "headword": "augury",
+      "ornagai_position": 2236
+    },
+    {
+      "headword": "August",
+      "ornagai_position": 2237
+    },
+    {
+      "headword": "auk",
+      "ornagai_position": 2238
+    },
+    {
+      "headword": "aunts",
+      "ornagai_position": 2240
+    },
+    {
+      "headword": "auspices",
+      "ornagai_position": 2241
+    },
+    {
+      "headword": "auspicious",
+      "ornagai_position": 2242
+    },
+    {
+      "headword": "austere",
+      "ornagai_position": 2243
+    },
+    {
+      "headword": "austerely",
+      "ornagai_position": 2244
+    },
+    {
+      "headword": "austerity",
+      "ornagai_position": 2245
+    },
+    {
+      "headword": "Australian",
+      "ornagai_position": 2246
+    },
+    {
+      "headword": "authentic",
+      "ornagai_position": 2247
+    },
+    {
+      "headword": "authentically",
+      "ornagai_position": 2248
+    },
+    {
+      "headword": "authenticate",
+      "ornagai_position": 2249
+    },
+    {
+      "headword": "authentication",
+      "ornagai_position": 2250
+    },
+    {
+      "headword": "authenticity",
+      "ornagai_position": 2251
+    },
+    {
+      "headword": "authoress",
+      "ornagai_position": 2253
+    },
+    {
+      "headword": "authorial",
+      "ornagai_position": 2254
+    },
+    {
+      "headword": "authorisation",
+      "ornagai_position": 2255
+    },
+    {
+      "headword": "authorise",
+      "ornagai_position": 2256
+    },
+    {
+      "headword": "authorised",
+      "ornagai_position": 2257
+    },
+    {
+      "headword": "authorising",
+      "ornagai_position": 2258
+    },
+    {
+      "headword": "authoritarian",
+      "ornagai_position": 2259
+    },
+    {
+      "headword": "authoritative",
+      "ornagai_position": 2260
+    },
+    {
+      "headword": "authoritatively",
+      "ornagai_position": 2261
+    },
+    {
+      "headword": "authorities",
+      "ornagai_position": 2262
+    },
+    {
+      "headword": "authority",
+      "ornagai_position": 2263
+    },
+    {
+      "headword": "authorization",
+      "ornagai_position": 2264
+    },
+    {
+      "headword": "authorize",
+      "ornagai_position": 2265
+    },
+    {
+      "headword": "authorized",
+      "ornagai_position": 2266
+    },
+    {
+      "headword": "authorizing",
+      "ornagai_position": 2267
+    },
+    {
+      "headword": "authors",
+      "ornagai_position": 2268
+    },
+    {
+      "headword": "authorship",
+      "ornagai_position": 2269
+    },
+    {
+      "headword": "autism",
+      "ornagai_position": 2270
+    },
+    {
+      "headword": "autistic",
+      "ornagai_position": 2271
+    },
+    {
+      "headword": "auto-suggestion",
+      "ornagai_position": 2272
+    },
+    {
+      "headword": "autobiographical",
+      "ornagai_position": 2273
+    },
+    {
+      "headword": "autobiography",
+      "ornagai_position": 2274
+    },
+    {
+      "headword": "autocracy",
+      "ornagai_position": 2275
+    },
+    {
+      "headword": "autocrat",
+      "ornagai_position": 2276
+    },
+    {
+      "headword": "autocratic",
+      "ornagai_position": 2277
+    },
+    {
+      "headword": "autocratically",
+      "ornagai_position": 2278
+    },
+    {
+      "headword": "autocross",
+      "ornagai_position": 2279
+    },
+    {
+      "headword": "autograph",
+      "ornagai_position": 2280
+    },
+    {
+      "headword": "automat",
+      "ornagai_position": 2281
+    },
+    {
+      "headword": "automate",
+      "ornagai_position": 2282
+    },
+    {
+      "headword": "automatic",
+      "ornagai_position": 2283
+    },
+    {
+      "headword": "automatic pilot",
+      "ornagai_position": 2284
+    },
+    {
+      "headword": "automatic teller",
+      "ornagai_position": 2285
+    },
+    {
+      "headword": "automatic transmission",
+      "ornagai_position": 2286
+    },
+    {
+      "headword": "automation",
+      "ornagai_position": 2288
+    },
+    {
+      "headword": "automaton",
+      "ornagai_position": 2289
+    },
+    {
+      "headword": "automobile",
+      "ornagai_position": 2290
+    },
+    {
+      "headword": "automotive",
+      "ornagai_position": 2291
+    },
+    {
+      "headword": "autonomous",
+      "ornagai_position": 2292
+    },
+    {
+      "headword": "autonomously",
+      "ornagai_position": 2293
+    },
+    {
+      "headword": "autonomy",
+      "ornagai_position": 2294
+    },
+    {
+      "headword": "autopsy",
+      "ornagai_position": 2295
+    },
+    {
+      "headword": "autostrada",
+      "ornagai_position": 2296
+    },
+    {
+      "headword": "autostradas",
+      "ornagai_position": 2297
+    },
+    {
+      "headword": "autumnal",
+      "ornagai_position": 2299
+    },
+    {
+      "headword": "autumns",
+      "ornagai_position": 2300
+    },
+    {
+      "headword": "auxiliaries",
+      "ornagai_position": 2301
+    },
+    {
+      "headword": "auxiliary",
+      "ornagai_position": 2302
+    },
+    {
+      "headword": "avail",
+      "ornagai_position": 2303
+    },
+    {
+      "headword": "avalanche",
+      "ornagai_position": 2305
+    },
+    {
+      "headword": "avant-garde",
+      "ornagai_position": 2306
+    },
+    {
+      "headword": "avarice",
+      "ornagai_position": 2307
+    },
+    {
+      "headword": "avatar",
+      "ornagai_position": 2308
+    },
+    {
+      "headword": "avenge",
+      "ornagai_position": 2309
+    },
+    {
+      "headword": "avenger",
+      "ornagai_position": 2310
+    },
+    {
+      "headword": "avenue",
+      "ornagai_position": 2311
+    },
+    {
+      "headword": "avenues",
+      "ornagai_position": 2312
+    },
+    {
+      "headword": "aver",
+      "ornagai_position": 2313
+    },
+    {
+      "headword": "averages",
+      "ornagai_position": 2315
+    },
+    {
+      "headword": "averse",
+      "ornagai_position": 2316
+    },
+    {
+      "headword": "aversion",
+      "ornagai_position": 2317
+    },
+    {
+      "headword": "avert",
+      "ornagai_position": 2318
+    },
+    {
+      "headword": "aviary",
+      "ornagai_position": 2319
+    },
+    {
+      "headword": "aviation",
+      "ornagai_position": 2320
+    },
+    {
+      "headword": "aviator",
+      "ornagai_position": 2321
+    },
+    {
+      "headword": "avid",
+      "ornagai_position": 2322
+    },
+    {
+      "headword": "avidity",
+      "ornagai_position": 2323
+    },
+    {
+      "headword": "avionics",
+      "ornagai_position": 2324
+    },
+    {
+      "headword": "avocado",
+      "ornagai_position": 2325
+    },
+    {
+      "headword": "avocados",
+      "ornagai_position": 2326
+    },
+    {
+      "headword": "avocation",
+      "ornagai_position": 2327
+    },
+    {
+      "headword": "avoidable",
+      "ornagai_position": 2329
+    },
+    {
+      "headword": "avoidance",
+      "ornagai_position": 2330
+    },
+    {
+      "headword": "avoided",
+      "ornagai_position": 2331
+    },
+    {
+      "headword": "avoiding",
+      "ornagai_position": 2332
+    },
+    {
+      "headword": "avoirdupois",
+      "ornagai_position": 2333
+    },
+    {
+      "headword": "avow",
+      "ornagai_position": 2334
+    },
+    {
+      "headword": "avowal",
+      "ornagai_position": 2335
+    },
+    {
+      "headword": "avowedly",
+      "ornagai_position": 2336
+    },
+    {
+      "headword": "AVR",
+      "ornagai_position": 2337
+    },
+    {
+      "headword": "avuncular",
+      "ornagai_position": 2338
+    },
+    {
+      "headword": "AWACS",
+      "ornagai_position": 2339
+    },
+    {
+      "headword": "await",
+      "ornagai_position": 2340
+    },
+    {
+      "headword": "awake",
+      "ornagai_position": 2341
+    },
+    {
+      "headword": "awaken",
+      "ornagai_position": 2342
+    },
+    {
+      "headword": "awakening",
+      "ornagai_position": 2343
+    },
+    {
+      "headword": "awakes",
+      "ornagai_position": 2344
+    },
+    {
+      "headword": "awaking",
+      "ornagai_position": 2345
+    },
+    {
+      "headword": "awarded",
+      "ornagai_position": 2347
+    },
+    {
+      "headword": "awarding",
+      "ornagai_position": 2348
+    },
+    {
+      "headword": "awe",
+      "ornagai_position": 2352
+    },
+    {
+      "headword": "awesome",
+      "ornagai_position": 2353
+    },
+    {
+      "headword": "awfully",
+      "ornagai_position": 2355
+    },
+    {
+      "headword": "awhile",
+      "ornagai_position": 2356
+    },
+    {
+      "headword": "awkward",
+      "ornagai_position": 2357
+    },
+    {
+      "headword": "awkwardly",
+      "ornagai_position": 2358
+    },
+    {
+      "headword": "awl",
+      "ornagai_position": 2359
+    },
+    {
+      "headword": "awning",
+      "ornagai_position": 2360
+    },
+    {
+      "headword": "awoke",
+      "ornagai_position": 2361
+    },
+    {
+      "headword": "awoken",
+      "ornagai_position": 2362
+    },
+    {
+      "headword": "AWOL",
+      "ornagai_position": 2363
+    },
+    {
+      "headword": "awry",
+      "ornagai_position": 2364
+    },
+    {
+      "headword": "axe",
+      "ornagai_position": 2365
+    },
+    {
+      "headword": "axes",
+      "ornagai_position": 2366
+    },
+    {
+      "headword": "axiom",
+      "ornagai_position": 2367
+    },
+    {
+      "headword": "axiomatic",
+      "ornagai_position": 2368
+    },
+    {
+      "headword": "axis",
+      "ornagai_position": 2369
+    },
+    {
+      "headword": "axle",
+      "ornagai_position": 2370
+    },
+    {
+      "headword": "ayatollah",
+      "ornagai_position": 2371
+    },
+    {
+      "headword": "aye",
+      "ornagai_position": 2372
+    },
+    {
+      "headword": "azalea",
+      "ornagai_position": 2373
+    },
+    {
+      "headword": "azimuth",
+      "ornagai_position": 2374
+    },
+    {
+      "headword": "azure",
+      "ornagai_position": 2375
+    },
+    {
+      "headword": "B",
+      "ornagai_position": 2376
+    },
+    {
+      "headword": "BA",
+      "ornagai_position": 2377
+    },
+    {
+      "headword": "baa",
+      "ornagai_position": 2378
+    },
+    {
+      "headword": "babble",
+      "ornagai_position": 2379
+    },
+    {
+      "headword": "babbler",
+      "ornagai_position": 2380
+    },
+    {
+      "headword": "babe",
+      "ornagai_position": 2381
+    },
+    {
+      "headword": "babel",
+      "ornagai_position": 2382
+    },
+    {
+      "headword": "babied",
+      "ornagai_position": 2383
+    },
+    {
+      "headword": "babies",
+      "ornagai_position": 2384
+    },
+    {
+      "headword": "baboon",
+      "ornagai_position": 2385
+    },
+    {
+      "headword": "baby boom",
+      "ornagai_position": 2387
+    },
+    {
+      "headword": "baby grand",
+      "ornagai_position": 2388
+    },
+    {
+      "headword": "baby sitter",
+      "ornagai_position": 2389
+    },
+    {
+      "headword": "baby-minder",
+      "ornagai_position": 2390
+    },
+    {
+      "headword": "baby-talk",
+      "ornagai_position": 2391
+    },
+    {
+      "headword": "Babygro",
+      "ornagai_position": 2392
+    },
+    {
+      "headword": "babyhood",
+      "ornagai_position": 2393
+    },
+    {
+      "headword": "babying",
+      "ornagai_position": 2394
+    },
+    {
+      "headword": "babyish",
+      "ornagai_position": 2395
+    },
+    {
+      "headword": "babysit",
+      "ornagai_position": 2396
+    },
+    {
+      "headword": "babysitter",
+      "ornagai_position": 2397
+    },
+    {
+      "headword": "babysitting",
+      "ornagai_position": 2398
+    },
+    {
+      "headword": "baccalaureate",
+      "ornagai_position": 2399
+    },
+    {
+      "headword": "bacchanalian",
+      "ornagai_position": 2400
+    },
+    {
+      "headword": "baccy",
+      "ornagai_position": 2401
+    },
+    {
+      "headword": "bachelor",
+      "ornagai_position": 2402
+    },
+    {
+      "headword": "bachelors",
+      "ornagai_position": 2403
+    },
+    {
+      "headword": "bacillus",
+      "ornagai_position": 2404
+    },
+    {
+      "headword": "back and forth",
+      "ornagai_position": 2406
+    },
+    {
+      "headword": "back away",
+      "ornagai_position": 2407
+    },
+    {
+      "headword": "back bench",
+      "ornagai_position": 2408
+    },
+    {
+      "headword": "back down",
+      "ornagai_position": 2409
+    },
+    {
+      "headword": "back fire",
+      "ornagai_position": 2410
+    },
+    {
+      "headword": "back issue",
+      "ornagai_position": 2411
+    },
+    {
+      "headword": "back number",
+      "ornagai_position": 2412
+    },
+    {
+      "headword": "back off",
+      "ornagai_position": 2413
+    },
+    {
+      "headword": "back onto",
+      "ornagai_position": 2414
+    },
+    {
+      "headword": "back out",
+      "ornagai_position": 2415
+    },
+    {
+      "headword": "back room",
+      "ornagai_position": 2416
+    },
+    {
+      "headword": "back seat",
+      "ornagai_position": 2417
+    },
+    {
+      "headword": "back the wrong horse",
+      "ornagai_position": 2418
+    },
+    {
+      "headword": "back to back",
+      "ornagai_position": 2419
+    },
+    {
+      "headword": "back to front",
+      "ornagai_position": 2420
+    },
+    {
+      "headword": "back to nature",
+      "ornagai_position": 2421
+    },
+    {
+      "headword": "back up",
+      "ornagai_position": 2422
+    },
+    {
+      "headword": "back-bone",
+      "ornagai_position": 2423
+    },
+    {
+      "headword": "back-breaking",
+      "ornagai_position": 2424
+    },
+    {
+      "headword": "back-door",
+      "ornagai_position": 2425
+    },
+    {
+      "headword": "back-pedal",
+      "ornagai_position": 2426
+    },
+    {
+      "headword": "back-to-back",
+      "ornagai_position": 2427
+    },
+    {
+      "headword": "backache",
+      "ornagai_position": 2428
+    },
+    {
+      "headword": "backaches",
+      "ornagai_position": 2429
+    },
+    {
+      "headword": "backbite",
+      "ornagai_position": 2430
+    },
+    {
+      "headword": "backbiting",
+      "ornagai_position": 2431
+    },
+    {
+      "headword": "backbone",
+      "ornagai_position": 2432
+    },
+    {
+      "headword": "backbones",
+      "ornagai_position": 2433
+    },
+    {
+      "headword": "backchat",
+      "ornagai_position": 2434
+    },
+    {
+      "headword": "backcloth",
+      "ornagai_position": 2435
+    },
+    {
+      "headword": "backcomb",
+      "ornagai_position": 2436
+    },
+    {
+      "headword": "backdate",
+      "ornagai_position": 2437
+    },
+    {
+      "headword": "backed",
+      "ornagai_position": 2438
+    },
+    {
+      "headword": "backer",
+      "ornagai_position": 2439
+    },
+    {
+      "headword": "backfire",
+      "ornagai_position": 2440
+    },
+    {
+      "headword": "backgammon",
+      "ornagai_position": 2441
+    },
+    {
+      "headword": "backgrounds",
+      "ornagai_position": 2443
+    },
+    {
+      "headword": "backhand",
+      "ornagai_position": 2444
+    },
+    {
+      "headword": "backhanded",
+      "ornagai_position": 2445
+    },
+    {
+      "headword": "backhander",
+      "ornagai_position": 2446
+    },
+    {
+      "headword": "backing",
+      "ornagai_position": 2447
+    },
+    {
+      "headword": "backlash",
+      "ornagai_position": 2448
+    },
+    {
+      "headword": "backless",
+      "ornagai_position": 2449
+    },
+    {
+      "headword": "backlog",
+      "ornagai_position": 2450
+    },
+    {
+      "headword": "backpack",
+      "ornagai_position": 2451
+    },
+    {
+      "headword": "backs",
+      "ornagai_position": 2452
+    },
+    {
+      "headword": "backside",
+      "ornagai_position": 2453
+    },
+    {
+      "headword": "backslapping",
+      "ornagai_position": 2454
+    },
+    {
+      "headword": "backsliding",
+      "ornagai_position": 2455
+    },
+    {
+      "headword": "backstage",
+      "ornagai_position": 2456
+    },
+    {
+      "headword": "backstreet",
+      "ornagai_position": 2457
+    },
+    {
+      "headword": "backstroke",
+      "ornagai_position": 2458
+    },
+    {
+      "headword": "backswing",
+      "ornagai_position": 2459
+    },
+    {
+      "headword": "backtrack",
+      "ornagai_position": 2460
+    },
+    {
+      "headword": "backup",
+      "ornagai_position": 2461
+    },
+    {
+      "headword": "backward",
+      "ornagai_position": 2462
+    },
+    {
+      "headword": "backward and forward",
+      "ornagai_position": 2463
+    },
+    {
+      "headword": "backwardness",
+      "ornagai_position": 2464
+    },
+    {
+      "headword": "backwards",
+      "ornagai_position": 2465
+    },
+    {
+      "headword": "backwards and forwards",
+      "ornagai_position": 2466
+    },
+    {
+      "headword": "backwash",
+      "ornagai_position": 2467
+    },
+    {
+      "headword": "backwater",
+      "ornagai_position": 2468
+    },
+    {
+      "headword": "backwoods",
+      "ornagai_position": 2469
+    },
+    {
+      "headword": "backyard",
+      "ornagai_position": 2470
+    },
+    {
+      "headword": "bacon",
+      "ornagai_position": 2471
+    },
+    {
+      "headword": "bacteria",
+      "ornagai_position": 2472
+    },
+    {
+      "headword": "bacterial",
+      "ornagai_position": 2473
+    },
+    {
+      "headword": "bacteriological",
+      "ornagai_position": 2474
+    },
+    {
+      "headword": "bacteriologist",
+      "ornagai_position": 2475
+    },
+    {
+      "headword": "bacteriology",
+      "ornagai_position": 2476
+    },
+    {
+      "headword": "bacterium",
+      "ornagai_position": 2477
+    },
+    {
+      "headword": "bad debt",
+      "ornagai_position": 2479
+    },
+    {
+      "headword": "bad egg",
+      "ornagai_position": 2480
+    },
+    {
+      "headword": "bad language",
+      "ornagai_position": 2481
+    },
+    {
+      "headword": "bad-mouth",
+      "ornagai_position": 2482
+    },
+    {
+      "headword": "bad-tempered",
+      "ornagai_position": 2483
+    },
+    {
+      "headword": "baddy",
+      "ornagai_position": 2484
+    },
+    {
+      "headword": "badge",
+      "ornagai_position": 2485
+    },
+    {
+      "headword": "badger",
+      "ornagai_position": 2486
+    },
+    {
+      "headword": "badinage",
+      "ornagai_position": 2487
+    },
+    {
+      "headword": "badly off",
+      "ornagai_position": 2489
+    },
+    {
+      "headword": "badminton",
+      "ornagai_position": 2490
+    },
+    {
+      "headword": "badminton court",
+      "ornagai_position": 2491
+    },
+    {
+      "headword": "baffle",
+      "ornagai_position": 2492
+    },
+    {
+      "headword": "baffling",
+      "ornagai_position": 2493
+    },
+    {
+      "headword": "bag of bones",
+      "ornagai_position": 2495
+    },
+    {
+      "headword": "Bagan",
+      "ornagai_position": 2496
+    },
+    {
+      "headword": "baggage",
+      "ornagai_position": 2497
+    },
+    {
+      "headword": "baggages",
+      "ornagai_position": 2498
+    },
+    {
+      "headword": "bagpipes",
+      "ornagai_position": 2499
+    },
+    {
+      "headword": "bags",
+      "ornagai_position": 2500
+    },
+    {
+      "headword": "bail",
+      "ornagai_position": 2501
+    },
+    {
+      "headword": "bail bond",
+      "ornagai_position": 2502
+    },
+    {
+      "headword": "bail out",
+      "ornagai_position": 2503
+    },
+    {
+      "headword": "bails",
+      "ornagai_position": 2504
+    },
+    {
+      "headword": "bait",
+      "ornagai_position": 2505
+    },
+    {
+      "headword": "baize",
+      "ornagai_position": 2506
+    },
+    {
+      "headword": "bake",
+      "ornagai_position": 2507
+    },
+    {
+      "headword": "baked",
+      "ornagai_position": 2508
+    },
+    {
+      "headword": "baker",
+      "ornagai_position": 2509
+    },
+    {
+      "headword": "bakeries",
+      "ornagai_position": 2510
+    },
+    {
+      "headword": "bakery",
+      "ornagai_position": 2511
+    },
+    {
+      "headword": "baking",
+      "ornagai_position": 2512
+    },
+    {
+      "headword": "baking powder",
+      "ornagai_position": 2513
+    },
+    {
+      "headword": "balance sheet",
+      "ornagai_position": 2515
+    },
+    {
+      "headword": "balanced",
+      "ornagai_position": 2516
+    },
+    {
+      "headword": "balances",
+      "ornagai_position": 2517
+    },
+    {
+      "headword": "balancing",
+      "ornagai_position": 2518
+    },
+    {
+      "headword": "balcony",
+      "ornagai_position": 2519
+    },
+    {
+      "headword": "bald",
+      "ornagai_position": 2520
+    },
+    {
+      "headword": "balding",
+      "ornagai_position": 2521
+    },
+    {
+      "headword": "baldly",
+      "ornagai_position": 2522
+    },
+    {
+      "headword": "bale",
+      "ornagai_position": 2523
+    },
+    {
+      "headword": "bale out",
+      "ornagai_position": 2524
+    },
+    {
+      "headword": "baleful",
+      "ornagai_position": 2525
+    },
+    {
+      "headword": "balefully",
+      "ornagai_position": 2526
+    },
+    {
+      "headword": "ballad",
+      "ornagai_position": 2528
+    },
+    {
+      "headword": "balled",
+      "ornagai_position": 2529
+    },
+    {
+      "headword": "ballerina",
+      "ornagai_position": 2530
+    },
+    {
+      "headword": "ballet",
+      "ornagai_position": 2531
+    },
+    {
+      "headword": "ballet-dancer",
+      "ornagai_position": 2532
+    },
+    {
+      "headword": "ballets",
+      "ornagai_position": 2533
+    },
+    {
+      "headword": "balling",
+      "ornagai_position": 2534
+    },
+    {
+      "headword": "ballistic missile",
+      "ornagai_position": 2535
+    },
+    {
+      "headword": "balloon",
+      "ornagai_position": 2536
+    },
+    {
+      "headword": "ballot",
+      "ornagai_position": 2537
+    },
+    {
+      "headword": "ballroom",
+      "ornagai_position": 2538
+    },
+    {
+      "headword": "balls",
+      "ornagai_position": 2539
+    },
+    {
+      "headword": "ballyhoo",
+      "ornagai_position": 2540
+    },
+    {
+      "headword": "balm",
+      "ornagai_position": 2541
+    },
+    {
+      "headword": "balminess",
+      "ornagai_position": 2542
+    },
+    {
+      "headword": "balmy",
+      "ornagai_position": 2543
+    },
+    {
+      "headword": "balsa",
+      "ornagai_position": 2544
+    },
+    {
+      "headword": "balsam",
+      "ornagai_position": 2545
+    },
+    {
+      "headword": "bamboo",
+      "ornagai_position": 2546
+    },
+    {
+      "headword": "bamboos",
+      "ornagai_position": 2547
+    },
+    {
+      "headword": "banana",
+      "ornagai_position": 2549
+    },
+    {
+      "headword": "bananas",
+      "ornagai_position": 2550
+    },
+    {
+      "headword": "bandage",
+      "ornagai_position": 2552
+    },
+    {
+      "headword": "bandaged",
+      "ornagai_position": 2553
+    },
+    {
+      "headword": "bandages",
+      "ornagai_position": 2554
+    },
+    {
+      "headword": "bandaging",
+      "ornagai_position": 2555
+    },
+    {
+      "headword": "bandbox",
+      "ornagai_position": 2556
+    },
+    {
+      "headword": "bandeau",
+      "ornagai_position": 2557
+    },
+    {
+      "headword": "banded",
+      "ornagai_position": 2558
+    },
+    {
+      "headword": "banding",
+      "ornagai_position": 2559
+    },
+    {
+      "headword": "bandit",
+      "ornagai_position": 2560
+    },
+    {
+      "headword": "banditry",
+      "ornagai_position": 2561
+    },
+    {
+      "headword": "bandolier",
+      "ornagai_position": 2562
+    },
+    {
+      "headword": "bands",
+      "ornagai_position": 2563
+    },
+    {
+      "headword": "bandstand",
+      "ornagai_position": 2564
+    },
+    {
+      "headword": "bandwagon",
+      "ornagai_position": 2565
+    },
+    {
+      "headword": "bandy",
+      "ornagai_position": 2566
+    },
+    {
+      "headword": "bandy around",
+      "ornagai_position": 2567
+    },
+    {
+      "headword": "bandy words",
+      "ornagai_position": 2568
+    },
+    {
+      "headword": "bandy-legged",
+      "ornagai_position": 2569
+    },
+    {
+      "headword": "bane",
+      "ornagai_position": 2570
+    },
+    {
+      "headword": "baneful",
+      "ornagai_position": 2571
+    },
+    {
+      "headword": "bang",
+      "ornagai_position": 2572
+    },
+    {
+      "headword": "bang about",
+      "ornagai_position": 2573
+    },
+    {
+      "headword": "bang around",
+      "ornagai_position": 2574
+    },
+    {
+      "headword": "banger",
+      "ornagai_position": 2575
+    },
+    {
+      "headword": "bangle",
+      "ornagai_position": 2576
+    },
+    {
+      "headword": "bangles",
+      "ornagai_position": 2577
+    },
+    {
+      "headword": "banister",
+      "ornagai_position": 2578
+    },
+    {
+      "headword": "banjo",
+      "ornagai_position": 2579
+    },
+    {
+      "headword": "banjos",
+      "ornagai_position": 2580
+    },
+    {
+      "headword": "bank balance",
+      "ornagai_position": 2582
+    },
+    {
+      "headword": "bank book",
+      "ornagai_position": 2583
+    },
+    {
+      "headword": "bank draft",
+      "ornagai_position": 2584
+    },
+    {
+      "headword": "bank holiday",
+      "ornagai_position": 2585
+    },
+    {
+      "headword": "bank rate",
+      "ornagai_position": 2586
+    },
+    {
+      "headword": "bank statement",
+      "ornagai_position": 2587
+    },
+    {
+      "headword": "bank up",
+      "ornagai_position": 2588
+    },
+    {
+      "headword": "bank-book",
+      "ornagai_position": 2589
+    },
+    {
+      "headword": "banker",
+      "ornagai_position": 2590
+    },
+    {
+      "headword": "bankers",
+      "ornagai_position": 2591
+    },
+    {
+      "headword": "banking",
+      "ornagai_position": 2592
+    },
+    {
+      "headword": "bankroll",
+      "ornagai_position": 2593
+    },
+    {
+      "headword": "bankrupt",
+      "ornagai_position": 2594
+    },
+    {
+      "headword": "bankruptcy",
+      "ornagai_position": 2595
+    },
+    {
+      "headword": "banks",
+      "ornagai_position": 2596
+    },
+    {
+      "headword": "bannal",
+      "ornagai_position": 2597
+    },
+    {
+      "headword": "banned",
+      "ornagai_position": 2598
+    },
+    {
+      "headword": "banner",
+      "ornagai_position": 2599
+    },
+    {
+      "headword": "banning",
+      "ornagai_position": 2600
+    },
+    {
+      "headword": "banns",
+      "ornagai_position": 2601
+    },
+    {
+      "headword": "banquet",
+      "ornagai_position": 2602
+    },
+    {
+      "headword": "banqueting",
+      "ornagai_position": 2603
+    },
+    {
+      "headword": "bans",
+      "ornagai_position": 2604
+    },
+    {
+      "headword": "banshee",
+      "ornagai_position": 2605
+    },
+    {
+      "headword": "bant",
+      "ornagai_position": 2606
+    },
+    {
+      "headword": "bantam",
+      "ornagai_position": 2607
+    },
+    {
+      "headword": "bantams",
+      "ornagai_position": 2608
+    },
+    {
+      "headword": "bantamweight",
+      "ornagai_position": 2609
+    },
+    {
+      "headword": "banter",
+      "ornagai_position": 2610
+    },
+    {
+      "headword": "bantering",
+      "ornagai_position": 2611
+    },
+    {
+      "headword": "banyan",
+      "ornagai_position": 2612
+    },
+    {
+      "headword": "banyans",
+      "ornagai_position": 2613
+    },
+    {
+      "headword": "baptism",
+      "ornagai_position": 2614
+    },
+    {
+      "headword": "baptismal",
+      "ornagai_position": 2615
+    },
+    {
+      "headword": "Baptist",
+      "ornagai_position": 2616
+    },
+    {
+      "headword": "baptize",
+      "ornagai_position": 2617
+    },
+    {
+      "headword": "bar chart",
+      "ornagai_position": 2619
+    },
+    {
+      "headword": "bar code",
+      "ornagai_position": 2620
+    },
+    {
+      "headword": "barb",
+      "ornagai_position": 2621
+    },
+    {
+      "headword": "barbarian",
+      "ornagai_position": 2622
+    },
+    {
+      "headword": "barbaric",
+      "ornagai_position": 2623
+    },
+    {
+      "headword": "barbarism",
+      "ornagai_position": 2624
+    },
+    {
+      "headword": "barbarity",
+      "ornagai_position": 2625
+    },
+    {
+      "headword": "barbarous",
+      "ornagai_position": 2626
+    },
+    {
+      "headword": "barbecue",
+      "ornagai_position": 2627
+    },
+    {
+      "headword": "barbed",
+      "ornagai_position": 2628
+    },
+    {
+      "headword": "barber",
+      "ornagai_position": 2629
+    },
+    {
+      "headword": "barber-shop",
+      "ornagai_position": 2630
+    },
+    {
+      "headword": "barbers",
+      "ornagai_position": 2631
+    },
+    {
+      "headword": "barbiturate",
+      "ornagai_position": 2632
+    },
+    {
+      "headword": "bard",
+      "ornagai_position": 2633
+    },
+    {
+      "headword": "bare",
+      "ornagai_position": 2634
+    },
+    {
+      "headword": "bareback",
+      "ornagai_position": 2635
+    },
+    {
+      "headword": "barefaced",
+      "ornagai_position": 2636
+    },
+    {
+      "headword": "barefoot",
+      "ornagai_position": 2637
+    },
+    {
+      "headword": "bareheaded",
+      "ornagai_position": 2638
+    },
+    {
+      "headword": "bareness",
+      "ornagai_position": 2640
+    },
+    {
+      "headword": "bargain",
+      "ornagai_position": 2641
+    },
+    {
+      "headword": "bargain basement",
+      "ornagai_position": 2642
+    },
+    {
+      "headword": "bargain for",
+      "ornagai_position": 2643
+    },
+    {
+      "headword": "bargaining",
+      "ornagai_position": 2644
+    },
+    {
+      "headword": "bargaining counter",
+      "ornagai_position": 2645
+    },
+    {
+      "headword": "bargaining power",
+      "ornagai_position": 2646
+    },
+    {
+      "headword": "barge",
+      "ornagai_position": 2647
+    },
+    {
+      "headword": "barge in",
+      "ornagai_position": 2648
+    },
+    {
+      "headword": "barge into",
+      "ornagai_position": 2649
+    },
+    {
+      "headword": "bargee",
+      "ornagai_position": 2650
+    },
+    {
+      "headword": "baritone",
+      "ornagai_position": 2651
+    },
+    {
+      "headword": "barium",
+      "ornagai_position": 2652
+    },
+    {
+      "headword": "barium meal",
+      "ornagai_position": 2653
+    },
+    {
+      "headword": "bark",
+      "ornagai_position": 2654
+    },
+    {
+      "headword": "bark up the wrong tree",
+      "ornagai_position": 2655
+    },
+    {
+      "headword": "barker",
+      "ornagai_position": 2656
+    },
+    {
+      "headword": "barking deer",
+      "ornagai_position": 2657
+    },
+    {
+      "headword": "barking mad",
+      "ornagai_position": 2658
+    },
+    {
+      "headword": "barley",
+      "ornagai_position": 2659
+    },
+    {
+      "headword": "barley sugar",
+      "ornagai_position": 2660
+    },
+    {
+      "headword": "barley water",
+      "ornagai_position": 2661
+    },
+    {
+      "headword": "barleys",
+      "ornagai_position": 2662
+    },
+    {
+      "headword": "barmaid",
+      "ornagai_position": 2663
+    },
+    {
+      "headword": "barman",
+      "ornagai_position": 2664
+    },
+    {
+      "headword": "barn",
+      "ornagai_position": 2665
+    },
+    {
+      "headword": "barnacle",
+      "ornagai_position": 2666
+    },
+    {
+      "headword": "barns",
+      "ornagai_position": 2667
+    },
+    {
+      "headword": "barometer",
+      "ornagai_position": 2668
+    },
+    {
+      "headword": "barometers",
+      "ornagai_position": 2669
+    },
+    {
+      "headword": "barometric",
+      "ornagai_position": 2670
+    },
+    {
+      "headword": "barometric pressure",
+      "ornagai_position": 2671
+    },
+    {
+      "headword": "baron",
+      "ornagai_position": 2672
+    },
+    {
+      "headword": "baroness",
+      "ornagai_position": 2673
+    },
+    {
+      "headword": "baronet",
+      "ornagai_position": 2674
+    },
+    {
+      "headword": "barouche",
+      "ornagai_position": 2675
+    },
+    {
+      "headword": "barrack",
+      "ornagai_position": 2676
+    },
+    {
+      "headword": "barracked",
+      "ornagai_position": 2677
+    },
+    {
+      "headword": "barracking",
+      "ornagai_position": 2678
+    },
+    {
+      "headword": "barracks",
+      "ornagai_position": 2679
+    },
+    {
+      "headword": "barrage",
+      "ornagai_position": 2680
+    },
+    {
+      "headword": "barrage balloon",
+      "ornagai_position": 2681
+    },
+    {
+      "headword": "barred",
+      "ornagai_position": 2682
+    },
+    {
+      "headword": "barrel",
+      "ornagai_position": 2683
+    },
+    {
+      "headword": "barrels",
+      "ornagai_position": 2684
+    },
+    {
+      "headword": "barren",
+      "ornagai_position": 2685
+    },
+    {
+      "headword": "barrenness",
+      "ornagai_position": 2686
+    },
+    {
+      "headword": "barricade",
+      "ornagai_position": 2687
+    },
+    {
+      "headword": "barriers",
+      "ornagai_position": 2689
+    },
+    {
+      "headword": "barring",
+      "ornagai_position": 2690
+    },
+    {
+      "headword": "barrister",
+      "ornagai_position": 2691
+    },
+    {
+      "headword": "barrow",
+      "ornagai_position": 2692
+    },
+    {
+      "headword": "bars",
+      "ornagai_position": 2693
+    },
+    {
+      "headword": "bartender",
+      "ornagai_position": 2694
+    },
+    {
+      "headword": "barter",
+      "ornagai_position": 2695
+    },
+    {
+      "headword": "basalt",
+      "ornagai_position": 2696
+    },
+    {
+      "headword": "baseball",
+      "ornagai_position": 2698
+    },
+    {
+      "headword": "based",
+      "ornagai_position": 2699
+    },
+    {
+      "headword": "based on",
+      "ornagai_position": 2700
+    },
+    {
+      "headword": "baseless",
+      "ornagai_position": 2701
+    },
+    {
+      "headword": "basely",
+      "ornagai_position": 2702
+    },
+    {
+      "headword": "basement",
+      "ornagai_position": 2703
+    },
+    {
+      "headword": "basements",
+      "ornagai_position": 2704
+    },
+    {
+      "headword": "baseness",
+      "ornagai_position": 2705
+    },
+    {
+      "headword": "bases",
+      "ornagai_position": 2706
+    },
+    {
+      "headword": "bash",
+      "ornagai_position": 2707
+    },
+    {
+      "headword": "bashful",
+      "ornagai_position": 2708
+    },
+    {
+      "headword": "bashfully",
+      "ornagai_position": 2709
+    },
+    {
+      "headword": "bashfulness",
+      "ornagai_position": 2710
+    },
+    {
+      "headword": "basil",
+      "ornagai_position": 2713
+    },
+    {
+      "headword": "basils",
+      "ornagai_position": 2714
+    },
+    {
+      "headword": "basin",
+      "ornagai_position": 2715
+    },
+    {
+      "headword": "basing",
+      "ornagai_position": 2716
+    },
+    {
+      "headword": "basins",
+      "ornagai_position": 2717
+    },
+    {
+      "headword": "bask",
+      "ornagai_position": 2719
+    },
+    {
+      "headword": "basket",
+      "ornagai_position": 2720
+    },
+    {
+      "headword": "basketball",
+      "ornagai_position": 2721
+    },
+    {
+      "headword": "basketry",
+      "ornagai_position": 2722
+    },
+    {
+      "headword": "basketwork",
+      "ornagai_position": 2723
+    },
+    {
+      "headword": "bass",
+      "ornagai_position": 2724
+    },
+    {
+      "headword": "basses",
+      "ornagai_position": 2725
+    },
+    {
+      "headword": "bassinet",
+      "ornagai_position": 2726
+    },
+    {
+      "headword": "bassists",
+      "ornagai_position": 2727
+    },
+    {
+      "headword": "bassoon",
+      "ornagai_position": 2728
+    },
+    {
+      "headword": "bastard",
+      "ornagai_position": 2729
+    },
+    {
+      "headword": "baste",
+      "ornagai_position": 2730
+    },
+    {
+      "headword": "bastion",
+      "ornagai_position": 2731
+    },
+    {
+      "headword": "bat",
+      "ornagai_position": 2732
+    },
+    {
+      "headword": "batch",
+      "ornagai_position": 2733
+    },
+    {
+      "headword": "bath chair",
+      "ornagai_position": 2735
+    },
+    {
+      "headword": "bath room",
+      "ornagai_position": 2736
+    },
+    {
+      "headword": "bathe",
+      "ornagai_position": 2737
+    },
+    {
+      "headword": "bathing",
+      "ornagai_position": 2738
+    },
+    {
+      "headword": "bathos",
+      "ornagai_position": 2739
+    },
+    {
+      "headword": "bathrobe",
+      "ornagai_position": 2740
+    },
+    {
+      "headword": "bathrobes",
+      "ornagai_position": 2741
+    },
+    {
+      "headword": "bathrooms",
+      "ornagai_position": 2743
+    },
+    {
+      "headword": "baths",
+      "ornagai_position": 2744
+    },
+    {
+      "headword": "bathtub",
+      "ornagai_position": 2745
+    },
+    {
+      "headword": "bathysphere",
+      "ornagai_position": 2746
+    },
+    {
+      "headword": "batik",
+      "ornagai_position": 2747
+    },
+    {
+      "headword": "batiste",
+      "ornagai_position": 2748
+    },
+    {
+      "headword": "batman",
+      "ornagai_position": 2749
+    },
+    {
+      "headword": "baton",
+      "ornagai_position": 2750
+    },
+    {
+      "headword": "baton round",
+      "ornagai_position": 2751
+    },
+    {
+      "headword": "bats",
+      "ornagai_position": 2752
+    },
+    {
+      "headword": "batsman",
+      "ornagai_position": 2753
+    },
+    {
+      "headword": "battalion",
+      "ornagai_position": 2754
+    },
+    {
+      "headword": "batten",
+      "ornagai_position": 2755
+    },
+    {
+      "headword": "batter",
+      "ornagai_position": 2756
+    },
+    {
+      "headword": "battered",
+      "ornagai_position": 2757
+    },
+    {
+      "headword": "batteries",
+      "ornagai_position": 2758
+    },
+    {
+      "headword": "battery",
+      "ornagai_position": 2759
+    },
+    {
+      "headword": "battle-cruiser",
+      "ornagai_position": 2761
+    },
+    {
+      "headword": "battleaxe",
+      "ornagai_position": 2762
+    },
+    {
+      "headword": "battled",
+      "ornagai_position": 2763
+    },
+    {
+      "headword": "battledress",
+      "ornagai_position": 2764
+    },
+    {
+      "headword": "battlefield",
+      "ornagai_position": 2765
+    },
+    {
+      "headword": "battleground",
+      "ornagai_position": 2766
+    },
+    {
+      "headword": "battlements",
+      "ornagai_position": 2767
+    },
+    {
+      "headword": "battles",
+      "ornagai_position": 2768
+    },
+    {
+      "headword": "battleship",
+      "ornagai_position": 2769
+    },
+    {
+      "headword": "battling",
+      "ornagai_position": 2770
+    },
+    {
+      "headword": "batty",
+      "ornagai_position": 2771
+    },
+    {
+      "headword": "bauble",
+      "ornagai_position": 2772
+    },
+    {
+      "headword": "baulk",
+      "ornagai_position": 2773
+    },
+    {
+      "headword": "bauxite",
+      "ornagai_position": 2774
+    },
+    {
+      "headword": "bawdy",
+      "ornagai_position": 2775
+    },
+    {
+      "headword": "bawl",
+      "ornagai_position": 2776
+    },
+    {
+      "headword": "bay",
+      "ornagai_position": 2777
+    },
+    {
+      "headword": "bay leaf",
+      "ornagai_position": 2778
+    },
+    {
+      "headword": "bay window",
+      "ornagai_position": 2779
+    },
+    {
+      "headword": "bayonet",
+      "ornagai_position": 2780
+    },
+    {
+      "headword": "bayou",
+      "ornagai_position": 2781
+    },
+    {
+      "headword": "bays",
+      "ornagai_position": 2782
+    },
+    {
+      "headword": "bazaar",
+      "ornagai_position": 2783
+    },
+    {
+      "headword": "bazooka",
+      "ornagai_position": 2784
+    },
+    {
+      "headword": "BBC",
+      "ornagai_position": 2785
+    },
+    {
+      "headword": "BC",
+      "ornagai_position": 2786
+    },
+    {
+      "headword": "be around",
+      "ornagai_position": 2788
+    },
+    {
+      "headword": "be my guest",
+      "ornagai_position": 2789
+    },
+    {
+      "headword": "be one's own man",
+      "ornagai_position": 2790
+    },
+    {
+      "headword": "be that as it may",
+      "ornagai_position": 2791
+    },
+    {
+      "headword": "beach buggy",
+      "ornagai_position": 2793
+    },
+    {
+      "headword": "beachcomber",
+      "ornagai_position": 2794
+    },
+    {
+      "headword": "beaches",
+      "ornagai_position": 2795
+    },
+    {
+      "headword": "beachhead",
+      "ornagai_position": 2796
+    },
+    {
+      "headword": "beachwear",
+      "ornagai_position": 2797
+    },
+    {
+      "headword": "beacon",
+      "ornagai_position": 2798
+    },
+    {
+      "headword": "bead",
+      "ornagai_position": 2799
+    },
+    {
+      "headword": "beaded",
+      "ornagai_position": 2800
+    },
+    {
+      "headword": "beading",
+      "ornagai_position": 2801
+    },
+    {
+      "headword": "beads",
+      "ornagai_position": 2802
+    },
+    {
+      "headword": "beady",
+      "ornagai_position": 2803
+    },
+    {
+      "headword": "beagle",
+      "ornagai_position": 2804
+    },
+    {
+      "headword": "beak",
+      "ornagai_position": 2805
+    },
+    {
+      "headword": "beaked",
+      "ornagai_position": 2806
+    },
+    {
+      "headword": "beaker",
+      "ornagai_position": 2807
+    },
+    {
+      "headword": "beaks",
+      "ornagai_position": 2808
+    },
+    {
+      "headword": "beam",
+      "ornagai_position": 2809
+    },
+    {
+      "headword": "beamed",
+      "ornagai_position": 2810
+    },
+    {
+      "headword": "beaming",
+      "ornagai_position": 2811
+    },
+    {
+      "headword": "beams",
+      "ornagai_position": 2812
+    },
+    {
+      "headword": "bean",
+      "ornagai_position": 2813
+    },
+    {
+      "headword": "bean curd",
+      "ornagai_position": 2814
+    },
+    {
+      "headword": "bean sprout",
+      "ornagai_position": 2815
+    },
+    {
+      "headword": "bean sprouts",
+      "ornagai_position": 2816
+    },
+    {
+      "headword": "beanbag",
+      "ornagai_position": 2817
+    },
+    {
+      "headword": "beanfeast",
+      "ornagai_position": 2818
+    },
+    {
+      "headword": "beanpole",
+      "ornagai_position": 2819
+    },
+    {
+      "headword": "beans",
+      "ornagai_position": 2820
+    },
+    {
+      "headword": "bear down on",
+      "ornagai_position": 2822
+    },
+    {
+      "headword": "bear fruit",
+      "ornagai_position": 2823
+    },
+    {
+      "headword": "bear in mind",
+      "ornagai_position": 2824
+    },
+    {
+      "headword": "bear market",
+      "ornagai_position": 2825
+    },
+    {
+      "headword": "bear on",
+      "ornagai_position": 2826
+    },
+    {
+      "headword": "bear up",
+      "ornagai_position": 2827
+    },
+    {
+      "headword": "bear with",
+      "ornagai_position": 2828
+    },
+    {
+      "headword": "bear witness",
+      "ornagai_position": 2829
+    },
+    {
+      "headword": "bear-hug",
+      "ornagai_position": 2830
+    },
+    {
+      "headword": "bearable",
+      "ornagai_position": 2831
+    },
+    {
+      "headword": "beard",
+      "ornagai_position": 2832
+    },
+    {
+      "headword": "beard the lion in his den",
+      "ornagai_position": 2833
+    },
+    {
+      "headword": "bearded",
+      "ornagai_position": 2834
+    },
+    {
+      "headword": "bearding",
+      "ornagai_position": 2835
+    },
+    {
+      "headword": "beards",
+      "ornagai_position": 2836
+    },
+    {
+      "headword": "bearer",
+      "ornagai_position": 2837
+    },
+    {
+      "headword": "bearing",
+      "ornagai_position": 2838
+    },
+    {
+      "headword": "bearings",
+      "ornagai_position": 2839
+    },
+    {
+      "headword": "bearish",
+      "ornagai_position": 2840
+    },
+    {
+      "headword": "bears",
+      "ornagai_position": 2841
+    },
+    {
+      "headword": "beast",
+      "ornagai_position": 2842
+    },
+    {
+      "headword": "beastliness",
+      "ornagai_position": 2843
+    },
+    {
+      "headword": "beastly",
+      "ornagai_position": 2844
+    },
+    {
+      "headword": "beat about the bush",
+      "ornagai_position": 2846
+    },
+    {
+      "headword": "beat off",
+      "ornagai_position": 2847
+    },
+    {
+      "headword": "beat up",
+      "ornagai_position": 2848
+    },
+    {
+      "headword": "beaten",
+      "ornagai_position": 2849
+    },
+    {
+      "headword": "beating",
+      "ornagai_position": 2850
+    },
+    {
+      "headword": "beats",
+      "ornagai_position": 2851
+    },
+    {
+      "headword": "beauties",
+      "ornagai_position": 2852
+    },
+    {
+      "headword": "beautifully",
+      "ornagai_position": 2854
+    },
+    {
+      "headword": "beautify",
+      "ornagai_position": 2855
+    },
+    {
+      "headword": "beauty queen",
+      "ornagai_position": 2857
+    },
+    {
+      "headword": "beauty salon",
+      "ornagai_position": 2858
+    },
+    {
+      "headword": "beauty spot",
+      "ornagai_position": 2859
+    },
+    {
+      "headword": "beaver",
+      "ornagai_position": 2860
+    },
+    {
+      "headword": "beavers",
+      "ornagai_position": 2861
+    },
+    {
+      "headword": "became",
+      "ornagai_position": 2862
+    },
+    {
+      "headword": "because of",
+      "ornagai_position": 2864
+    },
+    {
+      "headword": "beck",
+      "ornagai_position": 2865
+    },
+    {
+      "headword": "beckon",
+      "ornagai_position": 2866
+    },
+    {
+      "headword": "becoming",
+      "ornagai_position": 2868
+    },
+    {
+      "headword": "bed of roses",
+      "ornagai_position": 2870
+    },
+    {
+      "headword": "bedbug",
+      "ornagai_position": 2871
+    },
+    {
+      "headword": "bedcover",
+      "ornagai_position": 2872
+    },
+    {
+      "headword": "bedding",
+      "ornagai_position": 2873
+    },
+    {
+      "headword": "bedlam",
+      "ornagai_position": 2874
+    },
+    {
+      "headword": "bedridden",
+      "ornagai_position": 2875
+    },
+    {
+      "headword": "bedroll",
+      "ornagai_position": 2876
+    },
+    {
+      "headword": "bedrolls",
+      "ornagai_position": 2877
+    },
+    {
+      "headword": "bedrooms",
+      "ornagai_position": 2879
+    },
+    {
+      "headword": "beds",
+      "ornagai_position": 2880
+    },
+    {
+      "headword": "bedside",
+      "ornagai_position": 2881
+    },
+    {
+      "headword": "bedside table",
+      "ornagai_position": 2882
+    },
+    {
+      "headword": "bedspread",
+      "ornagai_position": 2883
+    },
+    {
+      "headword": "bedstead",
+      "ornagai_position": 2884
+    },
+    {
+      "headword": "bedsteads",
+      "ornagai_position": 2885
+    },
+    {
+      "headword": "bedtime",
+      "ornagai_position": 2886
+    },
+    {
+      "headword": "bee",
+      "ornagai_position": 2887
+    },
+    {
+      "headword": "bee-hive",
+      "ornagai_position": 2888
+    },
+    {
+      "headword": "bee-line",
+      "ornagai_position": 2889
+    },
+    {
+      "headword": "beech",
+      "ornagai_position": 2890
+    },
+    {
+      "headword": "beef",
+      "ornagai_position": 2891
+    },
+    {
+      "headword": "beefier",
+      "ornagai_position": 2892
+    },
+    {
+      "headword": "beefiest",
+      "ornagai_position": 2893
+    },
+    {
+      "headword": "beefy",
+      "ornagai_position": 2894
+    },
+    {
+      "headword": "been",
+      "ornagai_position": 2895
+    },
+    {
+      "headword": "beers",
+      "ornagai_position": 2897
+    },
+    {
+      "headword": "beery",
+      "ornagai_position": 2898
+    },
+    {
+      "headword": "bees",
+      "ornagai_position": 2899
+    },
+    {
+      "headword": "beet",
+      "ornagai_position": 2900
+    },
+    {
+      "headword": "beetles",
+      "ornagai_position": 2901
+    },
+    {
+      "headword": "befall",
+      "ornagai_position": 2902
+    },
+    {
+      "headword": "befit",
+      "ornagai_position": 2903
+    },
+    {
+      "headword": "befitting",
+      "ornagai_position": 2904
+    },
+    {
+      "headword": "befittingly",
+      "ornagai_position": 2905
+    },
+    {
+      "headword": "befog",
+      "ornagai_position": 2906
+    },
+    {
+      "headword": "befogged",
+      "ornagai_position": 2907
+    },
+    {
+      "headword": "befool",
+      "ornagai_position": 2908
+    },
+    {
+      "headword": "beforehand",
+      "ornagai_position": 2910
+    },
+    {
+      "headword": "befriend",
+      "ornagai_position": 2911
+    },
+    {
+      "headword": "befuddled",
+      "ornagai_position": 2912
+    },
+    {
+      "headword": "beg",
+      "ornagai_position": 2913
+    },
+    {
+      "headword": "beg off",
+      "ornagai_position": 2914
+    },
+    {
+      "headword": "beg the question",
+      "ornagai_position": 2915
+    },
+    {
+      "headword": "began",
+      "ornagai_position": 2916
+    },
+    {
+      "headword": "beget",
+      "ornagai_position": 2917
+    },
+    {
+      "headword": "beggar",
+      "ornagai_position": 2918
+    },
+    {
+      "headword": "beggar description",
+      "ornagai_position": 2919
+    },
+    {
+      "headword": "beggarly",
+      "ornagai_position": 2920
+    },
+    {
+      "headword": "beggars can't be choosers",
+      "ornagai_position": 2921
+    },
+    {
+      "headword": "beginner",
+      "ornagai_position": 2923
+    },
+    {
+      "headword": "beginner's luck",
+      "ornagai_position": 2924
+    },
+    {
+      "headword": "beginning",
+      "ornagai_position": 2925
+    },
+    {
+      "headword": "begone",
+      "ornagai_position": 2926
+    },
+    {
+      "headword": "begonia",
+      "ornagai_position": 2927
+    },
+    {
+      "headword": "begrudge",
+      "ornagai_position": 2928
+    },
+    {
+      "headword": "begrudging",
+      "ornagai_position": 2929
+    },
+    {
+      "headword": "beguile",
+      "ornagai_position": 2930
+    },
+    {
+      "headword": "beguiling",
+      "ornagai_position": 2931
+    },
+    {
+      "headword": "begun",
+      "ornagai_position": 2932
+    },
+    {
+      "headword": "behalf",
+      "ornagai_position": 2933
+    },
+    {
+      "headword": "behaved",
+      "ornagai_position": 2935
+    },
+    {
+      "headword": "behaving",
+      "ornagai_position": 2936
+    },
+    {
+      "headword": "behaviour",
+      "ornagai_position": 2937
+    },
+    {
+      "headword": "behavioural",
+      "ornagai_position": 2938
+    },
+    {
+      "headword": "behavioural science",
+      "ornagai_position": 2939
+    },
+    {
+      "headword": "behaviourism",
+      "ornagai_position": 2940
+    },
+    {
+      "headword": "behaviours",
+      "ornagai_position": 2941
+    },
+    {
+      "headword": "behead",
+      "ornagai_position": 2942
+    },
+    {
+      "headword": "behest",
+      "ornagai_position": 2943
+    },
+    {
+      "headword": "behind bars",
+      "ornagai_position": 2945
+    },
+    {
+      "headword": "behind closed doors",
+      "ornagai_position": 2946
+    },
+    {
+      "headword": "behindhand",
+      "ornagai_position": 2947
+    },
+    {
+      "headword": "behold",
+      "ornagai_position": 2948
+    },
+    {
+      "headword": "beholden",
+      "ornagai_position": 2949
+    },
+    {
+      "headword": "beholder",
+      "ornagai_position": 2950
+    },
+    {
+      "headword": "behove",
+      "ornagai_position": 2951
+    },
+    {
+      "headword": "beige",
+      "ornagai_position": 2952
+    },
+    {
+      "headword": "being",
+      "ornagai_position": 2953
+    },
+    {
+      "headword": "bejewelled",
+      "ornagai_position": 2954
+    },
+    {
+      "headword": "belabour",
+      "ornagai_position": 2955
+    },
+    {
+      "headword": "belated",
+      "ornagai_position": 2956
+    },
+    {
+      "headword": "belay",
+      "ornagai_position": 2957
+    },
+    {
+      "headword": "belch",
+      "ornagai_position": 2958
+    },
+    {
+      "headword": "beleaguer",
+      "ornagai_position": 2959
+    },
+    {
+      "headword": "beleaguered",
+      "ornagai_position": 2960
+    },
+    {
+      "headword": "belfry",
+      "ornagai_position": 2961
+    },
+    {
+      "headword": "belie",
+      "ornagai_position": 2962
+    },
+    {
+      "headword": "beliefs",
+      "ornagai_position": 2964
+    },
+    {
+      "headword": "believable",
+      "ornagai_position": 2965
+    },
+    {
+      "headword": "believe it or not",
+      "ornagai_position": 2967
+    },
+    {
+      "headword": "believed",
+      "ornagai_position": 2968
+    },
+    {
+      "headword": "believer",
+      "ornagai_position": 2969
+    },
+    {
+      "headword": "believing",
+      "ornagai_position": 2970
+    },
+    {
+      "headword": "Belisha beacon",
+      "ornagai_position": 2971
+    },
+    {
+      "headword": "belittle",
+      "ornagai_position": 2972
+    },
+    {
+      "headword": "belittling",
+      "ornagai_position": 2973
+    },
+    {
+      "headword": "bell-bottoms",
+      "ornagai_position": 2975
+    },
+    {
+      "headword": "bell-pull",
+      "ornagai_position": 2976
+    },
+    {
+      "headword": "bell-ringer",
+      "ornagai_position": 2977
+    },
+    {
+      "headword": "belle",
+      "ornagai_position": 2978
+    },
+    {
+      "headword": "belles-lettres",
+      "ornagai_position": 2979
+    },
+    {
+      "headword": "bellicose",
+      "ornagai_position": 2980
+    },
+    {
+      "headword": "bellied",
+      "ornagai_position": 2981
+    },
+    {
+      "headword": "belligerence",
+      "ornagai_position": 2982
+    },
+    {
+      "headword": "belligerent",
+      "ornagai_position": 2983
+    },
+    {
+      "headword": "bellmen",
+      "ornagai_position": 2984
+    },
+    {
+      "headword": "bellow",
+      "ornagai_position": 2985
+    },
+    {
+      "headword": "bellows",
+      "ornagai_position": 2986
+    },
+    {
+      "headword": "bells",
+      "ornagai_position": 2987
+    },
+    {
+      "headword": "belly",
+      "ornagai_position": 2988
+    },
+    {
+      "headword": "belly out",
+      "ornagai_position": 2989
+    },
+    {
+      "headword": "belly-button",
+      "ornagai_position": 2990
+    },
+    {
+      "headword": "belly-dance",
+      "ornagai_position": 2991
+    },
+    {
+      "headword": "bellyache",
+      "ornagai_position": 2992
+    },
+    {
+      "headword": "bellyflop",
+      "ornagai_position": 2993
+    },
+    {
+      "headword": "bellyful",
+      "ornagai_position": 2994
+    },
+    {
+      "headword": "belongings",
+      "ornagai_position": 2996
+    },
+    {
+      "headword": "beloved",
+      "ornagai_position": 2997
+    },
+    {
+      "headword": "bemoan",
+      "ornagai_position": 3000
+    },
+    {
+      "headword": "bemused",
+      "ornagai_position": 3001
+    },
+    {
+      "headword": "bench",
+      "ornagai_position": 3002
+    },
+    {
+      "headword": "bending",
+      "ornagai_position": 3004
+    },
+    {
+      "headword": "bends",
+      "ornagai_position": 3005
+    },
+    {
+      "headword": "beneficial",
+      "ornagai_position": 3007
+    },
+    {
+      "headword": "beneficiary",
+      "ornagai_position": 3008
+    },
+    {
+      "headword": "benefited",
+      "ornagai_position": 3010
+    },
+    {
+      "headword": "benefiting",
+      "ornagai_position": 3011
+    },
+    {
+      "headword": "benefits",
+      "ornagai_position": 3012
+    },
+    {
+      "headword": "benevolence",
+      "ornagai_position": 3013
+    },
+    {
+      "headword": "benevolent",
+      "ornagai_position": 3014
+    },
+    {
+      "headword": "benignly",
+      "ornagai_position": 3015
+    },
+    {
+      "headword": "bent",
+      "ornagai_position": 3016
+    },
+    {
+      "headword": "bent on",
+      "ornagai_position": 3017
+    },
+    {
+      "headword": "bents",
+      "ornagai_position": 3018
+    },
+    {
+      "headword": "bequeath",
+      "ornagai_position": 3019
+    },
+    {
+      "headword": "bequeathed",
+      "ornagai_position": 3020
+    },
+    {
+      "headword": "bereaved",
+      "ornagai_position": 3021
+    },
+    {
+      "headword": "bereavement",
+      "ornagai_position": 3022
+    },
+    {
+      "headword": "bereft",
+      "ornagai_position": 3023
+    },
+    {
+      "headword": "beri-beri",
+      "ornagai_position": 3024
+    },
+    {
+      "headword": "berry",
+      "ornagai_position": 3025
+    },
+    {
+      "headword": "berserk",
+      "ornagai_position": 3026
+    },
+    {
+      "headword": "berth",
+      "ornagai_position": 3027
+    },
+    {
+      "headword": "beseech",
+      "ornagai_position": 3028
+    },
+    {
+      "headword": "beseeching",
+      "ornagai_position": 3029
+    },
+    {
+      "headword": "beseem",
+      "ornagai_position": 3030
+    },
+    {
+      "headword": "beset",
+      "ornagai_position": 3031
+    },
+    {
+      "headword": "besiege",
+      "ornagai_position": 3034
+    },
+    {
+      "headword": "besmear",
+      "ornagai_position": 3035
+    },
+    {
+      "headword": "besmirch",
+      "ornagai_position": 3036
+    },
+    {
+      "headword": "besotted",
+      "ornagai_position": 3037
+    },
+    {
+      "headword": "bespattered",
+      "ornagai_position": 3038
+    },
+    {
+      "headword": "bespeak",
+      "ornagai_position": 3039
+    },
+    {
+      "headword": "best",
+      "ornagai_position": 3040
+    },
+    {
+      "headword": "bestir",
+      "ornagai_position": 3041
+    },
+    {
+      "headword": "bestow",
+      "ornagai_position": 3042
+    },
+    {
+      "headword": "bestrew",
+      "ornagai_position": 3043
+    },
+    {
+      "headword": "bestride",
+      "ornagai_position": 3044
+    },
+    {
+      "headword": "beta",
+      "ornagai_position": 3046
+    },
+    {
+      "headword": "betel",
+      "ornagai_position": 3047
+    },
+    {
+      "headword": "betel nut",
+      "ornagai_position": 3048
+    },
+    {
+      "headword": "betels",
+      "ornagai_position": 3049
+    },
+    {
+      "headword": "betray",
+      "ornagai_position": 3050
+    },
+    {
+      "headword": "betrayal",
+      "ornagai_position": 3051
+    },
+    {
+      "headword": "betrayer",
+      "ornagai_position": 3052
+    },
+    {
+      "headword": "betroth",
+      "ornagai_position": 3053
+    },
+    {
+      "headword": "betrothal",
+      "ornagai_position": 3054
+    },
+    {
+      "headword": "bets",
+      "ornagai_position": 3055
+    },
+    {
+      "headword": "betted",
+      "ornagai_position": 3056
+    },
+    {
+      "headword": "better",
+      "ornagai_position": 3057
+    },
+    {
+      "headword": "betterment",
+      "ornagai_position": 3058
+    },
+    {
+      "headword": "betting",
+      "ornagai_position": 3059
+    },
+    {
+      "headword": "between the devil and the deep blue sea",
+      "ornagai_position": 3061
+    },
+    {
+      "headword": "bevel",
+      "ornagai_position": 3062
+    },
+    {
+      "headword": "beverage",
+      "ornagai_position": 3063
+    },
+    {
+      "headword": "bevy",
+      "ornagai_position": 3064
+    },
+    {
+      "headword": "bewail",
+      "ornagai_position": 3065
+    },
+    {
+      "headword": "beware",
+      "ornagai_position": 3066
+    },
+    {
+      "headword": "bewilder",
+      "ornagai_position": 3067
+    },
+    {
+      "headword": "bewildering",
+      "ornagai_position": 3068
+    },
+    {
+      "headword": "bewilderment",
+      "ornagai_position": 3069
+    },
+    {
+      "headword": "bewitch",
+      "ornagai_position": 3070
+    },
+    {
+      "headword": "bewitching",
+      "ornagai_position": 3071
+    },
+    {
+      "headword": "beyond belief",
+      "ornagai_position": 3073
+    },
+    {
+      "headword": "beyond compare",
+      "ornagai_position": 3074
+    },
+    {
+      "headword": "beyond measure",
+      "ornagai_position": 3075
+    },
+    {
+      "headword": "bezique",
+      "ornagai_position": 3076
+    },
+    {
+      "headword": "bi",
+      "ornagai_position": 3077
+    },
+    {
+      "headword": "biannual",
+      "ornagai_position": 3078
+    },
+    {
+      "headword": "biased",
+      "ornagai_position": 3080
+    },
+    {
+      "headword": "biassed",
+      "ornagai_position": 3081
+    },
+    {
+      "headword": "bib",
+      "ornagai_position": 3082
+    },
+    {
+      "headword": "Bible",
+      "ornagai_position": 3083
+    },
+    {
+      "headword": "biblical",
+      "ornagai_position": 3084
+    },
+    {
+      "headword": "bibliographies",
+      "ornagai_position": 3085
+    },
+    {
+      "headword": "bibliography",
+      "ornagai_position": 3086
+    },
+    {
+      "headword": "bibliophile",
+      "ornagai_position": 3087
+    },
+    {
+      "headword": "bibulous",
+      "ornagai_position": 3088
+    },
+    {
+      "headword": "bicameral",
+      "ornagai_position": 3089
+    },
+    {
+      "headword": "bicarbonate",
+      "ornagai_position": 3090
+    },
+    {
+      "headword": "bicarbonate of soda",
+      "ornagai_position": 3091
+    },
+    {
+      "headword": "bicentenary",
+      "ornagai_position": 3092
+    },
+    {
+      "headword": "bicentennial",
+      "ornagai_position": 3093
+    },
+    {
+      "headword": "biceps",
+      "ornagai_position": 3094
+    },
+    {
+      "headword": "bicker",
+      "ornagai_position": 3095
+    },
+    {
+      "headword": "bicycle",
+      "ornagai_position": 3096
+    },
+    {
+      "headword": "bicycles",
+      "ornagai_position": 3097
+    },
+    {
+      "headword": "bicyclist",
+      "ornagai_position": 3098
+    },
+    {
+      "headword": "biddable",
+      "ornagai_position": 3100
+    },
+    {
+      "headword": "bidden",
+      "ornagai_position": 3101
+    },
+    {
+      "headword": "bidder",
+      "ornagai_position": 3102
+    },
+    {
+      "headword": "bidding",
+      "ornagai_position": 3103
+    },
+    {
+      "headword": "bide",
+      "ornagai_position": 3104
+    },
+    {
+      "headword": "bidet",
+      "ornagai_position": 3105
+    },
+    {
+      "headword": "bids",
+      "ornagai_position": 3106
+    },
+    {
+      "headword": "biennial",
+      "ornagai_position": 3107
+    },
+    {
+      "headword": "bier",
+      "ornagai_position": 3108
+    },
+    {
+      "headword": "biff",
+      "ornagai_position": 3109
+    },
+    {
+      "headword": "bifocal",
+      "ornagai_position": 3110
+    },
+    {
+      "headword": "bifocals",
+      "ornagai_position": 3111
+    },
+    {
+      "headword": "bifurcate",
+      "ornagai_position": 3112
+    },
+    {
+      "headword": "big bang",
+      "ornagai_position": 3114
+    },
+    {
+      "headword": "Big Brother",
+      "ornagai_position": 3115
+    },
+    {
+      "headword": "big business",
+      "ornagai_position": 3116
+    },
+    {
+      "headword": "big deal",
+      "ornagai_position": 3117
+    },
+    {
+      "headword": "big dipper",
+      "ornagai_position": 3118
+    },
+    {
+      "headword": "big drum",
+      "ornagai_position": 3119
+    },
+    {
+      "headword": "big end",
+      "ornagai_position": 3120
+    },
+    {
+      "headword": "big game",
+      "ornagai_position": 3121
+    },
+    {
+      "headword": "big top",
+      "ornagai_position": 3122
+    },
+    {
+      "headword": "big-head",
+      "ornagai_position": 3123
+    },
+    {
+      "headword": "big-hearted",
+      "ornagai_position": 3124
+    },
+    {
+      "headword": "bigamist",
+      "ornagai_position": 3125
+    },
+    {
+      "headword": "bigamists",
+      "ornagai_position": 3126
+    },
+    {
+      "headword": "bigamous",
+      "ornagai_position": 3127
+    },
+    {
+      "headword": "bigamy",
+      "ornagai_position": 3128
+    },
+    {
+      "headword": "bigger",
+      "ornagai_position": 3129
+    },
+    {
+      "headword": "biggest",
+      "ornagai_position": 3130
+    },
+    {
+      "headword": "bight",
+      "ornagai_position": 3131
+    },
+    {
+      "headword": "bigot",
+      "ornagai_position": 3132
+    },
+    {
+      "headword": "bigoted",
+      "ornagai_position": 3133
+    },
+    {
+      "headword": "bigotry",
+      "ornagai_position": 3134
+    },
+    {
+      "headword": "bigwig",
+      "ornagai_position": 3135
+    },
+    {
+      "headword": "bijou",
+      "ornagai_position": 3136
+    },
+    {
+      "headword": "biker",
+      "ornagai_position": 3138
+    },
+    {
+      "headword": "bikini",
+      "ornagai_position": 3139
+    },
+    {
+      "headword": "bilabial",
+      "ornagai_position": 3140
+    },
+    {
+      "headword": "bilateral",
+      "ornagai_position": 3141
+    },
+    {
+      "headword": "bilberry",
+      "ornagai_position": 3142
+    },
+    {
+      "headword": "bile",
+      "ornagai_position": 3143
+    },
+    {
+      "headword": "bilge",
+      "ornagai_position": 3144
+    },
+    {
+      "headword": "bilingual",
+      "ornagai_position": 3145
+    },
+    {
+      "headword": "bilious",
+      "ornagai_position": 3146
+    },
+    {
+      "headword": "biliousness",
+      "ornagai_position": 3147
+    },
+    {
+      "headword": "bill and coo",
+      "ornagai_position": 3149
+    },
+    {
+      "headword": "bill of exchange",
+      "ornagai_position": 3150
+    },
+    {
+      "headword": "bill of fare",
+      "ornagai_position": 3151
+    },
+    {
+      "headword": "bill of rights",
+      "ornagai_position": 3152
+    },
+    {
+      "headword": "bill of sale",
+      "ornagai_position": 3153
+    },
+    {
+      "headword": "Billboard",
+      "ornagai_position": 3154
+    },
+    {
+      "headword": "billed",
+      "ornagai_position": 3155
+    },
+    {
+      "headword": "billet",
+      "ornagai_position": 3156
+    },
+    {
+      "headword": "billet-doux",
+      "ornagai_position": 3157
+    },
+    {
+      "headword": "billhook",
+      "ornagai_position": 3158
+    },
+    {
+      "headword": "billiards",
+      "ornagai_position": 3159
+    },
+    {
+      "headword": "billion",
+      "ornagai_position": 3160
+    },
+    {
+      "headword": "billionth",
+      "ornagai_position": 3161
+    },
+    {
+      "headword": "billow",
+      "ornagai_position": 3162
+    },
+    {
+      "headword": "bills",
+      "ornagai_position": 3163
+    },
+    {
+      "headword": "billy-goat",
+      "ornagai_position": 3164
+    },
+    {
+      "headword": "biltong",
+      "ornagai_position": 3165
+    },
+    {
+      "headword": "binary",
+      "ornagai_position": 3167
+    },
+    {
+      "headword": "binding",
+      "ornagai_position": 3169
+    },
+    {
+      "headword": "bine",
+      "ornagai_position": 3170
+    },
+    {
+      "headword": "binocular",
+      "ornagai_position": 3171
+    },
+    {
+      "headword": "binoculars",
+      "ornagai_position": 3172
+    },
+    {
+      "headword": "bins",
+      "ornagai_position": 3173
+    },
+    {
+      "headword": "biochemistry",
+      "ornagai_position": 3174
+    },
+    {
+      "headword": "biographer",
+      "ornagai_position": 3175
+    },
+    {
+      "headword": "biographic",
+      "ornagai_position": 3176
+    },
+    {
+      "headword": "biography",
+      "ornagai_position": 3177
+    },
+    {
+      "headword": "biologist",
+      "ornagai_position": 3179
+    },
+    {
+      "headword": "biology",
+      "ornagai_position": 3180
+    },
+    {
+      "headword": "bioscope",
+      "ornagai_position": 3181
+    },
+    {
+      "headword": "biotechnology",
+      "ornagai_position": 3182
+    },
+    {
+      "headword": "biotite",
+      "ornagai_position": 3183
+    },
+    {
+      "headword": "biped",
+      "ornagai_position": 3184
+    },
+    {
+      "headword": "biplane",
+      "ornagai_position": 3185
+    },
+    {
+      "headword": "birch",
+      "ornagai_position": 3186
+    },
+    {
+      "headword": "birches",
+      "ornagai_position": 3187
+    },
+    {
+      "headword": "bird of paradise",
+      "ornagai_position": 3189
+    },
+    {
+      "headword": "birds",
+      "ornagai_position": 3190
+    },
+    {
+      "headword": "birthday",
+      "ornagai_position": 3192
+    },
+    {
+      "headword": "birthdays",
+      "ornagai_position": 3193
+    },
+    {
+      "headword": "births",
+      "ornagai_position": 3194
+    },
+    {
+      "headword": "biryani",
+      "ornagai_position": 3195
+    },
+    {
+      "headword": "biscuit",
+      "ornagai_position": 3196
+    },
+    {
+      "headword": "biscuits",
+      "ornagai_position": 3197
+    },
+    {
+      "headword": "bisect",
+      "ornagai_position": 3198
+    },
+    {
+      "headword": "bisection",
+      "ornagai_position": 3199
+    },
+    {
+      "headword": "bisexual",
+      "ornagai_position": 3200
+    },
+    {
+      "headword": "bishop",
+      "ornagai_position": 3201
+    },
+    {
+      "headword": "Bishops",
+      "ornagai_position": 3202
+    },
+    {
+      "headword": "bismuth",
+      "ornagai_position": 3203
+    },
+    {
+      "headword": "bison",
+      "ornagai_position": 3204
+    },
+    {
+      "headword": "bisons",
+      "ornagai_position": 3205
+    },
+    {
+      "headword": "bistro",
+      "ornagai_position": 3206
+    },
+    {
+      "headword": "bitch",
+      "ornagai_position": 3208
+    },
+    {
+      "headword": "bites",
+      "ornagai_position": 3210
+    },
+    {
+      "headword": "biting",
+      "ornagai_position": 3211
+    },
+    {
+      "headword": "bits",
+      "ornagai_position": 3212
+    },
+    {
+      "headword": "bitten",
+      "ornagai_position": 3213
+    },
+    {
+      "headword": "bitter",
+      "ornagai_position": 3214
+    },
+    {
+      "headword": "bitter gourd",
+      "ornagai_position": 3215
+    },
+    {
+      "headword": "bitterly",
+      "ornagai_position": 3216
+    },
+    {
+      "headword": "bivalve",
+      "ornagai_position": 3217
+    },
+    {
+      "headword": "bivouac",
+      "ornagai_position": 3218
+    },
+    {
+      "headword": "biweekly",
+      "ornagai_position": 3219
+    },
+    {
+      "headword": "biz",
+      "ornagai_position": 3220
+    },
+    {
+      "headword": "bizarre",
+      "ornagai_position": 3221
+    },
+    {
+      "headword": "BL",
+      "ornagai_position": 3222
+    },
+    {
+      "headword": "blab",
+      "ornagai_position": 3223
+    },
+    {
+      "headword": "black beans",
+      "ornagai_position": 3225
+    },
+    {
+      "headword": "blackamoor",
+      "ornagai_position": 3226
+    },
+    {
+      "headword": "blackball",
+      "ornagai_position": 3227
+    },
+    {
+      "headword": "blackboard",
+      "ornagai_position": 3228
+    },
+    {
+      "headword": "blacked",
+      "ornagai_position": 3229
+    },
+    {
+      "headword": "blacken",
+      "ornagai_position": 3230
+    },
+    {
+      "headword": "blacker",
+      "ornagai_position": 3231
+    },
+    {
+      "headword": "blackest",
+      "ornagai_position": 3232
+    },
+    {
+      "headword": "blackhead",
+      "ornagai_position": 3233
+    },
+    {
+      "headword": "blacking",
+      "ornagai_position": 3234
+    },
+    {
+      "headword": "blackmail",
+      "ornagai_position": 3235
+    },
+    {
+      "headword": "blackmailer",
+      "ornagai_position": 3236
+    },
+    {
+      "headword": "blacks",
+      "ornagai_position": 3237
+    },
+    {
+      "headword": "blacksmith",
+      "ornagai_position": 3238
+    },
+    {
+      "headword": "bladder",
+      "ornagai_position": 3239
+    },
+    {
+      "headword": "blade",
+      "ornagai_position": 3240
+    },
+    {
+      "headword": "blades",
+      "ornagai_position": 3241
+    },
+    {
+      "headword": "blah",
+      "ornagai_position": 3242
+    },
+    {
+      "headword": "blain",
+      "ornagai_position": 3243
+    },
+    {
+      "headword": "blamed",
+      "ornagai_position": 3245
+    },
+    {
+      "headword": "blames",
+      "ornagai_position": 3246
+    },
+    {
+      "headword": "blaming",
+      "ornagai_position": 3247
+    },
+    {
+      "headword": "blanch",
+      "ornagai_position": 3248
+    },
+    {
+      "headword": "bland",
+      "ornagai_position": 3249
+    },
+    {
+      "headword": "blandishment",
+      "ornagai_position": 3250
+    },
+    {
+      "headword": "blandly",
+      "ornagai_position": 3251
+    },
+    {
+      "headword": "blandness",
+      "ornagai_position": 3252
+    },
+    {
+      "headword": "blank",
+      "ornagai_position": 3253
+    },
+    {
+      "headword": "blanker",
+      "ornagai_position": 3254
+    },
+    {
+      "headword": "blankest",
+      "ornagai_position": 3255
+    },
+    {
+      "headword": "blanket",
+      "ornagai_position": 3256
+    },
+    {
+      "headword": "blankets",
+      "ornagai_position": 3257
+    },
+    {
+      "headword": "blankly",
+      "ornagai_position": 3258
+    },
+    {
+      "headword": "blanks",
+      "ornagai_position": 3259
+    },
+    {
+      "headword": "blare",
+      "ornagai_position": 3260
+    },
+    {
+      "headword": "blarney",
+      "ornagai_position": 3261
+    },
+    {
+      "headword": "blaspheme",
+      "ornagai_position": 3262
+    },
+    {
+      "headword": "blatant",
+      "ornagai_position": 3263
+    },
+    {
+      "headword": "blaze",
+      "ornagai_position": 3264
+    },
+    {
+      "headword": "blazer",
+      "ornagai_position": 3265
+    },
+    {
+      "headword": "bleach",
+      "ornagai_position": 3266
+    },
+    {
+      "headword": "bleak",
+      "ornagai_position": 3267
+    },
+    {
+      "headword": "bleakly",
+      "ornagai_position": 3268
+    },
+    {
+      "headword": "bleary",
+      "ornagai_position": 3269
+    },
+    {
+      "headword": "bleat",
+      "ornagai_position": 3270
+    },
+    {
+      "headword": "bleed",
+      "ornagai_position": 3271
+    },
+    {
+      "headword": "blemish",
+      "ornagai_position": 3272
+    },
+    {
+      "headword": "blend",
+      "ornagai_position": 3273
+    },
+    {
+      "headword": "blender",
+      "ornagai_position": 3274
+    }
+  ]
+}
