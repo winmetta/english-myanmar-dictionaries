@@ -1,0 +1,4009 @@
+{
+  "batch_id": "2026-12-06-026",
+  "source": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "toed",
+      "ornagai_position": 22480
+    },
+    {
+      "headword": "toeing",
+      "ornagai_position": 22481
+    },
+    {
+      "headword": "toenail",
+      "ornagai_position": 22482
+    },
+    {
+      "headword": "toenails",
+      "ornagai_position": 22483
+    },
+    {
+      "headword": "toes",
+      "ornagai_position": 22484
+    },
+    {
+      "headword": "toilet",
+      "ornagai_position": 22486
+    },
+    {
+      "headword": "toilets",
+      "ornagai_position": 22487
+    },
+    {
+      "headword": "told",
+      "ornagai_position": 22488
+    },
+    {
+      "headword": "toll",
+      "ornagai_position": 22489
+    },
+    {
+      "headword": "tomato",
+      "ornagai_position": 22490
+    },
+    {
+      "headword": "tomatoes",
+      "ornagai_position": 22491
+    },
+    {
+      "headword": "tomorrows",
+      "ornagai_position": 22493
+    },
+    {
+      "headword": "ton",
+      "ornagai_position": 22494
+    },
+    {
+      "headword": "tones",
+      "ornagai_position": 22496
+    },
+    {
+      "headword": "tonne",
+      "ornagai_position": 22499
+    },
+    {
+      "headword": "tonnes",
+      "ornagai_position": 22500
+    },
+    {
+      "headword": "tons",
+      "ornagai_position": 22501
+    },
+    {
+      "headword": "too bad",
+      "ornagai_position": 22503
+    },
+    {
+      "headword": "too clever by half",
+      "ornagai_position": 22504
+    },
+    {
+      "headword": "took",
+      "ornagai_position": 22505
+    },
+    {
+      "headword": "tool room",
+      "ornagai_position": 22507
+    },
+    {
+      "headword": "tool up",
+      "ornagai_position": 22508
+    },
+    {
+      "headword": "tooled",
+      "ornagai_position": 22509
+    },
+    {
+      "headword": "tools",
+      "ornagai_position": 22510
+    },
+    {
+      "headword": "toot",
+      "ornagai_position": 22511
+    },
+    {
+      "headword": "toothache",
+      "ornagai_position": 22513
+    },
+    {
+      "headword": "toothless",
+      "ornagai_position": 22514
+    },
+    {
+      "headword": "toothpaste",
+      "ornagai_position": 22515
+    },
+    {
+      "headword": "toothpick",
+      "ornagai_position": 22516
+    },
+    {
+      "headword": "toothsome",
+      "ornagai_position": 22517
+    },
+    {
+      "headword": "toothy",
+      "ornagai_position": 22518
+    },
+    {
+      "headword": "tootle",
+      "ornagai_position": 22519
+    },
+    {
+      "headword": "top brass",
+      "ornagai_position": 22521
+    },
+    {
+      "headword": "top dog",
+      "ornagai_position": 22522
+    },
+    {
+      "headword": "top gear",
+      "ornagai_position": 22523
+    },
+    {
+      "headword": "top hat",
+      "ornagai_position": 22524
+    },
+    {
+      "headword": "top out",
+      "ornagai_position": 22525
+    },
+    {
+      "headword": "top secret",
+      "ornagai_position": 22526
+    },
+    {
+      "headword": "top up",
+      "ornagai_position": 22527
+    },
+    {
+      "headword": "top-class",
+      "ornagai_position": 22528
+    },
+    {
+      "headword": "top-dressing",
+      "ornagai_position": 22529
+    },
+    {
+      "headword": "top-flight",
+      "ornagai_position": 22530
+    },
+    {
+      "headword": "top-heavy",
+      "ornagai_position": 22531
+    },
+    {
+      "headword": "top-notch",
+      "ornagai_position": 22532
+    },
+    {
+      "headword": "top-of-the-range",
+      "ornagai_position": 22533
+    },
+    {
+      "headword": "top-ranking",
+      "ornagai_position": 22534
+    },
+    {
+      "headword": "top-up",
+      "ornagai_position": 22535
+    },
+    {
+      "headword": "topaz",
+      "ornagai_position": 22536
+    },
+    {
+      "headword": "topazes",
+      "ornagai_position": 22537
+    },
+    {
+      "headword": "topcoat",
+      "ornagai_position": 22538
+    },
+    {
+      "headword": "topi",
+      "ornagai_position": 22539
+    },
+    {
+      "headword": "topiary",
+      "ornagai_position": 22540
+    },
+    {
+      "headword": "topical",
+      "ornagai_position": 22542
+    },
+    {
+      "headword": "topics",
+      "ornagai_position": 22543
+    },
+    {
+      "headword": "topknot",
+      "ornagai_position": 22544
+    },
+    {
+      "headword": "topless",
+      "ornagai_position": 22545
+    },
+    {
+      "headword": "topmost",
+      "ornagai_position": 22546
+    },
+    {
+      "headword": "topography",
+      "ornagai_position": 22547
+    },
+    {
+      "headword": "topped",
+      "ornagai_position": 22548
+    },
+    {
+      "headword": "topping",
+      "ornagai_position": 22549
+    },
+    {
+      "headword": "topple",
+      "ornagai_position": 22550
+    },
+    {
+      "headword": "tops",
+      "ornagai_position": 22551
+    },
+    {
+      "headword": "topside",
+      "ornagai_position": 22552
+    },
+    {
+      "headword": "topsoil",
+      "ornagai_position": 22553
+    },
+    {
+      "headword": "topsy-turvy",
+      "ornagai_position": 22554
+    },
+    {
+      "headword": "tor",
+      "ornagai_position": 22555
+    },
+    {
+      "headword": "torch",
+      "ornagai_position": 22556
+    },
+    {
+      "headword": "toreador",
+      "ornagai_position": 22557
+    },
+    {
+      "headword": "torment",
+      "ornagai_position": 22558
+    },
+    {
+      "headword": "tormentor",
+      "ornagai_position": 22559
+    },
+    {
+      "headword": "tornado",
+      "ornagai_position": 22560
+    },
+    {
+      "headword": "tornadoes",
+      "ornagai_position": 22561
+    },
+    {
+      "headword": "torpedo",
+      "ornagai_position": 22562
+    },
+    {
+      "headword": "torpedo boat",
+      "ornagai_position": 22563
+    },
+    {
+      "headword": "torpedoes",
+      "ornagai_position": 22564
+    },
+    {
+      "headword": "torpid",
+      "ornagai_position": 22565
+    },
+    {
+      "headword": "torpor",
+      "ornagai_position": 22566
+    },
+    {
+      "headword": "torque",
+      "ornagai_position": 22567
+    },
+    {
+      "headword": "torrent",
+      "ornagai_position": 22568
+    },
+    {
+      "headword": "torrential",
+      "ornagai_position": 22569
+    },
+    {
+      "headword": "torrid",
+      "ornagai_position": 22570
+    },
+    {
+      "headword": "tors",
+      "ornagai_position": 22571
+    },
+    {
+      "headword": "torsion",
+      "ornagai_position": 22572
+    },
+    {
+      "headword": "tort",
+      "ornagai_position": 22573
+    },
+    {
+      "headword": "tortilla",
+      "ornagai_position": 22574
+    },
+    {
+      "headword": "tortoise",
+      "ornagai_position": 22575
+    },
+    {
+      "headword": "tortoises",
+      "ornagai_position": 22576
+    },
+    {
+      "headword": "tortoiseshell",
+      "ornagai_position": 22577
+    },
+    {
+      "headword": "torture",
+      "ornagai_position": 22578
+    },
+    {
+      "headword": "tortured",
+      "ornagai_position": 22579
+    },
+    {
+      "headword": "tortures",
+      "ornagai_position": 22580
+    },
+    {
+      "headword": "torturing",
+      "ornagai_position": 22581
+    },
+    {
+      "headword": "tosa",
+      "ornagai_position": 22582
+    },
+    {
+      "headword": "tosh",
+      "ornagai_position": 22583
+    },
+    {
+      "headword": "toss",
+      "ornagai_position": 22584
+    },
+    {
+      "headword": "toss off",
+      "ornagai_position": 22585
+    },
+    {
+      "headword": "toss up",
+      "ornagai_position": 22586
+    },
+    {
+      "headword": "toss-up",
+      "ornagai_position": 22587
+    },
+    {
+      "headword": "tot",
+      "ornagai_position": 22588
+    },
+    {
+      "headword": "tot up",
+      "ornagai_position": 22589
+    },
+    {
+      "headword": "totaled",
+      "ornagai_position": 22591
+    },
+    {
+      "headword": "totaling",
+      "ornagai_position": 22592
+    },
+    {
+      "headword": "totalitarian",
+      "ornagai_position": 22593
+    },
+    {
+      "headword": "totals",
+      "ornagai_position": 22595
+    },
+    {
+      "headword": "tote",
+      "ornagai_position": 22596
+    },
+    {
+      "headword": "totem",
+      "ornagai_position": 22597
+    },
+    {
+      "headword": "tother",
+      "ornagai_position": 22598
+    },
+    {
+      "headword": "totter",
+      "ornagai_position": 22599
+    },
+    {
+      "headword": "touched",
+      "ornagai_position": 22601
+    },
+    {
+      "headword": "touches",
+      "ornagai_position": 22602
+    },
+    {
+      "headword": "touching",
+      "ornagai_position": 22603
+    },
+    {
+      "headword": "tougher",
+      "ornagai_position": 22605
+    },
+    {
+      "headword": "toughest",
+      "ornagai_position": 22606
+    },
+    {
+      "headword": "toured",
+      "ornagai_position": 22608
+    },
+    {
+      "headword": "touring",
+      "ornagai_position": 22609
+    },
+    {
+      "headword": "tourists",
+      "ornagai_position": 22611
+    },
+    {
+      "headword": "tournaments",
+      "ornagai_position": 22612
+    },
+    {
+      "headword": "tours",
+      "ornagai_position": 22613
+    },
+    {
+      "headword": "tout",
+      "ornagai_position": 22614
+    },
+    {
+      "headword": "touted",
+      "ornagai_position": 22615
+    },
+    {
+      "headword": "touting",
+      "ornagai_position": 22616
+    },
+    {
+      "headword": "touts",
+      "ornagai_position": 22617
+    },
+    {
+      "headword": "towards",
+      "ornagai_position": 22618
+    },
+    {
+      "headword": "towel",
+      "ornagai_position": 22619
+    },
+    {
+      "headword": "toweled",
+      "ornagai_position": 22620
+    },
+    {
+      "headword": "toweling",
+      "ornagai_position": 22621
+    },
+    {
+      "headword": "towels",
+      "ornagai_position": 22622
+    },
+    {
+      "headword": "towns",
+      "ornagai_position": 22625
+    },
+    {
+      "headword": "toxic",
+      "ornagai_position": 22626
+    },
+    {
+      "headword": "toy store",
+      "ornagai_position": 22628
+    },
+    {
+      "headword": "toyed",
+      "ornagai_position": 22629
+    },
+    {
+      "headword": "toying",
+      "ornagai_position": 22630
+    },
+    {
+      "headword": "toys",
+      "ornagai_position": 22631
+    },
+    {
+      "headword": "traced",
+      "ornagai_position": 22633
+    },
+    {
+      "headword": "traces",
+      "ornagai_position": 22634
+    },
+    {
+      "headword": "tracing",
+      "ornagai_position": 22635
+    },
+    {
+      "headword": "track and field",
+      "ornagai_position": 22637
+    },
+    {
+      "headword": "tracked",
+      "ornagai_position": 22638
+    },
+    {
+      "headword": "tracking",
+      "ornagai_position": 22639
+    },
+    {
+      "headword": "tracks",
+      "ornagai_position": 22640
+    },
+    {
+      "headword": "tractor",
+      "ornagai_position": 22641
+    },
+    {
+      "headword": "tractor trailer",
+      "ornagai_position": 22642
+    },
+    {
+      "headword": "tractors",
+      "ornagai_position": 22643
+    },
+    {
+      "headword": "trade mark",
+      "ornagai_position": 22645
+    },
+    {
+      "headword": "trade name",
+      "ornagai_position": 22646
+    },
+    {
+      "headword": "traded",
+      "ornagai_position": 22647
+    },
+    {
+      "headword": "trader",
+      "ornagai_position": 22648
+    },
+    {
+      "headword": "traders",
+      "ornagai_position": 22649
+    },
+    {
+      "headword": "trades",
+      "ornagai_position": 22650
+    },
+    {
+      "headword": "trading",
+      "ornagai_position": 22651
+    },
+    {
+      "headword": "traditionally",
+      "ornagai_position": 22654
+    },
+    {
+      "headword": "traditions",
+      "ornagai_position": 22655
+    },
+    {
+      "headword": "trafficked",
+      "ornagai_position": 22657
+    },
+    {
+      "headword": "trafficking",
+      "ornagai_position": 22658
+    },
+    {
+      "headword": "traffics",
+      "ornagai_position": 22659
+    },
+    {
+      "headword": "tragedies",
+      "ornagai_position": 22660
+    },
+    {
+      "headword": "tragedy",
+      "ornagai_position": 22661
+    },
+    {
+      "headword": "trained",
+      "ornagai_position": 22663
+    },
+    {
+      "headword": "training",
+      "ornagai_position": 22664
+    },
+    {
+      "headword": "trains",
+      "ornagai_position": 22665
+    },
+    {
+      "headword": "tram",
+      "ornagai_position": 22666
+    },
+    {
+      "headword": "trams",
+      "ornagai_position": 22667
+    },
+    {
+      "headword": "tranquil",
+      "ornagai_position": 22668
+    },
+    {
+      "headword": "transaction",
+      "ornagai_position": 22669
+    },
+    {
+      "headword": "transactions",
+      "ornagai_position": 22670
+    },
+    {
+      "headword": "transcript",
+      "ornagai_position": 22671
+    },
+    {
+      "headword": "transcripts",
+      "ornagai_position": 22672
+    },
+    {
+      "headword": "transferred",
+      "ornagai_position": 22674
+    },
+    {
+      "headword": "transferring",
+      "ornagai_position": 22675
+    },
+    {
+      "headword": "transfers",
+      "ornagai_position": 22676
+    },
+    {
+      "headword": "transformation",
+      "ornagai_position": 22678
+    },
+    {
+      "headword": "transformations",
+      "ornagai_position": 22679
+    },
+    {
+      "headword": "transformed",
+      "ornagai_position": 22680
+    },
+    {
+      "headword": "transforming",
+      "ornagai_position": 22681
+    },
+    {
+      "headword": "transforms",
+      "ornagai_position": 22682
+    },
+    {
+      "headword": "transitions",
+      "ornagai_position": 22684
+    },
+    {
+      "headword": "translated",
+      "ornagai_position": 22686
+    },
+    {
+      "headword": "translates",
+      "ornagai_position": 22687
+    },
+    {
+      "headword": "translating",
+      "ornagai_position": 22688
+    },
+    {
+      "headword": "translation",
+      "ornagai_position": 22689
+    },
+    {
+      "headword": "translations",
+      "ornagai_position": 22690
+    },
+    {
+      "headword": "transmission",
+      "ornagai_position": 22691
+    },
+    {
+      "headword": "transmissions",
+      "ornagai_position": 22692
+    },
+    {
+      "headword": "transmit",
+      "ornagai_position": 22693
+    },
+    {
+      "headword": "transmits",
+      "ornagai_position": 22694
+    },
+    {
+      "headword": "transmitted",
+      "ornagai_position": 22695
+    },
+    {
+      "headword": "transmitting",
+      "ornagai_position": 22696
+    },
+    {
+      "headword": "transparent",
+      "ornagai_position": 22697
+    },
+    {
+      "headword": "transvestite",
+      "ornagai_position": 22699
+    },
+    {
+      "headword": "trapped",
+      "ornagai_position": 22701
+    },
+    {
+      "headword": "trapping",
+      "ornagai_position": 22702
+    },
+    {
+      "headword": "traps",
+      "ornagai_position": 22703
+    },
+    {
+      "headword": "travel agent",
+      "ornagai_position": 22705
+    },
+    {
+      "headword": "traveled",
+      "ornagai_position": 22706
+    },
+    {
+      "headword": "traveler's check",
+      "ornagai_position": 22707
+    },
+    {
+      "headword": "traveling",
+      "ornagai_position": 22708
+    },
+    {
+      "headword": "traveller",
+      "ornagai_position": 22709
+    },
+    {
+      "headword": "travels",
+      "ornagai_position": 22710
+    },
+    {
+      "headword": "tray",
+      "ornagai_position": 22711
+    },
+    {
+      "headword": "trays",
+      "ornagai_position": 22712
+    },
+    {
+      "headword": "treasure",
+      "ornagai_position": 22713
+    },
+    {
+      "headword": "treasured",
+      "ornagai_position": 22714
+    },
+    {
+      "headword": "treasures",
+      "ornagai_position": 22715
+    },
+    {
+      "headword": "Treasuries",
+      "ornagai_position": 22716
+    },
+    {
+      "headword": "treasuring",
+      "ornagai_position": 22717
+    },
+    {
+      "headword": "Treasury",
+      "ornagai_position": 22718
+    },
+    {
+      "headword": "treated",
+      "ornagai_position": 22720
+    },
+    {
+      "headword": "treating",
+      "ornagai_position": 22721
+    },
+    {
+      "headword": "treats",
+      "ornagai_position": 22723
+    },
+    {
+      "headword": "treeless",
+      "ornagai_position": 22725
+    },
+    {
+      "headword": "trees",
+      "ornagai_position": 22726
+    },
+    {
+      "headword": "trends",
+      "ornagai_position": 22728
+    },
+    {
+      "headword": "trespass",
+      "ornagai_position": 22729
+    },
+    {
+      "headword": "trespassed",
+      "ornagai_position": 22730
+    },
+    {
+      "headword": "trespasses",
+      "ornagai_position": 22731
+    },
+    {
+      "headword": "trespassing",
+      "ornagai_position": 22732
+    },
+    {
+      "headword": "tri",
+      "ornagai_position": 22733
+    },
+    {
+      "headword": "trials",
+      "ornagai_position": 22735
+    },
+    {
+      "headword": "triangle",
+      "ornagai_position": 22736
+    },
+    {
+      "headword": "triangles",
+      "ornagai_position": 22737
+    },
+    {
+      "headword": "tribe",
+      "ornagai_position": 22738
+    },
+    {
+      "headword": "tribunal",
+      "ornagai_position": 22739
+    },
+    {
+      "headword": "tribunals",
+      "ornagai_position": 22740
+    },
+    {
+      "headword": "tribute",
+      "ornagai_position": 22741
+    },
+    {
+      "headword": "tributes",
+      "ornagai_position": 22742
+    },
+    {
+      "headword": "tricked",
+      "ornagai_position": 22744
+    },
+    {
+      "headword": "tricking",
+      "ornagai_position": 22745
+    },
+    {
+      "headword": "tricks",
+      "ornagai_position": 22746
+    },
+    {
+      "headword": "tried",
+      "ornagai_position": 22747
+    },
+    {
+      "headword": "tries",
+      "ornagai_position": 22748
+    },
+    {
+      "headword": "triggered",
+      "ornagai_position": 22750
+    },
+    {
+      "headword": "triggering",
+      "ornagai_position": 22751
+    },
+    {
+      "headword": "triggers",
+      "ornagai_position": 22752
+    },
+    {
+      "headword": "trigonometry",
+      "ornagai_position": 22753
+    },
+    {
+      "headword": "trill",
+      "ornagai_position": 22754
+    },
+    {
+      "headword": "trim",
+      "ornagai_position": 22755
+    },
+    {
+      "headword": "trinity",
+      "ornagai_position": 22756
+    },
+    {
+      "headword": "trinket",
+      "ornagai_position": 22757
+    },
+    {
+      "headword": "trio",
+      "ornagai_position": 22758
+    },
+    {
+      "headword": "trios",
+      "ornagai_position": 22759
+    },
+    {
+      "headword": "trip up",
+      "ornagai_position": 22761
+    },
+    {
+      "headword": "tripartite",
+      "ornagai_position": 22762
+    },
+    {
+      "headword": "tripe",
+      "ornagai_position": 22763
+    },
+    {
+      "headword": "triple",
+      "ornagai_position": 22764
+    },
+    {
+      "headword": "triplet",
+      "ornagai_position": 22765
+    },
+    {
+      "headword": "tripod",
+      "ornagai_position": 22766
+    },
+    {
+      "headword": "tripped",
+      "ornagai_position": 22767
+    },
+    {
+      "headword": "tripper",
+      "ornagai_position": 22768
+    },
+    {
+      "headword": "tripping",
+      "ornagai_position": 22769
+    },
+    {
+      "headword": "trips",
+      "ornagai_position": 22770
+    },
+    {
+      "headword": "triptych",
+      "ornagai_position": 22771
+    },
+    {
+      "headword": "trite",
+      "ornagai_position": 22772
+    },
+    {
+      "headword": "triumph",
+      "ornagai_position": 22773
+    },
+    {
+      "headword": "triumphal",
+      "ornagai_position": 22774
+    },
+    {
+      "headword": "triumphant",
+      "ornagai_position": 22775
+    },
+    {
+      "headword": "triumphed",
+      "ornagai_position": 22776
+    },
+    {
+      "headword": "triumphing",
+      "ornagai_position": 22777
+    },
+    {
+      "headword": "triumphs",
+      "ornagai_position": 22778
+    },
+    {
+      "headword": "triumvirate",
+      "ornagai_position": 22779
+    },
+    {
+      "headword": "trivet",
+      "ornagai_position": 22780
+    },
+    {
+      "headword": "trivial",
+      "ornagai_position": 22781
+    },
+    {
+      "headword": "triviality",
+      "ornagai_position": 22782
+    },
+    {
+      "headword": "troglodyte",
+      "ornagai_position": 22783
+    },
+    {
+      "headword": "troika",
+      "ornagai_position": 22784
+    },
+    {
+      "headword": "troll",
+      "ornagai_position": 22785
+    },
+    {
+      "headword": "trollery",
+      "ornagai_position": 22786
+    },
+    {
+      "headword": "trolley bus",
+      "ornagai_position": 22787
+    },
+    {
+      "headword": "trombone",
+      "ornagai_position": 22788
+    },
+    {
+      "headword": "trombones",
+      "ornagai_position": 22789
+    },
+    {
+      "headword": "trombonist",
+      "ornagai_position": 22790
+    },
+    {
+      "headword": "troop the colour",
+      "ornagai_position": 22792
+    },
+    {
+      "headword": "trooped",
+      "ornagai_position": 22793
+    },
+    {
+      "headword": "trooper",
+      "ornagai_position": 22794
+    },
+    {
+      "headword": "troopers",
+      "ornagai_position": 22795
+    },
+    {
+      "headword": "trooping",
+      "ornagai_position": 22796
+    },
+    {
+      "headword": "troops",
+      "ornagai_position": 22797
+    },
+    {
+      "headword": "trope",
+      "ornagai_position": 22798
+    },
+    {
+      "headword": "trophy",
+      "ornagai_position": 22799
+    },
+    {
+      "headword": "tropic",
+      "ornagai_position": 22800
+    },
+    {
+      "headword": "tropical",
+      "ornagai_position": 22801
+    },
+    {
+      "headword": "tropical zone",
+      "ornagai_position": 22802
+    },
+    {
+      "headword": "troposphere",
+      "ornagai_position": 22803
+    },
+    {
+      "headword": "Trot",
+      "ornagai_position": 22804
+    },
+    {
+      "headword": "trot out",
+      "ornagai_position": 22805
+    },
+    {
+      "headword": "Trotskyism",
+      "ornagai_position": 22806
+    },
+    {
+      "headword": "Trotskyist",
+      "ornagai_position": 22807
+    },
+    {
+      "headword": "trotter",
+      "ornagai_position": 22808
+    },
+    {
+      "headword": "troubadour",
+      "ornagai_position": 22809
+    },
+    {
+      "headword": "troubled",
+      "ornagai_position": 22811
+    },
+    {
+      "headword": "troublemaker",
+      "ornagai_position": 22812
+    },
+    {
+      "headword": "troubles",
+      "ornagai_position": 22813
+    },
+    {
+      "headword": "troubleshooter",
+      "ornagai_position": 22814
+    },
+    {
+      "headword": "troublesome",
+      "ornagai_position": 22815
+    },
+    {
+      "headword": "troubling",
+      "ornagai_position": 22816
+    },
+    {
+      "headword": "trough",
+      "ornagai_position": 22817
+    },
+    {
+      "headword": "troughs",
+      "ornagai_position": 22818
+    },
+    {
+      "headword": "trounce",
+      "ornagai_position": 22819
+    },
+    {
+      "headword": "troupe",
+      "ornagai_position": 22820
+    },
+    {
+      "headword": "trouper",
+      "ornagai_position": 22821
+    },
+    {
+      "headword": "trouser",
+      "ornagai_position": 22822
+    },
+    {
+      "headword": "trouser suit",
+      "ornagai_position": 22823
+    },
+    {
+      "headword": "trousers",
+      "ornagai_position": 22824
+    },
+    {
+      "headword": "trout",
+      "ornagai_position": 22825
+    },
+    {
+      "headword": "trouts",
+      "ornagai_position": 22826
+    },
+    {
+      "headword": "trowel",
+      "ornagai_position": 22827
+    },
+    {
+      "headword": "truancy",
+      "ornagai_position": 22828
+    },
+    {
+      "headword": "truant",
+      "ornagai_position": 22829
+    },
+    {
+      "headword": "truce",
+      "ornagai_position": 22830
+    },
+    {
+      "headword": "trucker",
+      "ornagai_position": 22832
+    },
+    {
+      "headword": "trucking",
+      "ornagai_position": 22833
+    },
+    {
+      "headword": "truculent",
+      "ornagai_position": 22834
+    },
+    {
+      "headword": "trudge",
+      "ornagai_position": 22835
+    },
+    {
+      "headword": "true north",
+      "ornagai_position": 22837
+    },
+    {
+      "headword": "true-blue",
+      "ornagai_position": 22838
+    },
+    {
+      "headword": "true-life",
+      "ornagai_position": 22839
+    },
+    {
+      "headword": "truffle",
+      "ornagai_position": 22840
+    },
+    {
+      "headword": "trug",
+      "ornagai_position": 22841
+    },
+    {
+      "headword": "truism",
+      "ornagai_position": 22842
+    },
+    {
+      "headword": "trumpet",
+      "ornagai_position": 22844
+    },
+    {
+      "headword": "trumpet flower",
+      "ornagai_position": 22845
+    },
+    {
+      "headword": "trumpeted",
+      "ornagai_position": 22846
+    },
+    {
+      "headword": "trumpeting",
+      "ornagai_position": 22847
+    },
+    {
+      "headword": "trumpets",
+      "ornagai_position": 22848
+    },
+    {
+      "headword": "trunk call",
+      "ornagai_position": 22849
+    },
+    {
+      "headword": "trusted",
+      "ornagai_position": 22851
+    },
+    {
+      "headword": "trustee",
+      "ornagai_position": 22852
+    },
+    {
+      "headword": "trustees",
+      "ornagai_position": 22853
+    },
+    {
+      "headword": "trusteeship",
+      "ornagai_position": 22854
+    },
+    {
+      "headword": "trusting",
+      "ornagai_position": 22855
+    },
+    {
+      "headword": "trusts",
+      "ornagai_position": 22856
+    },
+    {
+      "headword": "trustworthy",
+      "ornagai_position": 22857
+    },
+    {
+      "headword": "trusty",
+      "ornagai_position": 22858
+    },
+    {
+      "headword": "truths",
+      "ornagai_position": 22860
+    },
+    {
+      "headword": "trying",
+      "ornagai_position": 22862
+    },
+    {
+      "headword": "tryst",
+      "ornagai_position": 22863
+    },
+    {
+      "headword": "trysts",
+      "ornagai_position": 22864
+    },
+    {
+      "headword": "tuba",
+      "ornagai_position": 22865
+    },
+    {
+      "headword": "tubas",
+      "ornagai_position": 22866
+    },
+    {
+      "headword": "tuberculosis",
+      "ornagai_position": 22868
+    },
+    {
+      "headword": "Tuesday",
+      "ornagai_position": 22869
+    },
+    {
+      "headword": "tulip",
+      "ornagai_position": 22870
+    },
+    {
+      "headword": "tulips",
+      "ornagai_position": 22871
+    },
+    {
+      "headword": "tumbler",
+      "ornagai_position": 22872
+    },
+    {
+      "headword": "tumeric",
+      "ornagai_position": 22873
+    },
+    {
+      "headword": "tumour",
+      "ornagai_position": 22874
+    },
+    {
+      "headword": "tuned",
+      "ornagai_position": 22876
+    },
+    {
+      "headword": "tunes",
+      "ornagai_position": 22877
+    },
+    {
+      "headword": "tuning",
+      "ornagai_position": 22878
+    },
+    {
+      "headword": "tunnel",
+      "ornagai_position": 22879
+    },
+    {
+      "headword": "tunneled",
+      "ornagai_position": 22880
+    },
+    {
+      "headword": "tunneling",
+      "ornagai_position": 22881
+    },
+    {
+      "headword": "tunnels",
+      "ornagai_position": 22882
+    },
+    {
+      "headword": "turkey",
+      "ornagai_position": 22883
+    },
+    {
+      "headword": "turkeys",
+      "ornagai_position": 22884
+    },
+    {
+      "headword": "turmoil",
+      "ornagai_position": 22885
+    },
+    {
+      "headword": "turn over a new leaf",
+      "ornagai_position": 22887
+    },
+    {
+      "headword": "turn tail",
+      "ornagai_position": 22888
+    },
+    {
+      "headword": "turn the tables",
+      "ornagai_position": 22889
+    },
+    {
+      "headword": "turned",
+      "ornagai_position": 22890
+    },
+    {
+      "headword": "turning",
+      "ornagai_position": 22891
+    },
+    {
+      "headword": "turnip greens",
+      "ornagai_position": 22892
+    },
+    {
+      "headword": "turnips",
+      "ornagai_position": 22893
+    },
+    {
+      "headword": "turnover",
+      "ornagai_position": 22894
+    },
+    {
+      "headword": "turnovers",
+      "ornagai_position": 22895
+    },
+    {
+      "headword": "turns",
+      "ornagai_position": 22896
+    },
+    {
+      "headword": "turtle",
+      "ornagai_position": 22897
+    },
+    {
+      "headword": "turtleneck",
+      "ornagai_position": 22898
+    },
+    {
+      "headword": "turtlenecks",
+      "ornagai_position": 22899
+    },
+    {
+      "headword": "turtles",
+      "ornagai_position": 22900
+    },
+    {
+      "headword": "tutorial",
+      "ornagai_position": 22901
+    },
+    {
+      "headword": "twelfth",
+      "ornagai_position": 22902
+    },
+    {
+      "headword": "twelfths",
+      "ornagai_position": 22903
+    },
+    {
+      "headword": "twelve",
+      "ornagai_position": 22904
+    },
+    {
+      "headword": "twelves",
+      "ornagai_position": 22905
+    },
+    {
+      "headword": "twenties",
+      "ornagai_position": 22906
+    },
+    {
+      "headword": "twentieth",
+      "ornagai_position": 22907
+    },
+    {
+      "headword": "twentieths",
+      "ornagai_position": 22908
+    },
+    {
+      "headword": "twenty",
+      "ornagai_position": 22909
+    },
+    {
+      "headword": "twilight",
+      "ornagai_position": 22911
+    },
+    {
+      "headword": "twin room",
+      "ornagai_position": 22913
+    },
+    {
+      "headword": "twinned",
+      "ornagai_position": 22914
+    },
+    {
+      "headword": "twinning",
+      "ornagai_position": 22915
+    },
+    {
+      "headword": "twins",
+      "ornagai_position": 22916
+    },
+    {
+      "headword": "twisted",
+      "ornagai_position": 22918
+    },
+    {
+      "headword": "twisting",
+      "ornagai_position": 22919
+    },
+    {
+      "headword": "twists",
+      "ornagai_position": 22920
+    },
+    {
+      "headword": "two",
+      "ornagai_position": 22921
+    },
+    {
+      "headword": "twos",
+      "ornagai_position": 22922
+    },
+    {
+      "headword": "tying",
+      "ornagai_position": 22923
+    },
+    {
+      "headword": "type-writer",
+      "ornagai_position": 22925
+    },
+    {
+      "headword": "typed",
+      "ornagai_position": 22926
+    },
+    {
+      "headword": "types",
+      "ornagai_position": 22927
+    },
+    {
+      "headword": "typesetter",
+      "ornagai_position": 22928
+    },
+    {
+      "headword": "typesetters",
+      "ornagai_position": 22929
+    },
+    {
+      "headword": "typhoid",
+      "ornagai_position": 22930
+    },
+    {
+      "headword": "typhoon",
+      "ornagai_position": 22931
+    },
+    {
+      "headword": "typhoons",
+      "ornagai_position": 22932
+    },
+    {
+      "headword": "typing",
+      "ornagai_position": 22935
+    },
+    {
+      "headword": "tyre",
+      "ornagai_position": 22936
+    },
+    {
+      "headword": "tyres",
+      "ornagai_position": 22937
+    },
+    {
+      "headword": "U",
+      "ornagai_position": 22938
+    },
+    {
+      "headword": "U-boat",
+      "ornagai_position": 22939
+    },
+    {
+      "headword": "U-turn",
+      "ornagai_position": 22940
+    },
+    {
+      "headword": "UAE",
+      "ornagai_position": 22941
+    },
+    {
+      "headword": "ubiquitous",
+      "ornagai_position": 22942
+    },
+    {
+      "headword": "ubiquity",
+      "ornagai_position": 22943
+    },
+    {
+      "headword": "udder",
+      "ornagai_position": 22944
+    },
+    {
+      "headword": "UEFA",
+      "ornagai_position": 22945
+    },
+    {
+      "headword": "UFO",
+      "ornagai_position": 22946
+    },
+    {
+      "headword": "ufology",
+      "ornagai_position": 22947
+    },
+    {
+      "headword": "ugh",
+      "ornagai_position": 22948
+    },
+    {
+      "headword": "uglier",
+      "ornagai_position": 22949
+    },
+    {
+      "headword": "ugliest",
+      "ornagai_position": 22950
+    },
+    {
+      "headword": "ugliness",
+      "ornagai_position": 22951
+    },
+    {
+      "headword": "ugly duckling",
+      "ornagai_position": 22953
+    },
+    {
+      "headword": "UHF",
+      "ornagai_position": 22954
+    },
+    {
+      "headword": "UHT",
+      "ornagai_position": 22955
+    },
+    {
+      "headword": "UK",
+      "ornagai_position": 22956
+    },
+    {
+      "headword": "ukulele",
+      "ornagai_position": 22957
+    },
+    {
+      "headword": "ulcer",
+      "ornagai_position": 22958
+    },
+    {
+      "headword": "ulcerate",
+      "ornagai_position": 22959
+    },
+    {
+      "headword": "ulceration",
+      "ornagai_position": 22960
+    },
+    {
+      "headword": "ulna",
+      "ornagai_position": 22961
+    },
+    {
+      "headword": "ulterior",
+      "ornagai_position": 22962
+    },
+    {
+      "headword": "ultimate",
+      "ornagai_position": 22963
+    },
+    {
+      "headword": "ultimatum",
+      "ornagai_position": 22965
+    },
+    {
+      "headword": "ultra-",
+      "ornagai_position": 22966
+    },
+    {
+      "headword": "ultramarine",
+      "ornagai_position": 22967
+    },
+    {
+      "headword": "ultrasonic",
+      "ornagai_position": 22968
+    },
+    {
+      "headword": "ultrasound",
+      "ornagai_position": 22969
+    },
+    {
+      "headword": "ultraviolet",
+      "ornagai_position": 22970
+    },
+    {
+      "headword": "ululate",
+      "ornagai_position": 22971
+    },
+    {
+      "headword": "ululation",
+      "ornagai_position": 22972
+    },
+    {
+      "headword": "um",
+      "ornagai_position": 22973
+    },
+    {
+      "headword": "umber",
+      "ornagai_position": 22974
+    },
+    {
+      "headword": "umbilical cord",
+      "ornagai_position": 22975
+    },
+    {
+      "headword": "umbrage",
+      "ornagai_position": 22976
+    },
+    {
+      "headword": "umbrella",
+      "ornagai_position": 22977
+    },
+    {
+      "headword": "umbrellas",
+      "ornagai_position": 22978
+    },
+    {
+      "headword": "umlaut",
+      "ornagai_position": 22979
+    },
+    {
+      "headword": "umpire",
+      "ornagai_position": 22980
+    },
+    {
+      "headword": "umpired",
+      "ornagai_position": 22981
+    },
+    {
+      "headword": "umpires",
+      "ornagai_position": 22982
+    },
+    {
+      "headword": "umpiring",
+      "ornagai_position": 22983
+    },
+    {
+      "headword": "umpteen",
+      "ornagai_position": 22984
+    },
+    {
+      "headword": "umpteenth",
+      "ornagai_position": 22985
+    },
+    {
+      "headword": "UN",
+      "ornagai_position": 22986
+    },
+    {
+      "headword": "un-",
+      "ornagai_position": 22987
+    },
+    {
+      "headword": "unabashed",
+      "ornagai_position": 22988
+    },
+    {
+      "headword": "unabashedly",
+      "ornagai_position": 22989
+    },
+    {
+      "headword": "unabated",
+      "ornagai_position": 22990
+    },
+    {
+      "headword": "unabridged",
+      "ornagai_position": 22992
+    },
+    {
+      "headword": "unacceptable",
+      "ornagai_position": 22993
+    },
+    {
+      "headword": "unacceptably",
+      "ornagai_position": 22994
+    },
+    {
+      "headword": "unaccompanied",
+      "ornagai_position": 22995
+    },
+    {
+      "headword": "unaccountable",
+      "ornagai_position": 22996
+    },
+    {
+      "headword": "unaccountably",
+      "ornagai_position": 22997
+    },
+    {
+      "headword": "unaccounted",
+      "ornagai_position": 22998
+    },
+    {
+      "headword": "unaccustomed",
+      "ornagai_position": 22999
+    },
+    {
+      "headword": "unacknowledged",
+      "ornagai_position": 23000
+    },
+    {
+      "headword": "unacquainted",
+      "ornagai_position": 23001
+    },
+    {
+      "headword": "unadorned",
+      "ornagai_position": 23002
+    },
+    {
+      "headword": "unadulterated",
+      "ornagai_position": 23003
+    },
+    {
+      "headword": "unadventurous",
+      "ornagai_position": 23004
+    },
+    {
+      "headword": "unaffected",
+      "ornagai_position": 23005
+    },
+    {
+      "headword": "unafraid",
+      "ornagai_position": 23006
+    },
+    {
+      "headword": "unaided",
+      "ornagai_position": 23007
+    },
+    {
+      "headword": "unalloyed",
+      "ornagai_position": 23008
+    },
+    {
+      "headword": "unalterable",
+      "ornagai_position": 23009
+    },
+    {
+      "headword": "unaltered",
+      "ornagai_position": 23010
+    },
+    {
+      "headword": "unambiguous",
+      "ornagai_position": 23011
+    },
+    {
+      "headword": "unambiguously",
+      "ornagai_position": 23012
+    },
+    {
+      "headword": "unanimity",
+      "ornagai_position": 23013
+    },
+    {
+      "headword": "uncertain",
+      "ornagai_position": 23014
+    },
+    {
+      "headword": "uncertainties",
+      "ornagai_position": 23015
+    },
+    {
+      "headword": "uncles",
+      "ornagai_position": 23018
+    },
+    {
+      "headword": "uncomfortable",
+      "ornagai_position": 23019
+    },
+    {
+      "headword": "unconscious",
+      "ornagai_position": 23020
+    },
+    {
+      "headword": "uncontrolled",
+      "ornagai_position": 23021
+    },
+    {
+      "headword": "uncountable",
+      "ornagai_position": 23022
+    },
+    {
+      "headword": "under lock and key",
+      "ornagai_position": 23024
+    },
+    {
+      "headword": "under the counter",
+      "ornagai_position": 23025
+    },
+    {
+      "headword": "underclothes",
+      "ornagai_position": 23026
+    },
+    {
+      "headword": "underclothing",
+      "ornagai_position": 23027
+    },
+    {
+      "headword": "undergoes",
+      "ornagai_position": 23029
+    },
+    {
+      "headword": "undergoing",
+      "ornagai_position": 23030
+    },
+    {
+      "headword": "undergone",
+      "ornagai_position": 23031
+    },
+    {
+      "headword": "underground",
+      "ornagai_position": 23032
+    },
+    {
+      "headword": "undergrounds",
+      "ornagai_position": 23033
+    },
+    {
+      "headword": "underlain",
+      "ornagai_position": 23034
+    },
+    {
+      "headword": "underlay",
+      "ornagai_position": 23035
+    },
+    {
+      "headword": "underlaying",
+      "ornagai_position": 23036
+    },
+    {
+      "headword": "underlies",
+      "ornagai_position": 23038
+    },
+    {
+      "headword": "underlying",
+      "ornagai_position": 23039
+    },
+    {
+      "headword": "underneath",
+      "ornagai_position": 23040
+    },
+    {
+      "headword": "underpaid",
+      "ornagai_position": 23041
+    },
+    {
+      "headword": "underpay",
+      "ornagai_position": 23042
+    },
+    {
+      "headword": "understaffed",
+      "ornagai_position": 23043
+    },
+    {
+      "headword": "understanding",
+      "ornagai_position": 23045
+    },
+    {
+      "headword": "understandings",
+      "ornagai_position": 23046
+    },
+    {
+      "headword": "understands",
+      "ornagai_position": 23047
+    },
+    {
+      "headword": "understate",
+      "ornagai_position": 23048
+    },
+    {
+      "headword": "understood",
+      "ornagai_position": 23049
+    },
+    {
+      "headword": "undertaken",
+      "ornagai_position": 23051
+    },
+    {
+      "headword": "undertaker",
+      "ornagai_position": 23052
+    },
+    {
+      "headword": "undertakes",
+      "ornagai_position": 23053
+    },
+    {
+      "headword": "undertaking",
+      "ornagai_position": 23054
+    },
+    {
+      "headword": "undertone",
+      "ornagai_position": 23055
+    },
+    {
+      "headword": "undertook",
+      "ornagai_position": 23056
+    },
+    {
+      "headword": "undertow",
+      "ornagai_position": 23057
+    },
+    {
+      "headword": "undervalue",
+      "ornagai_position": 23058
+    },
+    {
+      "headword": "underwater",
+      "ornagai_position": 23059
+    },
+    {
+      "headword": "underwear",
+      "ornagai_position": 23060
+    },
+    {
+      "headword": "underweight",
+      "ornagai_position": 23061
+    },
+    {
+      "headword": "underwent",
+      "ornagai_position": 23062
+    },
+    {
+      "headword": "underworld",
+      "ornagai_position": 23063
+    },
+    {
+      "headword": "underwrite",
+      "ornagai_position": 23064
+    },
+    {
+      "headword": "underwriter",
+      "ornagai_position": 23065
+    },
+    {
+      "headword": "undeserved",
+      "ornagai_position": 23066
+    },
+    {
+      "headword": "undeservedly",
+      "ornagai_position": 23067
+    },
+    {
+      "headword": "undeserving",
+      "ornagai_position": 23068
+    },
+    {
+      "headword": "undesirable",
+      "ornagai_position": 23069
+    },
+    {
+      "headword": "undetectable",
+      "ornagai_position": 23070
+    },
+    {
+      "headword": "undetected",
+      "ornagai_position": 23071
+    },
+    {
+      "headword": "undeterred",
+      "ornagai_position": 23072
+    },
+    {
+      "headword": "undeveloped",
+      "ornagai_position": 23073
+    },
+    {
+      "headword": "undid",
+      "ornagai_position": 23074
+    },
+    {
+      "headword": "undies",
+      "ornagai_position": 23075
+    },
+    {
+      "headword": "undifferentiated",
+      "ornagai_position": 23076
+    },
+    {
+      "headword": "undignified",
+      "ornagai_position": 23077
+    },
+    {
+      "headword": "undiluted",
+      "ornagai_position": 23078
+    },
+    {
+      "headword": "undiminished",
+      "ornagai_position": 23079
+    },
+    {
+      "headword": "undischarged",
+      "ornagai_position": 23080
+    },
+    {
+      "headword": "undisciplined",
+      "ornagai_position": 23081
+    },
+    {
+      "headword": "undisclosed",
+      "ornagai_position": 23082
+    },
+    {
+      "headword": "undiscovered",
+      "ornagai_position": 23083
+    },
+    {
+      "headword": "undisguised",
+      "ornagai_position": 23084
+    },
+    {
+      "headword": "undisputed",
+      "ornagai_position": 23085
+    },
+    {
+      "headword": "undisturbed",
+      "ornagai_position": 23086
+    },
+    {
+      "headword": "undivided",
+      "ornagai_position": 23087
+    },
+    {
+      "headword": "undo",
+      "ornagai_position": 23088
+    },
+    {
+      "headword": "undoes",
+      "ornagai_position": 23089
+    },
+    {
+      "headword": "undoing",
+      "ornagai_position": 23090
+    },
+    {
+      "headword": "undone",
+      "ornagai_position": 23091
+    },
+    {
+      "headword": "undoubted",
+      "ornagai_position": 23092
+    },
+    {
+      "headword": "undoubtedly",
+      "ornagai_position": 23093
+    },
+    {
+      "headword": "undreamed-of",
+      "ornagai_position": 23094
+    },
+    {
+      "headword": "undress",
+      "ornagai_position": 23095
+    },
+    {
+      "headword": "undressed",
+      "ornagai_position": 23096
+    },
+    {
+      "headword": "undrinkable",
+      "ornagai_position": 23097
+    },
+    {
+      "headword": "undue",
+      "ornagai_position": 23098
+    },
+    {
+      "headword": "undulate",
+      "ornagai_position": 23099
+    },
+    {
+      "headword": "undulation",
+      "ornagai_position": 23100
+    },
+    {
+      "headword": "unduly",
+      "ornagai_position": 23101
+    },
+    {
+      "headword": "undying",
+      "ornagai_position": 23102
+    },
+    {
+      "headword": "unearned",
+      "ornagai_position": 23103
+    },
+    {
+      "headword": "unearth",
+      "ornagai_position": 23104
+    },
+    {
+      "headword": "unearthly",
+      "ornagai_position": 23105
+    },
+    {
+      "headword": "unease",
+      "ornagai_position": 23106
+    },
+    {
+      "headword": "uneasily",
+      "ornagai_position": 23107
+    },
+    {
+      "headword": "uneasy",
+      "ornagai_position": 23108
+    },
+    {
+      "headword": "uneatable",
+      "ornagai_position": 23109
+    },
+    {
+      "headword": "uneaten",
+      "ornagai_position": 23110
+    },
+    {
+      "headword": "uneconomic",
+      "ornagai_position": 23111
+    },
+    {
+      "headword": "uneconomical",
+      "ornagai_position": 23112
+    },
+    {
+      "headword": "uneconomically",
+      "ornagai_position": 23113
+    },
+    {
+      "headword": "unedifying",
+      "ornagai_position": 23114
+    },
+    {
+      "headword": "uneducated",
+      "ornagai_position": 23115
+    },
+    {
+      "headword": "unemotional",
+      "ornagai_position": 23116
+    },
+    {
+      "headword": "unemployable",
+      "ornagai_position": 23117
+    },
+    {
+      "headword": "unemployed",
+      "ornagai_position": 23118
+    },
+    {
+      "headword": "unemployment benefit",
+      "ornagai_position": 23120
+    },
+    {
+      "headword": "unending",
+      "ornagai_position": 23121
+    },
+    {
+      "headword": "unenviable",
+      "ornagai_position": 23122
+    },
+    {
+      "headword": "unequal",
+      "ornagai_position": 23123
+    },
+    {
+      "headword": "unequalled",
+      "ornagai_position": 23124
+    },
+    {
+      "headword": "unequally",
+      "ornagai_position": 23125
+    },
+    {
+      "headword": "unequivocal",
+      "ornagai_position": 23126
+    },
+    {
+      "headword": "unequivocally",
+      "ornagai_position": 23127
+    },
+    {
+      "headword": "unexpected",
+      "ornagai_position": 23128
+    },
+    {
+      "headword": "unexpectedly",
+      "ornagai_position": 23129
+    },
+    {
+      "headword": "unfair",
+      "ornagai_position": 23130
+    },
+    {
+      "headword": "unfairer",
+      "ornagai_position": 23131
+    },
+    {
+      "headword": "unfairest",
+      "ornagai_position": 23132
+    },
+    {
+      "headword": "unfairly",
+      "ornagai_position": 23133
+    },
+    {
+      "headword": "unfathomable",
+      "ornagai_position": 23134
+    },
+    {
+      "headword": "unfortunate",
+      "ornagai_position": 23135
+    },
+    {
+      "headword": "unfortunates",
+      "ornagai_position": 23137
+    },
+    {
+      "headword": "unfriendlier",
+      "ornagai_position": 23138
+    },
+    {
+      "headword": "unfriendly",
+      "ornagai_position": 23139
+    },
+    {
+      "headword": "unhappier",
+      "ornagai_position": 23140
+    },
+    {
+      "headword": "unhappiest",
+      "ornagai_position": 23141
+    },
+    {
+      "headword": "unhappiness",
+      "ornagai_position": 23142
+    },
+    {
+      "headword": "unhappy",
+      "ornagai_position": 23143
+    },
+    {
+      "headword": "uniformer",
+      "ornagai_position": 23145
+    },
+    {
+      "headword": "uniformest",
+      "ornagai_position": 23146
+    },
+    {
+      "headword": "uniforms",
+      "ornagai_position": 23147
+    },
+    {
+      "headword": "unimportant",
+      "ornagai_position": 23148
+    },
+    {
+      "headword": "unions",
+      "ornagai_position": 23150
+    },
+    {
+      "headword": "united",
+      "ornagai_position": 23154
+    },
+    {
+      "headword": "unites",
+      "ornagai_position": 23155
+    },
+    {
+      "headword": "uniting",
+      "ornagai_position": 23156
+    },
+    {
+      "headword": "units",
+      "ornagai_position": 23157
+    },
+    {
+      "headword": "universes",
+      "ornagai_position": 23159
+    },
+    {
+      "headword": "universities",
+      "ornagai_position": 23160
+    },
+    {
+      "headword": "unjust",
+      "ornagai_position": 23162
+    },
+    {
+      "headword": "unjustly",
+      "ornagai_position": 23163
+    },
+    {
+      "headword": "unkind",
+      "ornagai_position": 23164
+    },
+    {
+      "headword": "unknowns",
+      "ornagai_position": 23166
+    },
+    {
+      "headword": "unlikelier",
+      "ornagai_position": 23169
+    },
+    {
+      "headword": "unlikeliest",
+      "ornagai_position": 23170
+    },
+    {
+      "headword": "unload",
+      "ornagai_position": 23172
+    },
+    {
+      "headword": "unloaded",
+      "ornagai_position": 23173
+    },
+    {
+      "headword": "unloading",
+      "ornagai_position": 23174
+    },
+    {
+      "headword": "unloads",
+      "ornagai_position": 23175
+    },
+    {
+      "headword": "unluckier",
+      "ornagai_position": 23176
+    },
+    {
+      "headword": "unluckiest",
+      "ornagai_position": 23177
+    },
+    {
+      "headword": "unlucky",
+      "ornagai_position": 23178
+    },
+    {
+      "headword": "unnatural",
+      "ornagai_position": 23179
+    },
+    {
+      "headword": "unnecessary",
+      "ornagai_position": 23180
+    },
+    {
+      "headword": "unofficial",
+      "ornagai_position": 23181
+    },
+    {
+      "headword": "unpleasant",
+      "ornagai_position": 23182
+    },
+    {
+      "headword": "unquenchable",
+      "ornagai_position": 23183
+    },
+    {
+      "headword": "unquestionable",
+      "ornagai_position": 23184
+    },
+    {
+      "headword": "unquestionably",
+      "ornagai_position": 23185
+    },
+    {
+      "headword": "unquestioned",
+      "ornagai_position": 23186
+    },
+    {
+      "headword": "unquestioning",
+      "ornagai_position": 23187
+    },
+    {
+      "headword": "unquestioningly",
+      "ornagai_position": 23188
+    },
+    {
+      "headword": "unquiet",
+      "ornagai_position": 23189
+    },
+    {
+      "headword": "unravel",
+      "ornagai_position": 23190
+    },
+    {
+      "headword": "unread",
+      "ornagai_position": 23191
+    },
+    {
+      "headword": "unreadable",
+      "ornagai_position": 23192
+    },
+    {
+      "headword": "unreal",
+      "ornagai_position": 23193
+    },
+    {
+      "headword": "unrealistic",
+      "ornagai_position": 23194
+    },
+    {
+      "headword": "unrealistically",
+      "ornagai_position": 23195
+    },
+    {
+      "headword": "unreality",
+      "ornagai_position": 23196
+    },
+    {
+      "headword": "unreasonable",
+      "ornagai_position": 23197
+    },
+    {
+      "headword": "unreasonably",
+      "ornagai_position": 23198
+    },
+    {
+      "headword": "unreasoning",
+      "ornagai_position": 23199
+    },
+    {
+      "headword": "unrelated",
+      "ornagai_position": 23200
+    },
+    {
+      "headword": "unrelenting",
+      "ornagai_position": 23201
+    },
+    {
+      "headword": "unrelentingly",
+      "ornagai_position": 23202
+    },
+    {
+      "headword": "unreliability",
+      "ornagai_position": 23203
+    },
+    {
+      "headword": "unreliable",
+      "ornagai_position": 23204
+    },
+    {
+      "headword": "unrelieved",
+      "ornagai_position": 23205
+    },
+    {
+      "headword": "unremarkable",
+      "ornagai_position": 23206
+    },
+    {
+      "headword": "unremarked",
+      "ornagai_position": 23207
+    },
+    {
+      "headword": "unremitting",
+      "ornagai_position": 23208
+    },
+    {
+      "headword": "unremittingly",
+      "ornagai_position": 23209
+    },
+    {
+      "headword": "unrepeatable",
+      "ornagai_position": 23210
+    },
+    {
+      "headword": "unrepentant",
+      "ornagai_position": 23211
+    },
+    {
+      "headword": "unrepresentative",
+      "ornagai_position": 23212
+    },
+    {
+      "headword": "unrequited",
+      "ornagai_position": 23213
+    },
+    {
+      "headword": "unreserved",
+      "ornagai_position": 23214
+    },
+    {
+      "headword": "unreservedly",
+      "ornagai_position": 23215
+    },
+    {
+      "headword": "unresponsive",
+      "ornagai_position": 23216
+    },
+    {
+      "headword": "unrest",
+      "ornagai_position": 23217
+    },
+    {
+      "headword": "unrestrained",
+      "ornagai_position": 23218
+    },
+    {
+      "headword": "unripe",
+      "ornagai_position": 23219
+    },
+    {
+      "headword": "unrivaled",
+      "ornagai_position": 23220
+    },
+    {
+      "headword": "unrivalled",
+      "ornagai_position": 23221
+    },
+    {
+      "headword": "unroll",
+      "ornagai_position": 23222
+    },
+    {
+      "headword": "unruffled",
+      "ornagai_position": 23223
+    },
+    {
+      "headword": "unruliness",
+      "ornagai_position": 23224
+    },
+    {
+      "headword": "unruly",
+      "ornagai_position": 23225
+    },
+    {
+      "headword": "unsafe",
+      "ornagai_position": 23226
+    },
+    {
+      "headword": "unsaid",
+      "ornagai_position": 23227
+    },
+    {
+      "headword": "unsaleable",
+      "ornagai_position": 23228
+    },
+    {
+      "headword": "unsalted",
+      "ornagai_position": 23229
+    },
+    {
+      "headword": "unsatisfactory",
+      "ornagai_position": 23230
+    },
+    {
+      "headword": "unsaturated",
+      "ornagai_position": 23231
+    },
+    {
+      "headword": "unsavoury",
+      "ornagai_position": 23232
+    },
+    {
+      "headword": "unscientific",
+      "ornagai_position": 23233
+    },
+    {
+      "headword": "unscramble",
+      "ornagai_position": 23234
+    },
+    {
+      "headword": "unscrew",
+      "ornagai_position": 23235
+    },
+    {
+      "headword": "unscripted",
+      "ornagai_position": 23236
+    },
+    {
+      "headword": "unscrupulous",
+      "ornagai_position": 23237
+    },
+    {
+      "headword": "unscrupulously",
+      "ornagai_position": 23238
+    },
+    {
+      "headword": "unscrupulousness",
+      "ornagai_position": 23239
+    },
+    {
+      "headword": "unseat",
+      "ornagai_position": 23240
+    },
+    {
+      "headword": "unseeded",
+      "ornagai_position": 23241
+    },
+    {
+      "headword": "unseeing",
+      "ornagai_position": 23242
+    },
+    {
+      "headword": "unseemliness",
+      "ornagai_position": 23243
+    },
+    {
+      "headword": "unseemly",
+      "ornagai_position": 23244
+    },
+    {
+      "headword": "unseen",
+      "ornagai_position": 23245
+    },
+    {
+      "headword": "unselfconscious",
+      "ornagai_position": 23246
+    },
+    {
+      "headword": "unselfconsciously",
+      "ornagai_position": 23247
+    },
+    {
+      "headword": "unselfish",
+      "ornagai_position": 23248
+    },
+    {
+      "headword": "unselfishly",
+      "ornagai_position": 23249
+    },
+    {
+      "headword": "unsentimental",
+      "ornagai_position": 23250
+    },
+    {
+      "headword": "unsettle",
+      "ornagai_position": 23251
+    },
+    {
+      "headword": "unsettled",
+      "ornagai_position": 23252
+    },
+    {
+      "headword": "unshakeable",
+      "ornagai_position": 23253
+    },
+    {
+      "headword": "unshaven",
+      "ornagai_position": 23254
+    },
+    {
+      "headword": "unsightly",
+      "ornagai_position": 23255
+    },
+    {
+      "headword": "unskilled",
+      "ornagai_position": 23256
+    },
+    {
+      "headword": "unsociable",
+      "ornagai_position": 23257
+    },
+    {
+      "headword": "unsteadier",
+      "ornagai_position": 23258
+    },
+    {
+      "headword": "unsteadiest",
+      "ornagai_position": 23259
+    },
+    {
+      "headword": "unsteady",
+      "ornagai_position": 23260
+    },
+    {
+      "headword": "unsuccessful",
+      "ornagai_position": 23261
+    },
+    {
+      "headword": "untidier",
+      "ornagai_position": 23262
+    },
+    {
+      "headword": "untidiest",
+      "ornagai_position": 23263
+    },
+    {
+      "headword": "untidy",
+      "ornagai_position": 23264
+    },
+    {
+      "headword": "unusually",
+      "ornagai_position": 23267
+    },
+    {
+      "headword": "unvarying",
+      "ornagai_position": 23268
+    },
+    {
+      "headword": "unwilling",
+      "ornagai_position": 23269
+    },
+    {
+      "headword": "unwillingly",
+      "ornagai_position": 23270
+    },
+    {
+      "headword": "up north",
+      "ornagai_position": 23272
+    },
+    {
+      "headword": "up the wall",
+      "ornagai_position": 23273
+    },
+    {
+      "headword": "uppers",
+      "ornagai_position": 23277
+    },
+    {
+      "headword": "uproar",
+      "ornagai_position": 23278
+    },
+    {
+      "headword": "uproarious",
+      "ornagai_position": 23279
+    },
+    {
+      "headword": "uproariously",
+      "ornagai_position": 23280
+    },
+    {
+      "headword": "upsets",
+      "ornagai_position": 23282
+    },
+    {
+      "headword": "upsetting",
+      "ornagai_position": 23283
+    },
+    {
+      "headword": "upstairs",
+      "ornagai_position": 23284
+    },
+    {
+      "headword": "upward",
+      "ornagai_position": 23285
+    },
+    {
+      "headword": "urged",
+      "ornagai_position": 23288
+    },
+    {
+      "headword": "urgent",
+      "ornagai_position": 23289
+    },
+    {
+      "headword": "urges",
+      "ornagai_position": 23290
+    },
+    {
+      "headword": "urging",
+      "ornagai_position": 23291
+    },
+    {
+      "headword": "us",
+      "ornagai_position": 23292
+    },
+    {
+      "headword": "usage",
+      "ornagai_position": 23293
+    },
+    {
+      "headword": "usages",
+      "ornagai_position": 23294
+    },
+    {
+      "headword": "used",
+      "ornagai_position": 23296
+    },
+    {
+      "headword": "useless",
+      "ornagai_position": 23298
+    },
+    {
+      "headword": "users",
+      "ornagai_position": 23300
+    },
+    {
+      "headword": "uses",
+      "ornagai_position": 23301
+    },
+    {
+      "headword": "using",
+      "ornagai_position": 23302
+    },
+    {
+      "headword": "uterus",
+      "ornagai_position": 23305
+    },
+    {
+      "headword": "uteruses",
+      "ornagai_position": 23306
+    },
+    {
+      "headword": "utilities",
+      "ornagai_position": 23307
+    },
+    {
+      "headword": "utility",
+      "ornagai_position": 23308
+    },
+    {
+      "headword": "utterance",
+      "ornagai_position": 23309
+    },
+    {
+      "headword": "utterances",
+      "ornagai_position": 23310
+    },
+    {
+      "headword": "uvula",
+      "ornagai_position": 23311
+    },
+    {
+      "headword": "V",
+      "ornagai_position": 23312
+    },
+    {
+      "headword": "V-neck",
+      "ornagai_position": 23313
+    },
+    {
+      "headword": "V-sign",
+      "ornagai_position": 23314
+    },
+    {
+      "headword": "vacancy",
+      "ornagai_position": 23315
+    },
+    {
+      "headword": "vacant",
+      "ornagai_position": 23316
+    },
+    {
+      "headword": "vacantly",
+      "ornagai_position": 23317
+    },
+    {
+      "headword": "vacate",
+      "ornagai_position": 23318
+    },
+    {
+      "headword": "vacation",
+      "ornagai_position": 23319
+    },
+    {
+      "headword": "vacationed",
+      "ornagai_position": 23320
+    },
+    {
+      "headword": "vacationing",
+      "ornagai_position": 23321
+    },
+    {
+      "headword": "vacations",
+      "ornagai_position": 23322
+    },
+    {
+      "headword": "vaccinate",
+      "ornagai_position": 23323
+    },
+    {
+      "headword": "vaccination",
+      "ornagai_position": 23324
+    },
+    {
+      "headword": "vaccinator",
+      "ornagai_position": 23325
+    },
+    {
+      "headword": "vaccine",
+      "ornagai_position": 23326
+    },
+    {
+      "headword": "vacillate",
+      "ornagai_position": 23327
+    },
+    {
+      "headword": "vacillation",
+      "ornagai_position": 23328
+    },
+    {
+      "headword": "vacuity",
+      "ornagai_position": 23329
+    },
+    {
+      "headword": "vacuous",
+      "ornagai_position": 23330
+    },
+    {
+      "headword": "vacuously",
+      "ornagai_position": 23331
+    },
+    {
+      "headword": "vacuousness",
+      "ornagai_position": 23332
+    },
+    {
+      "headword": "vacuum",
+      "ornagai_position": 23333
+    },
+    {
+      "headword": "vacuum cleaner",
+      "ornagai_position": 23334
+    },
+    {
+      "headword": "vacuum flask",
+      "ornagai_position": 23335
+    },
+    {
+      "headword": "vacuum pump",
+      "ornagai_position": 23336
+    },
+    {
+      "headword": "vacuum-packed",
+      "ornagai_position": 23337
+    },
+    {
+      "headword": "vade-mecum",
+      "ornagai_position": 23338
+    },
+    {
+      "headword": "vagabond",
+      "ornagai_position": 23339
+    },
+    {
+      "headword": "vagary",
+      "ornagai_position": 23340
+    },
+    {
+      "headword": "vagina",
+      "ornagai_position": 23341
+    },
+    {
+      "headword": "vaginal",
+      "ornagai_position": 23342
+    },
+    {
+      "headword": "vaginas",
+      "ornagai_position": 23343
+    },
+    {
+      "headword": "vagrancy",
+      "ornagai_position": 23344
+    },
+    {
+      "headword": "vagrant",
+      "ornagai_position": 23345
+    },
+    {
+      "headword": "vague",
+      "ornagai_position": 23346
+    },
+    {
+      "headword": "vaguely",
+      "ornagai_position": 23347
+    },
+    {
+      "headword": "vain",
+      "ornagai_position": 23348
+    },
+    {
+      "headword": "vainglorious",
+      "ornagai_position": 23349
+    },
+    {
+      "headword": "vainly",
+      "ornagai_position": 23350
+    },
+    {
+      "headword": "valance",
+      "ornagai_position": 23351
+    },
+    {
+      "headword": "vale",
+      "ornagai_position": 23352
+    },
+    {
+      "headword": "valediction",
+      "ornagai_position": 23353
+    },
+    {
+      "headword": "valedictory",
+      "ornagai_position": 23354
+    },
+    {
+      "headword": "valency",
+      "ornagai_position": 23355
+    },
+    {
+      "headword": "valentine",
+      "ornagai_position": 23356
+    },
+    {
+      "headword": "valet",
+      "ornagai_position": 23357
+    },
+    {
+      "headword": "valiant",
+      "ornagai_position": 23358
+    },
+    {
+      "headword": "valiantly",
+      "ornagai_position": 23359
+    },
+    {
+      "headword": "valid",
+      "ornagai_position": 23360
+    },
+    {
+      "headword": "validate",
+      "ornagai_position": 23361
+    },
+    {
+      "headword": "validated",
+      "ornagai_position": 23362
+    },
+    {
+      "headword": "validates",
+      "ornagai_position": 23363
+    },
+    {
+      "headword": "validating",
+      "ornagai_position": 23364
+    },
+    {
+      "headword": "validation",
+      "ornagai_position": 23365
+    },
+    {
+      "headword": "validest",
+      "ornagai_position": 23366
+    },
+    {
+      "headword": "validity",
+      "ornagai_position": 23367
+    },
+    {
+      "headword": "validly",
+      "ornagai_position": 23368
+    },
+    {
+      "headword": "valise",
+      "ornagai_position": 23369
+    },
+    {
+      "headword": "Valium",
+      "ornagai_position": 23370
+    },
+    {
+      "headword": "valleys",
+      "ornagai_position": 23372
+    },
+    {
+      "headword": "valour",
+      "ornagai_position": 23373
+    },
+    {
+      "headword": "valuables",
+      "ornagai_position": 23375
+    },
+    {
+      "headword": "valuation",
+      "ornagai_position": 23376
+    },
+    {
+      "headword": "valuations",
+      "ornagai_position": 23377
+    },
+    {
+      "headword": "value added tax",
+      "ornagai_position": 23379
+    },
+    {
+      "headword": "value judgement",
+      "ornagai_position": 23380
+    },
+    {
+      "headword": "valued",
+      "ornagai_position": 23381
+    },
+    {
+      "headword": "valueless",
+      "ornagai_position": 23382
+    },
+    {
+      "headword": "valuer",
+      "ornagai_position": 23383
+    },
+    {
+      "headword": "values",
+      "ornagai_position": 23384
+    },
+    {
+      "headword": "valuing",
+      "ornagai_position": 23385
+    },
+    {
+      "headword": "valve",
+      "ornagai_position": 23386
+    },
+    {
+      "headword": "vamp",
+      "ornagai_position": 23387
+    },
+    {
+      "headword": "vampire",
+      "ornagai_position": 23388
+    },
+    {
+      "headword": "vanadium",
+      "ornagai_position": 23390
+    },
+    {
+      "headword": "vandal",
+      "ornagai_position": 23391
+    },
+    {
+      "headword": "vandalism",
+      "ornagai_position": 23392
+    },
+    {
+      "headword": "vandalize",
+      "ornagai_position": 23393
+    },
+    {
+      "headword": "vane",
+      "ornagai_position": 23394
+    },
+    {
+      "headword": "vanguard",
+      "ornagai_position": 23395
+    },
+    {
+      "headword": "vanguards",
+      "ornagai_position": 23396
+    },
+    {
+      "headword": "vanilla",
+      "ornagai_position": 23397
+    },
+    {
+      "headword": "vanish",
+      "ornagai_position": 23398
+    },
+    {
+      "headword": "vanities",
+      "ornagai_position": 23399
+    },
+    {
+      "headword": "vanity",
+      "ornagai_position": 23400
+    },
+    {
+      "headword": "vanquish",
+      "ornagai_position": 23401
+    },
+    {
+      "headword": "vans",
+      "ornagai_position": 23402
+    },
+    {
+      "headword": "vantage point",
+      "ornagai_position": 23403
+    },
+    {
+      "headword": "vapid",
+      "ornagai_position": 23404
+    },
+    {
+      "headword": "vapidity",
+      "ornagai_position": 23405
+    },
+    {
+      "headword": "vaporization",
+      "ornagai_position": 23406
+    },
+    {
+      "headword": "vaporize",
+      "ornagai_position": 23407
+    },
+    {
+      "headword": "vaporous",
+      "ornagai_position": 23408
+    },
+    {
+      "headword": "vapour",
+      "ornagai_position": 23409
+    },
+    {
+      "headword": "vapour trail",
+      "ornagai_position": 23410
+    },
+    {
+      "headword": "vapours",
+      "ornagai_position": 23411
+    },
+    {
+      "headword": "variability",
+      "ornagai_position": 23412
+    },
+    {
+      "headword": "variables",
+      "ornagai_position": 23414
+    },
+    {
+      "headword": "variably",
+      "ornagai_position": 23415
+    },
+    {
+      "headword": "variance",
+      "ornagai_position": 23416
+    },
+    {
+      "headword": "variations",
+      "ornagai_position": 23418
+    },
+    {
+      "headword": "varied",
+      "ornagai_position": 23419
+    },
+    {
+      "headword": "varies",
+      "ornagai_position": 23420
+    },
+    {
+      "headword": "varieties",
+      "ornagai_position": 23421
+    },
+    {
+      "headword": "varnish",
+      "ornagai_position": 23424
+    },
+    {
+      "headword": "varnished",
+      "ornagai_position": 23425
+    },
+    {
+      "headword": "varnishes",
+      "ornagai_position": 23426
+    },
+    {
+      "headword": "varnishing",
+      "ornagai_position": 23427
+    },
+    {
+      "headword": "varying",
+      "ornagai_position": 23429
+    },
+    {
+      "headword": "vase",
+      "ornagai_position": 23430
+    },
+    {
+      "headword": "vases",
+      "ornagai_position": 23431
+    },
+    {
+      "headword": "vaster",
+      "ornagai_position": 23433
+    },
+    {
+      "headword": "vastest",
+      "ornagai_position": 23434
+    },
+    {
+      "headword": "vasts",
+      "ornagai_position": 23435
+    },
+    {
+      "headword": "VAT",
+      "ornagai_position": 23436
+    },
+    {
+      "headword": "vector",
+      "ornagai_position": 23437
+    },
+    {
+      "headword": "vegetable garden",
+      "ornagai_position": 23439
+    },
+    {
+      "headword": "vegetables",
+      "ornagai_position": 23440
+    },
+    {
+      "headword": "vegetation",
+      "ornagai_position": 23441
+    },
+    {
+      "headword": "vehicles",
+      "ornagai_position": 23443
+    },
+    {
+      "headword": "vein",
+      "ornagai_position": 23444
+    },
+    {
+      "headword": "veins",
+      "ornagai_position": 23445
+    },
+    {
+      "headword": "velcro",
+      "ornagai_position": 23446
+    },
+    {
+      "headword": "velocities",
+      "ornagai_position": 23447
+    },
+    {
+      "headword": "velocity",
+      "ornagai_position": 23448
+    },
+    {
+      "headword": "vendor",
+      "ornagai_position": 23449
+    },
+    {
+      "headword": "vendors",
+      "ornagai_position": 23450
+    },
+    {
+      "headword": "ventured",
+      "ornagai_position": 23452
+    },
+    {
+      "headword": "ventures",
+      "ornagai_position": 23453
+    },
+    {
+      "headword": "venturing",
+      "ornagai_position": 23454
+    },
+    {
+      "headword": "venue",
+      "ornagai_position": 23455
+    },
+    {
+      "headword": "venues",
+      "ornagai_position": 23456
+    },
+    {
+      "headword": "venus",
+      "ornagai_position": 23457
+    },
+    {
+      "headword": "verbena",
+      "ornagai_position": 23459
+    },
+    {
+      "headword": "verbs",
+      "ornagai_position": 23460
+    },
+    {
+      "headword": "verse",
+      "ornagai_position": 23461
+    },
+    {
+      "headword": "verses",
+      "ornagai_position": 23462
+    },
+    {
+      "headword": "versions",
+      "ornagai_position": 23464
+    },
+    {
+      "headword": "vertical",
+      "ornagai_position": 23465
+    },
+    {
+      "headword": "verticals",
+      "ornagai_position": 23466
+    },
+    {
+      "headword": "vest",
+      "ornagai_position": 23469
+    },
+    {
+      "headword": "vested",
+      "ornagai_position": 23470
+    },
+    {
+      "headword": "vestige",
+      "ornagai_position": 23471
+    },
+    {
+      "headword": "vesting",
+      "ornagai_position": 23472
+    },
+    {
+      "headword": "vests",
+      "ornagai_position": 23473
+    },
+    {
+      "headword": "vicious",
+      "ornagai_position": 23475
+    },
+    {
+      "headword": "victims",
+      "ornagai_position": 23477
+    },
+    {
+      "headword": "victories",
+      "ornagai_position": 23478
+    },
+    {
+      "headword": "videos",
+      "ornagai_position": 23481
+    },
+    {
+      "headword": "viewed",
+      "ornagai_position": 23483
+    },
+    {
+      "headword": "viewer",
+      "ornagai_position": 23484
+    },
+    {
+      "headword": "viewers",
+      "ornagai_position": 23485
+    },
+    {
+      "headword": "viewing",
+      "ornagai_position": 23486
+    },
+    {
+      "headword": "views",
+      "ornagai_position": 23487
+    },
+    {
+      "headword": "vigorous",
+      "ornagai_position": 23488
+    },
+    {
+      "headword": "villager",
+      "ornagai_position": 23490
+    },
+    {
+      "headword": "villages",
+      "ornagai_position": 23491
+    },
+    {
+      "headword": "vindicate",
+      "ornagai_position": 23492
+    },
+    {
+      "headword": "vindicated",
+      "ornagai_position": 23493
+    },
+    {
+      "headword": "vindicates",
+      "ornagai_position": 23494
+    },
+    {
+      "headword": "vindicating",
+      "ornagai_position": 23495
+    },
+    {
+      "headword": "vines",
+      "ornagai_position": 23496
+    },
+    {
+      "headword": "vintner",
+      "ornagai_position": 23497
+    },
+    {
+      "headword": "vinyl",
+      "ornagai_position": 23498
+    },
+    {
+      "headword": "viola",
+      "ornagai_position": 23499
+    },
+    {
+      "headword": "violas",
+      "ornagai_position": 23500
+    },
+    {
+      "headword": "violate",
+      "ornagai_position": 23501
+    },
+    {
+      "headword": "violated",
+      "ornagai_position": 23502
+    },
+    {
+      "headword": "violates",
+      "ornagai_position": 23503
+    },
+    {
+      "headword": "violating",
+      "ornagai_position": 23504
+    },
+    {
+      "headword": "violently",
+      "ornagai_position": 23507
+    },
+    {
+      "headword": "violet",
+      "ornagai_position": 23508
+    },
+    {
+      "headword": "violets",
+      "ornagai_position": 23509
+    },
+    {
+      "headword": "violin",
+      "ornagai_position": 23510
+    },
+    {
+      "headword": "violins",
+      "ornagai_position": 23511
+    },
+    {
+      "headword": "viper",
+      "ornagai_position": 23512
+    },
+    {
+      "headword": "vipers",
+      "ornagai_position": 23513
+    },
+    {
+      "headword": "virgin",
+      "ornagai_position": 23514
+    },
+    {
+      "headword": "virgins",
+      "ornagai_position": 23515
+    },
+    {
+      "headword": "Virgo",
+      "ornagai_position": 23516
+    },
+    {
+      "headword": "virtue",
+      "ornagai_position": 23518
+    },
+    {
+      "headword": "virtues",
+      "ornagai_position": 23519
+    },
+    {
+      "headword": "viruses",
+      "ornagai_position": 23521
+    },
+    {
+      "headword": "visionary",
+      "ornagai_position": 23524
+    },
+    {
+      "headword": "visioned",
+      "ornagai_position": 23525
+    },
+    {
+      "headword": "visioning",
+      "ornagai_position": 23526
+    },
+    {
+      "headword": "visions",
+      "ornagai_position": 23527
+    },
+    {
+      "headword": "visited",
+      "ornagai_position": 23529
+    },
+    {
+      "headword": "visiting",
+      "ornagai_position": 23530
+    },
+    {
+      "headword": "visitors",
+      "ornagai_position": 23532
+    },
+    {
+      "headword": "visits",
+      "ornagai_position": 23533
+    },
+    {
+      "headword": "viva voce",
+      "ornagai_position": 23536
+    },
+    {
+      "headword": "vocabularies",
+      "ornagai_position": 23537
+    },
+    {
+      "headword": "vocabulary",
+      "ornagai_position": 23538
+    },
+    {
+      "headword": "vocal",
+      "ornagai_position": 23539
+    },
+    {
+      "headword": "vocalist",
+      "ornagai_position": 23540
+    },
+    {
+      "headword": "vocalists",
+      "ornagai_position": 23541
+    },
+    {
+      "headword": "vocals",
+      "ornagai_position": 23542
+    },
+    {
+      "headword": "voiced",
+      "ornagai_position": 23544
+    },
+    {
+      "headword": "voices",
+      "ornagai_position": 23545
+    },
+    {
+      "headword": "voicing",
+      "ornagai_position": 23546
+    },
+    {
+      "headword": "void",
+      "ornagai_position": 23547
+    },
+    {
+      "headword": "volcano",
+      "ornagai_position": 23548
+    },
+    {
+      "headword": "volcanoes",
+      "ornagai_position": 23549
+    },
+    {
+      "headword": "voltage",
+      "ornagai_position": 23550
+    },
+    {
+      "headword": "voltages",
+      "ornagai_position": 23551
+    },
+    {
+      "headword": "volumes",
+      "ornagai_position": 23553
+    },
+    {
+      "headword": "voluntaries",
+      "ornagai_position": 23554
+    },
+    {
+      "headword": "voluntarily",
+      "ornagai_position": 23555
+    },
+    {
+      "headword": "voted",
+      "ornagai_position": 23558
+    },
+    {
+      "headword": "votes",
+      "ornagai_position": 23559
+    },
+    {
+      "headword": "voting",
+      "ornagai_position": 23560
+    },
+    {
+      "headword": "vowel",
+      "ornagai_position": 23561
+    },
+    {
+      "headword": "vowels",
+      "ornagai_position": 23562
+    },
+    {
+      "headword": "voyage",
+      "ornagai_position": 23563
+    },
+    {
+      "headword": "vs",
+      "ornagai_position": 23564
+    },
+    {
+      "headword": "vulnerability",
+      "ornagai_position": 23565
+    },
+    {
+      "headword": "vulnerable",
+      "ornagai_position": 23566
+    },
+    {
+      "headword": "vulture",
+      "ornagai_position": 23567
+    },
+    {
+      "headword": "vultures",
+      "ornagai_position": 23568
+    },
+    {
+      "headword": "vulva",
+      "ornagai_position": 23569
+    },
+    {
+      "headword": "vulvas",
+      "ornagai_position": 23570
+    },
+    {
+      "headword": "W",
+      "ornagai_position": 23571
+    },
+    {
+      "headword": "wacky",
+      "ornagai_position": 23572
+    },
+    {
+      "headword": "wad",
+      "ornagai_position": 23573
+    },
+    {
+      "headword": "wadding",
+      "ornagai_position": 23574
+    },
+    {
+      "headword": "waddle",
+      "ornagai_position": 23575
+    },
+    {
+      "headword": "wade",
+      "ornagai_position": 23576
+    },
+    {
+      "headword": "wade in",
+      "ornagai_position": 23577
+    },
+    {
+      "headword": "wader",
+      "ornagai_position": 23578
+    },
+    {
+      "headword": "wadi",
+      "ornagai_position": 23579
+    },
+    {
+      "headword": "wafer",
+      "ornagai_position": 23580
+    },
+    {
+      "headword": "wafer-thin",
+      "ornagai_position": 23581
+    },
+    {
+      "headword": "waffle",
+      "ornagai_position": 23582
+    },
+    {
+      "headword": "waffled",
+      "ornagai_position": 23583
+    },
+    {
+      "headword": "waffles",
+      "ornagai_position": 23584
+    },
+    {
+      "headword": "waffling",
+      "ornagai_position": 23585
+    },
+    {
+      "headword": "waft",
+      "ornagai_position": 23586
+    },
+    {
+      "headword": "wag",
+      "ornagai_position": 23587
+    },
+    {
+      "headword": "wage-earner",
+      "ornagai_position": 23589
+    },
+    {
+      "headword": "waged",
+      "ornagai_position": 23590
+    },
+    {
+      "headword": "wager",
+      "ornagai_position": 23591
+    },
+    {
+      "headword": "wagered",
+      "ornagai_position": 23592
+    },
+    {
+      "headword": "wagering",
+      "ornagai_position": 23593
+    },
+    {
+      "headword": "wagers",
+      "ornagai_position": 23594
+    },
+    {
+      "headword": "wages",
+      "ornagai_position": 23595
+    },
+    {
+      "headword": "waggish",
+      "ornagai_position": 23596
+    },
+    {
+      "headword": "waggle",
+      "ornagai_position": 23597
+    },
+    {
+      "headword": "waging",
+      "ornagai_position": 23598
+    },
+    {
+      "headword": "wagon",
+      "ornagai_position": 23599
+    },
+    {
+      "headword": "wagon-lit",
+      "ornagai_position": 23600
+    },
+    {
+      "headword": "wagonload",
+      "ornagai_position": 23601
+    },
+    {
+      "headword": "wagtail",
+      "ornagai_position": 23602
+    },
+    {
+      "headword": "wah-wah",
+      "ornagai_position": 23603
+    },
+    {
+      "headword": "waif",
+      "ornagai_position": 23604
+    },
+    {
+      "headword": "waiflike",
+      "ornagai_position": 23605
+    },
+    {
+      "headword": "waifs and strays",
+      "ornagai_position": 23606
+    },
+    {
+      "headword": "wail",
+      "ornagai_position": 23607
+    },
+    {
+      "headword": "waist",
+      "ornagai_position": 23608
+    },
+    {
+      "headword": "waistband",
+      "ornagai_position": 23609
+    },
+    {
+      "headword": "waistcoat",
+      "ornagai_position": 23610
+    },
+    {
+      "headword": "waisted",
+      "ornagai_position": 23611
+    },
+    {
+      "headword": "waistline",
+      "ornagai_position": 23612
+    }
+  ]
+}
