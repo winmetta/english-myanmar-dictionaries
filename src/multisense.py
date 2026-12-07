@@ -31,11 +31,14 @@ def validate_sense(headword, sense, seen):
             raise ValueError(f'Missing {name}')
     expected = {'headword':headword, 'part_of_speech':sense['part_of_speech'],
                 'english_sense':sense['english_sense']}
+    # The model may omit a usage note with null; store it as an empty note.
+    sense = dict(sense, usage_note='' if sense['usage_note'] is None else sense['usage_note'])
     validate_response(expected, {**sense, 'headword':headword})
     key = fields(expected)
     if key in seen:
         raise ValueError('Duplicate sense in response')
     seen.add(key)
+    return sense
 
 
 def validate(headword, result, max_senses=3):
@@ -46,9 +49,7 @@ def validate(headword, result, max_senses=3):
     if not isinstance(senses, list) or not 1 <= len(senses) <= max_senses:
         raise ValueError('Invalid number of senses')
     seen = set()
-    for sense in senses:
-        validate_sense(headword, sense, seen)
-    return senses
+    return [validate_sense(headword, sense, seen) for sense in senses]
 
 
 def make_batch_prompt(headwords, max_senses=3):
@@ -63,6 +64,7 @@ def make_batch_prompt(headwords, max_senses=3):
             'For each supplied headword, draft up to the requested number of distinct common everyday '
             'American English senses. Give part_of_speech, concise english_sense, natural short '
             'burmese_translation, Burmese explanation as burmese_sense, and English usage_note. '
+            'usage_note must always be a string: use "" when there is nothing to add, never null. '
             'Use standard Myanmar Unicode. Do not copy a dictionary, invent pronunciation or examples. '
             'If uncertain, use null for the translation or explanation and explain in usage_note. '
             'Return only a JSON array of objects with headword and senses; include every input headword '

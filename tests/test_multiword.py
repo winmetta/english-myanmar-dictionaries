@@ -27,6 +27,7 @@ class MultiwordTests(unittest.TestCase):
     def response(self, command, **kwargs):
         request = json.loads(command[-1].rsplit('\n\nInput: ', 1)[1])
         self.assertEqual(request['headwords'], self.words)
+        self.assertIn('usage_note must always be a string', command[-1])
         sense = {'part_of_speech':'noun', 'english_sense':'a test sense',
                  'burmese_translation':'\u101b\u1031', 'burmese_sense':'\u101b\u1031', 'usage_note':''}
         result = [{'headword':word, 'senses':[sense]} for word in self.words]
@@ -53,6 +54,22 @@ class MultiwordTests(unittest.TestCase):
         (self.data/'runs'/'array-test-batch-envelope.json').write_text('{}')
         with self.assertRaisesRegex(ValueError, 'Envelope checksum mismatch'):
             build(self.data, self.root/'bad.db')
+
+    def test_null_usage_note_is_stored_empty_and_raw_response_kept(self):
+        def nulls(command, **kwargs):
+            response = self.response(command, **kwargs)
+            envelope = json.loads(response.stdout)
+            result = json.loads(envelope['response'])
+            for item in result:
+                item['senses'][0]['usage_note'] = None
+            envelope['response'] = json.dumps(result)
+            return SimpleNamespace(returncode=0, stdout=json.dumps(envelope))
+        with patch('src.multisense_run.subprocess.run', side_effect=nulls):
+            batch_runner.run_batch(self.data, self.roots, 'array-test', 'model')
+        records = [json.loads(line) for line in (self.data/'entries'/'array-test.jsonl').read_text().splitlines()]
+        self.assertTrue(all(r['explanation']['usage_note'] == '' for r in records))
+        self.assertTrue(all('"usage_note": null' in r['explanation']['raw_response'] for r in records))
+        build(self.data, self.root/'dictionary.db')
 
     def test_uncertain_batch_never_retries(self):
         with patch('src.multisense_run.subprocess.run', side_effect=TimeoutError('interrupted')) as call:

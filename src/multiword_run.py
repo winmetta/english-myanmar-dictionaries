@@ -6,7 +6,7 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-from src.multisense import make_batch_prompt, validate_batch as validate_response
+from src.multisense import make_batch_prompt, validate, validate_batch as validate_response
 from src.multisense_run import digest, get_envelope, make_records, validate_batch, write_archive
 from src.progress import archived, generation_lock, identity, local_requests, pending_batches
 
@@ -106,7 +106,7 @@ def run(batch_path, directory, model, data, roots):
         records = []
         for position, (word, item) in enumerate(zip(words, results)):
             raw = json.dumps(item, ensure_ascii=False)
-            response = (word.encode('utf-8').hex(), prompt, text, raw, item['senses'])
+            response = (word.encode('utf-8').hex(), prompt, text, raw, validate(word, item, maximum))
             for record in make_records(word, response, context):
                 del record['response_envelope_original']
                 record['response_envelope_reference'] = envelope_name
