@@ -1,0 +1,4009 @@
+{
+  "batch_id": "2026-12-06-013",
+  "source": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "drubbing",
+      "ornagai_position": 7759
+    },
+    {
+      "headword": "drudge",
+      "ornagai_position": 7760
+    },
+    {
+      "headword": "drudgery",
+      "ornagai_position": 7761
+    },
+    {
+      "headword": "drugstore",
+      "ornagai_position": 7763
+    },
+    {
+      "headword": "Druid",
+      "ornagai_position": 7764
+    },
+    {
+      "headword": "drum",
+      "ornagai_position": 7765
+    },
+    {
+      "headword": "drum machine",
+      "ornagai_position": 7766
+    },
+    {
+      "headword": "drum major",
+      "ornagai_position": 7767
+    },
+    {
+      "headword": "drum majorette",
+      "ornagai_position": 7768
+    },
+    {
+      "headword": "drum stick",
+      "ornagai_position": 7769
+    },
+    {
+      "headword": "drumbeat",
+      "ornagai_position": 7770
+    },
+    {
+      "headword": "drummer",
+      "ornagai_position": 7771
+    },
+    {
+      "headword": "drumming",
+      "ornagai_position": 7772
+    },
+    {
+      "headword": "drumstick",
+      "ornagai_position": 7773
+    },
+    {
+      "headword": "drunk",
+      "ornagai_position": 7774
+    },
+    {
+      "headword": "drunkard",
+      "ornagai_position": 7775
+    },
+    {
+      "headword": "drunken",
+      "ornagai_position": 7776
+    },
+    {
+      "headword": "dry dock",
+      "ornagai_position": 7778
+    },
+    {
+      "headword": "dry ice",
+      "ornagai_position": 7779
+    },
+    {
+      "headword": "dry land",
+      "ornagai_position": 7780
+    },
+    {
+      "headword": "dry run",
+      "ornagai_position": 7781
+    },
+    {
+      "headword": "dry up",
+      "ornagai_position": 7782
+    },
+    {
+      "headword": "dry-clean",
+      "ornagai_position": 7783
+    },
+    {
+      "headword": "dry-eyed",
+      "ornagai_position": 7784
+    },
+    {
+      "headword": "drystone",
+      "ornagai_position": 7785
+    },
+    {
+      "headword": "dual",
+      "ornagai_position": 7786
+    },
+    {
+      "headword": "dual carriageway",
+      "ornagai_position": 7787
+    },
+    {
+      "headword": "dual-purpose",
+      "ornagai_position": 7788
+    },
+    {
+      "headword": "dualism",
+      "ornagai_position": 7789
+    },
+    {
+      "headword": "duality",
+      "ornagai_position": 7790
+    },
+    {
+      "headword": "dub",
+      "ornagai_position": 7791
+    },
+    {
+      "headword": "dubious",
+      "ornagai_position": 7792
+    },
+    {
+      "headword": "ducal",
+      "ornagai_position": 7793
+    },
+    {
+      "headword": "duchess",
+      "ornagai_position": 7794
+    },
+    {
+      "headword": "duchy",
+      "ornagai_position": 7795
+    },
+    {
+      "headword": "duck",
+      "ornagai_position": 7796
+    },
+    {
+      "headword": "duckling",
+      "ornagai_position": 7797
+    },
+    {
+      "headword": "ducks and drakes",
+      "ornagai_position": 7798
+    },
+    {
+      "headword": "duct",
+      "ornagai_position": 7799
+    },
+    {
+      "headword": "dud",
+      "ornagai_position": 7800
+    },
+    {
+      "headword": "dude",
+      "ornagai_position": 7801
+    },
+    {
+      "headword": "dues",
+      "ornagai_position": 7803
+    },
+    {
+      "headword": "dull",
+      "ornagai_position": 7804
+    },
+    {
+      "headword": "dump",
+      "ornagai_position": 7805
+    },
+    {
+      "headword": "duplicator",
+      "ornagai_position": 7806
+    },
+    {
+      "headword": "durian",
+      "ornagai_position": 7807
+    },
+    {
+      "headword": "dying",
+      "ornagai_position": 7811
+    },
+    {
+      "headword": "dynamic",
+      "ornagai_position": 7812
+    },
+    {
+      "headword": "dynasty",
+      "ornagai_position": 7813
+    },
+    {
+      "headword": "dysentery",
+      "ornagai_position": 7814
+    },
+    {
+      "headword": "décolleté",
+      "ornagai_position": 7815
+    },
+    {
+      "headword": "déjà vu",
+      "ornagai_position": 7816
+    },
+    {
+      "headword": "E",
+      "ornagai_position": 7817
+    },
+    {
+      "headword": "eager",
+      "ornagai_position": 7819
+    },
+    {
+      "headword": "eager beaver",
+      "ornagai_position": 7820
+    },
+    {
+      "headword": "eagle",
+      "ornagai_position": 7821
+    },
+    {
+      "headword": "eagle eye",
+      "ornagai_position": 7822
+    },
+    {
+      "headword": "eagle-eyed",
+      "ornagai_position": 7823
+    },
+    {
+      "headword": "eagles",
+      "ornagai_position": 7824
+    },
+    {
+      "headword": "eaglet",
+      "ornagai_position": 7825
+    },
+    {
+      "headword": "eaglets",
+      "ornagai_position": 7826
+    },
+    {
+      "headword": "ear-drop",
+      "ornagai_position": 7828
+    },
+    {
+      "headword": "ear-splitting",
+      "ornagai_position": 7829
+    },
+    {
+      "headword": "earache",
+      "ornagai_position": 7830
+    },
+    {
+      "headword": "eared",
+      "ornagai_position": 7831
+    },
+    {
+      "headword": "earful",
+      "ornagai_position": 7832
+    },
+    {
+      "headword": "earl",
+      "ornagai_position": 7833
+    },
+    {
+      "headword": "early closing",
+      "ornagai_position": 7835
+    },
+    {
+      "headword": "earmark",
+      "ornagai_position": 7836
+    },
+    {
+      "headword": "earmuff",
+      "ornagai_position": 7837
+    },
+    {
+      "headword": "earmuffs",
+      "ornagai_position": 7838
+    },
+    {
+      "headword": "earned",
+      "ornagai_position": 7840
+    },
+    {
+      "headword": "earner",
+      "ornagai_position": 7841
+    },
+    {
+      "headword": "earnest",
+      "ornagai_position": 7842
+    },
+    {
+      "headword": "earning",
+      "ornagai_position": 7843
+    },
+    {
+      "headword": "earnings",
+      "ornagai_position": 7844
+    },
+    {
+      "headword": "earns",
+      "ornagai_position": 7845
+    },
+    {
+      "headword": "earphones",
+      "ornagai_position": 7846
+    },
+    {
+      "headword": "earpiece",
+      "ornagai_position": 7847
+    },
+    {
+      "headword": "earplug",
+      "ornagai_position": 7848
+    },
+    {
+      "headword": "earring",
+      "ornagai_position": 7849
+    },
+    {
+      "headword": "ears",
+      "ornagai_position": 7850
+    },
+    {
+      "headword": "ears are burning",
+      "ornagai_position": 7851
+    },
+    {
+      "headword": "earshot",
+      "ornagai_position": 7852
+    },
+    {
+      "headword": "earth science",
+      "ornagai_position": 7854
+    },
+    {
+      "headword": "earth-shattering",
+      "ornagai_position": 7855
+    },
+    {
+      "headword": "earthbound",
+      "ornagai_position": 7856
+    },
+    {
+      "headword": "earthen",
+      "ornagai_position": 7857
+    },
+    {
+      "headword": "earthenware",
+      "ornagai_position": 7858
+    },
+    {
+      "headword": "earthling",
+      "ornagai_position": 7859
+    },
+    {
+      "headword": "earthly",
+      "ornagai_position": 7860
+    },
+    {
+      "headword": "earthquake",
+      "ornagai_position": 7861
+    },
+    {
+      "headword": "earthwork",
+      "ornagai_position": 7862
+    },
+    {
+      "headword": "earthworm",
+      "ornagai_position": 7863
+    },
+    {
+      "headword": "earthworms",
+      "ornagai_position": 7864
+    },
+    {
+      "headword": "earthy",
+      "ornagai_position": 7865
+    },
+    {
+      "headword": "earwig",
+      "ornagai_position": 7866
+    },
+    {
+      "headword": "ease off",
+      "ornagai_position": 7868
+    },
+    {
+      "headword": "ease up",
+      "ornagai_position": 7869
+    },
+    {
+      "headword": "eased",
+      "ornagai_position": 7870
+    },
+    {
+      "headword": "easel",
+      "ornagai_position": 7871
+    },
+    {
+      "headword": "eases",
+      "ornagai_position": 7872
+    },
+    {
+      "headword": "easier said than done",
+      "ornagai_position": 7873
+    },
+    {
+      "headword": "easing",
+      "ornagai_position": 7875
+    },
+    {
+      "headword": "eastbound",
+      "ornagai_position": 7877
+    },
+    {
+      "headword": "Easter",
+      "ornagai_position": 7878
+    },
+    {
+      "headword": "Easter egg",
+      "ornagai_position": 7879
+    },
+    {
+      "headword": "easterly",
+      "ornagai_position": 7880
+    },
+    {
+      "headword": "easternmost",
+      "ornagai_position": 7882
+    },
+    {
+      "headword": "eastward",
+      "ornagai_position": 7883
+    },
+    {
+      "headword": "eastwards",
+      "ornagai_position": 7884
+    },
+    {
+      "headword": "easy chair",
+      "ornagai_position": 7886
+    },
+    {
+      "headword": "easy come, easy go",
+      "ornagai_position": 7887
+    },
+    {
+      "headword": "easy money",
+      "ornagai_position": 7888
+    },
+    {
+      "headword": "easygoing",
+      "ornagai_position": 7889
+    },
+    {
+      "headword": "eat humble pie",
+      "ornagai_position": 7891
+    },
+    {
+      "headword": "eat one's words",
+      "ornagai_position": 7892
+    },
+    {
+      "headword": "eat out",
+      "ornagai_position": 7893
+    },
+    {
+      "headword": "eatable",
+      "ornagai_position": 7894
+    },
+    {
+      "headword": "eaten",
+      "ornagai_position": 7895
+    },
+    {
+      "headword": "eater",
+      "ornagai_position": 7896
+    },
+    {
+      "headword": "eatery",
+      "ornagai_position": 7897
+    },
+    {
+      "headword": "eating",
+      "ornagai_position": 7898
+    },
+    {
+      "headword": "eating apple",
+      "ornagai_position": 7899
+    },
+    {
+      "headword": "eats",
+      "ornagai_position": 7900
+    },
+    {
+      "headword": "eavesdrop",
+      "ornagai_position": 7901
+    },
+    {
+      "headword": "ebb",
+      "ornagai_position": 7902
+    },
+    {
+      "headword": "ebony",
+      "ornagai_position": 7903
+    },
+    {
+      "headword": "ebullient",
+      "ornagai_position": 7904
+    },
+    {
+      "headword": "EC",
+      "ornagai_position": 7905
+    },
+    {
+      "headword": "eccentric",
+      "ornagai_position": 7906
+    },
+    {
+      "headword": "ecclesiastic",
+      "ornagai_position": 7907
+    },
+    {
+      "headword": "ECG",
+      "ornagai_position": 7908
+    },
+    {
+      "headword": "echo",
+      "ornagai_position": 7909
+    },
+    {
+      "headword": "echoed",
+      "ornagai_position": 7910
+    },
+    {
+      "headword": "echoes",
+      "ornagai_position": 7911
+    },
+    {
+      "headword": "echoing",
+      "ornagai_position": 7912
+    },
+    {
+      "headword": "eclectic",
+      "ornagai_position": 7913
+    },
+    {
+      "headword": "eclectically",
+      "ornagai_position": 7914
+    },
+    {
+      "headword": "eclecticism",
+      "ornagai_position": 7915
+    },
+    {
+      "headword": "economics",
+      "ornagai_position": 7917
+    },
+    {
+      "headword": "economies",
+      "ornagai_position": 7918
+    },
+    {
+      "headword": "economist",
+      "ornagai_position": 7919
+    },
+    {
+      "headword": "economists",
+      "ornagai_position": 7920
+    },
+    {
+      "headword": "eczema",
+      "ornagai_position": 7922
+    },
+    {
+      "headword": "edges",
+      "ornagai_position": 7924
+    },
+    {
+      "headword": "edict",
+      "ornagai_position": 7925
+    },
+    {
+      "headword": "edicts",
+      "ornagai_position": 7926
+    },
+    {
+      "headword": "edited",
+      "ornagai_position": 7928
+    },
+    {
+      "headword": "editing",
+      "ornagai_position": 7929
+    },
+    {
+      "headword": "editions",
+      "ornagai_position": 7931
+    },
+    {
+      "headword": "editors",
+      "ornagai_position": 7933
+    },
+    {
+      "headword": "edits",
+      "ornagai_position": 7934
+    },
+    {
+      "headword": "educated",
+      "ornagai_position": 7936
+    },
+    {
+      "headword": "educates",
+      "ornagai_position": 7937
+    },
+    {
+      "headword": "educating",
+      "ornagai_position": 7938
+    },
+    {
+      "headword": "educations",
+      "ornagai_position": 7940
+    },
+    {
+      "headword": "eel",
+      "ornagai_position": 7941
+    },
+    {
+      "headword": "effectiveness",
+      "ornagai_position": 7945
+    },
+    {
+      "headword": "effectives",
+      "ornagai_position": 7946
+    },
+    {
+      "headword": "effects",
+      "ornagai_position": 7947
+    },
+    {
+      "headword": "efficiently",
+      "ornagai_position": 7950
+    },
+    {
+      "headword": "efforts",
+      "ornagai_position": 7952
+    },
+    {
+      "headword": "eggs",
+      "ornagai_position": 7954
+    },
+    {
+      "headword": "ego",
+      "ornagai_position": 7955
+    },
+    {
+      "headword": "eh",
+      "ornagai_position": 7956
+    },
+    {
+      "headword": "eiderdown",
+      "ornagai_position": 7957
+    },
+    {
+      "headword": "eight",
+      "ornagai_position": 7958
+    },
+    {
+      "headword": "eighteen",
+      "ornagai_position": 7959
+    },
+    {
+      "headword": "eighteens",
+      "ornagai_position": 7960
+    },
+    {
+      "headword": "eighteenth",
+      "ornagai_position": 7961
+    },
+    {
+      "headword": "eighteenths",
+      "ornagai_position": 7962
+    },
+    {
+      "headword": "eighth",
+      "ornagai_position": 7963
+    },
+    {
+      "headword": "eighths",
+      "ornagai_position": 7964
+    },
+    {
+      "headword": "eightieth",
+      "ornagai_position": 7965
+    },
+    {
+      "headword": "eightieths",
+      "ornagai_position": 7966
+    },
+    {
+      "headword": "eights",
+      "ornagai_position": 7967
+    },
+    {
+      "headword": "eighty",
+      "ornagai_position": 7968
+    },
+    {
+      "headword": "eisteddfod",
+      "ornagai_position": 7969
+    },
+    {
+      "headword": "ejaculate",
+      "ornagai_position": 7971
+    },
+    {
+      "headword": "eject",
+      "ornagai_position": 7972
+    },
+    {
+      "headword": "ejection",
+      "ornagai_position": 7973
+    },
+    {
+      "headword": "ejectment",
+      "ornagai_position": 7974
+    },
+    {
+      "headword": "ejector seat",
+      "ornagai_position": 7975
+    },
+    {
+      "headword": "eke",
+      "ornagai_position": 7976
+    },
+    {
+      "headword": "EKG",
+      "ornagai_position": 7977
+    },
+    {
+      "headword": "elaborate",
+      "ornagai_position": 7978
+    },
+    {
+      "headword": "elan",
+      "ornagai_position": 7979
+    },
+    {
+      "headword": "eland",
+      "ornagai_position": 7980
+    },
+    {
+      "headword": "elapse",
+      "ornagai_position": 7981
+    },
+    {
+      "headword": "elastic",
+      "ornagai_position": 7982
+    },
+    {
+      "headword": "elasticated",
+      "ornagai_position": 7983
+    },
+    {
+      "headword": "elasticity",
+      "ornagai_position": 7984
+    },
+    {
+      "headword": "elated",
+      "ornagai_position": 7985
+    },
+    {
+      "headword": "elation",
+      "ornagai_position": 7986
+    },
+    {
+      "headword": "elbow",
+      "ornagai_position": 7987
+    },
+    {
+      "headword": "elbow-grease",
+      "ornagai_position": 7988
+    },
+    {
+      "headword": "elbows",
+      "ornagai_position": 7989
+    },
+    {
+      "headword": "elder",
+      "ornagai_position": 7990
+    },
+    {
+      "headword": "elder statesman",
+      "ornagai_position": 7991
+    },
+    {
+      "headword": "elderberry",
+      "ornagai_position": 7992
+    },
+    {
+      "headword": "elders",
+      "ornagai_position": 7994
+    },
+    {
+      "headword": "eldest",
+      "ornagai_position": 7995
+    },
+    {
+      "headword": "elected",
+      "ornagai_position": 7997
+    },
+    {
+      "headword": "electing",
+      "ornagai_position": 7998
+    },
+    {
+      "headword": "electioneering",
+      "ornagai_position": 8000
+    },
+    {
+      "headword": "elections",
+      "ornagai_position": 8001
+    },
+    {
+      "headword": "elective",
+      "ornagai_position": 8002
+    },
+    {
+      "headword": "elector",
+      "ornagai_position": 8003
+    },
+    {
+      "headword": "electoral",
+      "ornagai_position": 8004
+    },
+    {
+      "headword": "electoral college",
+      "ornagai_position": 8005
+    },
+    {
+      "headword": "electorate",
+      "ornagai_position": 8006
+    },
+    {
+      "headword": "electric blanket",
+      "ornagai_position": 8008
+    },
+    {
+      "headword": "electric fence",
+      "ornagai_position": 8009
+    },
+    {
+      "headword": "electric field",
+      "ornagai_position": 8010
+    },
+    {
+      "headword": "electric shock",
+      "ornagai_position": 8011
+    },
+    {
+      "headword": "electrical",
+      "ornagai_position": 8012
+    },
+    {
+      "headword": "electrician",
+      "ornagai_position": 8013
+    },
+    {
+      "headword": "electrification",
+      "ornagai_position": 8015
+    },
+    {
+      "headword": "electrify",
+      "ornagai_position": 8016
+    },
+    {
+      "headword": "electrifying",
+      "ornagai_position": 8017
+    },
+    {
+      "headword": "electrocute",
+      "ornagai_position": 8018
+    },
+    {
+      "headword": "electrocution",
+      "ornagai_position": 8019
+    },
+    {
+      "headword": "electrode",
+      "ornagai_position": 8020
+    },
+    {
+      "headword": "electrolysis",
+      "ornagai_position": 8021
+    },
+    {
+      "headword": "electrolyte",
+      "ornagai_position": 8022
+    },
+    {
+      "headword": "electromagnetic",
+      "ornagai_position": 8023
+    },
+    {
+      "headword": "electromagnetism",
+      "ornagai_position": 8024
+    },
+    {
+      "headword": "electron",
+      "ornagai_position": 8025
+    },
+    {
+      "headword": "electron microscope",
+      "ornagai_position": 8026
+    },
+    {
+      "headword": "electronic mail",
+      "ornagai_position": 8028
+    },
+    {
+      "headword": "electronics",
+      "ornagai_position": 8029
+    },
+    {
+      "headword": "electrons",
+      "ornagai_position": 8030
+    },
+    {
+      "headword": "electroplate",
+      "ornagai_position": 8031
+    },
+    {
+      "headword": "elects",
+      "ornagai_position": 8032
+    },
+    {
+      "headword": "elegant",
+      "ornagai_position": 8033
+    },
+    {
+      "headword": "elegantly",
+      "ornagai_position": 8034
+    },
+    {
+      "headword": "elegiac",
+      "ornagai_position": 8035
+    },
+    {
+      "headword": "elegy",
+      "ornagai_position": 8036
+    },
+    {
+      "headword": "elemental",
+      "ornagai_position": 8038
+    },
+    {
+      "headword": "elementary",
+      "ornagai_position": 8039
+    },
+    {
+      "headword": "elementary particle",
+      "ornagai_position": 8040
+    },
+    {
+      "headword": "elementary school",
+      "ornagai_position": 8041
+    },
+    {
+      "headword": "elements",
+      "ornagai_position": 8042
+    },
+    {
+      "headword": "elephant",
+      "ornagai_position": 8043
+    },
+    {
+      "headword": "elephantine",
+      "ornagai_position": 8044
+    },
+    {
+      "headword": "elephants",
+      "ornagai_position": 8045
+    },
+    {
+      "headword": "elevate",
+      "ornagai_position": 8046
+    },
+    {
+      "headword": "elevated",
+      "ornagai_position": 8047
+    },
+    {
+      "headword": "elevating",
+      "ornagai_position": 8048
+    },
+    {
+      "headword": "elevation",
+      "ornagai_position": 8049
+    },
+    {
+      "headword": "elevator",
+      "ornagai_position": 8050
+    },
+    {
+      "headword": "elevators",
+      "ornagai_position": 8051
+    },
+    {
+      "headword": "eleven",
+      "ornagai_position": 8052
+    },
+    {
+      "headword": "eleven-plus",
+      "ornagai_position": 8053
+    },
+    {
+      "headword": "elevens",
+      "ornagai_position": 8054
+    },
+    {
+      "headword": "elevenses",
+      "ornagai_position": 8055
+    },
+    {
+      "headword": "eleventh",
+      "ornagai_position": 8056
+    },
+    {
+      "headword": "elevenths",
+      "ornagai_position": 8057
+    },
+    {
+      "headword": "elf",
+      "ornagai_position": 8058
+    },
+    {
+      "headword": "elfin",
+      "ornagai_position": 8059
+    },
+    {
+      "headword": "elicit",
+      "ornagai_position": 8060
+    },
+    {
+      "headword": "elide",
+      "ornagai_position": 8061
+    },
+    {
+      "headword": "eligibility",
+      "ornagai_position": 8062
+    },
+    {
+      "headword": "eligible",
+      "ornagai_position": 8063
+    },
+    {
+      "headword": "eliminated",
+      "ornagai_position": 8065
+    },
+    {
+      "headword": "eliminates",
+      "ornagai_position": 8066
+    },
+    {
+      "headword": "eliminating",
+      "ornagai_position": 8067
+    },
+    {
+      "headword": "elision",
+      "ornagai_position": 8068
+    },
+    {
+      "headword": "elite",
+      "ornagai_position": 8069
+    },
+    {
+      "headword": "elixir",
+      "ornagai_position": 8070
+    },
+    {
+      "headword": "elm",
+      "ornagai_position": 8071
+    },
+    {
+      "headword": "elms",
+      "ornagai_position": 8072
+    },
+    {
+      "headword": "elope",
+      "ornagai_position": 8073
+    },
+    {
+      "headword": "elude",
+      "ornagai_position": 8076
+    },
+    {
+      "headword": "elusion",
+      "ornagai_position": 8077
+    },
+    {
+      "headword": "elusive",
+      "ornagai_position": 8078
+    },
+    {
+      "headword": "em-",
+      "ornagai_position": 8079
+    },
+    {
+      "headword": "embarrassed",
+      "ornagai_position": 8082
+    },
+    {
+      "headword": "embarrasses",
+      "ornagai_position": 8083
+    },
+    {
+      "headword": "embarrassing",
+      "ornagai_position": 8084
+    },
+    {
+      "headword": "embarrassment",
+      "ornagai_position": 8085
+    },
+    {
+      "headword": "embarrassments",
+      "ornagai_position": 8086
+    },
+    {
+      "headword": "embed",
+      "ornagai_position": 8087
+    },
+    {
+      "headword": "ember",
+      "ornagai_position": 8088
+    },
+    {
+      "headword": "embezzlement",
+      "ornagai_position": 8089
+    },
+    {
+      "headword": "embraced",
+      "ornagai_position": 8091
+    },
+    {
+      "headword": "embraces",
+      "ornagai_position": 8092
+    },
+    {
+      "headword": "embracing",
+      "ornagai_position": 8093
+    },
+    {
+      "headword": "embroidery",
+      "ornagai_position": 8094
+    },
+    {
+      "headword": "embryo",
+      "ornagai_position": 8095
+    },
+    {
+      "headword": "embryos",
+      "ornagai_position": 8096
+    },
+    {
+      "headword": "emerald",
+      "ornagai_position": 8097
+    },
+    {
+      "headword": "emeralds",
+      "ornagai_position": 8098
+    },
+    {
+      "headword": "emerged",
+      "ornagai_position": 8100
+    },
+    {
+      "headword": "emergencies",
+      "ornagai_position": 8101
+    },
+    {
+      "headword": "emerges",
+      "ornagai_position": 8103
+    },
+    {
+      "headword": "emerging",
+      "ornagai_position": 8104
+    },
+    {
+      "headword": "emission",
+      "ornagai_position": 8105
+    },
+    {
+      "headword": "emissions",
+      "ornagai_position": 8106
+    },
+    {
+      "headword": "emotionally",
+      "ornagai_position": 8109
+    },
+    {
+      "headword": "empathy",
+      "ornagai_position": 8110
+    },
+    {
+      "headword": "emperor",
+      "ornagai_position": 8111
+    },
+    {
+      "headword": "emphases",
+      "ornagai_position": 8112
+    },
+    {
+      "headword": "emphasized",
+      "ornagai_position": 8115
+    },
+    {
+      "headword": "emphasizes",
+      "ornagai_position": 8116
+    },
+    {
+      "headword": "emphasizing",
+      "ornagai_position": 8117
+    },
+    {
+      "headword": "emphatic",
+      "ornagai_position": 8118
+    },
+    {
+      "headword": "empire-building",
+      "ornagai_position": 8120
+    },
+    {
+      "headword": "empires",
+      "ornagai_position": 8121
+    },
+    {
+      "headword": "empiric",
+      "ornagai_position": 8122
+    },
+    {
+      "headword": "empirical",
+      "ornagai_position": 8123
+    },
+    {
+      "headword": "empirically",
+      "ornagai_position": 8124
+    },
+    {
+      "headword": "empiricism",
+      "ornagai_position": 8125
+    },
+    {
+      "headword": "empiricist",
+      "ornagai_position": 8126
+    },
+    {
+      "headword": "emplacement",
+      "ornagai_position": 8127
+    },
+    {
+      "headword": "employable",
+      "ornagai_position": 8129
+    },
+    {
+      "headword": "employed",
+      "ornagai_position": 8130
+    },
+    {
+      "headword": "employees",
+      "ornagai_position": 8132
+    },
+    {
+      "headword": "employers",
+      "ornagai_position": 8134
+    },
+    {
+      "headword": "employing",
+      "ornagai_position": 8135
+    },
+    {
+      "headword": "employment agency",
+      "ornagai_position": 8137
+    },
+    {
+      "headword": "employs",
+      "ornagai_position": 8138
+    },
+    {
+      "headword": "emporium",
+      "ornagai_position": 8139
+    },
+    {
+      "headword": "empower",
+      "ornagai_position": 8140
+    },
+    {
+      "headword": "empowerment",
+      "ornagai_position": 8141
+    },
+    {
+      "headword": "empress",
+      "ornagai_position": 8142
+    },
+    {
+      "headword": "emptier",
+      "ornagai_position": 8143
+    },
+    {
+      "headword": "empties",
+      "ornagai_position": 8144
+    },
+    {
+      "headword": "emptiest",
+      "ornagai_position": 8145
+    },
+    {
+      "headword": "empty-handed",
+      "ornagai_position": 8147
+    },
+    {
+      "headword": "empty-headed",
+      "ornagai_position": 8148
+    },
+    {
+      "headword": "emptying",
+      "ornagai_position": 8149
+    },
+    {
+      "headword": "EMS",
+      "ornagai_position": 8150
+    },
+    {
+      "headword": "EMU",
+      "ornagai_position": 8151
+    },
+    {
+      "headword": "emulate",
+      "ornagai_position": 8152
+    },
+    {
+      "headword": "emulator",
+      "ornagai_position": 8153
+    },
+    {
+      "headword": "emulsion",
+      "ornagai_position": 8154
+    },
+    {
+      "headword": "emus",
+      "ornagai_position": 8155
+    },
+    {
+      "headword": "en-",
+      "ornagai_position": 8156
+    },
+    {
+      "headword": "enabled",
+      "ornagai_position": 8158
+    },
+    {
+      "headword": "enables",
+      "ornagai_position": 8159
+    },
+    {
+      "headword": "enabling",
+      "ornagai_position": 8160
+    },
+    {
+      "headword": "enact",
+      "ornagai_position": 8161
+    },
+    {
+      "headword": "enactment",
+      "ornagai_position": 8162
+    },
+    {
+      "headword": "enamel",
+      "ornagai_position": 8163
+    },
+    {
+      "headword": "enamored",
+      "ornagai_position": 8164
+    },
+    {
+      "headword": "enamoured",
+      "ornagai_position": 8165
+    },
+    {
+      "headword": "encamp",
+      "ornagai_position": 8166
+    },
+    {
+      "headword": "encampment",
+      "ornagai_position": 8167
+    },
+    {
+      "headword": "encapsulate",
+      "ornagai_position": 8168
+    },
+    {
+      "headword": "encapsulation",
+      "ornagai_position": 8169
+    },
+    {
+      "headword": "encase",
+      "ornagai_position": 8170
+    },
+    {
+      "headword": "encash",
+      "ornagai_position": 8171
+    },
+    {
+      "headword": "enchant",
+      "ornagai_position": 8172
+    },
+    {
+      "headword": "enchanted",
+      "ornagai_position": 8173
+    },
+    {
+      "headword": "enchanting",
+      "ornagai_position": 8174
+    },
+    {
+      "headword": "enchantingly",
+      "ornagai_position": 8175
+    },
+    {
+      "headword": "enchantment",
+      "ornagai_position": 8176
+    },
+    {
+      "headword": "enchantress",
+      "ornagai_position": 8177
+    },
+    {
+      "headword": "encircle",
+      "ornagai_position": 8178
+    },
+    {
+      "headword": "encl",
+      "ornagai_position": 8179
+    },
+    {
+      "headword": "enclave",
+      "ornagai_position": 8180
+    },
+    {
+      "headword": "enclose",
+      "ornagai_position": 8181
+    },
+    {
+      "headword": "enclosed",
+      "ornagai_position": 8182
+    },
+    {
+      "headword": "enclosure",
+      "ornagai_position": 8183
+    },
+    {
+      "headword": "encode",
+      "ornagai_position": 8184
+    },
+    {
+      "headword": "encompass",
+      "ornagai_position": 8185
+    },
+    {
+      "headword": "encore",
+      "ornagai_position": 8186
+    },
+    {
+      "headword": "encountered",
+      "ornagai_position": 8188
+    },
+    {
+      "headword": "encountering",
+      "ornagai_position": 8189
+    },
+    {
+      "headword": "encounters",
+      "ornagai_position": 8190
+    },
+    {
+      "headword": "encouraged",
+      "ornagai_position": 8192
+    },
+    {
+      "headword": "encouragement",
+      "ornagai_position": 8193
+    },
+    {
+      "headword": "encouragements",
+      "ornagai_position": 8194
+    },
+    {
+      "headword": "encourages",
+      "ornagai_position": 8195
+    },
+    {
+      "headword": "encouraging",
+      "ornagai_position": 8196
+    },
+    {
+      "headword": "encouragingly",
+      "ornagai_position": 8197
+    },
+    {
+      "headword": "encroach",
+      "ornagai_position": 8198
+    },
+    {
+      "headword": "encroached",
+      "ornagai_position": 8199
+    },
+    {
+      "headword": "encroaching",
+      "ornagai_position": 8200
+    },
+    {
+      "headword": "encroachment",
+      "ornagai_position": 8201
+    },
+    {
+      "headword": "encrustation",
+      "ornagai_position": 8202
+    },
+    {
+      "headword": "encrusted",
+      "ornagai_position": 8203
+    },
+    {
+      "headword": "encumber",
+      "ornagai_position": 8204
+    },
+    {
+      "headword": "encumbrance",
+      "ornagai_position": 8205
+    },
+    {
+      "headword": "encyclical",
+      "ornagai_position": 8206
+    },
+    {
+      "headword": "encyclopedia",
+      "ornagai_position": 8207
+    },
+    {
+      "headword": "encyclopedias",
+      "ornagai_position": 8208
+    },
+    {
+      "headword": "encyclopedic",
+      "ornagai_position": 8209
+    },
+    {
+      "headword": "end in",
+      "ornagai_position": 8211
+    },
+    {
+      "headword": "end it all",
+      "ornagai_position": 8212
+    },
+    {
+      "headword": "end on",
+      "ornagai_position": 8213
+    },
+    {
+      "headword": "end one's days",
+      "ornagai_position": 8214
+    },
+    {
+      "headword": "end one's life",
+      "ornagai_position": 8215
+    },
+    {
+      "headword": "end result",
+      "ornagai_position": 8216
+    },
+    {
+      "headword": "end up",
+      "ornagai_position": 8217
+    },
+    {
+      "headword": "end-product",
+      "ornagai_position": 8218
+    },
+    {
+      "headword": "end-user",
+      "ornagai_position": 8219
+    },
+    {
+      "headword": "endanger",
+      "ornagai_position": 8220
+    },
+    {
+      "headword": "endangered",
+      "ornagai_position": 8221
+    },
+    {
+      "headword": "endear",
+      "ornagai_position": 8222
+    },
+    {
+      "headword": "endearing",
+      "ornagai_position": 8223
+    },
+    {
+      "headword": "endearingly",
+      "ornagai_position": 8224
+    },
+    {
+      "headword": "endearment",
+      "ornagai_position": 8225
+    },
+    {
+      "headword": "endeavour",
+      "ornagai_position": 8226
+    },
+    {
+      "headword": "ended",
+      "ornagai_position": 8227
+    },
+    {
+      "headword": "endemic",
+      "ornagai_position": 8228
+    },
+    {
+      "headword": "ending",
+      "ornagai_position": 8229
+    },
+    {
+      "headword": "endive",
+      "ornagai_position": 8230
+    },
+    {
+      "headword": "endless",
+      "ornagai_position": 8231
+    },
+    {
+      "headword": "endlessly",
+      "ornagai_position": 8232
+    },
+    {
+      "headword": "endorse",
+      "ornagai_position": 8233
+    },
+    {
+      "headword": "endorsement",
+      "ornagai_position": 8234
+    },
+    {
+      "headword": "endow",
+      "ornagai_position": 8235
+    },
+    {
+      "headword": "endowment",
+      "ornagai_position": 8236
+    },
+    {
+      "headword": "endowment mortgage",
+      "ornagai_position": 8237
+    },
+    {
+      "headword": "ends",
+      "ornagai_position": 8238
+    },
+    {
+      "headword": "endurance",
+      "ornagai_position": 8239
+    },
+    {
+      "headword": "endure",
+      "ornagai_position": 8240
+    },
+    {
+      "headword": "enduring",
+      "ornagai_position": 8241
+    },
+    {
+      "headword": "enema",
+      "ornagai_position": 8242
+    },
+    {
+      "headword": "enemies",
+      "ornagai_position": 8243
+    },
+    {
+      "headword": "energies",
+      "ornagai_position": 8245
+    },
+    {
+      "headword": "enforce",
+      "ornagai_position": 8247
+    },
+    {
+      "headword": "engaged",
+      "ornagai_position": 8249
+    },
+    {
+      "headword": "engages",
+      "ornagai_position": 8250
+    },
+    {
+      "headword": "engaging",
+      "ornagai_position": 8251
+    },
+    {
+      "headword": "engineering",
+      "ornagai_position": 8254
+    },
+    {
+      "headword": "engineers",
+      "ornagai_position": 8255
+    },
+    {
+      "headword": "engines",
+      "ornagai_position": 8256
+    },
+    {
+      "headword": "England",
+      "ornagai_position": 8257
+    },
+    {
+      "headword": "English",
+      "ornagai_position": 8258
+    },
+    {
+      "headword": "engross",
+      "ornagai_position": 8259
+    },
+    {
+      "headword": "enhanced",
+      "ornagai_position": 8261
+    },
+    {
+      "headword": "enhances",
+      "ornagai_position": 8262
+    },
+    {
+      "headword": "enhancing",
+      "ornagai_position": 8263
+    },
+    {
+      "headword": "enjoyable",
+      "ornagai_position": 8265
+    },
+    {
+      "headword": "enjoyed",
+      "ornagai_position": 8266
+    },
+    {
+      "headword": "enjoying",
+      "ornagai_position": 8267
+    },
+    {
+      "headword": "enjoyment",
+      "ornagai_position": 8268
+    },
+    {
+      "headword": "enjoyments",
+      "ornagai_position": 8269
+    },
+    {
+      "headword": "enjoys",
+      "ornagai_position": 8270
+    },
+    {
+      "headword": "enquiry",
+      "ornagai_position": 8273
+    },
+    {
+      "headword": "ensemble",
+      "ornagai_position": 8274
+    },
+    {
+      "headword": "ensembles",
+      "ornagai_position": 8275
+    },
+    {
+      "headword": "enshrine",
+      "ornagai_position": 8276
+    },
+    {
+      "headword": "ensign",
+      "ornagai_position": 8277
+    },
+    {
+      "headword": "ensigns",
+      "ornagai_position": 8278
+    },
+    {
+      "headword": "ensuite",
+      "ornagai_position": 8279
+    },
+    {
+      "headword": "ensured",
+      "ornagai_position": 8281
+    },
+    {
+      "headword": "ensures",
+      "ornagai_position": 8282
+    },
+    {
+      "headword": "ensuring",
+      "ornagai_position": 8283
+    },
+    {
+      "headword": "entail",
+      "ornagai_position": 8284
+    },
+    {
+      "headword": "entanglement",
+      "ornagai_position": 8285
+    },
+    {
+      "headword": "entered",
+      "ornagai_position": 8287
+    },
+    {
+      "headword": "entering",
+      "ornagai_position": 8288
+    },
+    {
+      "headword": "enterprises",
+      "ornagai_position": 8290
+    },
+    {
+      "headword": "enters",
+      "ornagai_position": 8291
+    },
+    {
+      "headword": "entertained",
+      "ornagai_position": 8293
+    },
+    {
+      "headword": "entertainer",
+      "ornagai_position": 8294
+    },
+    {
+      "headword": "entertainers",
+      "ornagai_position": 8295
+    },
+    {
+      "headword": "entertaining",
+      "ornagai_position": 8296
+    },
+    {
+      "headword": "entertainments",
+      "ornagai_position": 8298
+    },
+    {
+      "headword": "entertains",
+      "ornagai_position": 8299
+    },
+    {
+      "headword": "enthusiasm",
+      "ornagai_position": 8300
+    },
+    {
+      "headword": "enthusiasms",
+      "ornagai_position": 8301
+    },
+    {
+      "headword": "enthusiastic",
+      "ornagai_position": 8302
+    },
+    {
+      "headword": "entirety",
+      "ornagai_position": 8305
+    },
+    {
+      "headword": "entitled",
+      "ornagai_position": 8307
+    },
+    {
+      "headword": "entitlement",
+      "ornagai_position": 8308
+    },
+    {
+      "headword": "entitles",
+      "ornagai_position": 8309
+    },
+    {
+      "headword": "entitling",
+      "ornagai_position": 8310
+    },
+    {
+      "headword": "entity",
+      "ornagai_position": 8311
+    },
+    {
+      "headword": "entomb",
+      "ornagai_position": 8312
+    },
+    {
+      "headword": "entomologist",
+      "ornagai_position": 8313
+    },
+    {
+      "headword": "entomology",
+      "ornagai_position": 8314
+    },
+    {
+      "headword": "entourage",
+      "ornagai_position": 8315
+    },
+    {
+      "headword": "entrails",
+      "ornagai_position": 8316
+    },
+    {
+      "headword": "entrances",
+      "ornagai_position": 8318
+    },
+    {
+      "headword": "entrancing",
+      "ornagai_position": 8319
+    },
+    {
+      "headword": "entrant",
+      "ornagai_position": 8320
+    },
+    {
+      "headword": "entrap",
+      "ornagai_position": 8321
+    },
+    {
+      "headword": "entrapment",
+      "ornagai_position": 8322
+    },
+    {
+      "headword": "entreat",
+      "ornagai_position": 8323
+    },
+    {
+      "headword": "entreaty",
+      "ornagai_position": 8324
+    },
+    {
+      "headword": "entrench",
+      "ornagai_position": 8325
+    },
+    {
+      "headword": "entrenchment",
+      "ornagai_position": 8326
+    },
+    {
+      "headword": "entrepreneur",
+      "ornagai_position": 8327
+    },
+    {
+      "headword": "entrepreneurship",
+      "ornagai_position": 8328
+    },
+    {
+      "headword": "entries",
+      "ornagai_position": 8329
+    },
+    {
+      "headword": "entrust",
+      "ornagai_position": 8330
+    },
+    {
+      "headword": "Entryphone",
+      "ornagai_position": 8332
+    },
+    {
+      "headword": "entrée",
+      "ornagai_position": 8333
+    },
+    {
+      "headword": "entwine",
+      "ornagai_position": 8334
+    },
+    {
+      "headword": "enumerate",
+      "ornagai_position": 8335
+    },
+    {
+      "headword": "enumeration",
+      "ornagai_position": 8336
+    },
+    {
+      "headword": "enunciate",
+      "ornagai_position": 8337
+    },
+    {
+      "headword": "enunciation",
+      "ornagai_position": 8338
+    },
+    {
+      "headword": "envelop",
+      "ornagai_position": 8339
+    },
+    {
+      "headword": "envelopes",
+      "ornagai_position": 8341
+    },
+    {
+      "headword": "enviable",
+      "ornagai_position": 8342
+    },
+    {
+      "headword": "enviably",
+      "ornagai_position": 8343
+    },
+    {
+      "headword": "envied",
+      "ornagai_position": 8344
+    },
+    {
+      "headword": "envious",
+      "ornagai_position": 8345
+    },
+    {
+      "headword": "environmentalist",
+      "ornagai_position": 8348
+    },
+    {
+      "headword": "environmentally",
+      "ornagai_position": 8349
+    },
+    {
+      "headword": "environments",
+      "ornagai_position": 8350
+    },
+    {
+      "headword": "environs",
+      "ornagai_position": 8351
+    },
+    {
+      "headword": "envisage",
+      "ornagai_position": 8352
+    },
+    {
+      "headword": "envoy",
+      "ornagai_position": 8353
+    },
+    {
+      "headword": "envy",
+      "ornagai_position": 8354
+    },
+    {
+      "headword": "enzyme",
+      "ornagai_position": 8355
+    },
+    {
+      "headword": "enzymes",
+      "ornagai_position": 8356
+    },
+    {
+      "headword": "eon",
+      "ornagai_position": 8357
+    },
+    {
+      "headword": "epaulet",
+      "ornagai_position": 8358
+    },
+    {
+      "headword": "epaulette",
+      "ornagai_position": 8359
+    },
+    {
+      "headword": "ephemera",
+      "ornagai_position": 8360
+    },
+    {
+      "headword": "ephemeral",
+      "ornagai_position": 8361
+    },
+    {
+      "headword": "epic",
+      "ornagai_position": 8362
+    },
+    {
+      "headword": "epicenter",
+      "ornagai_position": 8363
+    },
+    {
+      "headword": "epicentre",
+      "ornagai_position": 8364
+    },
+    {
+      "headword": "epicure",
+      "ornagai_position": 8365
+    },
+    {
+      "headword": "epicurean",
+      "ornagai_position": 8366
+    },
+    {
+      "headword": "epidemic",
+      "ornagai_position": 8367
+    },
+    {
+      "headword": "epidemiological",
+      "ornagai_position": 8368
+    },
+    {
+      "headword": "epidemiologist",
+      "ornagai_position": 8369
+    },
+    {
+      "headword": "epidemiology",
+      "ornagai_position": 8370
+    },
+    {
+      "headword": "epidermis",
+      "ornagai_position": 8371
+    },
+    {
+      "headword": "epidural",
+      "ornagai_position": 8372
+    },
+    {
+      "headword": "epiglottis",
+      "ornagai_position": 8373
+    },
+    {
+      "headword": "epigram",
+      "ornagai_position": 8374
+    },
+    {
+      "headword": "epigrammatic",
+      "ornagai_position": 8375
+    },
+    {
+      "headword": "epigraph",
+      "ornagai_position": 8376
+    },
+    {
+      "headword": "epilepsy",
+      "ornagai_position": 8377
+    },
+    {
+      "headword": "epileptic",
+      "ornagai_position": 8378
+    },
+    {
+      "headword": "epilogue",
+      "ornagai_position": 8379
+    },
+    {
+      "headword": "Epiphany",
+      "ornagai_position": 8380
+    },
+    {
+      "headword": "episcopal",
+      "ornagai_position": 8381
+    },
+    {
+      "headword": "episcopalian",
+      "ornagai_position": 8382
+    },
+    {
+      "headword": "episodes",
+      "ornagai_position": 8384
+    },
+    {
+      "headword": "episodic",
+      "ornagai_position": 8385
+    },
+    {
+      "headword": "epistle",
+      "ornagai_position": 8386
+    },
+    {
+      "headword": "epistolary",
+      "ornagai_position": 8387
+    },
+    {
+      "headword": "epitaph",
+      "ornagai_position": 8388
+    },
+    {
+      "headword": "epithet",
+      "ornagai_position": 8389
+    },
+    {
+      "headword": "epitome",
+      "ornagai_position": 8390
+    },
+    {
+      "headword": "epitomise",
+      "ornagai_position": 8391
+    },
+    {
+      "headword": "epitomize",
+      "ornagai_position": 8392
+    },
+    {
+      "headword": "epoch",
+      "ornagai_position": 8393
+    },
+    {
+      "headword": "epoch-making",
+      "ornagai_position": 8394
+    },
+    {
+      "headword": "equaled",
+      "ornagai_position": 8396
+    },
+    {
+      "headword": "equaling",
+      "ornagai_position": 8397
+    },
+    {
+      "headword": "equals",
+      "ornagai_position": 8399
+    },
+    {
+      "headword": "equations",
+      "ornagai_position": 8401
+    },
+    {
+      "headword": "equator",
+      "ornagai_position": 8402
+    },
+    {
+      "headword": "equators",
+      "ornagai_position": 8403
+    },
+    {
+      "headword": "equilibrium",
+      "ornagai_position": 8404
+    },
+    {
+      "headword": "equip",
+      "ornagai_position": 8405
+    },
+    {
+      "headword": "equities",
+      "ornagai_position": 8407
+    },
+    {
+      "headword": "equity",
+      "ornagai_position": 8408
+    },
+    {
+      "headword": "equivalents",
+      "ornagai_position": 8410
+    },
+    {
+      "headword": "eras",
+      "ornagai_position": 8412
+    },
+    {
+      "headword": "eraser",
+      "ornagai_position": 8413
+    },
+    {
+      "headword": "erasers",
+      "ornagai_position": 8414
+    },
+    {
+      "headword": "errors",
+      "ornagai_position": 8416
+    },
+    {
+      "headword": "escaped",
+      "ornagai_position": 8418
+    },
+    {
+      "headword": "escapes",
+      "ornagai_position": 8419
+    },
+    {
+      "headword": "escaping",
+      "ornagai_position": 8420
+    },
+    {
+      "headword": "esophagi",
+      "ornagai_position": 8421
+    },
+    {
+      "headword": "esophagus",
+      "ornagai_position": 8422
+    },
+    {
+      "headword": "esoteric",
+      "ornagai_position": 8423
+    },
+    {
+      "headword": "espresso",
+      "ornagai_position": 8425
+    },
+    {
+      "headword": "espy",
+      "ornagai_position": 8426
+    },
+    {
+      "headword": "Esq",
+      "ornagai_position": 8427
+    },
+    {
+      "headword": "essayist",
+      "ornagai_position": 8429
+    },
+    {
+      "headword": "essays",
+      "ornagai_position": 8430
+    },
+    {
+      "headword": "essence",
+      "ornagai_position": 8431
+    },
+    {
+      "headword": "essential oil",
+      "ornagai_position": 8433
+    },
+    {
+      "headword": "essentially",
+      "ornagai_position": 8434
+    },
+    {
+      "headword": "established",
+      "ornagai_position": 8436
+    },
+    {
+      "headword": "establishes",
+      "ornagai_position": 8437
+    },
+    {
+      "headword": "establishing",
+      "ornagai_position": 8438
+    },
+    {
+      "headword": "establishments",
+      "ornagai_position": 8440
+    },
+    {
+      "headword": "estate agent",
+      "ornagai_position": 8442
+    },
+    {
+      "headword": "estate car",
+      "ornagai_position": 8443
+    },
+    {
+      "headword": "estates",
+      "ornagai_position": 8444
+    },
+    {
+      "headword": "esteem",
+      "ornagai_position": 8445
+    },
+    {
+      "headword": "esthete",
+      "ornagai_position": 8446
+    },
+    {
+      "headword": "esthetic",
+      "ornagai_position": 8447
+    },
+    {
+      "headword": "estimated",
+      "ornagai_position": 8449
+    },
+    {
+      "headword": "estimates",
+      "ornagai_position": 8450
+    },
+    {
+      "headword": "estimating",
+      "ornagai_position": 8451
+    },
+    {
+      "headword": "estimation",
+      "ornagai_position": 8452
+    },
+    {
+      "headword": "estrange",
+      "ornagai_position": 8453
+    },
+    {
+      "headword": "estranged",
+      "ornagai_position": 8454
+    },
+    {
+      "headword": "estuary",
+      "ornagai_position": 8455
+    },
+    {
+      "headword": "et al",
+      "ornagai_position": 8456
+    },
+    {
+      "headword": "et cetera",
+      "ornagai_position": 8457
+    },
+    {
+      "headword": "etch",
+      "ornagai_position": 8458
+    },
+    {
+      "headword": "etching",
+      "ornagai_position": 8459
+    },
+    {
+      "headword": "eternal",
+      "ornagai_position": 8460
+    },
+    {
+      "headword": "eternal triangle",
+      "ornagai_position": 8461
+    },
+    {
+      "headword": "eternally",
+      "ornagai_position": 8462
+    },
+    {
+      "headword": "eternity",
+      "ornagai_position": 8463
+    },
+    {
+      "headword": "ether",
+      "ornagai_position": 8464
+    },
+    {
+      "headword": "ethereal",
+      "ornagai_position": 8465
+    },
+    {
+      "headword": "ethic",
+      "ornagai_position": 8466
+    },
+    {
+      "headword": "ethical",
+      "ornagai_position": 8467
+    },
+    {
+      "headword": "ethics",
+      "ornagai_position": 8468
+    },
+    {
+      "headword": "ethnic cleansing",
+      "ornagai_position": 8470
+    },
+    {
+      "headword": "ethnocentric",
+      "ornagai_position": 8471
+    },
+    {
+      "headword": "ethnographer",
+      "ornagai_position": 8472
+    },
+    {
+      "headword": "ethnography",
+      "ornagai_position": 8473
+    },
+    {
+      "headword": "ethos",
+      "ornagai_position": 8474
+    },
+    {
+      "headword": "etiolated",
+      "ornagai_position": 8475
+    },
+    {
+      "headword": "etiquette",
+      "ornagai_position": 8476
+    },
+    {
+      "headword": "etymology",
+      "ornagai_position": 8477
+    },
+    {
+      "headword": "eucalyptus",
+      "ornagai_position": 8478
+    },
+    {
+      "headword": "eucalyptuses",
+      "ornagai_position": 8479
+    },
+    {
+      "headword": "eugenia",
+      "ornagai_position": 8480
+    },
+    {
+      "headword": "eunuch",
+      "ornagai_position": 8481
+    },
+    {
+      "headword": "euphemism",
+      "ornagai_position": 8482
+    },
+    {
+      "headword": "euphoria",
+      "ornagai_position": 8483
+    },
+    {
+      "headword": "eureka",
+      "ornagai_position": 8484
+    },
+    {
+      "headword": "euro",
+      "ornagai_position": 8485
+    },
+    {
+      "headword": "Eurocrat",
+      "ornagai_position": 8486
+    },
+    {
+      "headword": "Europe",
+      "ornagai_position": 8487
+    },
+    {
+      "headword": "European",
+      "ornagai_position": 8488
+    },
+    {
+      "headword": "evacuate",
+      "ornagai_position": 8489
+    },
+    {
+      "headword": "evacuee",
+      "ornagai_position": 8490
+    },
+    {
+      "headword": "evade",
+      "ornagai_position": 8491
+    },
+    {
+      "headword": "evaluated",
+      "ornagai_position": 8493
+    },
+    {
+      "headword": "evaluates",
+      "ornagai_position": 8494
+    },
+    {
+      "headword": "evaluating",
+      "ornagai_position": 8495
+    },
+    {
+      "headword": "evaluations",
+      "ornagai_position": 8497
+    },
+    {
+      "headword": "evener",
+      "ornagai_position": 8499
+    },
+    {
+      "headword": "evenest",
+      "ornagai_position": 8500
+    },
+    {
+      "headword": "evenings",
+      "ornagai_position": 8502
+    },
+    {
+      "headword": "events",
+      "ornagai_position": 8504
+    },
+    {
+      "headword": "every inch",
+      "ornagai_position": 8508
+    },
+    {
+      "headword": "evident",
+      "ornagai_position": 8514
+    },
+    {
+      "headword": "eviler",
+      "ornagai_position": 8516
+    },
+    {
+      "headword": "evilest",
+      "ornagai_position": 8517
+    },
+    {
+      "headword": "evils",
+      "ornagai_position": 8518
+    },
+    {
+      "headword": "evolutionary",
+      "ornagai_position": 8520
+    },
+    {
+      "headword": "evolved",
+      "ornagai_position": 8522
+    },
+    {
+      "headword": "evolves",
+      "ornagai_position": 8523
+    },
+    {
+      "headword": "evolving",
+      "ornagai_position": 8524
+    },
+    {
+      "headword": "ex officio",
+      "ornagai_position": 8525
+    },
+    {
+      "headword": "exacter",
+      "ornagai_position": 8527
+    },
+    {
+      "headword": "exactest",
+      "ornagai_position": 8528
+    },
+    {
+      "headword": "exaggerate",
+      "ornagai_position": 8530
+    },
+    {
+      "headword": "exaggerated",
+      "ornagai_position": 8531
+    },
+    {
+      "headword": "exaggerates",
+      "ornagai_position": 8532
+    },
+    {
+      "headword": "exaggerating",
+      "ornagai_position": 8533
+    },
+    {
+      "headword": "examinations",
+      "ornagai_position": 8536
+    },
+    {
+      "headword": "examined",
+      "ornagai_position": 8538
+    },
+    {
+      "headword": "examines",
+      "ornagai_position": 8539
+    },
+    {
+      "headword": "examining",
+      "ornagai_position": 8540
+    },
+    {
+      "headword": "examples",
+      "ornagai_position": 8542
+    },
+    {
+      "headword": "exams",
+      "ornagai_position": 8543
+    },
+    {
+      "headword": "exceeded",
+      "ornagai_position": 8545
+    },
+    {
+      "headword": "exceeding",
+      "ornagai_position": 8546
+    },
+    {
+      "headword": "exceeds",
+      "ornagai_position": 8547
+    },
+    {
+      "headword": "excel",
+      "ornagai_position": 8548
+    },
+    {
+      "headword": "exceptional",
+      "ornagai_position": 8552
+    },
+    {
+      "headword": "exceptions",
+      "ornagai_position": 8553
+    },
+    {
+      "headword": "excerpt",
+      "ornagai_position": 8554
+    },
+    {
+      "headword": "excerpts",
+      "ornagai_position": 8555
+    },
+    {
+      "headword": "excesses",
+      "ornagai_position": 8557
+    },
+    {
+      "headword": "exchanged",
+      "ornagai_position": 8559
+    },
+    {
+      "headword": "exchanges",
+      "ornagai_position": 8560
+    },
+    {
+      "headword": "exchanging",
+      "ornagai_position": 8561
+    },
+    {
+      "headword": "excited",
+      "ornagai_position": 8563
+    },
+    {
+      "headword": "excites",
+      "ornagai_position": 8565
+    },
+    {
+      "headword": "exciting",
+      "ornagai_position": 8566
+    },
+    {
+      "headword": "exclaim",
+      "ornagai_position": 8567
+    },
+    {
+      "headword": "exclamation",
+      "ornagai_position": 8568
+    },
+    {
+      "headword": "exclamation mark",
+      "ornagai_position": 8569
+    },
+    {
+      "headword": "exclamations",
+      "ornagai_position": 8570
+    },
+    {
+      "headword": "excluded",
+      "ornagai_position": 8572
+    },
+    {
+      "headword": "excludes",
+      "ornagai_position": 8573
+    },
+    {
+      "headword": "excluding",
+      "ornagai_position": 8574
+    },
+    {
+      "headword": "exclusion",
+      "ornagai_position": 8575
+    },
+    {
+      "headword": "exclusive",
+      "ornagai_position": 8576
+    },
+    {
+      "headword": "exclusively",
+      "ornagai_position": 8577
+    },
+    {
+      "headword": "excommunicate",
+      "ornagai_position": 8578
+    },
+    {
+      "headword": "excoriate",
+      "ornagai_position": 8579
+    },
+    {
+      "headword": "excrement",
+      "ornagai_position": 8580
+    },
+    {
+      "headword": "excrescence",
+      "ornagai_position": 8581
+    },
+    {
+      "headword": "excreta",
+      "ornagai_position": 8582
+    },
+    {
+      "headword": "excrete",
+      "ornagai_position": 8583
+    },
+    {
+      "headword": "excruciating",
+      "ornagai_position": 8584
+    },
+    {
+      "headword": "excursion",
+      "ornagai_position": 8585
+    },
+    {
+      "headword": "excusable",
+      "ornagai_position": 8586
+    },
+    {
+      "headword": "excuse me",
+      "ornagai_position": 8588
+    },
+    {
+      "headword": "excused",
+      "ornagai_position": 8589
+    },
+    {
+      "headword": "excuses",
+      "ornagai_position": 8590
+    },
+    {
+      "headword": "excusing",
+      "ornagai_position": 8591
+    },
+    {
+      "headword": "execrable",
+      "ornagai_position": 8592
+    },
+    {
+      "headword": "execute",
+      "ornagai_position": 8593
+    },
+    {
+      "headword": "execution",
+      "ornagai_position": 8594
+    },
+    {
+      "headword": "executioner",
+      "ornagai_position": 8595
+    },
+    {
+      "headword": "executives",
+      "ornagai_position": 8597
+    },
+    {
+      "headword": "executor",
+      "ornagai_position": 8598
+    },
+    {
+      "headword": "exemplar",
+      "ornagai_position": 8599
+    },
+    {
+      "headword": "exemplary",
+      "ornagai_position": 8600
+    },
+    {
+      "headword": "exemplify",
+      "ornagai_position": 8601
+    },
+    {
+      "headword": "exempt",
+      "ornagai_position": 8602
+    },
+    {
+      "headword": "exemption",
+      "ornagai_position": 8603
+    },
+    {
+      "headword": "exemptions",
+      "ornagai_position": 8604
+    },
+    {
+      "headword": "exercised",
+      "ornagai_position": 8606
+    },
+    {
+      "headword": "exercises",
+      "ornagai_position": 8607
+    },
+    {
+      "headword": "exercising",
+      "ornagai_position": 8608
+    },
+    {
+      "headword": "exert",
+      "ornagai_position": 8609
+    },
+    {
+      "headword": "exertion",
+      "ornagai_position": 8610
+    },
+    {
+      "headword": "exeunt",
+      "ornagai_position": 8611
+    },
+    {
+      "headword": "exhale",
+      "ornagai_position": 8612
+    },
+    {
+      "headword": "exhausted",
+      "ornagai_position": 8613
+    },
+    {
+      "headword": "exhausting",
+      "ornagai_position": 8614
+    },
+    {
+      "headword": "exhaustion",
+      "ornagai_position": 8615
+    },
+    {
+      "headword": "exhaustive",
+      "ornagai_position": 8616
+    },
+    {
+      "headword": "exhibited",
+      "ornagai_position": 8618
+    },
+    {
+      "headword": "exhibiting",
+      "ornagai_position": 8619
+    },
+    {
+      "headword": "exhibitionism",
+      "ornagai_position": 8621
+    },
+    {
+      "headword": "exhibitionist",
+      "ornagai_position": 8622
+    },
+    {
+      "headword": "exhibitions",
+      "ornagai_position": 8623
+    },
+    {
+      "headword": "exhibitor",
+      "ornagai_position": 8624
+    },
+    {
+      "headword": "exhibits",
+      "ornagai_position": 8625
+    },
+    {
+      "headword": "exhilarate",
+      "ornagai_position": 8626
+    },
+    {
+      "headword": "exhilarating",
+      "ornagai_position": 8627
+    },
+    {
+      "headword": "exhilaration",
+      "ornagai_position": 8628
+    },
+    {
+      "headword": "exiguous",
+      "ornagai_position": 8629
+    },
+    {
+      "headword": "exile",
+      "ornagai_position": 8630
+    },
+    {
+      "headword": "existed",
+      "ornagai_position": 8632
+    },
+    {
+      "headword": "existences",
+      "ornagai_position": 8634
+    },
+    {
+      "headword": "existent",
+      "ornagai_position": 8635
+    },
+    {
+      "headword": "existential",
+      "ornagai_position": 8636
+    },
+    {
+      "headword": "existing",
+      "ornagai_position": 8637
+    },
+    {
+      "headword": "exists",
+      "ornagai_position": 8638
+    },
+    {
+      "headword": "exit",
+      "ornagai_position": 8639
+    },
+    {
+      "headword": "exit poll",
+      "ornagai_position": 8640
+    },
+    {
+      "headword": "exiter",
+      "ornagai_position": 8641
+    },
+    {
+      "headword": "exits",
+      "ornagai_position": 8642
+    },
+    {
+      "headword": "exorbitant",
+      "ornagai_position": 8643
+    },
+    {
+      "headword": "exorcism",
+      "ornagai_position": 8644
+    },
+    {
+      "headword": "exorcist",
+      "ornagai_position": 8645
+    },
+    {
+      "headword": "exotic",
+      "ornagai_position": 8646
+    },
+    {
+      "headword": "exotica",
+      "ornagai_position": 8647
+    },
+    {
+      "headword": "expanded",
+      "ornagai_position": 8649
+    },
+    {
+      "headword": "expanding",
+      "ornagai_position": 8650
+    },
+    {
+      "headword": "expands",
+      "ornagai_position": 8651
+    },
+    {
+      "headword": "expanse",
+      "ornagai_position": 8652
+    },
+    {
+      "headword": "expansionism",
+      "ornagai_position": 8654
+    },
+    {
+      "headword": "expansions",
+      "ornagai_position": 8655
+    },
+    {
+      "headword": "expectations",
+      "ornagai_position": 8658
+    },
+    {
+      "headword": "expected",
+      "ornagai_position": 8659
+    },
+    {
+      "headword": "expecting",
+      "ornagai_position": 8660
+    },
+    {
+      "headword": "expects",
+      "ornagai_position": 8661
+    },
+    {
+      "headword": "expenditures",
+      "ornagai_position": 8663
+    },
+    {
+      "headword": "expenses",
+      "ornagai_position": 8665
+    },
+    {
+      "headword": "experienced",
+      "ornagai_position": 8668
+    },
+    {
+      "headword": "experiences",
+      "ornagai_position": 8669
+    },
+    {
+      "headword": "experiencing",
+      "ornagai_position": 8670
+    },
+    {
+      "headword": "experimented",
+      "ornagai_position": 8673
+    },
+    {
+      "headword": "experimenting",
+      "ornagai_position": 8674
+    },
+    {
+      "headword": "experiments",
+      "ornagai_position": 8675
+    },
+    {
+      "headword": "expertise",
+      "ornagai_position": 8677
+    },
+    {
+      "headword": "experts",
+      "ornagai_position": 8678
+    },
+    {
+      "headword": "expire",
+      "ornagai_position": 8679
+    },
+    {
+      "headword": "explained",
+      "ornagai_position": 8681
+    },
+    {
+      "headword": "explaining",
+      "ornagai_position": 8682
+    },
+    {
+      "headword": "explains",
+      "ornagai_position": 8683
+    },
+    {
+      "headword": "explanations",
+      "ornagai_position": 8685
+    },
+    {
+      "headword": "explode",
+      "ornagai_position": 8686
+    },
+    {
+      "headword": "exploded",
+      "ornagai_position": 8687
+    },
+    {
+      "headword": "explodes",
+      "ornagai_position": 8688
+    },
+    {
+      "headword": "exploding",
+      "ornagai_position": 8689
+    },
+    {
+      "headword": "exploit",
+      "ornagai_position": 8690
+    },
+    {
+      "headword": "exploitation",
+      "ornagai_position": 8691
+    },
+    {
+      "headword": "exploited",
+      "ornagai_position": 8692
+    },
+    {
+      "headword": "exploiting",
+      "ornagai_position": 8693
+    },
+    {
+      "headword": "exploits",
+      "ornagai_position": 8694
+    },
+    {
+      "headword": "explored",
+      "ornagai_position": 8696
+    },
+    {
+      "headword": "explorer",
+      "ornagai_position": 8697
+    },
+    {
+      "headword": "explores",
+      "ornagai_position": 8698
+    },
+    {
+      "headword": "exploring",
+      "ornagai_position": 8699
+    },
+    {
+      "headword": "explosion",
+      "ornagai_position": 8700
+    },
+    {
+      "headword": "explosions",
+      "ornagai_position": 8701
+    },
+    {
+      "headword": "exported",
+      "ornagai_position": 8703
+    },
+    {
+      "headword": "exporting",
+      "ornagai_position": 8704
+    },
+    {
+      "headword": "exports",
+      "ornagai_position": 8705
+    },
+    {
+      "headword": "exposed",
+      "ornagai_position": 8707
+    },
+    {
+      "headword": "exposing",
+      "ornagai_position": 8708
+    },
+    {
+      "headword": "exposures",
+      "ornagai_position": 8710
+    },
+    {
+      "headword": "expressed",
+      "ornagai_position": 8712
+    },
+    {
+      "headword": "expresses",
+      "ornagai_position": 8713
+    },
+    {
+      "headword": "expressing",
+      "ornagai_position": 8714
+    },
+    {
+      "headword": "expressions",
+      "ornagai_position": 8716
+    },
+    {
+      "headword": "expropriate",
+      "ornagai_position": 8717
+    },
+    {
+      "headword": "expropriated",
+      "ornagai_position": 8718
+    },
+    {
+      "headword": "expulsion",
+      "ornagai_position": 8719
+    },
+    {
+      "headword": "expulsions",
+      "ornagai_position": 8720
+    },
+    {
+      "headword": "extended",
+      "ornagai_position": 8722
+    },
+    {
+      "headword": "extending",
+      "ornagai_position": 8723
+    },
+    {
+      "headword": "extends",
+      "ornagai_position": 8724
+    },
+    {
+      "headword": "extensions",
+      "ornagai_position": 8726
+    },
+    {
+      "headword": "extents",
+      "ornagai_position": 8729
+    },
+    {
+      "headword": "extirpate",
+      "ornagai_position": 8731
+    },
+    {
+      "headword": "extort",
+      "ornagai_position": 8732
+    },
+    {
+      "headword": "extortion",
+      "ornagai_position": 8733
+    },
+    {
+      "headword": "extortionate",
+      "ornagai_position": 8734
+    },
+    {
+      "headword": "extra time",
+      "ornagai_position": 8736
+    },
+    {
+      "headword": "extra-",
+      "ornagai_position": 8737
+    },
+    {
+      "headword": "extracted",
+      "ornagai_position": 8739
+    },
+    {
+      "headword": "extracting",
+      "ornagai_position": 8740
+    },
+    {
+      "headword": "extraction",
+      "ornagai_position": 8741
+    },
+    {
+      "headword": "extractor",
+      "ornagai_position": 8742
+    },
+    {
+      "headword": "extracts",
+      "ornagai_position": 8743
+    },
+    {
+      "headword": "extracurricular",
+      "ornagai_position": 8744
+    },
+    {
+      "headword": "extradite",
+      "ornagai_position": 8745
+    },
+    {
+      "headword": "extramarital",
+      "ornagai_position": 8746
+    },
+    {
+      "headword": "extramural",
+      "ornagai_position": 8747
+    },
+    {
+      "headword": "extraneous",
+      "ornagai_position": 8748
+    },
+    {
+      "headword": "extras",
+      "ornagai_position": 8750
+    },
+    {
+      "headword": "extravagance",
+      "ornagai_position": 8751
+    },
+    {
+      "headword": "extravagant",
+      "ornagai_position": 8752
+    },
+    {
+      "headword": "extravaganza",
+      "ornagai_position": 8753
+    },
+    {
+      "headword": "extremes",
+      "ornagai_position": 8756
+    },
+    {
+      "headword": "extremism",
+      "ornagai_position": 8757
+    },
+    {
+      "headword": "extremist",
+      "ornagai_position": 8758
+    },
+    {
+      "headword": "extremity",
+      "ornagai_position": 8759
+    },
+    {
+      "headword": "extrovert",
+      "ornagai_position": 8760
+    },
+    {
+      "headword": "extrude",
+      "ornagai_position": 8761
+    },
+    {
+      "headword": "exuberant",
+      "ornagai_position": 8762
+    },
+    {
+      "headword": "exude",
+      "ornagai_position": 8763
+    },
+    {
+      "headword": "exultant",
+      "ornagai_position": 8764
+    },
+    {
+      "headword": "exultation",
+      "ornagai_position": 8765
+    },
+    {
+      "headword": "eye-catching",
+      "ornagai_position": 8767
+    },
+    {
+      "headword": "eye-opener",
+      "ornagai_position": 8768
+    },
+    {
+      "headword": "eyeball",
+      "ornagai_position": 8769
+    },
+    {
+      "headword": "eyeball to eyeball",
+      "ornagai_position": 8770
+    },
+    {
+      "headword": "eyeballs",
+      "ornagai_position": 8771
+    },
+    {
+      "headword": "eyebrow",
+      "ornagai_position": 8772
+    },
+    {
+      "headword": "eyebrown",
+      "ornagai_position": 8773
+    },
+    {
+      "headword": "eyeful",
+      "ornagai_position": 8774
+    },
+    {
+      "headword": "eyeglass",
+      "ornagai_position": 8775
+    },
+    {
+      "headword": "eyelash",
+      "ornagai_position": 8776
+    },
+    {
+      "headword": "eyelashes",
+      "ornagai_position": 8777
+    },
+    {
+      "headword": "eyelet",
+      "ornagai_position": 8778
+    },
+    {
+      "headword": "eyelid",
+      "ornagai_position": 8779
+    },
+    {
+      "headword": "eyelids",
+      "ornagai_position": 8780
+    },
+    {
+      "headword": "eyepiece",
+      "ornagai_position": 8781
+    },
+    {
+      "headword": "eyes",
+      "ornagai_position": 8782
+    },
+    {
+      "headword": "eyesight",
+      "ornagai_position": 8783
+    },
+    {
+      "headword": "eyesore",
+      "ornagai_position": 8784
+    },
+    {
+      "headword": "eyewitness",
+      "ornagai_position": 8785
+    },
+    {
+      "headword": "F",
+      "ornagai_position": 8786
+    },
+    {
+      "headword": "fa",
+      "ornagai_position": 8787
+    },
+    {
+      "headword": "fab",
+      "ornagai_position": 8788
+    },
+    {
+      "headword": "Fabian",
+      "ornagai_position": 8789
+    },
+    {
+      "headword": "fable",
+      "ornagai_position": 8790
+    },
+    {
+      "headword": "fabric",
+      "ornagai_position": 8791
+    },
+    {
+      "headword": "fabricate",
+      "ornagai_position": 8792
+    },
+    {
+      "headword": "fabrics",
+      "ornagai_position": 8793
+    },
+    {
+      "headword": "fabulous",
+      "ornagai_position": 8794
+    },
+    {
+      "headword": "faced",
+      "ornagai_position": 8796
+    },
+    {
+      "headword": "faceless",
+      "ornagai_position": 8797
+    },
+    {
+      "headword": "facer",
+      "ornagai_position": 8798
+    },
+    {
+      "headword": "faces",
+      "ornagai_position": 8799
+    },
+    {
+      "headword": "facet",
+      "ornagai_position": 8800
+    },
+    {
+      "headword": "facetious",
+      "ornagai_position": 8801
+    },
+    {
+      "headword": "facia",
+      "ornagai_position": 8802
+    },
+    {
+      "headword": "facial",
+      "ornagai_position": 8803
+    },
+    {
+      "headword": "facially",
+      "ornagai_position": 8804
+    },
+    {
+      "headword": "facile",
+      "ornagai_position": 8805
+    },
+    {
+      "headword": "facilitate",
+      "ornagai_position": 8806
+    },
+    {
+      "headword": "facilities",
+      "ornagai_position": 8807
+    },
+    {
+      "headword": "facing",
+      "ornagai_position": 8809
+    },
+    {
+      "headword": "facsimile",
+      "ornagai_position": 8810
+    },
+    {
+      "headword": "fact-finding",
+      "ornagai_position": 8812
+    },
+    {
+      "headword": "faction",
+      "ornagai_position": 8813
+    },
+    {
+      "headword": "factional",
+      "ornagai_position": 8814
+    },
+    {
+      "headword": "factitious",
+      "ornagai_position": 8815
+    },
+    {
+      "headword": "factorial",
+      "ornagai_position": 8817
+    },
+    {
+      "headword": "factories",
+      "ornagai_position": 8818
+    },
+    {
+      "headword": "factors",
+      "ornagai_position": 8819
+    },
+    {
+      "headword": "factory farm",
+      "ornagai_position": 8821
+    },
+    {
+      "headword": "factotum",
+      "ornagai_position": 8822
+    },
+    {
+      "headword": "facts",
+      "ornagai_position": 8823
+    },
+    {
+      "headword": "factual",
+      "ornagai_position": 8824
+    },
+    {
+      "headword": "faculty",
+      "ornagai_position": 8825
+    },
+    {
+      "headword": "fad",
+      "ornagai_position": 8826
+    },
+    {
+      "headword": "faddy",
+      "ornagai_position": 8827
+    },
+    {
+      "headword": "faecal",
+      "ornagai_position": 8829
+    },
+    {
+      "headword": "faeces",
+      "ornagai_position": 8830
+    },
+    {
+      "headword": "fag",
+      "ornagai_position": 8831
+    },
+    {
+      "headword": "fagged",
+      "ornagai_position": 8832
+    },
+    {
+      "headword": "faggot",
+      "ornagai_position": 8833
+    },
+    {
+      "headword": "fah",
+      "ornagai_position": 8834
+    },
+    {
+      "headword": "Fahrenheit",
+      "ornagai_position": 8835
+    },
+    {
+      "headword": "fail-safe",
+      "ornagai_position": 8837
+    },
+    {
+      "headword": "failed",
+      "ornagai_position": 8838
+    },
+    {
+      "headword": "failing",
+      "ornagai_position": 8839
+    },
+    {
+      "headword": "fails",
+      "ornagai_position": 8840
+    },
+    {
+      "headword": "fain",
+      "ornagai_position": 8842
+    },
+    {
+      "headword": "faint",
+      "ornagai_position": 8843
+    },
+    {
+      "headword": "faint-hearted",
+      "ornagai_position": 8844
+    },
+    {
+      "headword": "fainter",
+      "ornagai_position": 8845
+    },
+    {
+      "headword": "faintest",
+      "ornagai_position": 8846
+    },
+    {
+      "headword": "faintly",
+      "ornagai_position": 8847
+    },
+    {
+      "headword": "faintness",
+      "ornagai_position": 8848
+    },
+    {
+      "headword": "faints",
+      "ornagai_position": 8849
+    },
+    {
+      "headword": "fair play",
+      "ornagai_position": 8851
+    },
+    {
+      "headword": "fair's fair",
+      "ornagai_position": 8852
+    },
+    {
+      "headword": "fair-haired",
+      "ornagai_position": 8853
+    },
+    {
+      "headword": "fair-minded",
+      "ornagai_position": 8854
+    },
+    {
+      "headword": "fair-weather friend",
+      "ornagai_position": 8855
+    },
+    {
+      "headword": "fairer",
+      "ornagai_position": 8856
+    },
+    {
+      "headword": "fairest",
+      "ornagai_position": 8857
+    },
+    {
+      "headword": "fairground",
+      "ornagai_position": 8858
+    },
+    {
+      "headword": "fairness",
+      "ornagai_position": 8860
+    },
+    {
+      "headword": "fairway",
+      "ornagai_position": 8861
+    },
+    {
+      "headword": "fairy",
+      "ornagai_position": 8862
+    },
+    {
+      "headword": "fairy cake",
+      "ornagai_position": 8863
+    },
+    {
+      "headword": "fairy lights",
+      "ornagai_position": 8864
+    },
+    {
+      "headword": "fairy story",
+      "ornagai_position": 8865
+    },
+    {
+      "headword": "fairyland",
+      "ornagai_position": 8866
+    },
+    {
+      "headword": "fait accompli",
+      "ornagai_position": 8867
+    },
+    {
+      "headword": "faithful",
+      "ornagai_position": 8869
+    },
+    {
+      "headword": "faithless",
+      "ornagai_position": 8871
+    },
+    {
+      "headword": "faithlessly",
+      "ornagai_position": 8872
+    },
+    {
+      "headword": "faithlessness",
+      "ornagai_position": 8873
+    },
+    {
+      "headword": "faiths",
+      "ornagai_position": 8874
+    },
+    {
+      "headword": "fake",
+      "ornagai_position": 8875
+    },
+    {
+      "headword": "fakir",
+      "ornagai_position": 8876
+    },
+    {
+      "headword": "falcon",
+      "ornagai_position": 8877
+    },
+    {
+      "headword": "falcons",
+      "ornagai_position": 8878
+    },
+    {
+      "headword": "fall in love",
+      "ornagai_position": 8880
+    },
+    {
+      "headword": "fallacious",
+      "ornagai_position": 8881
+    },
+    {
+      "headword": "fallacy",
+      "ornagai_position": 8882
+    },
+    {
+      "headword": "fallible",
+      "ornagai_position": 8883
+    },
+    {
+      "headword": "falling",
+      "ornagai_position": 8884
+    },
+    {
+      "headword": "fallow",
+      "ornagai_position": 8885
+    },
+    {
+      "headword": "falls",
+      "ornagai_position": 8886
+    },
+    {
+      "headword": "falsehood",
+      "ornagai_position": 8888
+    },
+    {
+      "headword": "falsely",
+      "ornagai_position": 8889
+    },
+    {
+      "headword": "falseness",
+      "ornagai_position": 8890
+    },
+    {
+      "headword": "falsies",
+      "ornagai_position": 8891
+    },
+    {
+      "headword": "falsification",
+      "ornagai_position": 8892
+    },
+    {
+      "headword": "falsify",
+      "ornagai_position": 8893
+    },
+    {
+      "headword": "falsity",
+      "ornagai_position": 8894
+    },
+    {
+      "headword": "falter",
+      "ornagai_position": 8895
+    },
+    {
+      "headword": "falteringly",
+      "ornagai_position": 8896
+    },
+    {
+      "headword": "fame",
+      "ornagai_position": 8897
+    },
+    {
+      "headword": "famed",
+      "ornagai_position": 8898
+    },
+    {
+      "headword": "familiarize",
+      "ornagai_position": 8900
+    },
+    {
+      "headword": "families",
+      "ornagai_position": 8901
+    },
+    {
+      "headword": "famine",
+      "ornagai_position": 8903
+    },
+    {
+      "headword": "famished",
+      "ornagai_position": 8904
+    },
+    {
+      "headword": "fanatic",
+      "ornagai_position": 8907
+    },
+    {
+      "headword": "fancier",
+      "ornagai_position": 8908
+    },
+    {
+      "headword": "fanciful",
+      "ornagai_position": 8909
+    },
+    {
+      "headword": "fandango",
+      "ornagai_position": 8911
+    },
+    {
+      "headword": "fane",
+      "ornagai_position": 8912
+    },
+    {
+      "headword": "fanfare",
+      "ornagai_position": 8913
+    },
+    {
+      "headword": "fang",
+      "ornagai_position": 8914
+    },
+    {
+      "headword": "fans",
+      "ornagai_position": 8915
+    },
+    {
+      "headword": "fantasy",
+      "ornagai_position": 8917
+    },
+    {
+      "headword": "FAO",
+      "ornagai_position": 8918
+    },
+    {
+      "headword": "farce",
+      "ornagai_position": 8920
+    },
+    {
+      "headword": "fare",
+      "ornagai_position": 8921
+    },
+    {
+      "headword": "farewell",
+      "ornagai_position": 8922
+    },
+    {
+      "headword": "farinaceous",
+      "ornagai_position": 8923
+    },
+    {
+      "headword": "farmers",
+      "ornagai_position": 8926
+    },
+    {
+      "headword": "farmhand",
+      "ornagai_position": 8927
+    },
+    {
+      "headword": "farmhouse",
+      "ornagai_position": 8928
+    },
+    {
+      "headword": "farmhouses",
+      "ornagai_position": 8929
+    },
+    {
+      "headword": "farming",
+      "ornagai_position": 8930
+    },
+    {
+      "headword": "farms",
+      "ornagai_position": 8931
+    },
+    {
+      "headword": "farrago",
+      "ornagai_position": 8932
+    },
+    {
+      "headword": "farrier",
+      "ornagai_position": 8933
+    },
+    {
+      "headword": "farrow",
+      "ornagai_position": 8934
+    },
+    {
+      "headword": "fart",
+      "ornagai_position": 8935
+    },
+    {
+      "headword": "farther",
+      "ornagai_position": 8936
+    },
+    {
+      "headword": "farthest",
+      "ornagai_position": 8937
+    },
+    {
+      "headword": "farthing",
+      "ornagai_position": 8938
+    },
+    {
+      "headword": "fascinated",
+      "ornagai_position": 8940
+    },
+    {
+      "headword": "fascinates",
+      "ornagai_position": 8941
+    },
+    {
+      "headword": "fascinating",
+      "ornagai_position": 8942
+    },
+    {
+      "headword": "Fascism",
+      "ornagai_position": 8943
+    },
+    {
+      "headword": "fashionable",
+      "ornagai_position": 8945
+    },
+    {
+      "headword": "fashionables",
+      "ornagai_position": 8946
+    },
+    {
+      "headword": "fashions",
+      "ornagai_position": 8947
+    },
+    {
+      "headword": "fasten",
+      "ornagai_position": 8949
+    },
+    {
+      "headword": "fastened",
+      "ornagai_position": 8950
+    },
+    {
+      "headword": "fastener",
+      "ornagai_position": 8951
+    },
+    {
+      "headword": "fastening",
+      "ornagai_position": 8952
+    },
+    {
+      "headword": "fastens",
+      "ornagai_position": 8953
+    }
+  ]
+}
