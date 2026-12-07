@@ -51,7 +51,7 @@ def archived(data):
 
 
 def completed_headword_requests(data):
-    from src.build_dictionary import validate_editorial, validate_envelope
+    from src.build_dictionary import read_run_file, validate_editorial, validate_envelope
     groups = {}
     for path in sorted((Path(data)/'entries').glob('*.jsonl')):
         for line in path.read_text(encoding='utf-8').splitlines():
@@ -60,7 +60,7 @@ def completed_headword_requests(data):
                 continue
             validate_editorial(record, validate_envelope(record, 0, data), 0)
             request = record['request']
-            key = (request['input_metadata']['batch_id'], request['prompt'], record['explanation']['raw_response'], record.get('response_envelope_original') if 'response_envelope_reference' not in record else (Path(data)/'runs'/record['response_envelope_reference']).read_text(encoding='utf-8'))
+            key = (request['input_metadata']['batch_id'], request['prompt'], record['explanation']['raw_response'], record.get('response_envelope_original') if 'response_envelope_reference' not in record else read_run_file(Path(data)/'runs'/record['response_envelope_reference']))
             groups.setdefault(key, []).append(record['response_sense_index'])
     by_request = {}
     for (batch_id, prompt, raw, envelope), indexes in groups.items():

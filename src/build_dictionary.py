@@ -4,6 +4,7 @@ from contextlib import closing
 import hashlib
 import json
 import sqlite3
+from functools import lru_cache
 from pathlib import Path
 from urllib.parse import quote
 from src.import_single import validate_response
@@ -23,26 +24,48 @@ def validate_identity(record, word_set, ids, number):
         raise ValueError(f'Mismatched explanation on line {number}')
 
 
+@lru_cache(maxsize=16)
+def _read_text(path, mtime_ns, size):
+    return Path(path).read_text(encoding='utf-8')
+
+
+def read_run_file(path):
+    """Read a run file; a batch envelope is shared by every record of its batch."""
+    info = Path(path).stat()
+    return _read_text(str(path), info.st_mtime_ns, info.st_size)
+
+
+@lru_cache(maxsize=16)
+def _sha256_text(text):
+    return hashlib.sha256(text.encode('utf-8')).hexdigest()
+
+
+@lru_cache(maxsize=16)
+def _parse_envelope(text):
+    """Parse an envelope and the JSON answer inside it once. Callers must not mutate the result."""
+    envelope = json.loads(text)
+    answer = envelope.get('response', '').strip()
+    if answer.startswith('```json') and answer.endswith('```'):
+        answer = answer[7:-3].strip()
+    return envelope, json.loads(answer)
+
+
 def validate_envelope(record, number, data=None):
     explanation = record['explanation']
     reference = record.get('response_envelope_reference')
     if reference is not None:
         if data is None or Path(reference).name != reference:
             raise ValueError(f'Invalid response envelope reference on line {number}')
-        envelope_text = (Path(data)/'runs'/reference).read_text(encoding='utf-8')
+        envelope_text = read_run_file(Path(data)/'runs'/reference)
     else:
         envelope_text = record['response_envelope_original']
-    if hashlib.sha256(envelope_text.encode('utf-8')).hexdigest() != record['response_envelope_sha256']:
+    if _sha256_text(envelope_text) != record['response_envelope_sha256']:
         raise ValueError(f'Envelope checksum mismatch on line {number}')
     raw = explanation['raw_response']
     if hashlib.sha256(raw.encode('utf-8')).hexdigest() != explanation['response_sha256']:
         raise ValueError(f'Response checksum mismatch on line {number}')
     result = json.loads(raw)
-    envelope = json.loads(envelope_text)
-    answer = envelope.get('response', '').strip()
-    if answer.startswith('```json') and answer.endswith('```'):
-        answer = answer[7:-3].strip()
-    answer_result = json.loads(answer)
+    envelope, answer_result = _parse_envelope(envelope_text)
     if reference is not None:
         index = record.get('response_headword_index')
         if not isinstance(index, int) or isinstance(index, bool) or not isinstance(answer_result, list) or not 0 <= index < len(answer_result):
@@ -112,14 +135,29 @@ def validate_multisense_batch(record, original_batch, source, number):
             raise ValueError(f'Request differs from original batch on line {number}')
 
 
+@lru_cache(maxsize=8)
+def _batches_by_hash(directory, signature):
+    found = {}
+    for path in sorted(Path(directory, 'batches').glob('*.json')):
+        raw = path.read_bytes()
+        found.setdefault(hashlib.sha256(raw).hexdigest(), []).append(json.loads(raw))
+    return found
+
+
+def batches_by_hash(directory):
+    """Parsed batch files keyed by file checksum; rebuilt when any batch file changes."""
+    paths = sorted(Path(directory, 'batches').glob('*.json'))
+    signature = tuple((p.name, p.stat().st_mtime_ns, p.stat().st_size) for p in paths)
+    return _batches_by_hash(str(directory), signature)
+
+
 def validate_batch_source(record, directory, candidate_metadata, wiki_metadata, number):
     source = record['request'].get('input_metadata')
     if source and 'batch_id' in source:
-        batch_files = list((directory/'batches').glob('*.json'))
-        matches = [path for path in batch_files if hashlib.sha256(path.read_bytes()).hexdigest() == source['batch_sha256']]
-        if len(matches) != 1 or json.loads(matches[0].read_text(encoding='utf-8'))['batch_id'] != source['batch_id']:
+        matches = batches_by_hash(directory).get(source['batch_sha256'], [])
+        if len(matches) != 1 or matches[0]['batch_id'] != source['batch_id']:
             raise ValueError(f'Original batch metadata mismatch on line {number}')
-        original_batch = json.loads(matches[0].read_text(encoding='utf-8'))
+        original_batch = matches[0]
         validate_multisense_batch(record, original_batch, source, number)
         if (source['wiktionary_dump_sha256'], source['ornagai_archive_sha256']) != (candidate_metadata['wiktionary_dump_sha256'], candidate_metadata['archive_sha256']):
             raise ValueError(f'Original source snapshots differ on line {number}')
@@ -241,9 +279,13 @@ def build(directory, output):
               part_of_speech TEXT NOT NULL, english_sense TEXT NOT NULL, burmese_translation TEXT,
               original_translation TEXT, review_status TEXT NOT NULL, original_english_sense TEXT,
               usage_note TEXT, PRIMARY KEY(headword,sense_index));
-            CREATE TABLE source_provenance (headword TEXT NOT NULL, sense_index INTEGER NOT NULL,
-              request_json TEXT NOT NULL, envelope_text TEXT NOT NULL, envelope_sha256 TEXT NOT NULL,
+            CREATE TABLE response_envelopes (envelope_sha256 TEXT PRIMARY KEY, envelope_text TEXT NOT NULL);
+            CREATE TABLE source_provenance_records (headword TEXT NOT NULL, sense_index INTEGER NOT NULL,
+              request_json TEXT NOT NULL, envelope_sha256 TEXT NOT NULL REFERENCES response_envelopes(envelope_sha256),
               PRIMARY KEY(headword,sense_index), FOREIGN KEY(headword,sense_index) REFERENCES entries(headword,sense_index));
+            CREATE VIEW source_provenance AS
+              SELECT p.headword, p.sense_index, p.request_json, r.envelope_text, p.envelope_sha256
+              FROM source_provenance_records p JOIN response_envelopes r USING(envelope_sha256);
             CREATE TABLE sense_explanations (headword TEXT NOT NULL, sense_index INTEGER NOT NULL,
               burmese_sense TEXT, suggested_translation TEXT, usage_note TEXT NOT NULL,
               response_sha256 TEXT NOT NULL, raw_response TEXT NOT NULL, model TEXT NOT NULL,
@@ -256,7 +298,10 @@ def build(directory, output):
             for item in records:
                 e, x = item['entry'], item['explanation']
                 db.execute('INSERT INTO entries VALUES (?,?,?,?,?,?,?,?,?)',tuple(e[k] for k in ('headword','sense_index','part_of_speech','english_sense','burmese_translation','original_translation','review_status','original_english_sense','usage_note')))
-                db.execute('INSERT INTO source_provenance VALUES (?,?,?,?,?)', (e['headword'],e['sense_index'],json.dumps(item['request'],ensure_ascii=False),(directory/'runs'/item['response_envelope_reference']).read_text(encoding='utf-8') if 'response_envelope_reference' in item else item['response_envelope_original'],item['response_envelope_sha256']))
+                envelope_text = read_run_file(directory/'runs'/item['response_envelope_reference']) if 'response_envelope_reference' in item else item['response_envelope_original']
+                # A batch response is shared by every sense in the batch: store it once.
+                db.execute('INSERT OR IGNORE INTO response_envelopes VALUES (?,?)', (item['response_envelope_sha256'], envelope_text))
+                db.execute('INSERT INTO source_provenance_records VALUES (?,?,?,?)', (e['headword'],e['sense_index'],json.dumps(item['request'],ensure_ascii=False),item['response_envelope_sha256']))
                 db.execute('INSERT INTO sense_explanations VALUES (?,?,?,?,?,?,?,?,?)',tuple(x[k] for k in ('headword','sense_index','burmese_sense','suggested_translation','usage_note','response_sha256','raw_response','model','review_status')))
             if db.execute('PRAGMA foreign_key_check').fetchone():
                 raise ValueError('Source contains unmatched explanations')

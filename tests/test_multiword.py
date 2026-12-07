@@ -50,6 +50,8 @@ class MultiwordTests(unittest.TestCase):
         build(self.data, self.root/'dictionary.db')
         with sqlite3.connect(self.root/'dictionary.db') as db:
             self.assertEqual(db.execute('SELECT count(*) FROM source_provenance WHERE headword IN (?,?)', self.words).fetchone()[0], 2)
+            # Both senses share one stored copy of the batch response.
+            self.assertEqual(db.execute('SELECT count(*) FROM response_envelopes WHERE envelope_sha256 IN (SELECT envelope_sha256 FROM source_provenance_records WHERE headword IN (?,?))', self.words).fetchone()[0], 1)
         self.assertTrue(all(identity(word, '', '') in local_requests(self.roots) for word in self.words))
         (self.data/'runs'/'array-test-batch-envelope.json').write_text('{}')
         with self.assertRaisesRegex(ValueError, 'Envelope checksum mismatch'):

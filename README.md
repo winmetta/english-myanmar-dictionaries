@@ -44,6 +44,12 @@ python3 -m src.package_release --database dist/dictionary.db \
   --output dist/release-review
 ```
 
+The database keeps each batch's full response once in `response_envelopes`;
+`source_provenance_records` points to it by checksum, and the `source_provenance`
+view joins them, so a query still returns the request and the envelope text for
+every sense. (Storing the envelope on every sense row made the database about
+15 GB.)
+
 The builder reads every `.jsonl` file in `data/entries/`, checks identifiers,
 response checksums and matching sense inputs, and refuses to overwrite an output.
 New batch headwords obtain source information from their batch and the recorded

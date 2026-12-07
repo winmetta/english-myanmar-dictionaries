@@ -15,7 +15,8 @@ def export(database, output):
         for table, order in [('headwords', 'headword'), ('entries', 'headword, sense_index'),
                              ('sense_explanations', 'headword, sense_index')]:
             document[table] = [dict(row) for row in db.execute(f'SELECT * FROM {table} ORDER BY {order}')]
-        for table in ('generation_runs', 'generation_responses', 'source_provenance'):
+        for table in ('generation_runs', 'generation_responses', 'source_provenance',
+                      'source_provenance_records', 'response_envelopes'):
             if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (table,)).fetchone():
                 document[table] = [dict(row) for row in db.execute(f'SELECT * FROM {table} ORDER BY rowid')]
     output.parent.mkdir(parents=True, exist_ok=True)
