@@ -1,0 +1,4012 @@
+{
+  "batch_id": "2026-12-06-022",
+  "selection": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "pong",
+      "ornagai_position": 17796
+    },
+    {
+      "headword": "pooled",
+      "ornagai_position": 17798
+    },
+    {
+      "headword": "pooling",
+      "ornagai_position": 17799
+    },
+    {
+      "headword": "pools",
+      "ornagai_position": 17800
+    },
+    {
+      "headword": "poorer",
+      "ornagai_position": 17802
+    },
+    {
+      "headword": "poorest",
+      "ornagai_position": 17803
+    },
+    {
+      "headword": "popcorn",
+      "ornagai_position": 17805
+    },
+    {
+      "headword": "Pope",
+      "ornagai_position": 17806
+    },
+    {
+      "headword": "popes",
+      "ornagai_position": 17807
+    },
+    {
+      "headword": "popped",
+      "ornagai_position": 17808
+    },
+    {
+      "headword": "poppies",
+      "ornagai_position": 17809
+    },
+    {
+      "headword": "popping",
+      "ornagai_position": 17810
+    },
+    {
+      "headword": "poppy",
+      "ornagai_position": 17811
+    },
+    {
+      "headword": "pops",
+      "ornagai_position": 17812
+    },
+    {
+      "headword": "Popsicle",
+      "ornagai_position": 17813
+    },
+    {
+      "headword": "populace",
+      "ornagai_position": 17814
+    },
+    {
+      "headword": "populations",
+      "ornagai_position": 17817
+    },
+    {
+      "headword": "porcupine",
+      "ornagai_position": 17818
+    },
+    {
+      "headword": "porcupines",
+      "ornagai_position": 17819
+    },
+    {
+      "headword": "pore",
+      "ornagai_position": 17820
+    },
+    {
+      "headword": "pores",
+      "ornagai_position": 17821
+    },
+    {
+      "headword": "pork chop",
+      "ornagai_position": 17822
+    },
+    {
+      "headword": "porkling",
+      "ornagai_position": 17823
+    },
+    {
+      "headword": "portable",
+      "ornagai_position": 17825
+    },
+    {
+      "headword": "porter",
+      "ornagai_position": 17826
+    },
+    {
+      "headword": "porters",
+      "ornagai_position": 17827
+    },
+    {
+      "headword": "portfolio",
+      "ornagai_position": 17828
+    },
+    {
+      "headword": "portfolios",
+      "ornagai_position": 17829
+    },
+    {
+      "headword": "porthole",
+      "ornagai_position": 17830
+    },
+    {
+      "headword": "portion out",
+      "ornagai_position": 17832
+    },
+    {
+      "headword": "portions",
+      "ornagai_position": 17833
+    },
+    {
+      "headword": "portly",
+      "ornagai_position": 17834
+    },
+    {
+      "headword": "portmanteau word",
+      "ornagai_position": 17835
+    },
+    {
+      "headword": "portraitist",
+      "ornagai_position": 17837
+    },
+    {
+      "headword": "portraits",
+      "ornagai_position": 17838
+    },
+    {
+      "headword": "portraiture",
+      "ornagai_position": 17839
+    },
+    {
+      "headword": "portray",
+      "ornagai_position": 17840
+    },
+    {
+      "headword": "portrayal",
+      "ornagai_position": 17841
+    },
+    {
+      "headword": "portrayed",
+      "ornagai_position": 17842
+    },
+    {
+      "headword": "portraying",
+      "ornagai_position": 17843
+    },
+    {
+      "headword": "ports",
+      "ornagai_position": 17844
+    },
+    {
+      "headword": "posed",
+      "ornagai_position": 17846
+    },
+    {
+      "headword": "poser",
+      "ornagai_position": 17847
+    },
+    {
+      "headword": "poses",
+      "ornagai_position": 17848
+    },
+    {
+      "headword": "posh",
+      "ornagai_position": 17849
+    },
+    {
+      "headword": "posing",
+      "ornagai_position": 17850
+    },
+    {
+      "headword": "posit",
+      "ornagai_position": 17851
+    },
+    {
+      "headword": "positional",
+      "ornagai_position": 17853
+    },
+    {
+      "headword": "positioned",
+      "ornagai_position": 17854
+    },
+    {
+      "headword": "positioning",
+      "ornagai_position": 17855
+    },
+    {
+      "headword": "positions",
+      "ornagai_position": 17856
+    },
+    {
+      "headword": "positive discrimination",
+      "ornagai_position": 17858
+    },
+    {
+      "headword": "positively",
+      "ornagai_position": 17859
+    },
+    {
+      "headword": "positivism",
+      "ornagai_position": 17860
+    },
+    {
+      "headword": "positivist",
+      "ornagai_position": 17861
+    },
+    {
+      "headword": "posse",
+      "ornagai_position": 17862
+    },
+    {
+      "headword": "possessed",
+      "ornagai_position": 17864
+    },
+    {
+      "headword": "possessing",
+      "ornagai_position": 17865
+    },
+    {
+      "headword": "possessions",
+      "ornagai_position": 17867
+    },
+    {
+      "headword": "possessive",
+      "ornagai_position": 17868
+    },
+    {
+      "headword": "possessively",
+      "ornagai_position": 17869
+    },
+    {
+      "headword": "possessiveness",
+      "ornagai_position": 17870
+    },
+    {
+      "headword": "possessives",
+      "ornagai_position": 17871
+    },
+    {
+      "headword": "possessor",
+      "ornagai_position": 17872
+    },
+    {
+      "headword": "post office",
+      "ornagai_position": 17877
+    },
+    {
+      "headword": "post office box",
+      "ornagai_position": 17878
+    },
+    {
+      "headword": "postage",
+      "ornagai_position": 17879
+    },
+    {
+      "headword": "postal",
+      "ornagai_position": 17880
+    },
+    {
+      "headword": "postal order",
+      "ornagai_position": 17881
+    },
+    {
+      "headword": "postbag",
+      "ornagai_position": 17882
+    },
+    {
+      "headword": "postcard",
+      "ornagai_position": 17883
+    },
+    {
+      "headword": "postdate",
+      "ornagai_position": 17884
+    },
+    {
+      "headword": "posted",
+      "ornagai_position": 17885
+    },
+    {
+      "headword": "poster",
+      "ornagai_position": 17886
+    },
+    {
+      "headword": "posterior",
+      "ornagai_position": 17887
+    },
+    {
+      "headword": "posterity",
+      "ornagai_position": 17888
+    },
+    {
+      "headword": "posters",
+      "ornagai_position": 17889
+    },
+    {
+      "headword": "posthumous",
+      "ornagai_position": 17890
+    },
+    {
+      "headword": "posthumously",
+      "ornagai_position": 17891
+    },
+    {
+      "headword": "postindustrial",
+      "ornagai_position": 17892
+    },
+    {
+      "headword": "posting",
+      "ornagai_position": 17893
+    },
+    {
+      "headword": "postman",
+      "ornagai_position": 17894
+    },
+    {
+      "headword": "postmark",
+      "ornagai_position": 17895
+    },
+    {
+      "headword": "postmarked",
+      "ornagai_position": 17896
+    },
+    {
+      "headword": "postmaster",
+      "ornagai_position": 17897
+    },
+    {
+      "headword": "postmen",
+      "ornagai_position": 17898
+    },
+    {
+      "headword": "postnatal",
+      "ornagai_position": 17899
+    },
+    {
+      "headword": "postoperative",
+      "ornagai_position": 17900
+    },
+    {
+      "headword": "postponement",
+      "ornagai_position": 17901
+    },
+    {
+      "headword": "postprandial",
+      "ornagai_position": 17902
+    },
+    {
+      "headword": "posts",
+      "ornagai_position": 17903
+    },
+    {
+      "headword": "postscript",
+      "ornagai_position": 17904
+    },
+    {
+      "headword": "postulant",
+      "ornagai_position": 17905
+    },
+    {
+      "headword": "postulate",
+      "ornagai_position": 17906
+    },
+    {
+      "headword": "posture",
+      "ornagai_position": 17907
+    },
+    {
+      "headword": "posturing",
+      "ornagai_position": 17908
+    },
+    {
+      "headword": "postwar",
+      "ornagai_position": 17909
+    },
+    {
+      "headword": "posy",
+      "ornagai_position": 17910
+    },
+    {
+      "headword": "pot holder",
+      "ornagai_position": 17912
+    },
+    {
+      "headword": "pot plant",
+      "ornagai_position": 17913
+    },
+    {
+      "headword": "pot-bellied",
+      "ornagai_position": 17914
+    },
+    {
+      "headword": "pot-belly",
+      "ornagai_position": 17915
+    },
+    {
+      "headword": "pot-boiler",
+      "ornagai_position": 17916
+    },
+    {
+      "headword": "pot-shot",
+      "ornagai_position": 17917
+    },
+    {
+      "headword": "potatos",
+      "ornagai_position": 17919
+    },
+    {
+      "headword": "potentials",
+      "ornagai_position": 17922
+    },
+    {
+      "headword": "pots",
+      "ornagai_position": 17923
+    },
+    {
+      "headword": "potted",
+      "ornagai_position": 17924
+    },
+    {
+      "headword": "potting",
+      "ornagai_position": 17925
+    },
+    {
+      "headword": "potting shed",
+      "ornagai_position": 17926
+    },
+    {
+      "headword": "poulterer",
+      "ornagai_position": 17927
+    },
+    {
+      "headword": "poulterers",
+      "ornagai_position": 17928
+    },
+    {
+      "headword": "poultry",
+      "ornagai_position": 17929
+    },
+    {
+      "headword": "pounded",
+      "ornagai_position": 17931
+    },
+    {
+      "headword": "pounding",
+      "ornagai_position": 17932
+    },
+    {
+      "headword": "pounds",
+      "ornagai_position": 17933
+    },
+    {
+      "headword": "poured",
+      "ornagai_position": 17935
+    },
+    {
+      "headword": "pouring",
+      "ornagai_position": 17936
+    },
+    {
+      "headword": "pout",
+      "ornagai_position": 17937
+    },
+    {
+      "headword": "pouted",
+      "ornagai_position": 17938
+    },
+    {
+      "headword": "pouting",
+      "ornagai_position": 17939
+    },
+    {
+      "headword": "poverty-stricken",
+      "ornagai_position": 17941
+    },
+    {
+      "headword": "powder",
+      "ornagai_position": 17942
+    },
+    {
+      "headword": "powdered",
+      "ornagai_position": 17943
+    },
+    {
+      "headword": "powdered sugar",
+      "ornagai_position": 17944
+    },
+    {
+      "headword": "powdering",
+      "ornagai_position": 17945
+    },
+    {
+      "headword": "powders",
+      "ornagai_position": 17946
+    },
+    {
+      "headword": "powered",
+      "ornagai_position": 17948
+    },
+    {
+      "headword": "powering",
+      "ornagai_position": 17950
+    },
+    {
+      "headword": "powers",
+      "ornagai_position": 17951
+    },
+    {
+      "headword": "pox",
+      "ornagai_position": 17952
+    },
+    {
+      "headword": "poxes",
+      "ornagai_position": 17953
+    },
+    {
+      "headword": "practically",
+      "ornagai_position": 17955
+    },
+    {
+      "headword": "practiced",
+      "ornagai_position": 17957
+    },
+    {
+      "headword": "practices",
+      "ornagai_position": 17958
+    },
+    {
+      "headword": "practicing",
+      "ornagai_position": 17959
+    },
+    {
+      "headword": "practise",
+      "ornagai_position": 17960
+    },
+    {
+      "headword": "practised",
+      "ornagai_position": 17961
+    },
+    {
+      "headword": "practising",
+      "ornagai_position": 17962
+    },
+    {
+      "headword": "pragmatic",
+      "ornagai_position": 17963
+    },
+    {
+      "headword": "praised",
+      "ornagai_position": 17965
+    },
+    {
+      "headword": "praises",
+      "ornagai_position": 17966
+    },
+    {
+      "headword": "praising",
+      "ornagai_position": 17967
+    },
+    {
+      "headword": "prawn",
+      "ornagai_position": 17968
+    },
+    {
+      "headword": "prawn chips",
+      "ornagai_position": 17969
+    },
+    {
+      "headword": "prawns",
+      "ornagai_position": 17970
+    },
+    {
+      "headword": "prayer",
+      "ornagai_position": 17971
+    },
+    {
+      "headword": "prayers",
+      "ornagai_position": 17972
+    },
+    {
+      "headword": "praying mantis",
+      "ornagai_position": 17973
+    },
+    {
+      "headword": "pre-eminently",
+      "ornagai_position": 17974
+    },
+    {
+      "headword": "preach",
+      "ornagai_position": 17975
+    },
+    {
+      "headword": "preaching",
+      "ornagai_position": 17976
+    },
+    {
+      "headword": "precaution",
+      "ornagai_position": 17977
+    },
+    {
+      "headword": "precede",
+      "ornagai_position": 17978
+    },
+    {
+      "headword": "preceded",
+      "ornagai_position": 17979
+    },
+    {
+      "headword": "precedence",
+      "ornagai_position": 17980
+    },
+    {
+      "headword": "precedent",
+      "ornagai_position": 17981
+    },
+    {
+      "headword": "preceding",
+      "ornagai_position": 17982
+    },
+    {
+      "headword": "precept",
+      "ornagai_position": 17983
+    },
+    {
+      "headword": "precinct",
+      "ornagai_position": 17984
+    },
+    {
+      "headword": "precious",
+      "ornagai_position": 17985
+    },
+    {
+      "headword": "preciousness",
+      "ornagai_position": 17986
+    },
+    {
+      "headword": "precipice",
+      "ornagai_position": 17987
+    },
+    {
+      "headword": "precipitate",
+      "ornagai_position": 17988
+    },
+    {
+      "headword": "precipitation",
+      "ornagai_position": 17989
+    },
+    {
+      "headword": "precipitous",
+      "ornagai_position": 17990
+    },
+    {
+      "headword": "precis",
+      "ornagai_position": 17991
+    },
+    {
+      "headword": "preclude",
+      "ornagai_position": 17994
+    },
+    {
+      "headword": "precocious",
+      "ornagai_position": 17995
+    },
+    {
+      "headword": "preconceived",
+      "ornagai_position": 17996
+    },
+    {
+      "headword": "preconception",
+      "ornagai_position": 17997
+    },
+    {
+      "headword": "precondition",
+      "ornagai_position": 17998
+    },
+    {
+      "headword": "precursor",
+      "ornagai_position": 17999
+    },
+    {
+      "headword": "predate",
+      "ornagai_position": 18000
+    },
+    {
+      "headword": "predator",
+      "ornagai_position": 18001
+    },
+    {
+      "headword": "predators",
+      "ornagai_position": 18002
+    },
+    {
+      "headword": "predatory",
+      "ornagai_position": 18003
+    },
+    {
+      "headword": "predecease",
+      "ornagai_position": 18004
+    },
+    {
+      "headword": "predecessor",
+      "ornagai_position": 18005
+    },
+    {
+      "headword": "predestination",
+      "ornagai_position": 18006
+    },
+    {
+      "headword": "predestined",
+      "ornagai_position": 18007
+    },
+    {
+      "headword": "predetermine",
+      "ornagai_position": 18008
+    },
+    {
+      "headword": "predeterminer",
+      "ornagai_position": 18009
+    },
+    {
+      "headword": "predicament",
+      "ornagai_position": 18010
+    },
+    {
+      "headword": "predicate",
+      "ornagai_position": 18011
+    },
+    {
+      "headword": "predictable",
+      "ornagai_position": 18013
+    },
+    {
+      "headword": "predicted",
+      "ornagai_position": 18014
+    },
+    {
+      "headword": "predicting",
+      "ornagai_position": 18015
+    },
+    {
+      "headword": "prediction",
+      "ornagai_position": 18016
+    },
+    {
+      "headword": "predictions",
+      "ornagai_position": 18017
+    },
+    {
+      "headword": "predictive",
+      "ornagai_position": 18018
+    },
+    {
+      "headword": "predictor",
+      "ornagai_position": 18019
+    },
+    {
+      "headword": "predilection",
+      "ornagai_position": 18020
+    },
+    {
+      "headword": "predispose",
+      "ornagai_position": 18021
+    },
+    {
+      "headword": "predisposition",
+      "ornagai_position": 18022
+    },
+    {
+      "headword": "predominance",
+      "ornagai_position": 18023
+    },
+    {
+      "headword": "predominant",
+      "ornagai_position": 18024
+    },
+    {
+      "headword": "predominantly",
+      "ornagai_position": 18025
+    },
+    {
+      "headword": "predominate",
+      "ornagai_position": 18026
+    },
+    {
+      "headword": "preen",
+      "ornagai_position": 18027
+    },
+    {
+      "headword": "pref",
+      "ornagai_position": 18028
+    },
+    {
+      "headword": "prefab",
+      "ornagai_position": 18029
+    },
+    {
+      "headword": "prefabricated",
+      "ornagai_position": 18030
+    },
+    {
+      "headword": "preface",
+      "ornagai_position": 18031
+    },
+    {
+      "headword": "prefatory",
+      "ornagai_position": 18032
+    },
+    {
+      "headword": "prefect",
+      "ornagai_position": 18033
+    },
+    {
+      "headword": "prefecture",
+      "ornagai_position": 18034
+    },
+    {
+      "headword": "preferably",
+      "ornagai_position": 18036
+    },
+    {
+      "headword": "preference shares",
+      "ornagai_position": 18038
+    },
+    {
+      "headword": "preferences",
+      "ornagai_position": 18039
+    },
+    {
+      "headword": "preferential",
+      "ornagai_position": 18040
+    },
+    {
+      "headword": "preferment",
+      "ornagai_position": 18041
+    },
+    {
+      "headword": "preferred",
+      "ornagai_position": 18042
+    },
+    {
+      "headword": "preferring",
+      "ornagai_position": 18043
+    },
+    {
+      "headword": "prefigure",
+      "ornagai_position": 18044
+    },
+    {
+      "headword": "prefix",
+      "ornagai_position": 18045
+    },
+    {
+      "headword": "prefixed",
+      "ornagai_position": 18046
+    },
+    {
+      "headword": "prefixes",
+      "ornagai_position": 18047
+    },
+    {
+      "headword": "prefixing",
+      "ornagai_position": 18048
+    },
+    {
+      "headword": "preheat",
+      "ornagai_position": 18051
+    },
+    {
+      "headword": "prehensile",
+      "ornagai_position": 18052
+    },
+    {
+      "headword": "prehistoric",
+      "ornagai_position": 18053
+    },
+    {
+      "headword": "prehistory",
+      "ornagai_position": 18054
+    },
+    {
+      "headword": "prejudge",
+      "ornagai_position": 18055
+    },
+    {
+      "headword": "prejudice",
+      "ornagai_position": 18056
+    },
+    {
+      "headword": "premia",
+      "ornagai_position": 18057
+    },
+    {
+      "headword": "premises",
+      "ornagai_position": 18059
+    },
+    {
+      "headword": "premium",
+      "ornagai_position": 18060
+    },
+    {
+      "headword": "premiums",
+      "ornagai_position": 18061
+    },
+    {
+      "headword": "preparations",
+      "ornagai_position": 18063
+    },
+    {
+      "headword": "prepared",
+      "ornagai_position": 18065
+    },
+    {
+      "headword": "preparing",
+      "ornagai_position": 18066
+    },
+    {
+      "headword": "preposition",
+      "ornagai_position": 18067
+    },
+    {
+      "headword": "prepositions",
+      "ornagai_position": 18068
+    },
+    {
+      "headword": "prerogative",
+      "ornagai_position": 18069
+    },
+    {
+      "headword": "prerogatives",
+      "ornagai_position": 18070
+    },
+    {
+      "headword": "prescribe",
+      "ornagai_position": 18071
+    },
+    {
+      "headword": "prescribed",
+      "ornagai_position": 18072
+    },
+    {
+      "headword": "prescribing",
+      "ornagai_position": 18073
+    },
+    {
+      "headword": "presences",
+      "ornagai_position": 18075
+    },
+    {
+      "headword": "presentations",
+      "ornagai_position": 18078
+    },
+    {
+      "headword": "presented",
+      "ornagai_position": 18079
+    },
+    {
+      "headword": "presenting",
+      "ornagai_position": 18080
+    },
+    {
+      "headword": "presents",
+      "ornagai_position": 18081
+    },
+    {
+      "headword": "preserved",
+      "ornagai_position": 18083
+    },
+    {
+      "headword": "preserving",
+      "ornagai_position": 18084
+    },
+    {
+      "headword": "preside",
+      "ornagai_position": 18085
+    },
+    {
+      "headword": "presidency",
+      "ornagai_position": 18086
+    },
+    {
+      "headword": "presidents",
+      "ornagai_position": 18088
+    },
+    {
+      "headword": "presidium",
+      "ornagai_position": 18089
+    },
+    {
+      "headword": "pressed",
+      "ornagai_position": 18091
+    },
+    {
+      "headword": "presses",
+      "ornagai_position": 18092
+    },
+    {
+      "headword": "pressing",
+      "ornagai_position": 18093
+    },
+    {
+      "headword": "pressures",
+      "ornagai_position": 18095
+    },
+    {
+      "headword": "presto",
+      "ornagai_position": 18096
+    },
+    {
+      "headword": "presumable",
+      "ornagai_position": 18097
+    },
+    {
+      "headword": "presume",
+      "ornagai_position": 18099
+    },
+    {
+      "headword": "presumed",
+      "ornagai_position": 18100
+    },
+    {
+      "headword": "presuming",
+      "ornagai_position": 18101
+    },
+    {
+      "headword": "presumption",
+      "ornagai_position": 18102
+    },
+    {
+      "headword": "presumptive",
+      "ornagai_position": 18103
+    },
+    {
+      "headword": "presumptuous",
+      "ornagai_position": 18104
+    },
+    {
+      "headword": "presuppose",
+      "ornagai_position": 18105
+    },
+    {
+      "headword": "presupposition",
+      "ornagai_position": 18106
+    },
+    {
+      "headword": "pretence",
+      "ornagai_position": 18107
+    },
+    {
+      "headword": "pretended",
+      "ornagai_position": 18109
+    },
+    {
+      "headword": "pretender",
+      "ornagai_position": 18110
+    },
+    {
+      "headword": "pretending",
+      "ornagai_position": 18111
+    },
+    {
+      "headword": "pretension",
+      "ornagai_position": 18112
+    },
+    {
+      "headword": "pretentious",
+      "ornagai_position": 18113
+    },
+    {
+      "headword": "preternatural",
+      "ornagai_position": 18114
+    },
+    {
+      "headword": "pretext",
+      "ornagai_position": 18115
+    },
+    {
+      "headword": "prettify",
+      "ornagai_position": 18116
+    },
+    {
+      "headword": "prettily",
+      "ornagai_position": 18117
+    },
+    {
+      "headword": "prettiness",
+      "ornagai_position": 18118
+    },
+    {
+      "headword": "pretty much",
+      "ornagai_position": 18120
+    },
+    {
+      "headword": "pretzel",
+      "ornagai_position": 18121
+    },
+    {
+      "headword": "prevail",
+      "ornagai_position": 18122
+    },
+    {
+      "headword": "prevalence",
+      "ornagai_position": 18123
+    },
+    {
+      "headword": "prevalent",
+      "ornagai_position": 18124
+    },
+    {
+      "headword": "prevaricate",
+      "ornagai_position": 18125
+    },
+    {
+      "headword": "prevarication",
+      "ornagai_position": 18126
+    },
+    {
+      "headword": "preventable",
+      "ornagai_position": 18128
+    },
+    {
+      "headword": "prevented",
+      "ornagai_position": 18129
+    },
+    {
+      "headword": "preventing",
+      "ornagai_position": 18130
+    },
+    {
+      "headword": "prevention",
+      "ornagai_position": 18131
+    },
+    {
+      "headword": "prevention is better than cure",
+      "ornagai_position": 18132
+    },
+    {
+      "headword": "preventive",
+      "ornagai_position": 18133
+    },
+    {
+      "headword": "preview",
+      "ornagai_position": 18134
+    },
+    {
+      "headword": "prey",
+      "ornagai_position": 18137
+    },
+    {
+      "headword": "preyed",
+      "ornagai_position": 18138
+    },
+    {
+      "headword": "preying",
+      "ornagai_position": 18139
+    },
+    {
+      "headword": "price war",
+      "ornagai_position": 18141
+    },
+    {
+      "headword": "priced",
+      "ornagai_position": 18142
+    },
+    {
+      "headword": "priceless",
+      "ornagai_position": 18143
+    },
+    {
+      "headword": "prices",
+      "ornagai_position": 18144
+    },
+    {
+      "headword": "pricey",
+      "ornagai_position": 18145
+    },
+    {
+      "headword": "pricing",
+      "ornagai_position": 18146
+    },
+    {
+      "headword": "prick",
+      "ornagai_position": 18147
+    },
+    {
+      "headword": "prick out",
+      "ornagai_position": 18148
+    },
+    {
+      "headword": "prickle",
+      "ornagai_position": 18149
+    },
+    {
+      "headword": "prickly",
+      "ornagai_position": 18150
+    },
+    {
+      "headword": "prickly heat",
+      "ornagai_position": 18151
+    },
+    {
+      "headword": "prickly pear",
+      "ornagai_position": 18152
+    },
+    {
+      "headword": "pride of place",
+      "ornagai_position": 18154
+    },
+    {
+      "headword": "prides",
+      "ornagai_position": 18155
+    },
+    {
+      "headword": "priest",
+      "ornagai_position": 18156
+    },
+    {
+      "headword": "priestly",
+      "ornagai_position": 18157
+    },
+    {
+      "headword": "priests",
+      "ornagai_position": 18158
+    },
+    {
+      "headword": "prig",
+      "ornagai_position": 18159
+    },
+    {
+      "headword": "priggish",
+      "ornagai_position": 18160
+    },
+    {
+      "headword": "prim",
+      "ornagai_position": 18161
+    },
+    {
+      "headword": "prima",
+      "ornagai_position": 18162
+    },
+    {
+      "headword": "primacy",
+      "ornagai_position": 18163
+    },
+    {
+      "headword": "primal",
+      "ornagai_position": 18164
+    },
+    {
+      "headword": "primary education",
+      "ornagai_position": 18167
+    },
+    {
+      "headword": "primary school",
+      "ornagai_position": 18168
+    },
+    {
+      "headword": "primate",
+      "ornagai_position": 18169
+    },
+    {
+      "headword": "prime minister",
+      "ornagai_position": 18171
+    },
+    {
+      "headword": "prime mover",
+      "ornagai_position": 18172
+    },
+    {
+      "headword": "prime number",
+      "ornagai_position": 18173
+    },
+    {
+      "headword": "prime the pump",
+      "ornagai_position": 18174
+    },
+    {
+      "headword": "prime time",
+      "ornagai_position": 18175
+    },
+    {
+      "headword": "primer",
+      "ornagai_position": 18176
+    },
+    {
+      "headword": "primeval",
+      "ornagai_position": 18177
+    },
+    {
+      "headword": "primitive",
+      "ornagai_position": 18178
+    },
+    {
+      "headword": "primitives",
+      "ornagai_position": 18179
+    },
+    {
+      "headword": "primly",
+      "ornagai_position": 18180
+    },
+    {
+      "headword": "primogeniture",
+      "ornagai_position": 18181
+    },
+    {
+      "headword": "primrose",
+      "ornagai_position": 18182
+    },
+    {
+      "headword": "primula",
+      "ornagai_position": 18183
+    },
+    {
+      "headword": "Primus",
+      "ornagai_position": 18184
+    },
+    {
+      "headword": "prince",
+      "ornagai_position": 18185
+    },
+    {
+      "headword": "princely",
+      "ornagai_position": 18186
+    },
+    {
+      "headword": "princes",
+      "ornagai_position": 18187
+    },
+    {
+      "headword": "princess",
+      "ornagai_position": 18188
+    },
+    {
+      "headword": "Princess Royal",
+      "ornagai_position": 18189
+    },
+    {
+      "headword": "principal parts",
+      "ornagai_position": 18191
+    },
+    {
+      "headword": "principality",
+      "ornagai_position": 18192
+    },
+    {
+      "headword": "principally",
+      "ornagai_position": 18193
+    },
+    {
+      "headword": "principals",
+      "ornagai_position": 18194
+    },
+    {
+      "headword": "principled",
+      "ornagai_position": 18196
+    },
+    {
+      "headword": "printed",
+      "ornagai_position": 18198
+    },
+    {
+      "headword": "printers",
+      "ornagai_position": 18200
+    },
+    {
+      "headword": "printing",
+      "ornagai_position": 18201
+    },
+    {
+      "headword": "printings",
+      "ornagai_position": 18202
+    },
+    {
+      "headword": "prints",
+      "ornagai_position": 18203
+    },
+    {
+      "headword": "prioress",
+      "ornagai_position": 18205
+    },
+    {
+      "headword": "priors",
+      "ornagai_position": 18207
+    },
+    {
+      "headword": "prisoner of war",
+      "ornagai_position": 18210
+    },
+    {
+      "headword": "prisoners",
+      "ornagai_position": 18211
+    },
+    {
+      "headword": "prisons",
+      "ornagai_position": 18212
+    },
+    {
+      "headword": "privately",
+      "ornagai_position": 18214
+    },
+    {
+      "headword": "privates",
+      "ornagai_position": 18215
+    },
+    {
+      "headword": "privatization",
+      "ornagai_position": 18216
+    },
+    {
+      "headword": "privatizations",
+      "ornagai_position": 18217
+    },
+    {
+      "headword": "privileged",
+      "ornagai_position": 18219
+    },
+    {
+      "headword": "privileges",
+      "ornagai_position": 18220
+    },
+    {
+      "headword": "prized",
+      "ornagai_position": 18222
+    },
+    {
+      "headword": "prizes",
+      "ornagai_position": 18223
+    },
+    {
+      "headword": "prizing",
+      "ornagai_position": 18224
+    },
+    {
+      "headword": "probable",
+      "ornagai_position": 18226
+    },
+    {
+      "headword": "probate",
+      "ornagai_position": 18228
+    },
+    {
+      "headword": "probates",
+      "ornagai_position": 18229
+    },
+    {
+      "headword": "probe",
+      "ornagai_position": 18230
+    },
+    {
+      "headword": "problems",
+      "ornagai_position": 18232
+    },
+    {
+      "headword": "procedures",
+      "ornagai_position": 18234
+    },
+    {
+      "headword": "proceeding",
+      "ornagai_position": 18236
+    },
+    {
+      "headword": "proceedings",
+      "ornagai_position": 18237
+    },
+    {
+      "headword": "processed",
+      "ornagai_position": 18239
+    },
+    {
+      "headword": "processes",
+      "ornagai_position": 18240
+    },
+    {
+      "headword": "processing",
+      "ornagai_position": 18241
+    },
+    {
+      "headword": "proclamation",
+      "ornagai_position": 18242
+    },
+    {
+      "headword": "procrastinate",
+      "ornagai_position": 18243
+    },
+    {
+      "headword": "produced",
+      "ornagai_position": 18245
+    },
+    {
+      "headword": "producers",
+      "ornagai_position": 18247
+    },
+    {
+      "headword": "produces",
+      "ornagai_position": 18248
+    },
+    {
+      "headword": "producing",
+      "ornagai_position": 18249
+    },
+    {
+      "headword": "productions",
+      "ornagai_position": 18252
+    },
+    {
+      "headword": "productivity",
+      "ornagai_position": 18253
+    },
+    {
+      "headword": "products",
+      "ornagai_position": 18254
+    },
+    {
+      "headword": "professionals",
+      "ornagai_position": 18257
+    },
+    {
+      "headword": "professions",
+      "ornagai_position": 18258
+    },
+    {
+      "headword": "professors",
+      "ornagai_position": 18260
+    },
+    {
+      "headword": "profiled",
+      "ornagai_position": 18262
+    },
+    {
+      "headword": "profiling",
+      "ornagai_position": 18263
+    },
+    {
+      "headword": "profitable",
+      "ornagai_position": 18265
+    },
+    {
+      "headword": "profiteer",
+      "ornagai_position": 18266
+    },
+    {
+      "headword": "profiteering",
+      "ornagai_position": 18267
+    },
+    {
+      "headword": "profiterole",
+      "ornagai_position": 18268
+    },
+    {
+      "headword": "profits",
+      "ornagai_position": 18269
+    },
+    {
+      "headword": "profligacy",
+      "ornagai_position": 18270
+    },
+    {
+      "headword": "profligate",
+      "ornagai_position": 18271
+    },
+    {
+      "headword": "profound",
+      "ornagai_position": 18272
+    },
+    {
+      "headword": "profoundly",
+      "ornagai_position": 18273
+    },
+    {
+      "headword": "profundity",
+      "ornagai_position": 18274
+    },
+    {
+      "headword": "profuse",
+      "ornagai_position": 18275
+    },
+    {
+      "headword": "profusely",
+      "ornagai_position": 18276
+    },
+    {
+      "headword": "profusion",
+      "ornagai_position": 18277
+    },
+    {
+      "headword": "progenitor",
+      "ornagai_position": 18278
+    },
+    {
+      "headword": "progeny",
+      "ornagai_position": 18279
+    },
+    {
+      "headword": "progesterone",
+      "ornagai_position": 18280
+    },
+    {
+      "headword": "prognostication",
+      "ornagai_position": 18281
+    },
+    {
+      "headword": "programm",
+      "ornagai_position": 18283
+    },
+    {
+      "headword": "programmable",
+      "ornagai_position": 18284
+    },
+    {
+      "headword": "programme",
+      "ornagai_position": 18285
+    },
+    {
+      "headword": "programme music",
+      "ornagai_position": 18286
+    },
+    {
+      "headword": "programmed",
+      "ornagai_position": 18287
+    },
+    {
+      "headword": "programmer",
+      "ornagai_position": 18288
+    },
+    {
+      "headword": "programmes",
+      "ornagai_position": 18289
+    },
+    {
+      "headword": "programming",
+      "ornagai_position": 18290
+    },
+    {
+      "headword": "programs",
+      "ornagai_position": 18291
+    },
+    {
+      "headword": "progressed",
+      "ornagai_position": 18293
+    },
+    {
+      "headword": "progresses",
+      "ornagai_position": 18294
+    },
+    {
+      "headword": "progressing",
+      "ornagai_position": 18295
+    },
+    {
+      "headword": "progression",
+      "ornagai_position": 18296
+    },
+    {
+      "headword": "progressive",
+      "ornagai_position": 18297
+    },
+    {
+      "headword": "progressively",
+      "ornagai_position": 18298
+    },
+    {
+      "headword": "progressivism",
+      "ornagai_position": 18299
+    },
+    {
+      "headword": "prohibit",
+      "ornagai_position": 18300
+    },
+    {
+      "headword": "prohibition",
+      "ornagai_position": 18301
+    },
+    {
+      "headword": "prohibitionist",
+      "ornagai_position": 18302
+    },
+    {
+      "headword": "prohibitive",
+      "ornagai_position": 18303
+    },
+    {
+      "headword": "prohibitively",
+      "ornagai_position": 18304
+    },
+    {
+      "headword": "projectile",
+      "ornagai_position": 18306
+    },
+    {
+      "headword": "projection",
+      "ornagai_position": 18307
+    },
+    {
+      "headword": "projectionist",
+      "ornagai_position": 18308
+    },
+    {
+      "headword": "projector",
+      "ornagai_position": 18309
+    },
+    {
+      "headword": "projects",
+      "ornagai_position": 18310
+    },
+    {
+      "headword": "prolapse",
+      "ornagai_position": 18311
+    },
+    {
+      "headword": "prolapsed",
+      "ornagai_position": 18312
+    },
+    {
+      "headword": "proletarian",
+      "ornagai_position": 18313
+    },
+    {
+      "headword": "proletariat",
+      "ornagai_position": 18314
+    },
+    {
+      "headword": "proliferate",
+      "ornagai_position": 18315
+    },
+    {
+      "headword": "proliferation",
+      "ornagai_position": 18316
+    },
+    {
+      "headword": "prolific",
+      "ornagai_position": 18317
+    },
+    {
+      "headword": "prologue",
+      "ornagai_position": 18318
+    },
+    {
+      "headword": "prolong",
+      "ornagai_position": 18319
+    },
+    {
+      "headword": "prolongation",
+      "ornagai_position": 18320
+    },
+    {
+      "headword": "prolonged",
+      "ornagai_position": 18321
+    },
+    {
+      "headword": "prom",
+      "ornagai_position": 18322
+    },
+    {
+      "headword": "promenade",
+      "ornagai_position": 18323
+    },
+    {
+      "headword": "promenade concert",
+      "ornagai_position": 18324
+    },
+    {
+      "headword": "prominence",
+      "ornagai_position": 18325
+    },
+    {
+      "headword": "prominent",
+      "ornagai_position": 18326
+    },
+    {
+      "headword": "prominently",
+      "ornagai_position": 18327
+    },
+    {
+      "headword": "promiscuous",
+      "ornagai_position": 18328
+    },
+    {
+      "headword": "promise the earth",
+      "ornagai_position": 18330
+    },
+    {
+      "headword": "promised",
+      "ornagai_position": 18331
+    },
+    {
+      "headword": "promises",
+      "ornagai_position": 18332
+    },
+    {
+      "headword": "promising",
+      "ornagai_position": 18333
+    },
+    {
+      "headword": "promisingly",
+      "ornagai_position": 18334
+    },
+    {
+      "headword": "promisor",
+      "ornagai_position": 18335
+    },
+    {
+      "headword": "promissory",
+      "ornagai_position": 18336
+    },
+    {
+      "headword": "promontory",
+      "ornagai_position": 18337
+    },
+    {
+      "headword": "promoted",
+      "ornagai_position": 18339
+    },
+    {
+      "headword": "promoter",
+      "ornagai_position": 18340
+    },
+    {
+      "headword": "promoting",
+      "ornagai_position": 18341
+    },
+    {
+      "headword": "promotional",
+      "ornagai_position": 18343
+    },
+    {
+      "headword": "promotions",
+      "ornagai_position": 18344
+    },
+    {
+      "headword": "prompted",
+      "ornagai_position": 18346
+    },
+    {
+      "headword": "prompter",
+      "ornagai_position": 18347
+    },
+    {
+      "headword": "prompting",
+      "ornagai_position": 18348
+    },
+    {
+      "headword": "promptly",
+      "ornagai_position": 18349
+    },
+    {
+      "headword": "promulgate",
+      "ornagai_position": 18350
+    },
+    {
+      "headword": "promulgation",
+      "ornagai_position": 18351
+    },
+    {
+      "headword": "prone",
+      "ornagai_position": 18352
+    },
+    {
+      "headword": "proneness",
+      "ornagai_position": 18353
+    },
+    {
+      "headword": "prong",
+      "ornagai_position": 18354
+    },
+    {
+      "headword": "pronominal",
+      "ornagai_position": 18355
+    },
+    {
+      "headword": "pronoun",
+      "ornagai_position": 18356
+    },
+    {
+      "headword": "pronounce",
+      "ornagai_position": 18357
+    },
+    {
+      "headword": "pronounceable",
+      "ornagai_position": 18358
+    },
+    {
+      "headword": "pronounced",
+      "ornagai_position": 18359
+    },
+    {
+      "headword": "pronouncement",
+      "ornagai_position": 18360
+    },
+    {
+      "headword": "pronouncing",
+      "ornagai_position": 18361
+    },
+    {
+      "headword": "pronouns",
+      "ornagai_position": 18362
+    },
+    {
+      "headword": "pronunciation",
+      "ornagai_position": 18363
+    },
+    {
+      "headword": "proof-reader",
+      "ornagai_position": 18365
+    },
+    {
+      "headword": "proofed",
+      "ornagai_position": 18366
+    },
+    {
+      "headword": "proofing",
+      "ornagai_position": 18367
+    },
+    {
+      "headword": "proofread",
+      "ornagai_position": 18368
+    },
+    {
+      "headword": "proofreader",
+      "ornagai_position": 18369
+    },
+    {
+      "headword": "proofs",
+      "ornagai_position": 18370
+    },
+    {
+      "headword": "prop",
+      "ornagai_position": 18371
+    },
+    {
+      "headword": "property law",
+      "ornagai_position": 18375
+    },
+    {
+      "headword": "proportions",
+      "ornagai_position": 18377
+    },
+    {
+      "headword": "proposals",
+      "ornagai_position": 18379
+    },
+    {
+      "headword": "proposed",
+      "ornagai_position": 18381
+    },
+    {
+      "headword": "proposing",
+      "ornagai_position": 18382
+    },
+    {
+      "headword": "prose",
+      "ornagai_position": 18383
+    },
+    {
+      "headword": "prosecute",
+      "ornagai_position": 18384
+    },
+    {
+      "headword": "prosecution",
+      "ornagai_position": 18385
+    },
+    {
+      "headword": "prospects",
+      "ornagai_position": 18387
+    },
+    {
+      "headword": "prostitution",
+      "ornagai_position": 18388
+    },
+    {
+      "headword": "protected",
+      "ornagai_position": 18390
+    },
+    {
+      "headword": "protecting",
+      "ornagai_position": 18391
+    },
+    {
+      "headword": "protections",
+      "ornagai_position": 18393
+    },
+    {
+      "headword": "proteins",
+      "ornagai_position": 18395
+    },
+    {
+      "headword": "protested",
+      "ornagai_position": 18397
+    },
+    {
+      "headword": "protester",
+      "ornagai_position": 18398
+    },
+    {
+      "headword": "protesters",
+      "ornagai_position": 18399
+    },
+    {
+      "headword": "protesting",
+      "ornagai_position": 18400
+    },
+    {
+      "headword": "protocol",
+      "ornagai_position": 18401
+    },
+    {
+      "headword": "protocols",
+      "ornagai_position": 18402
+    },
+    {
+      "headword": "proton",
+      "ornagai_position": 18403
+    },
+    {
+      "headword": "protractor",
+      "ornagai_position": 18404
+    },
+    {
+      "headword": "protractors",
+      "ornagai_position": 18405
+    },
+    {
+      "headword": "protrude",
+      "ornagai_position": 18406
+    },
+    {
+      "headword": "protuberance",
+      "ornagai_position": 18407
+    },
+    {
+      "headword": "protuberant",
+      "ornagai_position": 18408
+    },
+    {
+      "headword": "proudly",
+      "ornagai_position": 18410
+    },
+    {
+      "headword": "provable",
+      "ornagai_position": 18411
+    },
+    {
+      "headword": "proved",
+      "ornagai_position": 18413
+    },
+    {
+      "headword": "proven",
+      "ornagai_position": 18414
+    },
+    {
+      "headword": "provender",
+      "ornagai_position": 18415
+    },
+    {
+      "headword": "proverb",
+      "ornagai_position": 18416
+    },
+    {
+      "headword": "proverbial",
+      "ornagai_position": 18417
+    },
+    {
+      "headword": "provided",
+      "ornagai_position": 18419
+    },
+    {
+      "headword": "providence",
+      "ornagai_position": 18420
+    },
+    {
+      "headword": "provident",
+      "ornagai_position": 18421
+    },
+    {
+      "headword": "providential",
+      "ornagai_position": 18422
+    },
+    {
+      "headword": "provider",
+      "ornagai_position": 18423
+    },
+    {
+      "headword": "providers",
+      "ornagai_position": 18424
+    },
+    {
+      "headword": "providing",
+      "ornagai_position": 18425
+    },
+    {
+      "headword": "proving",
+      "ornagai_position": 18427
+    },
+    {
+      "headword": "provisional",
+      "ornagai_position": 18429
+    },
+    {
+      "headword": "provisionally",
+      "ornagai_position": 18430
+    },
+    {
+      "headword": "provisioned",
+      "ornagai_position": 18431
+    },
+    {
+      "headword": "provisioning",
+      "ornagai_position": 18432
+    },
+    {
+      "headword": "provisions",
+      "ornagai_position": 18433
+    },
+    {
+      "headword": "proviso",
+      "ornagai_position": 18434
+    },
+    {
+      "headword": "provisoes",
+      "ornagai_position": 18435
+    },
+    {
+      "headword": "provisos",
+      "ornagai_position": 18436
+    },
+    {
+      "headword": "provocative",
+      "ornagai_position": 18437
+    },
+    {
+      "headword": "provocatively",
+      "ornagai_position": 18438
+    },
+    {
+      "headword": "provoke",
+      "ornagai_position": 18439
+    },
+    {
+      "headword": "provost",
+      "ornagai_position": 18440
+    },
+    {
+      "headword": "prow",
+      "ornagai_position": 18441
+    },
+    {
+      "headword": "prowess",
+      "ornagai_position": 18442
+    },
+    {
+      "headword": "prowler",
+      "ornagai_position": 18443
+    },
+    {
+      "headword": "proximate",
+      "ornagai_position": 18444
+    },
+    {
+      "headword": "proximity",
+      "ornagai_position": 18445
+    },
+    {
+      "headword": "proxy",
+      "ornagai_position": 18446
+    },
+    {
+      "headword": "prude",
+      "ornagai_position": 18447
+    },
+    {
+      "headword": "prudence",
+      "ornagai_position": 18448
+    },
+    {
+      "headword": "prudent",
+      "ornagai_position": 18449
+    },
+    {
+      "headword": "prudently",
+      "ornagai_position": 18450
+    },
+    {
+      "headword": "prudery",
+      "ornagai_position": 18451
+    },
+    {
+      "headword": "prudish",
+      "ornagai_position": 18452
+    },
+    {
+      "headword": "prune",
+      "ornagai_position": 18453
+    },
+    {
+      "headword": "pruning",
+      "ornagai_position": 18454
+    },
+    {
+      "headword": "pry",
+      "ornagai_position": 18455
+    },
+    {
+      "headword": "PS",
+      "ornagai_position": 18456
+    },
+    {
+      "headword": "psalm",
+      "ornagai_position": 18457
+    },
+    {
+      "headword": "psalmist",
+      "ornagai_position": 18458
+    },
+    {
+      "headword": "psalter",
+      "ornagai_position": 18459
+    },
+    {
+      "headword": "psephological",
+      "ornagai_position": 18460
+    },
+    {
+      "headword": "psephologist",
+      "ornagai_position": 18461
+    },
+    {
+      "headword": "psephology",
+      "ornagai_position": 18462
+    },
+    {
+      "headword": "pseud",
+      "ornagai_position": 18463
+    },
+    {
+      "headword": "pseudonym",
+      "ornagai_position": 18464
+    },
+    {
+      "headword": "pseudonymous",
+      "ornagai_position": 18465
+    },
+    {
+      "headword": "psi",
+      "ornagai_position": 18466
+    },
+    {
+      "headword": "psoriasis",
+      "ornagai_position": 18467
+    },
+    {
+      "headword": "psst",
+      "ornagai_position": 18468
+    },
+    {
+      "headword": "psych",
+      "ornagai_position": 18469
+    },
+    {
+      "headword": "psyche",
+      "ornagai_position": 18470
+    },
+    {
+      "headword": "psychedelia",
+      "ornagai_position": 18471
+    },
+    {
+      "headword": "psychedelic",
+      "ornagai_position": 18472
+    },
+    {
+      "headword": "psychiatric",
+      "ornagai_position": 18473
+    },
+    {
+      "headword": "psychiatrist",
+      "ornagai_position": 18474
+    },
+    {
+      "headword": "psychiatry",
+      "ornagai_position": 18475
+    },
+    {
+      "headword": "psychic",
+      "ornagai_position": 18476
+    },
+    {
+      "headword": "psychically",
+      "ornagai_position": 18477
+    },
+    {
+      "headword": "psycho",
+      "ornagai_position": 18478
+    },
+    {
+      "headword": "psychologies",
+      "ornagai_position": 18480
+    },
+    {
+      "headword": "psychology",
+      "ornagai_position": 18481
+    },
+    {
+      "headword": "publications",
+      "ornagai_position": 18485
+    },
+    {
+      "headword": "publicity",
+      "ornagai_position": 18486
+    },
+    {
+      "headword": "publicly",
+      "ornagai_position": 18487
+    },
+    {
+      "headword": "publish",
+      "ornagai_position": 18488
+    },
+    {
+      "headword": "published",
+      "ornagai_position": 18489
+    },
+    {
+      "headword": "publishers",
+      "ornagai_position": 18491
+    },
+    {
+      "headword": "publishing",
+      "ornagai_position": 18492
+    },
+    {
+      "headword": "pubs",
+      "ornagai_position": 18493
+    },
+    {
+      "headword": "pulled",
+      "ornagai_position": 18495
+    },
+    {
+      "headword": "pullet",
+      "ornagai_position": 18496
+    },
+    {
+      "headword": "pullets",
+      "ornagai_position": 18497
+    },
+    {
+      "headword": "pulling",
+      "ornagai_position": 18498
+    },
+    {
+      "headword": "pullover",
+      "ornagai_position": 18499
+    },
+    {
+      "headword": "pullovers",
+      "ornagai_position": 18500
+    },
+    {
+      "headword": "pulls",
+      "ornagai_position": 18501
+    },
+    {
+      "headword": "pulse",
+      "ornagai_position": 18502
+    },
+    {
+      "headword": "pulsed",
+      "ornagai_position": 18503
+    },
+    {
+      "headword": "pulses",
+      "ornagai_position": 18504
+    },
+    {
+      "headword": "pulsing",
+      "ornagai_position": 18505
+    },
+    {
+      "headword": "pummelo",
+      "ornagai_position": 18506
+    },
+    {
+      "headword": "pumped",
+      "ornagai_position": 18508
+    },
+    {
+      "headword": "pumping",
+      "ornagai_position": 18509
+    },
+    {
+      "headword": "pumpkin",
+      "ornagai_position": 18510
+    },
+    {
+      "headword": "pumpkins",
+      "ornagai_position": 18511
+    },
+    {
+      "headword": "pumps",
+      "ornagai_position": 18512
+    },
+    {
+      "headword": "punch",
+      "ornagai_position": 18513
+    },
+    {
+      "headword": "punched",
+      "ornagai_position": 18514
+    },
+    {
+      "headword": "punches",
+      "ornagai_position": 18515
+    },
+    {
+      "headword": "punching",
+      "ornagai_position": 18516
+    },
+    {
+      "headword": "punctuation",
+      "ornagai_position": 18517
+    },
+    {
+      "headword": "punish",
+      "ornagai_position": 18518
+    },
+    {
+      "headword": "punished",
+      "ornagai_position": 18519
+    },
+    {
+      "headword": "punishes",
+      "ornagai_position": 18520
+    },
+    {
+      "headword": "punishing",
+      "ornagai_position": 18521
+    },
+    {
+      "headword": "punishment",
+      "ornagai_position": 18522
+    },
+    {
+      "headword": "punishments",
+      "ornagai_position": 18523
+    },
+    {
+      "headword": "punitive",
+      "ornagai_position": 18524
+    },
+    {
+      "headword": "pupils",
+      "ornagai_position": 18526
+    },
+    {
+      "headword": "puppies",
+      "ornagai_position": 18527
+    },
+    {
+      "headword": "puppy",
+      "ornagai_position": 18528
+    },
+    {
+      "headword": "purchased",
+      "ornagai_position": 18530
+    },
+    {
+      "headword": "purchaser",
+      "ornagai_position": 18531
+    },
+    {
+      "headword": "purchasers",
+      "ornagai_position": 18532
+    },
+    {
+      "headword": "purchases",
+      "ornagai_position": 18533
+    },
+    {
+      "headword": "purchasing",
+      "ornagai_position": 18534
+    },
+    {
+      "headword": "purely",
+      "ornagai_position": 18536
+    },
+    {
+      "headword": "purer",
+      "ornagai_position": 18537
+    },
+    {
+      "headword": "purest",
+      "ornagai_position": 18538
+    },
+    {
+      "headword": "purple",
+      "ornagai_position": 18539
+    },
+    {
+      "headword": "purposed",
+      "ornagai_position": 18541
+    },
+    {
+      "headword": "purposes",
+      "ornagai_position": 18542
+    },
+    {
+      "headword": "purposing",
+      "ornagai_position": 18543
+    },
+    {
+      "headword": "purse",
+      "ornagai_position": 18544
+    },
+    {
+      "headword": "purser",
+      "ornagai_position": 18545
+    },
+    {
+      "headword": "pursers",
+      "ornagai_position": 18546
+    },
+    {
+      "headword": "purses",
+      "ornagai_position": 18547
+    },
+    {
+      "headword": "pursued",
+      "ornagai_position": 18549
+    },
+    {
+      "headword": "pursues",
+      "ornagai_position": 18550
+    },
+    {
+      "headword": "pursuing",
+      "ornagai_position": 18551
+    },
+    {
+      "headword": "pushed",
+      "ornagai_position": 18553
+    },
+    {
+      "headword": "pushes",
+      "ornagai_position": 18554
+    },
+    {
+      "headword": "pushing",
+      "ornagai_position": 18555
+    },
+    {
+      "headword": "put in an appearance",
+      "ornagai_position": 18557
+    },
+    {
+      "headword": "put one's money where one's mouth is",
+      "ornagai_position": 18558
+    },
+    {
+      "headword": "put that in your pipe and smoke it",
+      "ornagai_position": 18559
+    },
+    {
+      "headword": "puts",
+      "ornagai_position": 18560
+    },
+    {
+      "headword": "putting",
+      "ornagai_position": 18561
+    },
+    {
+      "headword": "python",
+      "ornagai_position": 18562
+    },
+    {
+      "headword": "Q",
+      "ornagai_position": 18563
+    },
+    {
+      "headword": "quack",
+      "ornagai_position": 18564
+    },
+    {
+      "headword": "quad",
+      "ornagai_position": 18565
+    },
+    {
+      "headword": "quadrangle",
+      "ornagai_position": 18566
+    },
+    {
+      "headword": "quadrant",
+      "ornagai_position": 18567
+    },
+    {
+      "headword": "quadraphonic",
+      "ornagai_position": 18568
+    },
+    {
+      "headword": "quadrilateral",
+      "ornagai_position": 18569
+    },
+    {
+      "headword": "quadrille",
+      "ornagai_position": 18570
+    },
+    {
+      "headword": "quadroon",
+      "ornagai_position": 18571
+    },
+    {
+      "headword": "quadruped",
+      "ornagai_position": 18572
+    },
+    {
+      "headword": "quadruple",
+      "ornagai_position": 18573
+    },
+    {
+      "headword": "quadruplet",
+      "ornagai_position": 18574
+    },
+    {
+      "headword": "quaff",
+      "ornagai_position": 18575
+    },
+    {
+      "headword": "quagmire",
+      "ornagai_position": 18576
+    },
+    {
+      "headword": "quail",
+      "ornagai_position": 18577
+    },
+    {
+      "headword": "quailed",
+      "ornagai_position": 18578
+    },
+    {
+      "headword": "quailing",
+      "ornagai_position": 18579
+    },
+    {
+      "headword": "quails",
+      "ornagai_position": 18580
+    },
+    {
+      "headword": "quaint",
+      "ornagai_position": 18581
+    },
+    {
+      "headword": "quaintly",
+      "ornagai_position": 18582
+    },
+    {
+      "headword": "quaintness",
+      "ornagai_position": 18583
+    },
+    {
+      "headword": "quake",
+      "ornagai_position": 18584
+    },
+    {
+      "headword": "quaker",
+      "ornagai_position": 18585
+    },
+    {
+      "headword": "qualifications",
+      "ornagai_position": 18587
+    },
+    {
+      "headword": "qualified",
+      "ornagai_position": 18588
+    },
+    {
+      "headword": "qualifier",
+      "ornagai_position": 18589
+    },
+    {
+      "headword": "qualifies",
+      "ornagai_position": 18590
+    },
+    {
+      "headword": "qualifying",
+      "ornagai_position": 18592
+    },
+    {
+      "headword": "qualitative",
+      "ornagai_position": 18593
+    },
+    {
+      "headword": "qualitatively",
+      "ornagai_position": 18594
+    },
+    {
+      "headword": "qualities",
+      "ornagai_position": 18595
+    },
+    {
+      "headword": "quality control",
+      "ornagai_position": 18597
+    },
+    {
+      "headword": "quality newspaper",
+      "ornagai_position": 18598
+    },
+    {
+      "headword": "qualm",
+      "ornagai_position": 18599
+    },
+    {
+      "headword": "quandary",
+      "ornagai_position": 18600
+    },
+    {
+      "headword": "quango",
+      "ornagai_position": 18601
+    },
+    {
+      "headword": "quantifiable",
+      "ornagai_position": 18602
+    },
+    {
+      "headword": "quantify",
+      "ornagai_position": 18603
+    },
+    {
+      "headword": "quantitative",
+      "ornagai_position": 18604
+    },
+    {
+      "headword": "quantities",
+      "ornagai_position": 18605
+    },
+    {
+      "headword": "quantity surveyor",
+      "ornagai_position": 18607
+    },
+    {
+      "headword": "quantum",
+      "ornagai_position": 18608
+    },
+    {
+      "headword": "quantum jump",
+      "ornagai_position": 18609
+    },
+    {
+      "headword": "quantum theory",
+      "ornagai_position": 18610
+    },
+    {
+      "headword": "quarantine",
+      "ornagai_position": 18611
+    },
+    {
+      "headword": "quark",
+      "ornagai_position": 18612
+    },
+    {
+      "headword": "quarrel",
+      "ornagai_position": 18613
+    },
+    {
+      "headword": "quarrelsome",
+      "ornagai_position": 18614
+    },
+    {
+      "headword": "quarry",
+      "ornagai_position": 18615
+    },
+    {
+      "headword": "quart",
+      "ornagai_position": 18616
+    },
+    {
+      "headword": "quarter day",
+      "ornagai_position": 18618
+    },
+    {
+      "headword": "quarter sessions",
+      "ornagai_position": 18619
+    },
+    {
+      "headword": "quarter-final",
+      "ornagai_position": 18620
+    },
+    {
+      "headword": "quarterdeck",
+      "ornagai_position": 18621
+    },
+    {
+      "headword": "quarterly",
+      "ornagai_position": 18622
+    },
+    {
+      "headword": "quartermaster",
+      "ornagai_position": 18623
+    },
+    {
+      "headword": "quarters",
+      "ornagai_position": 18624
+    },
+    {
+      "headword": "quartet",
+      "ornagai_position": 18625
+    },
+    {
+      "headword": "quartets",
+      "ornagai_position": 18626
+    },
+    {
+      "headword": "quarto",
+      "ornagai_position": 18627
+    },
+    {
+      "headword": "quartz",
+      "ornagai_position": 18628
+    },
+    {
+      "headword": "quasar",
+      "ornagai_position": 18629
+    },
+    {
+      "headword": "quash",
+      "ornagai_position": 18630
+    },
+    {
+      "headword": "quashed",
+      "ornagai_position": 18631
+    },
+    {
+      "headword": "quashes",
+      "ornagai_position": 18632
+    },
+    {
+      "headword": "quashing",
+      "ornagai_position": 18633
+    },
+    {
+      "headword": "quasi",
+      "ornagai_position": 18634
+    },
+    {
+      "headword": "quatercentenary",
+      "ornagai_position": 18635
+    },
+    {
+      "headword": "quatrain",
+      "ornagai_position": 18636
+    },
+    {
+      "headword": "quaver",
+      "ornagai_position": 18637
+    },
+    {
+      "headword": "quavery",
+      "ornagai_position": 18638
+    },
+    {
+      "headword": "quay",
+      "ornagai_position": 18639
+    },
+    {
+      "headword": "quayside",
+      "ornagai_position": 18640
+    },
+    {
+      "headword": "queasiness",
+      "ornagai_position": 18641
+    },
+    {
+      "headword": "queasy",
+      "ornagai_position": 18642
+    },
+    {
+      "headword": "queen",
+      "ornagai_position": 18643
+    },
+    {
+      "headword": "queen bee",
+      "ornagai_position": 18644
+    },
+    {
+      "headword": "queen consort",
+      "ornagai_position": 18645
+    },
+    {
+      "headword": "queen it",
+      "ornagai_position": 18646
+    },
+    {
+      "headword": "queen mother",
+      "ornagai_position": 18647
+    },
+    {
+      "headword": "queen of the night",
+      "ornagai_position": 18648
+    },
+    {
+      "headword": "queenly",
+      "ornagai_position": 18649
+    },
+    {
+      "headword": "queens",
+      "ornagai_position": 18650
+    },
+    {
+      "headword": "queer",
+      "ornagai_position": 18651
+    },
+    {
+      "headword": "queerly",
+      "ornagai_position": 18652
+    },
+    {
+      "headword": "quell",
+      "ornagai_position": 18653
+    },
+    {
+      "headword": "quench",
+      "ornagai_position": 18654
+    },
+    {
+      "headword": "querulous",
+      "ornagai_position": 18655
+    },
+    {
+      "headword": "querulously",
+      "ornagai_position": 18656
+    },
+    {
+      "headword": "query",
+      "ornagai_position": 18657
+    },
+    {
+      "headword": "quest",
+      "ornagai_position": 18658
+    },
+    {
+      "headword": "question mark",
+      "ornagai_position": 18660
+    },
+    {
+      "headword": "question time",
+      "ornagai_position": 18661
+    },
+    {
+      "headword": "question-master",
+      "ornagai_position": 18662
+    },
+    {
+      "headword": "questionable",
+      "ornagai_position": 18663
+    },
+    {
+      "headword": "questionably",
+      "ornagai_position": 18664
+    },
+    {
+      "headword": "questioned",
+      "ornagai_position": 18665
+    },
+    {
+      "headword": "questioner",
+      "ornagai_position": 18666
+    },
+    {
+      "headword": "questioning",
+      "ornagai_position": 18667
+    },
+    {
+      "headword": "questioningly",
+      "ornagai_position": 18668
+    },
+    {
+      "headword": "questionnaire",
+      "ornagai_position": 18669
+    },
+    {
+      "headword": "questions",
+      "ornagai_position": 18670
+    },
+    {
+      "headword": "queue",
+      "ornagai_position": 18671
+    },
+    {
+      "headword": "quibble",
+      "ornagai_position": 18672
+    },
+    {
+      "headword": "quiche",
+      "ornagai_position": 18673
+    },
+    {
+      "headword": "quick as a flash",
+      "ornagai_position": 18675
+    },
+    {
+      "headword": "quick as lightning",
+      "ornagai_position": 18676
+    },
+    {
+      "headword": "quick-tempered",
+      "ornagai_position": 18677
+    },
+    {
+      "headword": "quick-witted",
+      "ornagai_position": 18678
+    },
+    {
+      "headword": "quicken",
+      "ornagai_position": 18679
+    },
+    {
+      "headword": "quicker",
+      "ornagai_position": 18680
+    },
+    {
+      "headword": "quickest",
+      "ornagai_position": 18681
+    },
+    {
+      "headword": "quickie",
+      "ornagai_position": 18682
+    },
+    {
+      "headword": "quicklime",
+      "ornagai_position": 18683
+    },
+    {
+      "headword": "quickness",
+      "ornagai_position": 18685
+    },
+    {
+      "headword": "quicksand",
+      "ornagai_position": 18686
+    },
+    {
+      "headword": "quicksilver",
+      "ornagai_position": 18687
+    },
+    {
+      "headword": "quickstep",
+      "ornagai_position": 18688
+    },
+    {
+      "headword": "quid",
+      "ornagai_position": 18689
+    },
+    {
+      "headword": "quid pro quo",
+      "ornagai_position": 18690
+    },
+    {
+      "headword": "quids in",
+      "ornagai_position": 18691
+    },
+    {
+      "headword": "quiescence",
+      "ornagai_position": 18692
+    },
+    {
+      "headword": "quiescent",
+      "ornagai_position": 18693
+    },
+    {
+      "headword": "quieted",
+      "ornagai_position": 18695
+    },
+    {
+      "headword": "quieten",
+      "ornagai_position": 18696
+    },
+    {
+      "headword": "quieter",
+      "ornagai_position": 18697
+    },
+    {
+      "headword": "quietest",
+      "ornagai_position": 18698
+    },
+    {
+      "headword": "quieting",
+      "ornagai_position": 18699
+    },
+    {
+      "headword": "quietism",
+      "ornagai_position": 18700
+    },
+    {
+      "headword": "quietist",
+      "ornagai_position": 18701
+    },
+    {
+      "headword": "quietness",
+      "ornagai_position": 18703
+    },
+    {
+      "headword": "quiets",
+      "ornagai_position": 18704
+    },
+    {
+      "headword": "quietude",
+      "ornagai_position": 18705
+    },
+    {
+      "headword": "quiff",
+      "ornagai_position": 18706
+    },
+    {
+      "headword": "quill",
+      "ornagai_position": 18707
+    },
+    {
+      "headword": "quilt",
+      "ornagai_position": 18708
+    },
+    {
+      "headword": "quilted",
+      "ornagai_position": 18709
+    },
+    {
+      "headword": "quilting",
+      "ornagai_position": 18710
+    },
+    {
+      "headword": "quilts",
+      "ornagai_position": 18711
+    },
+    {
+      "headword": "quin",
+      "ornagai_position": 18712
+    },
+    {
+      "headword": "quince",
+      "ornagai_position": 18713
+    },
+    {
+      "headword": "quincentenary",
+      "ornagai_position": 18714
+    },
+    {
+      "headword": "quinine",
+      "ornagai_position": 18715
+    },
+    {
+      "headword": "quint",
+      "ornagai_position": 18716
+    },
+    {
+      "headword": "quintessence",
+      "ornagai_position": 18717
+    },
+    {
+      "headword": "quintessential",
+      "ornagai_position": 18718
+    },
+    {
+      "headword": "quintessentially",
+      "ornagai_position": 18719
+    },
+    {
+      "headword": "quintet",
+      "ornagai_position": 18720
+    },
+    {
+      "headword": "quintuplet",
+      "ornagai_position": 18721
+    },
+    {
+      "headword": "quip",
+      "ornagai_position": 18722
+    },
+    {
+      "headword": "quirk",
+      "ornagai_position": 18723
+    },
+    {
+      "headword": "quirky",
+      "ornagai_position": 18724
+    },
+    {
+      "headword": "quisling",
+      "ornagai_position": 18725
+    },
+    {
+      "headword": "quit",
+      "ornagai_position": 18726
+    },
+    {
+      "headword": "quite some",
+      "ornagai_position": 18728
+    },
+    {
+      "headword": "quits",
+      "ornagai_position": 18729
+    },
+    {
+      "headword": "quitted",
+      "ornagai_position": 18730
+    },
+    {
+      "headword": "quitting",
+      "ornagai_position": 18731
+    },
+    {
+      "headword": "quiver",
+      "ornagai_position": 18732
+    },
+    {
+      "headword": "quixotic",
+      "ornagai_position": 18733
+    },
+    {
+      "headword": "quiz",
+      "ornagai_position": 18734
+    },
+    {
+      "headword": "quizzical",
+      "ornagai_position": 18735
+    },
+    {
+      "headword": "quizzically",
+      "ornagai_position": 18736
+    },
+    {
+      "headword": "quoit",
+      "ornagai_position": 18737
+    },
+    {
+      "headword": "quorum",
+      "ornagai_position": 18738
+    },
+    {
+      "headword": "quota",
+      "ornagai_position": 18739
+    },
+    {
+      "headword": "quotable",
+      "ornagai_position": 18740
+    },
+    {
+      "headword": "quotation",
+      "ornagai_position": 18741
+    },
+    {
+      "headword": "quotation marks",
+      "ornagai_position": 18742
+    },
+    {
+      "headword": "quotations",
+      "ornagai_position": 18743
+    },
+    {
+      "headword": "quoted",
+      "ornagai_position": 18745
+    },
+    {
+      "headword": "quotes",
+      "ornagai_position": 18746
+    },
+    {
+      "headword": "quoth",
+      "ornagai_position": 18747
+    },
+    {
+      "headword": "quotient",
+      "ornagai_position": 18748
+    },
+    {
+      "headword": "quoting",
+      "ornagai_position": 18749
+    },
+    {
+      "headword": "R",
+      "ornagai_position": 18750
+    },
+    {
+      "headword": "rabbi",
+      "ornagai_position": 18751
+    },
+    {
+      "headword": "rabbit",
+      "ornagai_position": 18752
+    },
+    {
+      "headword": "rabble",
+      "ornagai_position": 18753
+    },
+    {
+      "headword": "rabid",
+      "ornagai_position": 18754
+    },
+    {
+      "headword": "rabies",
+      "ornagai_position": 18755
+    },
+    {
+      "headword": "raccoon",
+      "ornagai_position": 18756
+    },
+    {
+      "headword": "raced",
+      "ornagai_position": 18758
+    },
+    {
+      "headword": "raceme",
+      "ornagai_position": 18759
+    },
+    {
+      "headword": "racer",
+      "ornagai_position": 18760
+    },
+    {
+      "headword": "races",
+      "ornagai_position": 18761
+    },
+    {
+      "headword": "racially",
+      "ornagai_position": 18763
+    },
+    {
+      "headword": "racing",
+      "ornagai_position": 18764
+    },
+    {
+      "headword": "racism",
+      "ornagai_position": 18765
+    },
+    {
+      "headword": "racist",
+      "ornagai_position": 18766
+    },
+    {
+      "headword": "rack",
+      "ornagai_position": 18767
+    },
+    {
+      "headword": "racket",
+      "ornagai_position": 18768
+    },
+    {
+      "headword": "rackety",
+      "ornagai_position": 18769
+    },
+    {
+      "headword": "raconteur",
+      "ornagai_position": 18770
+    },
+    {
+      "headword": "racy",
+      "ornagai_position": 18771
+    },
+    {
+      "headword": "radar",
+      "ornagai_position": 18772
+    },
+    {
+      "headword": "radars",
+      "ornagai_position": 18773
+    },
+    {
+      "headword": "radial",
+      "ornagai_position": 18774
+    },
+    {
+      "headword": "radiance",
+      "ornagai_position": 18775
+    },
+    {
+      "headword": "radiant",
+      "ornagai_position": 18776
+    },
+    {
+      "headword": "radiantly",
+      "ornagai_position": 18777
+    },
+    {
+      "headword": "radiate",
+      "ornagai_position": 18778
+    },
+    {
+      "headword": "radiation",
+      "ornagai_position": 18779
+    },
+    {
+      "headword": "radiator",
+      "ornagai_position": 18780
+    },
+    {
+      "headword": "radicle",
+      "ornagai_position": 18782
+    },
+    {
+      "headword": "radioactive",
+      "ornagai_position": 18784
+    },
+    {
+      "headword": "radioactivity",
+      "ornagai_position": 18785
+    },
+    {
+      "headword": "radioed",
+      "ornagai_position": 18786
+    },
+    {
+      "headword": "radiogram",
+      "ornagai_position": 18787
+    },
+    {
+      "headword": "radiograph",
+      "ornagai_position": 18788
+    },
+    {
+      "headword": "radiographer",
+      "ornagai_position": 18789
+    },
+    {
+      "headword": "radioing",
+      "ornagai_position": 18790
+    },
+    {
+      "headword": "radiology",
+      "ornagai_position": 18791
+    },
+    {
+      "headword": "radios",
+      "ornagai_position": 18792
+    },
+    {
+      "headword": "radiotherapy",
+      "ornagai_position": 18793
+    },
+    {
+      "headword": "radish",
+      "ornagai_position": 18794
+    },
+    {
+      "headword": "radishes",
+      "ornagai_position": 18795
+    },
+    {
+      "headword": "radium",
+      "ornagai_position": 18796
+    },
+    {
+      "headword": "radius",
+      "ornagai_position": 18797
+    },
+    {
+      "headword": "radix",
+      "ornagai_position": 18798
+    },
+    {
+      "headword": "raffish",
+      "ornagai_position": 18799
+    },
+    {
+      "headword": "raffle",
+      "ornagai_position": 18800
+    },
+    {
+      "headword": "raft",
+      "ornagai_position": 18801
+    },
+    {
+      "headword": "rafter",
+      "ornagai_position": 18802
+    },
+    {
+      "headword": "rag",
+      "ornagai_position": 18803
+    },
+    {
+      "headword": "ragamuffin",
+      "ornagai_position": 18804
+    },
+    {
+      "headword": "rage",
+      "ornagai_position": 18805
+    },
+    {
+      "headword": "ragged",
+      "ornagai_position": 18806
+    },
+    {
+      "headword": "raglan",
+      "ornagai_position": 18807
+    },
+    {
+      "headword": "ragout",
+      "ornagai_position": 18808
+    },
+    {
+      "headword": "ragtag",
+      "ornagai_position": 18809
+    },
+    {
+      "headword": "ragtime",
+      "ornagai_position": 18810
+    },
+    {
+      "headword": "raid",
+      "ornagai_position": 18811
+    },
+    {
+      "headword": "raided",
+      "ornagai_position": 18812
+    },
+    {
+      "headword": "raider",
+      "ornagai_position": 18813
+    },
+    {
+      "headword": "raiding",
+      "ornagai_position": 18814
+    },
+    {
+      "headword": "raids",
+      "ornagai_position": 18815
+    },
+    {
+      "headword": "railing",
+      "ornagai_position": 18817
+    },
+    {
+      "headword": "raillery",
+      "ornagai_position": 18818
+    },
+    {
+      "headword": "rails",
+      "ornagai_position": 18819
+    },
+    {
+      "headword": "railway",
+      "ornagai_position": 18820
+    },
+    {
+      "headword": "railways",
+      "ornagai_position": 18821
+    },
+    {
+      "headword": "raiment",
+      "ornagai_position": 18822
+    },
+    {
+      "headword": "rain gauge",
+      "ornagai_position": 18824
+    },
+    {
+      "headword": "rain tree",
+      "ornagai_position": 18825
+    },
+    {
+      "headword": "rain-coat",
+      "ornagai_position": 18826
+    },
+    {
+      "headword": "rainbow",
+      "ornagai_position": 18827
+    },
+    {
+      "headword": "rainbows",
+      "ornagai_position": 18828
+    },
+    {
+      "headword": "raindrop",
+      "ornagai_position": 18829
+    },
+    {
+      "headword": "rained",
+      "ornagai_position": 18830
+    },
+    {
+      "headword": "rainfall",
+      "ornagai_position": 18831
+    },
+    {
+      "headword": "rainfalls",
+      "ornagai_position": 18832
+    },
+    {
+      "headword": "raining",
+      "ornagai_position": 18833
+    },
+    {
+      "headword": "rainless",
+      "ornagai_position": 18834
+    },
+    {
+      "headword": "rains",
+      "ornagai_position": 18835
+    },
+    {
+      "headword": "rainy",
+      "ornagai_position": 18836
+    },
+    {
+      "headword": "rainy season",
+      "ornagai_position": 18837
+    },
+    {
+      "headword": "raised",
+      "ornagai_position": 18839
+    },
+    {
+      "headword": "raises",
+      "ornagai_position": 18840
+    },
+    {
+      "headword": "raisin",
+      "ornagai_position": 18841
+    },
+    {
+      "headword": "raising",
+      "ornagai_position": 18842
+    },
+    {
+      "headword": "raj",
+      "ornagai_position": 18843
+    },
+    {
+      "headword": "rake",
+      "ornagai_position": 18844
+    },
+    {
+      "headword": "rake-off",
+      "ornagai_position": 18845
+    },
+    {
+      "headword": "rakish",
+      "ornagai_position": 18846
+    },
+    {
+      "headword": "rally",
+      "ornagai_position": 18847
+    },
+    {
+      "headword": "ram",
+      "ornagai_position": 18848
+    },
+    {
+      "headword": "Ramadan",
+      "ornagai_position": 18849
+    },
+    {
+      "headword": "ramble",
+      "ornagai_position": 18850
+    },
+    {
+      "headword": "rambunctious",
+      "ornagai_position": 18851
+    },
+    {
+      "headword": "rambutan",
+      "ornagai_position": 18852
+    },
+    {
+      "headword": "ramify",
+      "ornagai_position": 18853
+    },
+    {
+      "headword": "ramose",
+      "ornagai_position": 18854
+    },
+    {
+      "headword": "ramp",
+      "ornagai_position": 18855
+    },
+    {
+      "headword": "rampage",
+      "ornagai_position": 18856
+    },
+    {
+      "headword": "rampant",
+      "ornagai_position": 18857
+    },
+    {
+      "headword": "rampart",
+      "ornagai_position": 18858
+    },
+    {
+      "headword": "ramrod",
+      "ornagai_position": 18859
+    },
+    {
+      "headword": "ramshackle",
+      "ornagai_position": 18860
+    },
+    {
+      "headword": "ran",
+      "ornagai_position": 18861
+    },
+    {
+      "headword": "ranch",
+      "ornagai_position": 18862
+    },
+    {
+      "headword": "rancher",
+      "ornagai_position": 18863
+    },
+    {
+      "headword": "rancid",
+      "ornagai_position": 18864
+    },
+    {
+      "headword": "rancour",
+      "ornagai_position": 18865
+    },
+    {
+      "headword": "rand",
+      "ornagai_position": 18866
+    },
+    {
+      "headword": "randy",
+      "ornagai_position": 18868
+    },
+    {
+      "headword": "ranee",
+      "ornagai_position": 18869
+    },
+    {
+      "headword": "ranged",
+      "ornagai_position": 18871
+    },
+    {
+      "headword": "ranger",
+      "ornagai_position": 18872
+    },
+    {
+      "headword": "ranges",
+      "ornagai_position": 18873
+    },
+    {
+      "headword": "ranging",
+      "ornagai_position": 18874
+    },
+    {
+      "headword": "rani",
+      "ornagai_position": 18875
+    },
+    {
+      "headword": "ranked",
+      "ornagai_position": 18877
+    },
+    {
+      "headword": "ranker",
+      "ornagai_position": 18878
+    },
+    {
+      "headword": "rankest",
+      "ornagai_position": 18879
+    },
+    {
+      "headword": "ranking",
+      "ornagai_position": 18880
+    },
+    {
+      "headword": "rankle",
+      "ornagai_position": 18881
+    },
+    {
+      "headword": "ranks",
+      "ornagai_position": 18882
+    },
+    {
+      "headword": "ransack",
+      "ornagai_position": 18883
+    },
+    {
+      "headword": "ransom",
+      "ornagai_position": 18884
+    },
+    {
+      "headword": "rant",
+      "ornagai_position": 18885
+    },
+    {
+      "headword": "rap",
+      "ornagai_position": 18886
+    },
+    {
+      "headword": "rapacious",
+      "ornagai_position": 18887
+    },
+    {
+      "headword": "rape",
+      "ornagai_position": 18888
+    },
+    {
+      "headword": "raped",
+      "ornagai_position": 18889
+    },
+    {
+      "headword": "rapes",
+      "ornagai_position": 18890
+    },
+    {
+      "headword": "rapider",
+      "ornagai_position": 18892
+    },
+    {
+      "headword": "rapidest",
+      "ornagai_position": 18893
+    },
+    {
+      "headword": "rapidity",
+      "ornagai_position": 18894
+    },
+    {
+      "headword": "rapids",
+      "ornagai_position": 18896
+    },
+    {
+      "headword": "rapier",
+      "ornagai_position": 18897
+    },
+    {
+      "headword": "rapine",
+      "ornagai_position": 18898
+    },
+    {
+      "headword": "raping",
+      "ornagai_position": 18899
+    },
+    {
+      "headword": "rapist",
+      "ornagai_position": 18900
+    },
+    {
+      "headword": "rapport",
+      "ornagai_position": 18901
+    },
+    {
+      "headword": "rapprochement",
+      "ornagai_position": 18902
+    },
+    {
+      "headword": "rapscallion",
+      "ornagai_position": 18903
+    },
+    {
+      "headword": "rapt",
+      "ornagai_position": 18904
+    },
+    {
+      "headword": "raptorial",
+      "ornagai_position": 18905
+    },
+    {
+      "headword": "rapture",
+      "ornagai_position": 18906
+    },
+    {
+      "headword": "rarefy",
+      "ornagai_position": 18908
+    },
+    {
+      "headword": "rarer",
+      "ornagai_position": 18910
+    },
+    {
+      "headword": "rarest",
+      "ornagai_position": 18911
+    },
+    {
+      "headword": "raring",
+      "ornagai_position": 18912
+    },
+    {
+      "headword": "rarity",
+      "ornagai_position": 18913
+    },
+    {
+      "headword": "rascal",
+      "ornagai_position": 18914
+    },
+    {
+      "headword": "rascally",
+      "ornagai_position": 18915
+    },
+    {
+      "headword": "rash",
+      "ornagai_position": 18916
+    },
+    {
+      "headword": "rasher",
+      "ornagai_position": 18917
+    },
+    {
+      "headword": "rashers",
+      "ornagai_position": 18918
+    },
+    {
+      "headword": "rashes",
+      "ornagai_position": 18919
+    },
+    {
+      "headword": "rashest",
+      "ornagai_position": 18920
+    },
+    {
+      "headword": "rashly",
+      "ornagai_position": 18921
+    },
+    {
+      "headword": "rashness",
+      "ornagai_position": 18922
+    },
+    {
+      "headword": "rasp",
+      "ornagai_position": 18923
+    },
+    {
+      "headword": "raspberry",
+      "ornagai_position": 18924
+    },
+    {
+      "headword": "rasper",
+      "ornagai_position": 18925
+    },
+    {
+      "headword": "rasping",
+      "ornagai_position": 18926
+    },
+    {
+      "headword": "ratable",
+      "ornagai_position": 18928
+    },
+    {
+      "headword": "ratchet",
+      "ornagai_position": 18929
+    },
+    {
+      "headword": "rated",
+      "ornagai_position": 18931
+    },
+    {
+      "headword": "ratepayer",
+      "ornagai_position": 18932
+    },
+    {
+      "headword": "rates",
+      "ornagai_position": 18933
+    },
+    {
+      "headword": "ratification",
+      "ornagai_position": 18935
+    },
+    {
+      "headword": "ratify",
+      "ornagai_position": 18936
+    },
+    {
+      "headword": "rating",
+      "ornagai_position": 18937
+    },
+    {
+      "headword": "ratiocinate",
+      "ornagai_position": 18939
+    },
+    {
+      "headword": "ratiocination",
+      "ornagai_position": 18940
+    },
+    {
+      "headword": "ration",
+      "ornagai_position": 18941
+    },
+    {
+      "headword": "rational",
+      "ornagai_position": 18942
+    },
+    {
+      "headword": "rationale",
+      "ornagai_position": 18943
+    },
+    {
+      "headword": "rationalism",
+      "ornagai_position": 18944
+    },
+    {
+      "headword": "rationalist",
+      "ornagai_position": 18945
+    },
+    {
+      "headword": "rationalistic",
+      "ornagai_position": 18946
+    }
+  ],
+  "english_variety": "en-US",
+  "max_senses": 3,
+  "request_mode": "headword_array_v1",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384"
+}
