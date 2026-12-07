@@ -1,0 +1,4012 @@
+{
+  "batch_id": "2026-12-06-006",
+  "selection": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "-'s",
+      "ornagai_position": 1
+    },
+    {
+      "headword": "-ana",
+      "ornagai_position": 2
+    },
+    {
+      "headword": "-ance",
+      "ornagai_position": 3
+    },
+    {
+      "headword": "-cidal",
+      "ornagai_position": 4
+    },
+    {
+      "headword": "-cide",
+      "ornagai_position": 5
+    },
+    {
+      "headword": "-cracy",
+      "ornagai_position": 6
+    },
+    {
+      "headword": "-crat",
+      "ornagai_position": 7
+    },
+    {
+      "headword": "-en",
+      "ornagai_position": 8
+    },
+    {
+      "headword": "-ence",
+      "ornagai_position": 9
+    },
+    {
+      "headword": "-esque",
+      "ornagai_position": 10
+    },
+    {
+      "headword": "-ess",
+      "ornagai_position": 11
+    },
+    {
+      "headword": "-est",
+      "ornagai_position": 12
+    },
+    {
+      "headword": "-ette",
+      "ornagai_position": 13
+    },
+    {
+      "headword": "-ian",
+      "ornagai_position": 14
+    },
+    {
+      "headword": "-iana",
+      "ornagai_position": 15
+    },
+    {
+      "headword": "-iatrics",
+      "ornagai_position": 16
+    },
+    {
+      "headword": "-iatry",
+      "ornagai_position": 17
+    },
+    {
+      "headword": "-ic",
+      "ornagai_position": 18
+    },
+    {
+      "headword": "-ical",
+      "ornagai_position": 19
+    },
+    {
+      "headword": "-ics",
+      "ornagai_position": 20
+    },
+    {
+      "headword": "-ide",
+      "ornagai_position": 21
+    },
+    {
+      "headword": "-ly",
+      "ornagai_position": 22
+    },
+    {
+      "headword": "-man",
+      "ornagai_position": 23
+    },
+    {
+      "headword": "-mania",
+      "ornagai_position": 24
+    },
+    {
+      "headword": "-ness",
+      "ornagai_position": 25
+    },
+    {
+      "headword": "A level",
+      "ornagai_position": 27
+    },
+    {
+      "headword": "a mite",
+      "ornagai_position": 28
+    },
+    {
+      "headword": "a posteriori",
+      "ornagai_position": 29
+    },
+    {
+      "headword": "a priori",
+      "ornagai_position": 30
+    },
+    {
+      "headword": "A-bomb",
+      "ornagai_position": 31
+    },
+    {
+      "headword": "A-road",
+      "ornagai_position": 32
+    },
+    {
+      "headword": "ab",
+      "ornagai_position": 33
+    },
+    {
+      "headword": "abaci",
+      "ornagai_position": 34
+    },
+    {
+      "headword": "aback",
+      "ornagai_position": 35
+    },
+    {
+      "headword": "abacus",
+      "ornagai_position": 36
+    },
+    {
+      "headword": "abacuses",
+      "ornagai_position": 37
+    },
+    {
+      "headword": "abaft",
+      "ornagai_position": 38
+    },
+    {
+      "headword": "abalone",
+      "ornagai_position": 39
+    },
+    {
+      "headword": "abalones",
+      "ornagai_position": 40
+    },
+    {
+      "headword": "abandoned",
+      "ornagai_position": 42
+    },
+    {
+      "headword": "abandoning",
+      "ornagai_position": 43
+    },
+    {
+      "headword": "abandonment",
+      "ornagai_position": 44
+    },
+    {
+      "headword": "abandons",
+      "ornagai_position": 45
+    },
+    {
+      "headword": "abase",
+      "ornagai_position": 46
+    },
+    {
+      "headword": "abased",
+      "ornagai_position": 47
+    },
+    {
+      "headword": "abasement",
+      "ornagai_position": 48
+    },
+    {
+      "headword": "abases",
+      "ornagai_position": 49
+    },
+    {
+      "headword": "abash",
+      "ornagai_position": 50
+    },
+    {
+      "headword": "abashed",
+      "ornagai_position": 51
+    },
+    {
+      "headword": "abashes",
+      "ornagai_position": 52
+    },
+    {
+      "headword": "abashing",
+      "ornagai_position": 53
+    },
+    {
+      "headword": "abashment",
+      "ornagai_position": 54
+    },
+    {
+      "headword": "abasing",
+      "ornagai_position": 55
+    },
+    {
+      "headword": "abate",
+      "ornagai_position": 56
+    },
+    {
+      "headword": "abattoir",
+      "ornagai_position": 57
+    },
+    {
+      "headword": "abattoirs",
+      "ornagai_position": 58
+    },
+    {
+      "headword": "abbe",
+      "ornagai_position": 59
+    },
+    {
+      "headword": "abbess",
+      "ornagai_position": 60
+    },
+    {
+      "headword": "abbey",
+      "ornagai_position": 61
+    },
+    {
+      "headword": "abbot",
+      "ornagai_position": 62
+    },
+    {
+      "headword": "abbots",
+      "ornagai_position": 63
+    },
+    {
+      "headword": "abbr.",
+      "ornagai_position": 64
+    },
+    {
+      "headword": "abbreviate",
+      "ornagai_position": 65
+    },
+    {
+      "headword": "abbreviated",
+      "ornagai_position": 66
+    },
+    {
+      "headword": "abbreviates",
+      "ornagai_position": 67
+    },
+    {
+      "headword": "abbreviating",
+      "ornagai_position": 68
+    },
+    {
+      "headword": "abbreviation",
+      "ornagai_position": 69
+    },
+    {
+      "headword": "abbreviations",
+      "ornagai_position": 70
+    },
+    {
+      "headword": "ABC",
+      "ornagai_position": 71
+    },
+    {
+      "headword": "abdicate",
+      "ornagai_position": 72
+    },
+    {
+      "headword": "abdication",
+      "ornagai_position": 73
+    },
+    {
+      "headword": "abdomen",
+      "ornagai_position": 74
+    },
+    {
+      "headword": "abdominal",
+      "ornagai_position": 75
+    },
+    {
+      "headword": "abduct",
+      "ornagai_position": 76
+    },
+    {
+      "headword": "abducted",
+      "ornagai_position": 77
+    },
+    {
+      "headword": "abducting",
+      "ornagai_position": 78
+    },
+    {
+      "headword": "abduction",
+      "ornagai_position": 79
+    },
+    {
+      "headword": "abductions",
+      "ornagai_position": 80
+    },
+    {
+      "headword": "abducts",
+      "ornagai_position": 81
+    },
+    {
+      "headword": "abeam",
+      "ornagai_position": 82
+    },
+    {
+      "headword": "abed",
+      "ornagai_position": 83
+    },
+    {
+      "headword": "aberrant",
+      "ornagai_position": 84
+    },
+    {
+      "headword": "aberration",
+      "ornagai_position": 85
+    },
+    {
+      "headword": "abet",
+      "ornagai_position": 86
+    },
+    {
+      "headword": "abettor",
+      "ornagai_position": 87
+    },
+    {
+      "headword": "abettors",
+      "ornagai_position": 88
+    },
+    {
+      "headword": "abeyance",
+      "ornagai_position": 89
+    },
+    {
+      "headword": "abhor",
+      "ornagai_position": 90
+    },
+    {
+      "headword": "abhorrence",
+      "ornagai_position": 91
+    },
+    {
+      "headword": "abhorrent",
+      "ornagai_position": 92
+    },
+    {
+      "headword": "abide",
+      "ornagai_position": 93
+    },
+    {
+      "headword": "abiding",
+      "ornagai_position": 94
+    },
+    {
+      "headword": "abilities",
+      "ornagai_position": 95
+    },
+    {
+      "headword": "abject",
+      "ornagai_position": 97
+    },
+    {
+      "headword": "abjectly",
+      "ornagai_position": 98
+    },
+    {
+      "headword": "abjure",
+      "ornagai_position": 99
+    },
+    {
+      "headword": "ablaze",
+      "ornagai_position": 100
+    },
+    {
+      "headword": "able seaman",
+      "ornagai_position": 102
+    },
+    {
+      "headword": "able-bodied",
+      "ornagai_position": 103
+    },
+    {
+      "headword": "abler",
+      "ornagai_position": 104
+    },
+    {
+      "headword": "ablest",
+      "ornagai_position": 105
+    },
+    {
+      "headword": "ablution",
+      "ornagai_position": 106
+    },
+    {
+      "headword": "ably",
+      "ornagai_position": 107
+    },
+    {
+      "headword": "abnegate",
+      "ornagai_position": 108
+    },
+    {
+      "headword": "abnegation",
+      "ornagai_position": 109
+    },
+    {
+      "headword": "abnormality",
+      "ornagai_position": 110
+    },
+    {
+      "headword": "abnormally",
+      "ornagai_position": 111
+    },
+    {
+      "headword": "aboard",
+      "ornagai_position": 112
+    },
+    {
+      "headword": "abode",
+      "ornagai_position": 113
+    },
+    {
+      "headword": "abolish",
+      "ornagai_position": 114
+    },
+    {
+      "headword": "abolished",
+      "ornagai_position": 115
+    },
+    {
+      "headword": "abolishes",
+      "ornagai_position": 116
+    },
+    {
+      "headword": "abolishing",
+      "ornagai_position": 117
+    },
+    {
+      "headword": "abolition",
+      "ornagai_position": 118
+    },
+    {
+      "headword": "abolitionist",
+      "ornagai_position": 119
+    },
+    {
+      "headword": "abominable",
+      "ornagai_position": 120
+    },
+    {
+      "headword": "abominably",
+      "ornagai_position": 121
+    },
+    {
+      "headword": "abominate",
+      "ornagai_position": 122
+    },
+    {
+      "headword": "abomination",
+      "ornagai_position": 123
+    },
+    {
+      "headword": "aboriginal",
+      "ornagai_position": 124
+    },
+    {
+      "headword": "aborigine",
+      "ornagai_position": 125
+    },
+    {
+      "headword": "abort",
+      "ornagai_position": 126
+    },
+    {
+      "headword": "aborted",
+      "ornagai_position": 127
+    },
+    {
+      "headword": "aborting",
+      "ornagai_position": 128
+    },
+    {
+      "headword": "abortionist",
+      "ornagai_position": 130
+    },
+    {
+      "headword": "abortions",
+      "ornagai_position": 131
+    },
+    {
+      "headword": "abortive",
+      "ornagai_position": 132
+    },
+    {
+      "headword": "aborts",
+      "ornagai_position": 133
+    },
+    {
+      "headword": "abound",
+      "ornagai_position": 134
+    },
+    {
+      "headword": "above all",
+      "ornagai_position": 137
+    },
+    {
+      "headword": "above oneself",
+      "ornagai_position": 138
+    },
+    {
+      "headword": "aboveboard",
+      "ornagai_position": 139
+    },
+    {
+      "headword": "abracadabra",
+      "ornagai_position": 140
+    },
+    {
+      "headword": "abrade",
+      "ornagai_position": 141
+    },
+    {
+      "headword": "abrasion",
+      "ornagai_position": 142
+    },
+    {
+      "headword": "abrasive",
+      "ornagai_position": 143
+    },
+    {
+      "headword": "abrasiveness",
+      "ornagai_position": 144
+    },
+    {
+      "headword": "abreast",
+      "ornagai_position": 145
+    },
+    {
+      "headword": "abridge",
+      "ornagai_position": 146
+    },
+    {
+      "headword": "abridgement",
+      "ornagai_position": 147
+    },
+    {
+      "headword": "abrogate",
+      "ornagai_position": 149
+    },
+    {
+      "headword": "abrogation",
+      "ornagai_position": 150
+    },
+    {
+      "headword": "abrupt",
+      "ornagai_position": 151
+    },
+    {
+      "headword": "abscess",
+      "ornagai_position": 152
+    },
+    {
+      "headword": "abscond",
+      "ornagai_position": 153
+    },
+    {
+      "headword": "absconded",
+      "ornagai_position": 154
+    },
+    {
+      "headword": "absconder",
+      "ornagai_position": 155
+    },
+    {
+      "headword": "absconders",
+      "ornagai_position": 156
+    },
+    {
+      "headword": "absconding",
+      "ornagai_position": 157
+    },
+    {
+      "headword": "absconds",
+      "ornagai_position": 158
+    },
+    {
+      "headword": "abseil",
+      "ornagai_position": 159
+    },
+    {
+      "headword": "absences",
+      "ornagai_position": 161
+    },
+    {
+      "headword": "absent",
+      "ornagai_position": 162
+    },
+    {
+      "headword": "absentee",
+      "ornagai_position": 163
+    },
+    {
+      "headword": "absenteeism",
+      "ornagai_position": 164
+    },
+    {
+      "headword": "absently",
+      "ornagai_position": 165
+    },
+    {
+      "headword": "absolute majority",
+      "ornagai_position": 167
+    },
+    {
+      "headword": "absolute zero",
+      "ornagai_position": 168
+    },
+    {
+      "headword": "absolution",
+      "ornagai_position": 170
+    },
+    {
+      "headword": "absolutism",
+      "ornagai_position": 171
+    },
+    {
+      "headword": "absolutist",
+      "ornagai_position": 172
+    },
+    {
+      "headword": "absolve",
+      "ornagai_position": 173
+    },
+    {
+      "headword": "absorb",
+      "ornagai_position": 174
+    },
+    {
+      "headword": "absorbed",
+      "ornagai_position": 175
+    },
+    {
+      "headword": "absorbency",
+      "ornagai_position": 176
+    },
+    {
+      "headword": "absorbent",
+      "ornagai_position": 177
+    },
+    {
+      "headword": "absorbing",
+      "ornagai_position": 178
+    },
+    {
+      "headword": "absorption",
+      "ornagai_position": 179
+    },
+    {
+      "headword": "abstain",
+      "ornagai_position": 180
+    },
+    {
+      "headword": "abstainer",
+      "ornagai_position": 181
+    },
+    {
+      "headword": "abstemious",
+      "ornagai_position": 182
+    },
+    {
+      "headword": "abstention",
+      "ornagai_position": 183
+    },
+    {
+      "headword": "abstinence",
+      "ornagai_position": 184
+    },
+    {
+      "headword": "abstract noun",
+      "ornagai_position": 186
+    },
+    {
+      "headword": "abstracted",
+      "ornagai_position": 187
+    },
+    {
+      "headword": "abstractedly",
+      "ornagai_position": 188
+    },
+    {
+      "headword": "abstraction",
+      "ornagai_position": 189
+    },
+    {
+      "headword": "abstruse",
+      "ornagai_position": 190
+    },
+    {
+      "headword": "absurd",
+      "ornagai_position": 191
+    },
+    {
+      "headword": "absurdity",
+      "ornagai_position": 192
+    },
+    {
+      "headword": "absurdly",
+      "ornagai_position": 193
+    },
+    {
+      "headword": "abundance",
+      "ornagai_position": 194
+    },
+    {
+      "headword": "abundant",
+      "ornagai_position": 195
+    },
+    {
+      "headword": "abundantly",
+      "ornagai_position": 196
+    },
+    {
+      "headword": "abused",
+      "ornagai_position": 198
+    },
+    {
+      "headword": "abuser",
+      "ornagai_position": 199
+    },
+    {
+      "headword": "abusers",
+      "ornagai_position": 200
+    },
+    {
+      "headword": "abuses",
+      "ornagai_position": 201
+    },
+    {
+      "headword": "abusing",
+      "ornagai_position": 202
+    },
+    {
+      "headword": "abusive",
+      "ornagai_position": 203
+    },
+    {
+      "headword": "abusively",
+      "ornagai_position": 204
+    },
+    {
+      "headword": "abut",
+      "ornagai_position": 205
+    },
+    {
+      "headword": "abysmal",
+      "ornagai_position": 206
+    },
+    {
+      "headword": "abysmally",
+      "ornagai_position": 207
+    },
+    {
+      "headword": "abyss",
+      "ornagai_position": 208
+    },
+    {
+      "headword": "AC",
+      "ornagai_position": 209
+    },
+    {
+      "headword": "acacia",
+      "ornagai_position": 210
+    },
+    {
+      "headword": "academe",
+      "ornagai_position": 211
+    },
+    {
+      "headword": "academia",
+      "ornagai_position": 212
+    },
+    {
+      "headword": "academically",
+      "ornagai_position": 214
+    },
+    {
+      "headword": "academician",
+      "ornagai_position": 215
+    },
+    {
+      "headword": "academies",
+      "ornagai_position": 216
+    },
+    {
+      "headword": "academy",
+      "ornagai_position": 217
+    },
+    {
+      "headword": "Academy Award",
+      "ornagai_position": 218
+    },
+    {
+      "headword": "acanthus",
+      "ornagai_position": 219
+    },
+    {
+      "headword": "ACAS",
+      "ornagai_position": 220
+    },
+    {
+      "headword": "accede",
+      "ornagai_position": 221
+    },
+    {
+      "headword": "accelerate",
+      "ornagai_position": 222
+    },
+    {
+      "headword": "acceleration",
+      "ornagai_position": 223
+    },
+    {
+      "headword": "accelerator",
+      "ornagai_position": 224
+    },
+    {
+      "headword": "accent",
+      "ornagai_position": 225
+    },
+    {
+      "headword": "accents",
+      "ornagai_position": 226
+    },
+    {
+      "headword": "accentuate",
+      "ornagai_position": 227
+    },
+    {
+      "headword": "accentuation",
+      "ornagai_position": 228
+    },
+    {
+      "headword": "acceptably",
+      "ornagai_position": 231
+    },
+    {
+      "headword": "acceptance",
+      "ornagai_position": 232
+    },
+    {
+      "headword": "accepted",
+      "ornagai_position": 233
+    },
+    {
+      "headword": "accepting",
+      "ornagai_position": 234
+    },
+    {
+      "headword": "acceptor",
+      "ornagai_position": 235
+    },
+    {
+      "headword": "acceptors",
+      "ornagai_position": 236
+    },
+    {
+      "headword": "accepts",
+      "ornagai_position": 237
+    },
+    {
+      "headword": "access road",
+      "ornagai_position": 239
+    },
+    {
+      "headword": "access time",
+      "ornagai_position": 240
+    },
+    {
+      "headword": "accessary",
+      "ornagai_position": 241
+    },
+    {
+      "headword": "accessed",
+      "ornagai_position": 242
+    },
+    {
+      "headword": "accesses",
+      "ornagai_position": 243
+    },
+    {
+      "headword": "accessibility",
+      "ornagai_position": 244
+    },
+    {
+      "headword": "accessible",
+      "ornagai_position": 245
+    },
+    {
+      "headword": "accession",
+      "ornagai_position": 246
+    },
+    {
+      "headword": "accessory",
+      "ornagai_position": 247
+    },
+    {
+      "headword": "accessory after the fact",
+      "ornagai_position": 248
+    },
+    {
+      "headword": "accessory before the fact",
+      "ornagai_position": 249
+    },
+    {
+      "headword": "accidental",
+      "ornagai_position": 251
+    },
+    {
+      "headword": "accidentally",
+      "ornagai_position": 252
+    },
+    {
+      "headword": "accidents",
+      "ornagai_position": 253
+    },
+    {
+      "headword": "accidents will happen",
+      "ornagai_position": 254
+    },
+    {
+      "headword": "acclaim",
+      "ornagai_position": 255
+    },
+    {
+      "headword": "acclamation",
+      "ornagai_position": 256
+    },
+    {
+      "headword": "acclimate",
+      "ornagai_position": 257
+    },
+    {
+      "headword": "acclimatisation",
+      "ornagai_position": 258
+    },
+    {
+      "headword": "acclimatization",
+      "ornagai_position": 259
+    },
+    {
+      "headword": "acclimatize",
+      "ornagai_position": 260
+    },
+    {
+      "headword": "accolade",
+      "ornagai_position": 261
+    },
+    {
+      "headword": "accommodate",
+      "ornagai_position": 262
+    },
+    {
+      "headword": "accommodating",
+      "ornagai_position": 263
+    },
+    {
+      "headword": "accommodations",
+      "ornagai_position": 265
+    },
+    {
+      "headword": "accompanied",
+      "ornagai_position": 266
+    },
+    {
+      "headword": "accompanies",
+      "ornagai_position": 267
+    },
+    {
+      "headword": "accompaniment",
+      "ornagai_position": 268
+    },
+    {
+      "headword": "accompanist",
+      "ornagai_position": 269
+    },
+    {
+      "headword": "accomplice",
+      "ornagai_position": 271
+    },
+    {
+      "headword": "accomplices",
+      "ornagai_position": 272
+    },
+    {
+      "headword": "accomplished",
+      "ornagai_position": 274
+    },
+    {
+      "headword": "accomplishment",
+      "ornagai_position": 275
+    },
+    {
+      "headword": "accordance",
+      "ornagai_position": 277
+    },
+    {
+      "headword": "accordances",
+      "ornagai_position": 278
+    },
+    {
+      "headword": "according",
+      "ornagai_position": 279
+    },
+    {
+      "headword": "according to",
+      "ornagai_position": 280
+    },
+    {
+      "headword": "accordingly",
+      "ornagai_position": 281
+    },
+    {
+      "headword": "accordion",
+      "ornagai_position": 282
+    },
+    {
+      "headword": "accordions",
+      "ornagai_position": 283
+    },
+    {
+      "headword": "accost",
+      "ornagai_position": 284
+    },
+    {
+      "headword": "accountability",
+      "ornagai_position": 286
+    },
+    {
+      "headword": "accountable",
+      "ornagai_position": 287
+    },
+    {
+      "headword": "accountancies",
+      "ornagai_position": 288
+    },
+    {
+      "headword": "accountancy",
+      "ornagai_position": 289
+    },
+    {
+      "headword": "accountant",
+      "ornagai_position": 290
+    },
+    {
+      "headword": "accountants",
+      "ornagai_position": 291
+    },
+    {
+      "headword": "accounted",
+      "ornagai_position": 292
+    },
+    {
+      "headword": "accounting",
+      "ornagai_position": 293
+    },
+    {
+      "headword": "accounts",
+      "ornagai_position": 294
+    },
+    {
+      "headword": "accoutrements",
+      "ornagai_position": 295
+    },
+    {
+      "headword": "accredit",
+      "ornagai_position": 296
+    },
+    {
+      "headword": "accreditation",
+      "ornagai_position": 297
+    },
+    {
+      "headword": "accredited",
+      "ornagai_position": 298
+    },
+    {
+      "headword": "accretion",
+      "ornagai_position": 299
+    },
+    {
+      "headword": "accrue",
+      "ornagai_position": 300
+    },
+    {
+      "headword": "accumulate",
+      "ornagai_position": 301
+    },
+    {
+      "headword": "accumulation",
+      "ornagai_position": 302
+    },
+    {
+      "headword": "accumulations",
+      "ornagai_position": 303
+    },
+    {
+      "headword": "accumulative",
+      "ornagai_position": 304
+    },
+    {
+      "headword": "accuracy",
+      "ornagai_position": 305
+    },
+    {
+      "headword": "accurately",
+      "ornagai_position": 307
+    },
+    {
+      "headword": "accursed",
+      "ornagai_position": 308
+    },
+    {
+      "headword": "accusation",
+      "ornagai_position": 309
+    },
+    {
+      "headword": "accusations",
+      "ornagai_position": 310
+    },
+    {
+      "headword": "accusative",
+      "ornagai_position": 311
+    },
+    {
+      "headword": "accusatory",
+      "ornagai_position": 312
+    },
+    {
+      "headword": "accused",
+      "ornagai_position": 314
+    },
+    {
+      "headword": "accuser",
+      "ornagai_position": 315
+    },
+    {
+      "headword": "accusers",
+      "ornagai_position": 316
+    },
+    {
+      "headword": "accuses",
+      "ornagai_position": 317
+    },
+    {
+      "headword": "accusing",
+      "ornagai_position": 318
+    },
+    {
+      "headword": "accusingly",
+      "ornagai_position": 319
+    },
+    {
+      "headword": "accustomed",
+      "ornagai_position": 320
+    },
+    {
+      "headword": "ace",
+      "ornagai_position": 321
+    },
+    {
+      "headword": "acerbic",
+      "ornagai_position": 322
+    },
+    {
+      "headword": "acetate",
+      "ornagai_position": 323
+    },
+    {
+      "headword": "acetic",
+      "ornagai_position": 324
+    },
+    {
+      "headword": "acetic acid",
+      "ornagai_position": 325
+    },
+    {
+      "headword": "acetone",
+      "ornagai_position": 326
+    },
+    {
+      "headword": "acetylene",
+      "ornagai_position": 327
+    },
+    {
+      "headword": "ache",
+      "ornagai_position": 328
+    },
+    {
+      "headword": "achievable",
+      "ornagai_position": 329
+    },
+    {
+      "headword": "achieved",
+      "ornagai_position": 331
+    },
+    {
+      "headword": "achievements",
+      "ornagai_position": 333
+    },
+    {
+      "headword": "achieves",
+      "ornagai_position": 334
+    },
+    {
+      "headword": "achieving",
+      "ornagai_position": 335
+    },
+    {
+      "headword": "Achilles",
+      "ornagai_position": 336
+    },
+    {
+      "headword": "Achilles' tendon",
+      "ornagai_position": 337
+    },
+    {
+      "headword": "achromatic",
+      "ornagai_position": 338
+    },
+    {
+      "headword": "acid",
+      "ornagai_position": 339
+    },
+    {
+      "headword": "acid house",
+      "ornagai_position": 340
+    },
+    {
+      "headword": "acid rain",
+      "ornagai_position": 341
+    },
+    {
+      "headword": "acid test",
+      "ornagai_position": 342
+    },
+    {
+      "headword": "acidic",
+      "ornagai_position": 343
+    },
+    {
+      "headword": "acidification",
+      "ornagai_position": 344
+    },
+    {
+      "headword": "acidify",
+      "ornagai_position": 345
+    },
+    {
+      "headword": "acidity",
+      "ornagai_position": 346
+    },
+    {
+      "headword": "acidly",
+      "ornagai_position": 347
+    },
+    {
+      "headword": "acids",
+      "ornagai_position": 348
+    },
+    {
+      "headword": "acidulous",
+      "ornagai_position": 349
+    },
+    {
+      "headword": "acknowledged",
+      "ornagai_position": 351
+    },
+    {
+      "headword": "acknowledgement",
+      "ornagai_position": 352
+    },
+    {
+      "headword": "acknowledgements",
+      "ornagai_position": 353
+    },
+    {
+      "headword": "acknowledging",
+      "ornagai_position": 354
+    },
+    {
+      "headword": "acme",
+      "ornagai_position": 355
+    },
+    {
+      "headword": "acne",
+      "ornagai_position": 356
+    },
+    {
+      "headword": "acolyte",
+      "ornagai_position": 357
+    },
+    {
+      "headword": "aconite",
+      "ornagai_position": 358
+    },
+    {
+      "headword": "acorn",
+      "ornagai_position": 359
+    },
+    {
+      "headword": "acorns",
+      "ornagai_position": 360
+    },
+    {
+      "headword": "acoustic",
+      "ornagai_position": 361
+    },
+    {
+      "headword": "acoustically",
+      "ornagai_position": 362
+    },
+    {
+      "headword": "acoustics",
+      "ornagai_position": 363
+    },
+    {
+      "headword": "acquaint",
+      "ornagai_position": 364
+    },
+    {
+      "headword": "acquaintance",
+      "ornagai_position": 365
+    },
+    {
+      "headword": "acquainted",
+      "ornagai_position": 366
+    },
+    {
+      "headword": "acquiesce",
+      "ornagai_position": 367
+    },
+    {
+      "headword": "acquiescence",
+      "ornagai_position": 368
+    },
+    {
+      "headword": "acquiescent",
+      "ornagai_position": 369
+    },
+    {
+      "headword": "acquired",
+      "ornagai_position": 371
+    },
+    {
+      "headword": "acquires",
+      "ornagai_position": 372
+    },
+    {
+      "headword": "acquiring",
+      "ornagai_position": 373
+    },
+    {
+      "headword": "acquisitions",
+      "ornagai_position": 375
+    },
+    {
+      "headword": "acquisitive",
+      "ornagai_position": 376
+    },
+    {
+      "headword": "acquisitiveness",
+      "ornagai_position": 377
+    },
+    {
+      "headword": "acquit",
+      "ornagai_position": 378
+    },
+    {
+      "headword": "acquittal",
+      "ornagai_position": 379
+    },
+    {
+      "headword": "acquittals",
+      "ornagai_position": 380
+    },
+    {
+      "headword": "acre",
+      "ornagai_position": 381
+    },
+    {
+      "headword": "acreage",
+      "ornagai_position": 382
+    },
+    {
+      "headword": "acrid",
+      "ornagai_position": 383
+    },
+    {
+      "headword": "acrimonious",
+      "ornagai_position": 384
+    },
+    {
+      "headword": "acrimoniously",
+      "ornagai_position": 385
+    },
+    {
+      "headword": "acrimony",
+      "ornagai_position": 386
+    },
+    {
+      "headword": "acrobat",
+      "ornagai_position": 387
+    },
+    {
+      "headword": "acrobatic",
+      "ornagai_position": 388
+    },
+    {
+      "headword": "acrobatics",
+      "ornagai_position": 389
+    },
+    {
+      "headword": "acronym",
+      "ornagai_position": 390
+    },
+    {
+      "headword": "across country",
+      "ornagai_position": 392
+    },
+    {
+      "headword": "across from",
+      "ornagai_position": 393
+    },
+    {
+      "headword": "acrostic",
+      "ornagai_position": 394
+    },
+    {
+      "headword": "acrylic",
+      "ornagai_position": 395
+    },
+    {
+      "headword": "act of God",
+      "ornagai_position": 397
+    },
+    {
+      "headword": "act on",
+      "ornagai_position": 398
+    },
+    {
+      "headword": "act upon",
+      "ornagai_position": 399
+    },
+    {
+      "headword": "acted",
+      "ornagai_position": 400
+    },
+    {
+      "headword": "acting",
+      "ornagai_position": 401
+    },
+    {
+      "headword": "actings",
+      "ornagai_position": 402
+    },
+    {
+      "headword": "action group",
+      "ornagai_position": 404
+    },
+    {
+      "headword": "action replay",
+      "ornagai_position": 405
+    },
+    {
+      "headword": "action stations",
+      "ornagai_position": 406
+    },
+    {
+      "headword": "actionable",
+      "ornagai_position": 407
+    },
+    {
+      "headword": "actions",
+      "ornagai_position": 408
+    },
+    {
+      "headword": "actions speak louder than words",
+      "ornagai_position": 409
+    },
+    {
+      "headword": "activate",
+      "ornagai_position": 410
+    },
+    {
+      "headword": "activated",
+      "ornagai_position": 411
+    },
+    {
+      "headword": "activates",
+      "ornagai_position": 412
+    },
+    {
+      "headword": "activating",
+      "ornagai_position": 413
+    },
+    {
+      "headword": "activation",
+      "ornagai_position": 414
+    },
+    {
+      "headword": "active service",
+      "ornagai_position": 416
+    },
+    {
+      "headword": "actively",
+      "ornagai_position": 417
+    },
+    {
+      "headword": "activism",
+      "ornagai_position": 418
+    },
+    {
+      "headword": "activist",
+      "ornagai_position": 419
+    },
+    {
+      "headword": "activities",
+      "ornagai_position": 420
+    },
+    {
+      "headword": "actors",
+      "ornagai_position": 423
+    },
+    {
+      "headword": "actress",
+      "ornagai_position": 424
+    },
+    {
+      "headword": "actresses",
+      "ornagai_position": 425
+    },
+    {
+      "headword": "acts",
+      "ornagai_position": 426
+    },
+    {
+      "headword": "actuality",
+      "ornagai_position": 428
+    },
+    {
+      "headword": "actuary",
+      "ornagai_position": 430
+    },
+    {
+      "headword": "actuate",
+      "ornagai_position": 431
+    },
+    {
+      "headword": "acuity",
+      "ornagai_position": 432
+    },
+    {
+      "headword": "acumen",
+      "ornagai_position": 433
+    },
+    {
+      "headword": "acupuncture",
+      "ornagai_position": 434
+    },
+    {
+      "headword": "acupuncturist",
+      "ornagai_position": 435
+    },
+    {
+      "headword": "acute",
+      "ornagai_position": 436
+    },
+    {
+      "headword": "acute accent",
+      "ornagai_position": 437
+    },
+    {
+      "headword": "acute angle",
+      "ornagai_position": 438
+    },
+    {
+      "headword": "acutely",
+      "ornagai_position": 439
+    },
+    {
+      "headword": "acuteness",
+      "ornagai_position": 440
+    },
+    {
+      "headword": "ad hoc",
+      "ornagai_position": 442
+    },
+    {
+      "headword": "ad infinitum",
+      "ornagai_position": 443
+    },
+    {
+      "headword": "ad lib",
+      "ornagai_position": 444
+    },
+    {
+      "headword": "ad nauseam",
+      "ornagai_position": 445
+    },
+    {
+      "headword": "adage",
+      "ornagai_position": 446
+    },
+    {
+      "headword": "adagio",
+      "ornagai_position": 447
+    },
+    {
+      "headword": "Adam",
+      "ornagai_position": 448
+    },
+    {
+      "headword": "Adam's apple",
+      "ornagai_position": 449
+    },
+    {
+      "headword": "adamant",
+      "ornagai_position": 450
+    },
+    {
+      "headword": "adamantly",
+      "ornagai_position": 451
+    },
+    {
+      "headword": "adaptability",
+      "ornagai_position": 453
+    },
+    {
+      "headword": "adaptable",
+      "ornagai_position": 454
+    },
+    {
+      "headword": "adaptation",
+      "ornagai_position": 455
+    },
+    {
+      "headword": "adapted",
+      "ornagai_position": 456
+    },
+    {
+      "headword": "adapting",
+      "ornagai_position": 457
+    },
+    {
+      "headword": "adaptive",
+      "ornagai_position": 458
+    },
+    {
+      "headword": "adaptor",
+      "ornagai_position": 459
+    },
+    {
+      "headword": "adapts",
+      "ornagai_position": 460
+    },
+    {
+      "headword": "ADB",
+      "ornagai_position": 461
+    },
+    {
+      "headword": "ADC",
+      "ornagai_position": 462
+    },
+    {
+      "headword": "add insult to injury",
+      "ornagai_position": 464
+    },
+    {
+      "headword": "add up",
+      "ornagai_position": 465
+    },
+    {
+      "headword": "add up to",
+      "ornagai_position": 466
+    },
+    {
+      "headword": "add-on",
+      "ornagai_position": 467
+    },
+    {
+      "headword": "added",
+      "ornagai_position": 468
+    },
+    {
+      "headword": "addendum",
+      "ornagai_position": 469
+    },
+    {
+      "headword": "adder",
+      "ornagai_position": 470
+    },
+    {
+      "headword": "addict",
+      "ornagai_position": 471
+    },
+    {
+      "headword": "addicted",
+      "ornagai_position": 472
+    },
+    {
+      "headword": "addiction",
+      "ornagai_position": 473
+    },
+    {
+      "headword": "addictions",
+      "ornagai_position": 474
+    },
+    {
+      "headword": "addictive",
+      "ornagai_position": 475
+    },
+    {
+      "headword": "addicts",
+      "ornagai_position": 476
+    },
+    {
+      "headword": "adding",
+      "ornagai_position": 477
+    },
+    {
+      "headword": "additionally",
+      "ornagai_position": 480
+    },
+    {
+      "headword": "additions",
+      "ornagai_position": 481
+    },
+    {
+      "headword": "additive",
+      "ornagai_position": 482
+    },
+    {
+      "headword": "addle",
+      "ornagai_position": 483
+    },
+    {
+      "headword": "addressee",
+      "ornagai_position": 485
+    },
+    {
+      "headword": "addresses",
+      "ornagai_position": 486
+    },
+    {
+      "headword": "adduce",
+      "ornagai_position": 487
+    },
+    {
+      "headword": "adenoidal",
+      "ornagai_position": 488
+    },
+    {
+      "headword": "adenoids",
+      "ornagai_position": 489
+    },
+    {
+      "headword": "adept",
+      "ornagai_position": 490
+    },
+    {
+      "headword": "adequacy",
+      "ornagai_position": 491
+    },
+    {
+      "headword": "adequately",
+      "ornagai_position": 493
+    },
+    {
+      "headword": "adhere",
+      "ornagai_position": 494
+    },
+    {
+      "headword": "adherence",
+      "ornagai_position": 495
+    },
+    {
+      "headword": "adherent",
+      "ornagai_position": 496
+    },
+    {
+      "headword": "adhesion",
+      "ornagai_position": 497
+    },
+    {
+      "headword": "adhesive",
+      "ornagai_position": 498
+    },
+    {
+      "headword": "adieu",
+      "ornagai_position": 499
+    },
+    {
+      "headword": "adipose",
+      "ornagai_position": 500
+    },
+    {
+      "headword": "adj",
+      "ornagai_position": 501
+    },
+    {
+      "headword": "adjacent",
+      "ornagai_position": 502
+    },
+    {
+      "headword": "adjacent angles",
+      "ornagai_position": 503
+    },
+    {
+      "headword": "adjectival",
+      "ornagai_position": 504
+    },
+    {
+      "headword": "adjectivally",
+      "ornagai_position": 505
+    },
+    {
+      "headword": "adjective",
+      "ornagai_position": 506
+    },
+    {
+      "headword": "adjectives",
+      "ornagai_position": 507
+    },
+    {
+      "headword": "adjoin",
+      "ornagai_position": 508
+    },
+    {
+      "headword": "adjoining",
+      "ornagai_position": 509
+    },
+    {
+      "headword": "adjourn",
+      "ornagai_position": 510
+    },
+    {
+      "headword": "adjournment",
+      "ornagai_position": 511
+    },
+    {
+      "headword": "adjudge",
+      "ornagai_position": 512
+    },
+    {
+      "headword": "adjudged",
+      "ornagai_position": 513
+    },
+    {
+      "headword": "adjudges",
+      "ornagai_position": 514
+    },
+    {
+      "headword": "adjudging",
+      "ornagai_position": 515
+    },
+    {
+      "headword": "adjudicate",
+      "ornagai_position": 516
+    },
+    {
+      "headword": "adjudicates",
+      "ornagai_position": 517
+    },
+    {
+      "headword": "adjudicating",
+      "ornagai_position": 518
+    },
+    {
+      "headword": "adjudication",
+      "ornagai_position": 519
+    },
+    {
+      "headword": "adjudicator",
+      "ornagai_position": 520
+    },
+    {
+      "headword": "adjunct",
+      "ornagai_position": 521
+    },
+    {
+      "headword": "adjure",
+      "ornagai_position": 522
+    },
+    {
+      "headword": "adjustable",
+      "ornagai_position": 524
+    },
+    {
+      "headword": "adjusted",
+      "ornagai_position": 525
+    },
+    {
+      "headword": "adjusting",
+      "ornagai_position": 526
+    },
+    {
+      "headword": "adjustments",
+      "ornagai_position": 528
+    },
+    {
+      "headword": "adjusts",
+      "ornagai_position": 529
+    },
+    {
+      "headword": "adjutant",
+      "ornagai_position": 530
+    },
+    {
+      "headword": "adlib",
+      "ornagai_position": 531
+    },
+    {
+      "headword": "adman",
+      "ornagai_position": 532
+    },
+    {
+      "headword": "admin",
+      "ornagai_position": 533
+    },
+    {
+      "headword": "administer",
+      "ornagai_position": 534
+    },
+    {
+      "headword": "administered",
+      "ornagai_position": 535
+    },
+    {
+      "headword": "administering",
+      "ornagai_position": 536
+    },
+    {
+      "headword": "administrations",
+      "ornagai_position": 538
+    },
+    {
+      "headword": "administrative",
+      "ornagai_position": 539
+    },
+    {
+      "headword": "administratively",
+      "ornagai_position": 540
+    },
+    {
+      "headword": "administrator",
+      "ornagai_position": 541
+    },
+    {
+      "headword": "administrators",
+      "ornagai_position": 542
+    },
+    {
+      "headword": "admirable",
+      "ornagai_position": 543
+    },
+    {
+      "headword": "admirably",
+      "ornagai_position": 544
+    },
+    {
+      "headword": "admiral",
+      "ornagai_position": 545
+    },
+    {
+      "headword": "admirals",
+      "ornagai_position": 546
+    },
+    {
+      "headword": "admiralty",
+      "ornagai_position": 547
+    },
+    {
+      "headword": "admiration",
+      "ornagai_position": 548
+    },
+    {
+      "headword": "admirations",
+      "ornagai_position": 549
+    },
+    {
+      "headword": "admired",
+      "ornagai_position": 551
+    },
+    {
+      "headword": "admirer",
+      "ornagai_position": 552
+    },
+    {
+      "headword": "admirers",
+      "ornagai_position": 553
+    },
+    {
+      "headword": "admires",
+      "ornagai_position": 554
+    },
+    {
+      "headword": "admiring",
+      "ornagai_position": 555
+    },
+    {
+      "headword": "admiringly",
+      "ornagai_position": 556
+    },
+    {
+      "headword": "admissibility",
+      "ornagai_position": 557
+    },
+    {
+      "headword": "admissible",
+      "ornagai_position": 558
+    },
+    {
+      "headword": "admission",
+      "ornagai_position": 559
+    },
+    {
+      "headword": "admissions",
+      "ornagai_position": 560
+    },
+    {
+      "headword": "admits",
+      "ornagai_position": 562
+    },
+    {
+      "headword": "admittance",
+      "ornagai_position": 563
+    },
+    {
+      "headword": "admitted",
+      "ornagai_position": 564
+    },
+    {
+      "headword": "admittedly",
+      "ornagai_position": 565
+    },
+    {
+      "headword": "admitting",
+      "ornagai_position": 566
+    },
+    {
+      "headword": "admix",
+      "ornagai_position": 567
+    },
+    {
+      "headword": "admixture",
+      "ornagai_position": 568
+    },
+    {
+      "headword": "admonish",
+      "ornagai_position": 569
+    },
+    {
+      "headword": "admonishment",
+      "ornagai_position": 570
+    },
+    {
+      "headword": "admonition",
+      "ornagai_position": 571
+    },
+    {
+      "headword": "admonitory",
+      "ornagai_position": 572
+    },
+    {
+      "headword": "ado",
+      "ornagai_position": 573
+    },
+    {
+      "headword": "adobe",
+      "ornagai_position": 574
+    },
+    {
+      "headword": "adolescence",
+      "ornagai_position": 575
+    },
+    {
+      "headword": "adolescent",
+      "ornagai_position": 576
+    },
+    {
+      "headword": "adopted",
+      "ornagai_position": 578
+    },
+    {
+      "headword": "adopting",
+      "ornagai_position": 579
+    },
+    {
+      "headword": "adoption",
+      "ornagai_position": 580
+    },
+    {
+      "headword": "adoptions",
+      "ornagai_position": 581
+    },
+    {
+      "headword": "adoptive",
+      "ornagai_position": 582
+    },
+    {
+      "headword": "adoptive parent",
+      "ornagai_position": 583
+    },
+    {
+      "headword": "adopts",
+      "ornagai_position": 584
+    },
+    {
+      "headword": "adorable",
+      "ornagai_position": 585
+    },
+    {
+      "headword": "adoration",
+      "ornagai_position": 586
+    },
+    {
+      "headword": "adore",
+      "ornagai_position": 587
+    },
+    {
+      "headword": "adorer",
+      "ornagai_position": 588
+    },
+    {
+      "headword": "adorers",
+      "ornagai_position": 589
+    },
+    {
+      "headword": "adoring",
+      "ornagai_position": 590
+    },
+    {
+      "headword": "adorn",
+      "ornagai_position": 591
+    },
+    {
+      "headword": "adornment",
+      "ornagai_position": 592
+    },
+    {
+      "headword": "adrenal",
+      "ornagai_position": 593
+    },
+    {
+      "headword": "adrenalin",
+      "ornagai_position": 594
+    },
+    {
+      "headword": "adrift",
+      "ornagai_position": 595
+    },
+    {
+      "headword": "adroit",
+      "ornagai_position": 596
+    },
+    {
+      "headword": "adroitly",
+      "ornagai_position": 597
+    },
+    {
+      "headword": "adroitness",
+      "ornagai_position": 598
+    },
+    {
+      "headword": "adulation",
+      "ornagai_position": 599
+    },
+    {
+      "headword": "adulatory",
+      "ornagai_position": 600
+    },
+    {
+      "headword": "adulterate",
+      "ornagai_position": 602
+    },
+    {
+      "headword": "adulteration",
+      "ornagai_position": 603
+    },
+    {
+      "headword": "adulterer",
+      "ornagai_position": 604
+    },
+    {
+      "headword": "adulterers",
+      "ornagai_position": 605
+    },
+    {
+      "headword": "adulteress",
+      "ornagai_position": 606
+    },
+    {
+      "headword": "adulteresses",
+      "ornagai_position": 607
+    },
+    {
+      "headword": "adulteries",
+      "ornagai_position": 608
+    },
+    {
+      "headword": "adulterous",
+      "ornagai_position": 609
+    },
+    {
+      "headword": "adultery",
+      "ornagai_position": 610
+    },
+    {
+      "headword": "adulthood",
+      "ornagai_position": 611
+    },
+    {
+      "headword": "adults",
+      "ornagai_position": 612
+    },
+    {
+      "headword": "adumbrate",
+      "ornagai_position": 613
+    },
+    {
+      "headword": "adumbration",
+      "ornagai_position": 614
+    },
+    {
+      "headword": "advance guard",
+      "ornagai_position": 616
+    },
+    {
+      "headword": "advanced",
+      "ornagai_position": 617
+    },
+    {
+      "headword": "advancement",
+      "ornagai_position": 618
+    },
+    {
+      "headword": "advances",
+      "ornagai_position": 619
+    },
+    {
+      "headword": "advantaged",
+      "ornagai_position": 621
+    },
+    {
+      "headword": "advantageous",
+      "ornagai_position": 622
+    },
+    {
+      "headword": "advantageously",
+      "ornagai_position": 623
+    },
+    {
+      "headword": "advantages",
+      "ornagai_position": 624
+    },
+    {
+      "headword": "advent",
+      "ornagai_position": 625
+    },
+    {
+      "headword": "adventitious",
+      "ornagai_position": 626
+    },
+    {
+      "headword": "adventure playground",
+      "ornagai_position": 628
+    },
+    {
+      "headword": "adventurer",
+      "ornagai_position": 629
+    },
+    {
+      "headword": "adventuress",
+      "ornagai_position": 630
+    },
+    {
+      "headword": "adventurous",
+      "ornagai_position": 631
+    },
+    {
+      "headword": "adventurously",
+      "ornagai_position": 632
+    },
+    {
+      "headword": "adverb",
+      "ornagai_position": 633
+    },
+    {
+      "headword": "adverbial",
+      "ornagai_position": 634
+    },
+    {
+      "headword": "adverbs",
+      "ornagai_position": 635
+    },
+    {
+      "headword": "adversarial",
+      "ornagai_position": 636
+    },
+    {
+      "headword": "adversary",
+      "ornagai_position": 637
+    },
+    {
+      "headword": "adverse",
+      "ornagai_position": 638
+    },
+    {
+      "headword": "adversely",
+      "ornagai_position": 639
+    },
+    {
+      "headword": "adversity",
+      "ornagai_position": 640
+    },
+    {
+      "headword": "advert",
+      "ornagai_position": 641
+    },
+    {
+      "headword": "advertised",
+      "ornagai_position": 643
+    },
+    {
+      "headword": "advertisements",
+      "ornagai_position": 645
+    },
+    {
+      "headword": "advertiser",
+      "ornagai_position": 646
+    },
+    {
+      "headword": "advertises",
+      "ornagai_position": 647
+    },
+    {
+      "headword": "advertising",
+      "ornagai_position": 648
+    },
+    {
+      "headword": "advertisings",
+      "ornagai_position": 649
+    },
+    {
+      "headword": "advices",
+      "ornagai_position": 651
+    },
+    {
+      "headword": "advisability",
+      "ornagai_position": 652
+    },
+    {
+      "headword": "advisable",
+      "ornagai_position": 653
+    },
+    {
+      "headword": "advised",
+      "ornagai_position": 655
+    },
+    {
+      "headword": "advisedly",
+      "ornagai_position": 656
+    },
+    {
+      "headword": "advisers",
+      "ornagai_position": 658
+    },
+    {
+      "headword": "advises",
+      "ornagai_position": 659
+    },
+    {
+      "headword": "advising",
+      "ornagai_position": 660
+    },
+    {
+      "headword": "advisor",
+      "ornagai_position": 661
+    },
+    {
+      "headword": "advisory",
+      "ornagai_position": 662
+    },
+    {
+      "headword": "advocacy",
+      "ornagai_position": 663
+    },
+    {
+      "headword": "advocated",
+      "ornagai_position": 665
+    },
+    {
+      "headword": "advocates",
+      "ornagai_position": 666
+    },
+    {
+      "headword": "advocating",
+      "ornagai_position": 667
+    },
+    {
+      "headword": "adze",
+      "ornagai_position": 668
+    },
+    {
+      "headword": "aegis",
+      "ornagai_position": 669
+    },
+    {
+      "headword": "aeon",
+      "ornagai_position": 670
+    },
+    {
+      "headword": "aerate",
+      "ornagai_position": 671
+    },
+    {
+      "headword": "aeration",
+      "ornagai_position": 672
+    },
+    {
+      "headword": "aerial",
+      "ornagai_position": 673
+    },
+    {
+      "headword": "aero",
+      "ornagai_position": 674
+    },
+    {
+      "headword": "aerobatic",
+      "ornagai_position": 675
+    },
+    {
+      "headword": "aerobatics",
+      "ornagai_position": 676
+    },
+    {
+      "headword": "aerobic",
+      "ornagai_position": 677
+    },
+    {
+      "headword": "aerobics",
+      "ornagai_position": 678
+    },
+    {
+      "headword": "aerodrome",
+      "ornagai_position": 679
+    },
+    {
+      "headword": "aerodynamic",
+      "ornagai_position": 680
+    },
+    {
+      "headword": "aerodynamics",
+      "ornagai_position": 681
+    },
+    {
+      "headword": "aerogramme",
+      "ornagai_position": 682
+    },
+    {
+      "headword": "aeronautic",
+      "ornagai_position": 683
+    },
+    {
+      "headword": "aeronautical",
+      "ornagai_position": 684
+    },
+    {
+      "headword": "aeronautics",
+      "ornagai_position": 685
+    },
+    {
+      "headword": "aeroplane",
+      "ornagai_position": 686
+    },
+    {
+      "headword": "aeroplanes",
+      "ornagai_position": 687
+    },
+    {
+      "headword": "aerosol",
+      "ornagai_position": 688
+    },
+    {
+      "headword": "aerospace",
+      "ornagai_position": 689
+    },
+    {
+      "headword": "aesthete",
+      "ornagai_position": 690
+    },
+    {
+      "headword": "aesthetic",
+      "ornagai_position": 691
+    },
+    {
+      "headword": "aesthetically",
+      "ornagai_position": 692
+    },
+    {
+      "headword": "aestheticism",
+      "ornagai_position": 693
+    },
+    {
+      "headword": "aesthetics",
+      "ornagai_position": 694
+    },
+    {
+      "headword": "afar",
+      "ornagai_position": 695
+    },
+    {
+      "headword": "affable",
+      "ornagai_position": 696
+    },
+    {
+      "headword": "affably",
+      "ornagai_position": 697
+    },
+    {
+      "headword": "affairs",
+      "ornagai_position": 699
+    },
+    {
+      "headword": "affectation",
+      "ornagai_position": 701
+    },
+    {
+      "headword": "affectations",
+      "ornagai_position": 702
+    },
+    {
+      "headword": "affected",
+      "ornagai_position": 703
+    },
+    {
+      "headword": "affectedly",
+      "ornagai_position": 704
+    },
+    {
+      "headword": "affecting",
+      "ornagai_position": 705
+    },
+    {
+      "headword": "affection",
+      "ornagai_position": 706
+    },
+    {
+      "headword": "affectionate",
+      "ornagai_position": 707
+    },
+    {
+      "headword": "affectionately",
+      "ornagai_position": 708
+    },
+    {
+      "headword": "affections",
+      "ornagai_position": 709
+    },
+    {
+      "headword": "affiance",
+      "ornagai_position": 710
+    },
+    {
+      "headword": "affidavit",
+      "ornagai_position": 711
+    },
+    {
+      "headword": "affiliate",
+      "ornagai_position": 712
+    },
+    {
+      "headword": "affiliation",
+      "ornagai_position": 713
+    },
+    {
+      "headword": "affinity",
+      "ornagai_position": 714
+    },
+    {
+      "headword": "affirm",
+      "ornagai_position": 715
+    },
+    {
+      "headword": "affirmation",
+      "ornagai_position": 716
+    },
+    {
+      "headword": "affirmative",
+      "ornagai_position": 717
+    },
+    {
+      "headword": "affirmative action",
+      "ornagai_position": 718
+    },
+    {
+      "headword": "affix",
+      "ornagai_position": 719
+    },
+    {
+      "headword": "afflict",
+      "ornagai_position": 720
+    },
+    {
+      "headword": "affliction",
+      "ornagai_position": 721
+    },
+    {
+      "headword": "affluence",
+      "ornagai_position": 722
+    },
+    {
+      "headword": "affluent",
+      "ornagai_position": 723
+    },
+    {
+      "headword": "affordable",
+      "ornagai_position": 725
+    },
+    {
+      "headword": "afforded",
+      "ornagai_position": 726
+    },
+    {
+      "headword": "affording",
+      "ornagai_position": 727
+    },
+    {
+      "headword": "afforest",
+      "ornagai_position": 728
+    },
+    {
+      "headword": "afforestation",
+      "ornagai_position": 729
+    },
+    {
+      "headword": "affray",
+      "ornagai_position": 730
+    },
+    {
+      "headword": "affrays",
+      "ornagai_position": 731
+    },
+    {
+      "headword": "affront",
+      "ornagai_position": 732
+    },
+    {
+      "headword": "affronted",
+      "ornagai_position": 733
+    },
+    {
+      "headword": "Afghan",
+      "ornagai_position": 734
+    },
+    {
+      "headword": "Afghan hound",
+      "ornagai_position": 735
+    },
+    {
+      "headword": "aficionado",
+      "ornagai_position": 736
+    },
+    {
+      "headword": "afield",
+      "ornagai_position": 737
+    },
+    {
+      "headword": "afire",
+      "ornagai_position": 738
+    },
+    {
+      "headword": "aflame",
+      "ornagai_position": 739
+    },
+    {
+      "headword": "afloat",
+      "ornagai_position": 740
+    },
+    {
+      "headword": "afoot",
+      "ornagai_position": 741
+    },
+    {
+      "headword": "afore",
+      "ornagai_position": 742
+    },
+    {
+      "headword": "aforementioned",
+      "ornagai_position": 743
+    },
+    {
+      "headword": "aforethought",
+      "ornagai_position": 744
+    },
+    {
+      "headword": "afortiori",
+      "ornagai_position": 745
+    },
+    {
+      "headword": "afresh",
+      "ornagai_position": 747
+    },
+    {
+      "headword": "African",
+      "ornagai_position": 748
+    },
+    {
+      "headword": "Afrikaans",
+      "ornagai_position": 749
+    },
+    {
+      "headword": "Afrikaner",
+      "ornagai_position": 750
+    },
+    {
+      "headword": "Afro",
+      "ornagai_position": 751
+    },
+    {
+      "headword": "aft",
+      "ornagai_position": 752
+    },
+    {
+      "headword": "after all",
+      "ornagai_position": 754
+    },
+    {
+      "headword": "after hours",
+      "ornagai_position": 755
+    },
+    {
+      "headword": "after one's own heart",
+      "ornagai_position": 756
+    },
+    {
+      "headword": "after taste",
+      "ornagai_position": 757
+    },
+    {
+      "headword": "after-effect",
+      "ornagai_position": 758
+    },
+    {
+      "headword": "afterbirth",
+      "ornagai_position": 759
+    },
+    {
+      "headword": "afterglow",
+      "ornagai_position": 760
+    },
+    {
+      "headword": "afterlife",
+      "ornagai_position": 761
+    },
+    {
+      "headword": "aftermath",
+      "ornagai_position": 762
+    },
+    {
+      "headword": "afternoons",
+      "ornagai_position": 764
+    },
+    {
+      "headword": "afters",
+      "ornagai_position": 765
+    },
+    {
+      "headword": "aftershave",
+      "ornagai_position": 766
+    },
+    {
+      "headword": "afterthought",
+      "ornagai_position": 767
+    },
+    {
+      "headword": "afterward",
+      "ornagai_position": 768
+    },
+    {
+      "headword": "afterwards",
+      "ornagai_position": 769
+    },
+    {
+      "headword": "again and again",
+      "ornagai_position": 771
+    },
+    {
+      "headword": "against nature",
+      "ornagai_position": 773
+    },
+    {
+      "headword": "agape",
+      "ornagai_position": 774
+    },
+    {
+      "headword": "agate",
+      "ornagai_position": 775
+    },
+    {
+      "headword": "agates",
+      "ornagai_position": 776
+    },
+    {
+      "headword": "age of consent",
+      "ornagai_position": 778
+    },
+    {
+      "headword": "age of majority",
+      "ornagai_position": 779
+    },
+    {
+      "headword": "age-long",
+      "ornagai_position": 780
+    },
+    {
+      "headword": "age-old",
+      "ornagai_position": 781
+    },
+    {
+      "headword": "aged",
+      "ornagai_position": 782
+    },
+    {
+      "headword": "ageing",
+      "ornagai_position": 783
+    },
+    {
+      "headword": "ageism",
+      "ornagai_position": 784
+    },
+    {
+      "headword": "ageist",
+      "ornagai_position": 785
+    },
+    {
+      "headword": "ageless",
+      "ornagai_position": 786
+    },
+    {
+      "headword": "agencies",
+      "ornagai_position": 787
+    },
+    {
+      "headword": "agendas",
+      "ornagai_position": 790
+    },
+    {
+      "headword": "agent provocateur",
+      "ornagai_position": 792
+    },
+    {
+      "headword": "agents",
+      "ornagai_position": 793
+    },
+    {
+      "headword": "ages",
+      "ornagai_position": 794
+    },
+    {
+      "headword": "agglomerate",
+      "ornagai_position": 795
+    },
+    {
+      "headword": "agglomeration",
+      "ornagai_position": 796
+    },
+    {
+      "headword": "aggrandisement",
+      "ornagai_position": 797
+    },
+    {
+      "headword": "aggrandizement",
+      "ornagai_position": 798
+    },
+    {
+      "headword": "aghast",
+      "ornagai_position": 800
+    },
+    {
+      "headword": "agile",
+      "ornagai_position": 801
+    },
+    {
+      "headword": "aging",
+      "ornagai_position": 802
+    },
+    {
+      "headword": "agitate",
+      "ornagai_position": 803
+    },
+    {
+      "headword": "agitation",
+      "ornagai_position": 804
+    },
+    {
+      "headword": "agitator",
+      "ornagai_position": 805
+    },
+    {
+      "headword": "aglow",
+      "ornagai_position": 806
+    },
+    {
+      "headword": "agnostic",
+      "ornagai_position": 807
+    },
+    {
+      "headword": "agog",
+      "ornagai_position": 809
+    },
+    {
+      "headword": "agonized",
+      "ornagai_position": 810
+    },
+    {
+      "headword": "agonizing",
+      "ornagai_position": 811
+    },
+    {
+      "headword": "agony",
+      "ornagai_position": 812
+    },
+    {
+      "headword": "agora",
+      "ornagai_position": 813
+    },
+    {
+      "headword": "agoraphobia",
+      "ornagai_position": 814
+    },
+    {
+      "headword": "agoraphobic",
+      "ornagai_position": 815
+    },
+    {
+      "headword": "agrarian",
+      "ornagai_position": 816
+    },
+    {
+      "headword": "agreeable",
+      "ornagai_position": 818
+    },
+    {
+      "headword": "agreeably",
+      "ornagai_position": 819
+    },
+    {
+      "headword": "agreed",
+      "ornagai_position": 820
+    },
+    {
+      "headword": "agreements",
+      "ornagai_position": 822
+    },
+    {
+      "headword": "agrees",
+      "ornagai_position": 823
+    },
+    {
+      "headword": "agribusiness",
+      "ornagai_position": 824
+    },
+    {
+      "headword": "agriculturalist",
+      "ornagai_position": 826
+    },
+    {
+      "headword": "agriculture",
+      "ornagai_position": 827
+    },
+    {
+      "headword": "agricultures",
+      "ornagai_position": 828
+    },
+    {
+      "headword": "agro",
+      "ornagai_position": 829
+    },
+    {
+      "headword": "agronomy",
+      "ornagai_position": 830
+    },
+    {
+      "headword": "aground",
+      "ornagai_position": 831
+    },
+    {
+      "headword": "ague",
+      "ornagai_position": 832
+    },
+    {
+      "headword": "ah",
+      "ornagai_position": 833
+    },
+    {
+      "headword": "aha",
+      "ornagai_position": 834
+    },
+    {
+      "headword": "ahead of time",
+      "ornagai_position": 836
+    },
+    {
+      "headword": "ahem",
+      "ornagai_position": 837
+    },
+    {
+      "headword": "ahoy",
+      "ornagai_position": 838
+    },
+    {
+      "headword": "AI",
+      "ornagai_position": 839
+    },
+    {
+      "headword": "aide",
+      "ornagai_position": 841
+    },
+    {
+      "headword": "aide-de-camp",
+      "ornagai_position": 842
+    },
+    {
+      "headword": "aiding and abetting",
+      "ornagai_position": 843
+    },
+    {
+      "headword": "AIDS",
+      "ornagai_position": 844
+    },
+    {
+      "headword": "ail",
+      "ornagai_position": 845
+    },
+    {
+      "headword": "aileron",
+      "ornagai_position": 846
+    },
+    {
+      "headword": "ailing",
+      "ornagai_position": 847
+    },
+    {
+      "headword": "ailment",
+      "ornagai_position": 848
+    },
+    {
+      "headword": "aimed",
+      "ornagai_position": 850
+    },
+    {
+      "headword": "aiming",
+      "ornagai_position": 851
+    },
+    {
+      "headword": "aimless",
+      "ornagai_position": 852
+    },
+    {
+      "headword": "aimlessly",
+      "ornagai_position": 853
+    },
+    {
+      "headword": "aimlessness",
+      "ornagai_position": 854
+    },
+    {
+      "headword": "aims",
+      "ornagai_position": 855
+    },
+    {
+      "headword": "air brake",
+      "ornagai_position": 857
+    },
+    {
+      "headword": "Air Chief Marshal",
+      "ornagai_position": 858
+    },
+    {
+      "headword": "Air Commodore",
+      "ornagai_position": 859
+    },
+    {
+      "headword": "air conditioner",
+      "ornagai_position": 860
+    },
+    {
+      "headword": "air force",
+      "ornagai_position": 861
+    },
+    {
+      "headword": "air gun",
+      "ornagai_position": 862
+    },
+    {
+      "headword": "air letter",
+      "ornagai_position": 863
+    },
+    {
+      "headword": "air mail",
+      "ornagai_position": 864
+    },
+    {
+      "headword": "Air Marshal",
+      "ornagai_position": 865
+    },
+    {
+      "headword": "air pocket",
+      "ornagai_position": 866
+    },
+    {
+      "headword": "air pump",
+      "ornagai_position": 867
+    },
+    {
+      "headword": "air raid",
+      "ornagai_position": 868
+    },
+    {
+      "headword": "air speed",
+      "ornagai_position": 869
+    },
+    {
+      "headword": "air terminal",
+      "ornagai_position": 870
+    },
+    {
+      "headword": "air traffic control",
+      "ornagai_position": 871
+    },
+    {
+      "headword": "air traffic controller",
+      "ornagai_position": 872
+    },
+    {
+      "headword": "Air Vice-Marshal",
+      "ornagai_position": 873
+    },
+    {
+      "headword": "air-conditioned",
+      "ornagai_position": 874
+    },
+    {
+      "headword": "air-conditioner",
+      "ornagai_position": 875
+    },
+    {
+      "headword": "air-conditioning",
+      "ornagai_position": 876
+    },
+    {
+      "headword": "air-cooled",
+      "ornagai_position": 877
+    },
+    {
+      "headword": "air-to-air missile",
+      "ornagai_position": 878
+    },
+    {
+      "headword": "airbase",
+      "ornagai_position": 879
+    },
+    {
+      "headword": "airborne",
+      "ornagai_position": 880
+    },
+    {
+      "headword": "airbrush",
+      "ornagai_position": 881
+    },
+    {
+      "headword": "Airbus",
+      "ornagai_position": 882
+    },
+    {
+      "headword": "aircraft carrier",
+      "ornagai_position": 884
+    },
+    {
+      "headword": "aircraftman",
+      "ornagai_position": 885
+    },
+    {
+      "headword": "aircrafts",
+      "ornagai_position": 886
+    },
+    {
+      "headword": "aircraftwoman",
+      "ornagai_position": 887
+    },
+    {
+      "headword": "aircrew",
+      "ornagai_position": 888
+    },
+    {
+      "headword": "airfield",
+      "ornagai_position": 889
+    },
+    {
+      "headword": "airgun",
+      "ornagai_position": 890
+    },
+    {
+      "headword": "airily",
+      "ornagai_position": 891
+    },
+    {
+      "headword": "airing",
+      "ornagai_position": 892
+    },
+    {
+      "headword": "airing cupboard",
+      "ornagai_position": 893
+    },
+    {
+      "headword": "airless",
+      "ornagai_position": 894
+    },
+    {
+      "headword": "airlift",
+      "ornagai_position": 895
+    },
+    {
+      "headword": "airliner",
+      "ornagai_position": 897
+    },
+    {
+      "headword": "airlines",
+      "ornagai_position": 898
+    },
+    {
+      "headword": "airlock",
+      "ornagai_position": 899
+    },
+    {
+      "headword": "airmail",
+      "ornagai_position": 900
+    },
+    {
+      "headword": "airman",
+      "ornagai_position": 901
+    },
+    {
+      "headword": "airmen",
+      "ornagai_position": 902
+    },
+    {
+      "headword": "airplane",
+      "ornagai_position": 903
+    },
+    {
+      "headword": "airport",
+      "ornagai_position": 904
+    },
+    {
+      "headword": "airports",
+      "ornagai_position": 905
+    },
+    {
+      "headword": "airs",
+      "ornagai_position": 906
+    },
+    {
+      "headword": "airship",
+      "ornagai_position": 907
+    },
+    {
+      "headword": "airsick",
+      "ornagai_position": 908
+    },
+    {
+      "headword": "airsickness",
+      "ornagai_position": 909
+    },
+    {
+      "headword": "airspace",
+      "ornagai_position": 910
+    },
+    {
+      "headword": "airstrip",
+      "ornagai_position": 911
+    },
+    {
+      "headword": "airtight",
+      "ornagai_position": 912
+    },
+    {
+      "headword": "airway",
+      "ornagai_position": 913
+    },
+    {
+      "headword": "airwoman",
+      "ornagai_position": 914
+    },
+    {
+      "headword": "airwomen",
+      "ornagai_position": 915
+    },
+    {
+      "headword": "airworthiness",
+      "ornagai_position": 916
+    },
+    {
+      "headword": "airworthy",
+      "ornagai_position": 917
+    },
+    {
+      "headword": "airy",
+      "ornagai_position": 918
+    },
+    {
+      "headword": "airy-fairy",
+      "ornagai_position": 919
+    },
+    {
+      "headword": "aisle",
+      "ornagai_position": 920
+    },
+    {
+      "headword": "aitch",
+      "ornagai_position": 921
+    },
+    {
+      "headword": "ajar",
+      "ornagai_position": 922
+    },
+    {
+      "headword": "akimbo",
+      "ornagai_position": 923
+    },
+    {
+      "headword": "akin",
+      "ornagai_position": 924
+    },
+    {
+      "headword": "alabaster",
+      "ornagai_position": 925
+    },
+    {
+      "headword": "alacrity",
+      "ornagai_position": 926
+    },
+    {
+      "headword": "alarm clock",
+      "ornagai_position": 928
+    },
+    {
+      "headword": "alarmed",
+      "ornagai_position": 929
+    },
+    {
+      "headword": "alarming",
+      "ornagai_position": 930
+    },
+    {
+      "headword": "alarmingly",
+      "ornagai_position": 931
+    },
+    {
+      "headword": "alarmist",
+      "ornagai_position": 932
+    },
+    {
+      "headword": "alarms",
+      "ornagai_position": 933
+    },
+    {
+      "headword": "alas",
+      "ornagai_position": 934
+    },
+    {
+      "headword": "albatross",
+      "ornagai_position": 935
+    },
+    {
+      "headword": "albeit",
+      "ornagai_position": 936
+    },
+    {
+      "headword": "albino",
+      "ornagai_position": 937
+    },
+    {
+      "headword": "albumen",
+      "ornagai_position": 939
+    },
+    {
+      "headword": "albums",
+      "ornagai_position": 940
+    },
+    {
+      "headword": "alchemist",
+      "ornagai_position": 941
+    },
+    {
+      "headword": "alchemy",
+      "ornagai_position": 942
+    },
+    {
+      "headword": "alcoholic",
+      "ornagai_position": 944
+    },
+    {
+      "headword": "alcoholism",
+      "ornagai_position": 945
+    },
+    {
+      "headword": "alcove",
+      "ornagai_position": 946
+    },
+    {
+      "headword": "alder",
+      "ornagai_position": 947
+    },
+    {
+      "headword": "alderman",
+      "ornagai_position": 948
+    },
+    {
+      "headword": "aldermen",
+      "ornagai_position": 949
+    },
+    {
+      "headword": "ale",
+      "ornagai_position": 950
+    },
+    {
+      "headword": "alehouse",
+      "ornagai_position": 951
+    },
+    {
+      "headword": "alehouses",
+      "ornagai_position": 952
+    },
+    {
+      "headword": "alert",
+      "ornagai_position": 953
+    },
+    {
+      "headword": "alertness",
+      "ornagai_position": 954
+    },
+    {
+      "headword": "alfalfa",
+      "ornagai_position": 955
+    },
+    {
+      "headword": "alfresco",
+      "ornagai_position": 956
+    },
+    {
+      "headword": "algae",
+      "ornagai_position": 957
+    },
+    {
+      "headword": "algal",
+      "ornagai_position": 958
+    },
+    {
+      "headword": "algebra",
+      "ornagai_position": 959
+    },
+    {
+      "headword": "algebraic",
+      "ornagai_position": 960
+    },
+    {
+      "headword": "algebras",
+      "ornagai_position": 961
+    },
+    {
+      "headword": "algorithm",
+      "ornagai_position": 962
+    },
+    {
+      "headword": "alias",
+      "ornagai_position": 963
+    },
+    {
+      "headword": "alibi",
+      "ornagai_position": 964
+    },
+    {
+      "headword": "alibis",
+      "ornagai_position": 965
+    },
+    {
+      "headword": "alien",
+      "ornagai_position": 966
+    },
+    {
+      "headword": "alienate",
+      "ornagai_position": 967
+    },
+    {
+      "headword": "alienation",
+      "ornagai_position": 968
+    },
+    {
+      "headword": "alienist",
+      "ornagai_position": 969
+    },
+    {
+      "headword": "aliens",
+      "ornagai_position": 970
+    },
+    {
+      "headword": "alight",
+      "ornagai_position": 971
+    },
+    {
+      "headword": "align",
+      "ornagai_position": 972
+    },
+    {
+      "headword": "alignment",
+      "ornagai_position": 973
+    },
+    {
+      "headword": "alike",
+      "ornagai_position": 974
+    },
+    {
+      "headword": "alimentary canal",
+      "ornagai_position": 975
+    },
+    {
+      "headword": "alimonies",
+      "ornagai_position": 976
+    },
+    {
+      "headword": "alimony",
+      "ornagai_position": 977
+    },
+    {
+      "headword": "alive and kicking",
+      "ornagai_position": 979
+    },
+    {
+      "headword": "alkali",
+      "ornagai_position": 980
+    },
+    {
+      "headword": "alkaline",
+      "ornagai_position": 981
+    },
+    {
+      "headword": "alkaloid",
+      "ornagai_position": 982
+    },
+    {
+      "headword": "all around",
+      "ornagai_position": 984
+    },
+    {
+      "headword": "all but",
+      "ornagai_position": 985
+    },
+    {
+      "headword": "all clear",
+      "ornagai_position": 986
+    },
+    {
+      "headword": "all in",
+      "ornagai_position": 987
+    },
+    {
+      "headword": "all in all",
+      "ornagai_position": 988
+    },
+    {
+      "headword": "all is not lost",
+      "ornagai_position": 989
+    },
+    {
+      "headword": "all one",
+      "ornagai_position": 990
+    },
+    {
+      "headword": "all out",
+      "ornagai_position": 991
+    },
+    {
+      "headword": "all over",
+      "ornagai_position": 992
+    },
+    {
+      "headword": "all right",
+      "ornagai_position": 993
+    },
+    {
+      "headword": "all round",
+      "ornagai_position": 994
+    },
+    {
+      "headword": "all the way",
+      "ornagai_position": 995
+    },
+    {
+      "headword": "all there",
+      "ornagai_position": 996
+    },
+    {
+      "headword": "all-around",
+      "ornagai_position": 997
+    },
+    {
+      "headword": "all-embracing",
+      "ornagai_position": 998
+    },
+    {
+      "headword": "all-fired",
+      "ornagai_position": 999
+    },
+    {
+      "headword": "all-in",
+      "ornagai_position": 1000
+    },
+    {
+      "headword": "all-in wrestling",
+      "ornagai_position": 1001
+    },
+    {
+      "headword": "all-night",
+      "ornagai_position": 1002
+    },
+    {
+      "headword": "all-purpose",
+      "ornagai_position": 1003
+    },
+    {
+      "headword": "all-round",
+      "ornagai_position": 1004
+    },
+    {
+      "headword": "all-rounder",
+      "ornagai_position": 1005
+    },
+    {
+      "headword": "all-star",
+      "ornagai_position": 1006
+    },
+    {
+      "headword": "all-time",
+      "ornagai_position": 1007
+    },
+    {
+      "headword": "Allah",
+      "ornagai_position": 1008
+    },
+    {
+      "headword": "allay",
+      "ornagai_position": 1009
+    },
+    {
+      "headword": "allegation",
+      "ornagai_position": 1010
+    },
+    {
+      "headword": "alleged",
+      "ornagai_position": 1012
+    },
+    {
+      "headword": "allegedly",
+      "ornagai_position": 1013
+    },
+    {
+      "headword": "allegiance",
+      "ornagai_position": 1014
+    },
+    {
+      "headword": "allegorical",
+      "ornagai_position": 1015
+    },
+    {
+      "headword": "allegory",
+      "ornagai_position": 1016
+    },
+    {
+      "headword": "allegro",
+      "ornagai_position": 1017
+    },
+    {
+      "headword": "alleluia",
+      "ornagai_position": 1018
+    },
+    {
+      "headword": "allergic",
+      "ornagai_position": 1019
+    },
+    {
+      "headword": "allergy",
+      "ornagai_position": 1020
+    },
+    {
+      "headword": "alleviate",
+      "ornagai_position": 1021
+    },
+    {
+      "headword": "alleviation",
+      "ornagai_position": 1022
+    },
+    {
+      "headword": "alley",
+      "ornagai_position": 1023
+    },
+    {
+      "headword": "alliance",
+      "ornagai_position": 1024
+    },
+    {
+      "headword": "allied",
+      "ornagai_position": 1025
+    },
+    {
+      "headword": "alligator",
+      "ornagai_position": 1026
+    },
+    {
+      "headword": "alligators",
+      "ornagai_position": 1027
+    },
+    {
+      "headword": "alliteration",
+      "ornagai_position": 1028
+    },
+    {
+      "headword": "allocate",
+      "ornagai_position": 1029
+    },
+    {
+      "headword": "allocated",
+      "ornagai_position": 1030
+    },
+    {
+      "headword": "allocates",
+      "ornagai_position": 1031
+    },
+    {
+      "headword": "allocating",
+      "ornagai_position": 1032
+    },
+    {
+      "headword": "allocation",
+      "ornagai_position": 1033
+    },
+    {
+      "headword": "allocations",
+      "ornagai_position": 1034
+    },
+    {
+      "headword": "allot",
+      "ornagai_position": 1035
+    },
+    {
+      "headword": "allotment",
+      "ornagai_position": 1036
+    },
+    {
+      "headword": "allowable",
+      "ornagai_position": 1038
+    },
+    {
+      "headword": "allowance",
+      "ornagai_position": 1039
+    },
+    {
+      "headword": "allowances",
+      "ornagai_position": 1040
+    },
+    {
+      "headword": "allowed",
+      "ornagai_position": 1041
+    },
+    {
+      "headword": "allowing",
+      "ornagai_position": 1042
+    },
+    {
+      "headword": "alloy",
+      "ornagai_position": 1043
+    },
+    {
+      "headword": "allspice",
+      "ornagai_position": 1044
+    },
+    {
+      "headword": "allude",
+      "ornagai_position": 1045
+    },
+    {
+      "headword": "allure",
+      "ornagai_position": 1046
+    },
+    {
+      "headword": "alluring",
+      "ornagai_position": 1047
+    },
+    {
+      "headword": "allusion",
+      "ornagai_position": 1048
+    },
+    {
+      "headword": "allusive",
+      "ornagai_position": 1049
+    },
+    {
+      "headword": "alluvial",
+      "ornagai_position": 1050
+    },
+    {
+      "headword": "almanac",
+      "ornagai_position": 1052
+    },
+    {
+      "headword": "almighty",
+      "ornagai_position": 1053
+    },
+    {
+      "headword": "almond",
+      "ornagai_position": 1054
+    },
+    {
+      "headword": "almonds",
+      "ornagai_position": 1055
+    },
+    {
+      "headword": "almoner",
+      "ornagai_position": 1056
+    },
+    {
+      "headword": "alms",
+      "ornagai_position": 1058
+    },
+    {
+      "headword": "almshouse",
+      "ornagai_position": 1059
+    },
+    {
+      "headword": "aloe",
+      "ornagai_position": 1060
+    },
+    {
+      "headword": "aloft",
+      "ornagai_position": 1061
+    },
+    {
+      "headword": "along with",
+      "ornagai_position": 1064
+    },
+    {
+      "headword": "aloof",
+      "ornagai_position": 1066
+    },
+    {
+      "headword": "aloud",
+      "ornagai_position": 1067
+    },
+    {
+      "headword": "alpaca",
+      "ornagai_position": 1068
+    },
+    {
+      "headword": "alpha",
+      "ornagai_position": 1069
+    },
+    {
+      "headword": "alpha particle",
+      "ornagai_position": 1070
+    },
+    {
+      "headword": "alphabet",
+      "ornagai_position": 1071
+    },
+    {
+      "headword": "alphabetical order",
+      "ornagai_position": 1072
+    },
+    {
+      "headword": "alphabetically",
+      "ornagai_position": 1073
+    },
+    {
+      "headword": "alphabets",
+      "ornagai_position": 1074
+    },
+    {
+      "headword": "alpine",
+      "ornagai_position": 1075
+    },
+    {
+      "headword": "Alsatian",
+      "ornagai_position": 1078
+    },
+    {
+      "headword": "also-ran",
+      "ornagai_position": 1080
+    },
+    {
+      "headword": "altar",
+      "ornagai_position": 1081
+    },
+    {
+      "headword": "alter ego",
+      "ornagai_position": 1083
+    },
+    {
+      "headword": "alter egos",
+      "ornagai_position": 1084
+    },
+    {
+      "headword": "alteration",
+      "ornagai_position": 1085
+    },
+    {
+      "headword": "altercation",
+      "ornagai_position": 1086
+    },
+    {
+      "headword": "altered",
+      "ornagai_position": 1087
+    },
+    {
+      "headword": "altering",
+      "ornagai_position": 1088
+    },
+    {
+      "headword": "alternate",
+      "ornagai_position": 1089
+    },
+    {
+      "headword": "alternating current",
+      "ornagai_position": 1090
+    },
+    {
+      "headword": "alternation",
+      "ornagai_position": 1091
+    },
+    {
+      "headword": "alternative energy",
+      "ornagai_position": 1093
+    },
+    {
+      "headword": "alternative medicine",
+      "ornagai_position": 1094
+    },
+    {
+      "headword": "alternatively",
+      "ornagai_position": 1095
+    },
+    {
+      "headword": "alternator",
+      "ornagai_position": 1096
+    },
+    {
+      "headword": "alters",
+      "ornagai_position": 1097
+    },
+    {
+      "headword": "altimeter",
+      "ornagai_position": 1099
+    },
+    {
+      "headword": "altitude",
+      "ornagai_position": 1100
+    },
+    {
+      "headword": "alto",
+      "ornagai_position": 1101
+    },
+    {
+      "headword": "altruism",
+      "ornagai_position": 1103
+    }
+  ],
+  "english_variety": "en-US",
+  "max_senses": 3,
+  "request_mode": "headword_array_v1",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384"
+}
