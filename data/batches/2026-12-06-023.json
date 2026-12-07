@@ -1,0 +1,4012 @@
+{
+  "batch_id": "2026-12-06-023",
+  "selection": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "rationalize",
+      "ornagai_position": 18947
+    },
+    {
+      "headword": "rationally",
+      "ornagai_position": 18948
+    },
+    {
+      "headword": "ratios",
+      "ornagai_position": 18949
+    },
+    {
+      "headword": "ratlin",
+      "ornagai_position": 18950
+    },
+    {
+      "headword": "rats",
+      "ornagai_position": 18951
+    },
+    {
+      "headword": "rattan",
+      "ornagai_position": 18952
+    },
+    {
+      "headword": "rattans",
+      "ornagai_position": 18953
+    },
+    {
+      "headword": "ratted",
+      "ornagai_position": 18954
+    },
+    {
+      "headword": "ratter",
+      "ornagai_position": 18955
+    },
+    {
+      "headword": "ratting",
+      "ornagai_position": 18956
+    },
+    {
+      "headword": "rattle",
+      "ornagai_position": 18957
+    },
+    {
+      "headword": "raucous",
+      "ornagai_position": 18958
+    },
+    {
+      "headword": "ravage",
+      "ornagai_position": 18959
+    },
+    {
+      "headword": "rave",
+      "ornagai_position": 18960
+    },
+    {
+      "headword": "ravel",
+      "ornagai_position": 18961
+    },
+    {
+      "headword": "raven",
+      "ornagai_position": 18962
+    },
+    {
+      "headword": "ravening",
+      "ornagai_position": 18963
+    },
+    {
+      "headword": "ravenous",
+      "ornagai_position": 18964
+    },
+    {
+      "headword": "ravens",
+      "ornagai_position": 18965
+    },
+    {
+      "headword": "ravine",
+      "ornagai_position": 18966
+    },
+    {
+      "headword": "ravish",
+      "ornagai_position": 18967
+    },
+    {
+      "headword": "ravishing",
+      "ornagai_position": 18968
+    },
+    {
+      "headword": "rawer",
+      "ornagai_position": 18970
+    },
+    {
+      "headword": "rawest",
+      "ornagai_position": 18971
+    },
+    {
+      "headword": "raws",
+      "ornagai_position": 18972
+    },
+    {
+      "headword": "ray",
+      "ornagai_position": 18973
+    },
+    {
+      "headword": "rayon",
+      "ornagai_position": 18974
+    },
+    {
+      "headword": "rays",
+      "ornagai_position": 18975
+    },
+    {
+      "headword": "raze",
+      "ornagai_position": 18976
+    },
+    {
+      "headword": "razor",
+      "ornagai_position": 18977
+    },
+    {
+      "headword": "razor blade",
+      "ornagai_position": 18978
+    },
+    {
+      "headword": "razoredge",
+      "ornagai_position": 18979
+    },
+    {
+      "headword": "razors",
+      "ornagai_position": 18980
+    },
+    {
+      "headword": "re",
+      "ornagai_position": 18981
+    },
+    {
+      "headword": "re-count",
+      "ornagai_position": 18982
+    },
+    {
+      "headword": "re-cover",
+      "ornagai_position": 18983
+    },
+    {
+      "headword": "re-echo",
+      "ornagai_position": 18984
+    },
+    {
+      "headword": "re-entry",
+      "ornagai_position": 18985
+    },
+    {
+      "headword": "reacted",
+      "ornagai_position": 18988
+    },
+    {
+      "headword": "reactionary",
+      "ornagai_position": 18990
+    },
+    {
+      "headword": "reactions",
+      "ornagai_position": 18991
+    },
+    {
+      "headword": "reactor",
+      "ornagai_position": 18992
+    },
+    {
+      "headword": "reactors",
+      "ornagai_position": 18993
+    },
+    {
+      "headword": "reacts",
+      "ornagai_position": 18994
+    },
+    {
+      "headword": "readable",
+      "ornagai_position": 18996
+    },
+    {
+      "headword": "readdress",
+      "ornagai_position": 18997
+    },
+    {
+      "headword": "readers",
+      "ornagai_position": 18999
+    },
+    {
+      "headword": "readily",
+      "ornagai_position": 19000
+    },
+    {
+      "headword": "readiness",
+      "ornagai_position": 19001
+    },
+    {
+      "headword": "reading",
+      "ornagai_position": 19002
+    },
+    {
+      "headword": "readings",
+      "ornagai_position": 19003
+    },
+    {
+      "headword": "readjust",
+      "ornagai_position": 19004
+    },
+    {
+      "headword": "reads",
+      "ornagai_position": 19005
+    },
+    {
+      "headword": "realer",
+      "ornagai_position": 19008
+    },
+    {
+      "headword": "realest",
+      "ornagai_position": 19009
+    },
+    {
+      "headword": "realism",
+      "ornagai_position": 19010
+    },
+    {
+      "headword": "realistic",
+      "ornagai_position": 19011
+    },
+    {
+      "headword": "realities",
+      "ornagai_position": 19012
+    },
+    {
+      "headword": "realization",
+      "ornagai_position": 19014
+    },
+    {
+      "headword": "realm",
+      "ornagai_position": 19017
+    },
+    {
+      "headword": "realty",
+      "ornagai_position": 19018
+    },
+    {
+      "headword": "ream",
+      "ornagai_position": 19019
+    },
+    {
+      "headword": "reamer",
+      "ornagai_position": 19020
+    },
+    {
+      "headword": "reanimate",
+      "ornagai_position": 19021
+    },
+    {
+      "headword": "reap",
+      "ornagai_position": 19022
+    },
+    {
+      "headword": "reaper",
+      "ornagai_position": 19023
+    },
+    {
+      "headword": "reaping-hook",
+      "ornagai_position": 19024
+    },
+    {
+      "headword": "rear-guard",
+      "ornagai_position": 19026
+    },
+    {
+      "headword": "rearm",
+      "ornagai_position": 19027
+    },
+    {
+      "headword": "rearmament",
+      "ornagai_position": 19028
+    },
+    {
+      "headword": "rears",
+      "ornagai_position": 19029
+    },
+    {
+      "headword": "rearwards",
+      "ornagai_position": 19030
+    },
+    {
+      "headword": "reasoning",
+      "ornagai_position": 19034
+    },
+    {
+      "headword": "reasonless",
+      "ornagai_position": 19035
+    },
+    {
+      "headword": "reasons",
+      "ornagai_position": 19036
+    },
+    {
+      "headword": "reassure",
+      "ornagai_position": 19037
+    },
+    {
+      "headword": "rebate",
+      "ornagai_position": 19038
+    },
+    {
+      "headword": "rebel",
+      "ornagai_position": 19039
+    },
+    {
+      "headword": "rebellion",
+      "ornagai_position": 19040
+    },
+    {
+      "headword": "rebellious",
+      "ornagai_position": 19041
+    },
+    {
+      "headword": "rebelliously",
+      "ornagai_position": 19042
+    },
+    {
+      "headword": "rebelliousness",
+      "ornagai_position": 19043
+    },
+    {
+      "headword": "rebind",
+      "ornagai_position": 19044
+    },
+    {
+      "headword": "rebirth",
+      "ornagai_position": 19045
+    },
+    {
+      "headword": "reborn",
+      "ornagai_position": 19046
+    },
+    {
+      "headword": "rebound",
+      "ornagai_position": 19047
+    },
+    {
+      "headword": "rebuff",
+      "ornagai_position": 19048
+    },
+    {
+      "headword": "rebuild",
+      "ornagai_position": 19049
+    },
+    {
+      "headword": "rebuke",
+      "ornagai_position": 19050
+    },
+    {
+      "headword": "rebukingly",
+      "ornagai_position": 19051
+    },
+    {
+      "headword": "rebus",
+      "ornagai_position": 19052
+    },
+    {
+      "headword": "rebut",
+      "ornagai_position": 19053
+    },
+    {
+      "headword": "recalcitrant",
+      "ornagai_position": 19054
+    },
+    {
+      "headword": "recalled",
+      "ornagai_position": 19056
+    },
+    {
+      "headword": "recalling",
+      "ornagai_position": 19057
+    },
+    {
+      "headword": "recalls",
+      "ornagai_position": 19058
+    },
+    {
+      "headword": "recant",
+      "ornagai_position": 19059
+    },
+    {
+      "headword": "recap",
+      "ornagai_position": 19060
+    },
+    {
+      "headword": "recapitulate",
+      "ornagai_position": 19061
+    },
+    {
+      "headword": "recapture",
+      "ornagai_position": 19062
+    },
+    {
+      "headword": "recast",
+      "ornagai_position": 19063
+    },
+    {
+      "headword": "recede",
+      "ornagai_position": 19064
+    },
+    {
+      "headword": "receipt",
+      "ornagai_position": 19065
+    },
+    {
+      "headword": "receipts",
+      "ornagai_position": 19066
+    },
+    {
+      "headword": "receivable",
+      "ornagai_position": 19067
+    },
+    {
+      "headword": "received",
+      "ornagai_position": 19069
+    },
+    {
+      "headword": "receiver",
+      "ornagai_position": 19070
+    },
+    {
+      "headword": "receivers",
+      "ornagai_position": 19071
+    },
+    {
+      "headword": "receives",
+      "ornagai_position": 19072
+    },
+    {
+      "headword": "receiving",
+      "ornagai_position": 19073
+    },
+    {
+      "headword": "receptacle",
+      "ornagai_position": 19076
+    },
+    {
+      "headword": "reception",
+      "ornagai_position": 19077
+    },
+    {
+      "headword": "receptionist",
+      "ornagai_position": 19078
+    },
+    {
+      "headword": "receptionists",
+      "ornagai_position": 19079
+    },
+    {
+      "headword": "receptions",
+      "ornagai_position": 19080
+    },
+    {
+      "headword": "receptive",
+      "ornagai_position": 19081
+    },
+    {
+      "headword": "receptivity",
+      "ornagai_position": 19082
+    },
+    {
+      "headword": "receptor",
+      "ornagai_position": 19083
+    },
+    {
+      "headword": "receptors",
+      "ornagai_position": 19084
+    },
+    {
+      "headword": "recess",
+      "ornagai_position": 19085
+    },
+    {
+      "headword": "recession",
+      "ornagai_position": 19086
+    },
+    {
+      "headword": "recessional",
+      "ornagai_position": 19087
+    },
+    {
+      "headword": "recessions",
+      "ornagai_position": 19088
+    },
+    {
+      "headword": "recessive",
+      "ornagai_position": 19089
+    },
+    {
+      "headword": "recherche",
+      "ornagai_position": 19090
+    },
+    {
+      "headword": "recipe",
+      "ornagai_position": 19091
+    },
+    {
+      "headword": "recipient",
+      "ornagai_position": 19092
+    },
+    {
+      "headword": "reciprocal",
+      "ornagai_position": 19093
+    },
+    {
+      "headword": "reciprocate",
+      "ornagai_position": 19094
+    },
+    {
+      "headword": "reciprocity",
+      "ornagai_position": 19095
+    },
+    {
+      "headword": "recital",
+      "ornagai_position": 19096
+    },
+    {
+      "headword": "recitation",
+      "ornagai_position": 19097
+    },
+    {
+      "headword": "recitative",
+      "ornagai_position": 19098
+    },
+    {
+      "headword": "recite",
+      "ornagai_position": 19099
+    },
+    {
+      "headword": "reck",
+      "ornagai_position": 19100
+    },
+    {
+      "headword": "reckless",
+      "ornagai_position": 19101
+    },
+    {
+      "headword": "recklessly",
+      "ornagai_position": 19102
+    },
+    {
+      "headword": "recklessness",
+      "ornagai_position": 19103
+    },
+    {
+      "headword": "reckoned",
+      "ornagai_position": 19105
+    },
+    {
+      "headword": "reckoner",
+      "ornagai_position": 19106
+    },
+    {
+      "headword": "reckoning",
+      "ornagai_position": 19107
+    },
+    {
+      "headword": "reckons",
+      "ornagai_position": 19108
+    },
+    {
+      "headword": "reclaim",
+      "ornagai_position": 19109
+    },
+    {
+      "headword": "recline",
+      "ornagai_position": 19110
+    },
+    {
+      "headword": "recluse",
+      "ornagai_position": 19111
+    },
+    {
+      "headword": "recoder",
+      "ornagai_position": 19112
+    },
+    {
+      "headword": "recoding",
+      "ornagai_position": 19113
+    },
+    {
+      "headword": "recognizable",
+      "ornagai_position": 19115
+    },
+    {
+      "headword": "recognizably",
+      "ornagai_position": 19116
+    },
+    {
+      "headword": "recognizance",
+      "ornagai_position": 19117
+    },
+    {
+      "headword": "recognized",
+      "ornagai_position": 19119
+    },
+    {
+      "headword": "recognizes",
+      "ornagai_position": 19120
+    },
+    {
+      "headword": "recognizing",
+      "ornagai_position": 19121
+    },
+    {
+      "headword": "recoil",
+      "ornagai_position": 19122
+    },
+    {
+      "headword": "recollect",
+      "ornagai_position": 19123
+    },
+    {
+      "headword": "recollection",
+      "ornagai_position": 19124
+    },
+    {
+      "headword": "recommendations",
+      "ornagai_position": 19127
+    },
+    {
+      "headword": "recommended",
+      "ornagai_position": 19128
+    },
+    {
+      "headword": "recommending",
+      "ornagai_position": 19129
+    },
+    {
+      "headword": "recommends",
+      "ornagai_position": 19130
+    },
+    {
+      "headword": "recompense",
+      "ornagai_position": 19131
+    },
+    {
+      "headword": "reconcile",
+      "ornagai_position": 19132
+    },
+    {
+      "headword": "recondite",
+      "ornagai_position": 19133
+    },
+    {
+      "headword": "recondition",
+      "ornagai_position": 19134
+    },
+    {
+      "headword": "reconnaissance",
+      "ornagai_position": 19135
+    },
+    {
+      "headword": "reconnoitre",
+      "ornagai_position": 19136
+    },
+    {
+      "headword": "reconsider",
+      "ornagai_position": 19137
+    },
+    {
+      "headword": "reconstruct",
+      "ornagai_position": 19138
+    },
+    {
+      "headword": "record-breaking",
+      "ornagai_position": 19140
+    },
+    {
+      "headword": "recorded",
+      "ornagai_position": 19141
+    },
+    {
+      "headword": "recorder",
+      "ornagai_position": 19142
+    },
+    {
+      "headword": "recorders",
+      "ornagai_position": 19143
+    },
+    {
+      "headword": "recording",
+      "ornagai_position": 19144
+    },
+    {
+      "headword": "recordings",
+      "ornagai_position": 19145
+    },
+    {
+      "headword": "records",
+      "ornagai_position": 19146
+    },
+    {
+      "headword": "recount",
+      "ornagai_position": 19147
+    },
+    {
+      "headword": "recoup",
+      "ornagai_position": 19148
+    },
+    {
+      "headword": "recourse",
+      "ornagai_position": 19149
+    },
+    {
+      "headword": "recoverable",
+      "ornagai_position": 19151
+    },
+    {
+      "headword": "recovered",
+      "ornagai_position": 19152
+    },
+    {
+      "headword": "recovering",
+      "ornagai_position": 19153
+    },
+    {
+      "headword": "recovers",
+      "ornagai_position": 19154
+    },
+    {
+      "headword": "recreant",
+      "ornagai_position": 19156
+    },
+    {
+      "headword": "recreate",
+      "ornagai_position": 19157
+    },
+    {
+      "headword": "recreation",
+      "ornagai_position": 19158
+    },
+    {
+      "headword": "recreational",
+      "ornagai_position": 19159
+    },
+    {
+      "headword": "recriminate",
+      "ornagai_position": 19160
+    },
+    {
+      "headword": "recrimination",
+      "ornagai_position": 19161
+    },
+    {
+      "headword": "recruited",
+      "ornagai_position": 19163
+    },
+    {
+      "headword": "recruiting",
+      "ornagai_position": 19164
+    },
+    {
+      "headword": "recruitment",
+      "ornagai_position": 19165
+    },
+    {
+      "headword": "recruits",
+      "ornagai_position": 19166
+    },
+    {
+      "headword": "rectangle",
+      "ornagai_position": 19167
+    },
+    {
+      "headword": "rectify",
+      "ornagai_position": 19168
+    },
+    {
+      "headword": "rectilinear",
+      "ornagai_position": 19169
+    },
+    {
+      "headword": "rectitude",
+      "ornagai_position": 19170
+    },
+    {
+      "headword": "recto",
+      "ornagai_position": 19171
+    },
+    {
+      "headword": "rector",
+      "ornagai_position": 19172
+    },
+    {
+      "headword": "rectors",
+      "ornagai_position": 19173
+    },
+    {
+      "headword": "rectory",
+      "ornagai_position": 19174
+    },
+    {
+      "headword": "rectum",
+      "ornagai_position": 19175
+    },
+    {
+      "headword": "rectums",
+      "ornagai_position": 19176
+    },
+    {
+      "headword": "recumbent",
+      "ornagai_position": 19177
+    },
+    {
+      "headword": "recuperate",
+      "ornagai_position": 19178
+    },
+    {
+      "headword": "recur",
+      "ornagai_position": 19179
+    },
+    {
+      "headword": "recurve",
+      "ornagai_position": 19180
+    },
+    {
+      "headword": "recusant",
+      "ornagai_position": 19181
+    },
+    {
+      "headword": "recycle",
+      "ornagai_position": 19182
+    },
+    {
+      "headword": "red ant",
+      "ornagai_position": 19184
+    },
+    {
+      "headword": "Red Cross",
+      "ornagai_position": 19185
+    },
+    {
+      "headword": "red-coat",
+      "ornagai_position": 19186
+    },
+    {
+      "headword": "red-light district",
+      "ornagai_position": 19187
+    },
+    {
+      "headword": "redact",
+      "ornagai_position": 19188
+    },
+    {
+      "headword": "redaction",
+      "ornagai_position": 19189
+    },
+    {
+      "headword": "redan",
+      "ornagai_position": 19190
+    },
+    {
+      "headword": "redcap",
+      "ornagai_position": 19191
+    },
+    {
+      "headword": "redden",
+      "ornagai_position": 19192
+    },
+    {
+      "headword": "redder",
+      "ornagai_position": 19193
+    },
+    {
+      "headword": "reddest",
+      "ornagai_position": 19194
+    },
+    {
+      "headword": "reddish",
+      "ornagai_position": 19195
+    },
+    {
+      "headword": "redeem",
+      "ornagai_position": 19196
+    },
+    {
+      "headword": "redeemable",
+      "ornagai_position": 19197
+    },
+    {
+      "headword": "redeemed",
+      "ornagai_position": 19198
+    },
+    {
+      "headword": "redeeming",
+      "ornagai_position": 19199
+    },
+    {
+      "headword": "redeems",
+      "ornagai_position": 19200
+    },
+    {
+      "headword": "redemption",
+      "ornagai_position": 19201
+    },
+    {
+      "headword": "redemptive",
+      "ornagai_position": 19202
+    },
+    {
+      "headword": "redeploy",
+      "ornagai_position": 19203
+    },
+    {
+      "headword": "rediffusion",
+      "ornagai_position": 19204
+    },
+    {
+      "headword": "redirect",
+      "ornagai_position": 19205
+    },
+    {
+      "headword": "redo",
+      "ornagai_position": 19206
+    },
+    {
+      "headword": "redolent",
+      "ornagai_position": 19207
+    },
+    {
+      "headword": "redouble",
+      "ornagai_position": 19208
+    },
+    {
+      "headword": "redoubt",
+      "ornagai_position": 19209
+    },
+    {
+      "headword": "redoubtable",
+      "ornagai_position": 19210
+    },
+    {
+      "headword": "redress",
+      "ornagai_position": 19211
+    },
+    {
+      "headword": "reds",
+      "ornagai_position": 19212
+    },
+    {
+      "headword": "redskin",
+      "ornagai_position": 19213
+    },
+    {
+      "headword": "reduced",
+      "ornagai_position": 19215
+    },
+    {
+      "headword": "reduces",
+      "ornagai_position": 19216
+    },
+    {
+      "headword": "reducible",
+      "ornagai_position": 19217
+    },
+    {
+      "headword": "reducing",
+      "ornagai_position": 19218
+    },
+    {
+      "headword": "reductions",
+      "ornagai_position": 19220
+    },
+    {
+      "headword": "redundancies",
+      "ornagai_position": 19221
+    },
+    {
+      "headword": "redundancy",
+      "ornagai_position": 19222
+    },
+    {
+      "headword": "redundant",
+      "ornagai_position": 19223
+    },
+    {
+      "headword": "reduplicate",
+      "ornagai_position": 19224
+    },
+    {
+      "headword": "redwood",
+      "ornagai_position": 19225
+    },
+    {
+      "headword": "reed",
+      "ornagai_position": 19226
+    },
+    {
+      "headword": "reedy",
+      "ornagai_position": 19227
+    },
+    {
+      "headword": "reef",
+      "ornagai_position": 19228
+    },
+    {
+      "headword": "reefer",
+      "ornagai_position": 19229
+    },
+    {
+      "headword": "reefs",
+      "ornagai_position": 19230
+    },
+    {
+      "headword": "reek",
+      "ornagai_position": 19231
+    },
+    {
+      "headword": "reel",
+      "ornagai_position": 19232
+    },
+    {
+      "headword": "reeve",
+      "ornagai_position": 19233
+    },
+    {
+      "headword": "reface",
+      "ornagai_position": 19234
+    },
+    {
+      "headword": "refection",
+      "ornagai_position": 19235
+    },
+    {
+      "headword": "refectory",
+      "ornagai_position": 19236
+    },
+    {
+      "headword": "referee",
+      "ornagai_position": 19238
+    },
+    {
+      "headword": "referees",
+      "ornagai_position": 19239
+    },
+    {
+      "headword": "references",
+      "ornagai_position": 19241
+    },
+    {
+      "headword": "referendum",
+      "ornagai_position": 19242
+    },
+    {
+      "headword": "referrable",
+      "ornagai_position": 19243
+    },
+    {
+      "headword": "refill",
+      "ornagai_position": 19244
+    },
+    {
+      "headword": "refills",
+      "ornagai_position": 19245
+    },
+    {
+      "headword": "refine",
+      "ornagai_position": 19246
+    },
+    {
+      "headword": "refinement",
+      "ornagai_position": 19247
+    },
+    {
+      "headword": "refiner",
+      "ornagai_position": 19248
+    },
+    {
+      "headword": "refinery",
+      "ornagai_position": 19249
+    },
+    {
+      "headword": "refit",
+      "ornagai_position": 19250
+    },
+    {
+      "headword": "reflate",
+      "ornagai_position": 19251
+    },
+    {
+      "headword": "reflation",
+      "ornagai_position": 19252
+    },
+    {
+      "headword": "reflected",
+      "ornagai_position": 19254
+    },
+    {
+      "headword": "reflecting",
+      "ornagai_position": 19255
+    },
+    {
+      "headword": "reflections",
+      "ornagai_position": 19257
+    },
+    {
+      "headword": "reflective",
+      "ornagai_position": 19258
+    },
+    {
+      "headword": "reflectively",
+      "ornagai_position": 19259
+    },
+    {
+      "headword": "reflector",
+      "ornagai_position": 19260
+    },
+    {
+      "headword": "reflects",
+      "ornagai_position": 19261
+    },
+    {
+      "headword": "reflex",
+      "ornagai_position": 19262
+    },
+    {
+      "headword": "reflexive",
+      "ornagai_position": 19263
+    },
+    {
+      "headword": "refloat",
+      "ornagai_position": 19264
+    },
+    {
+      "headword": "reflux",
+      "ornagai_position": 19265
+    },
+    {
+      "headword": "reformation",
+      "ornagai_position": 19267
+    },
+    {
+      "headword": "reformatories",
+      "ornagai_position": 19268
+    },
+    {
+      "headword": "reformatory",
+      "ornagai_position": 19269
+    },
+    {
+      "headword": "reformed",
+      "ornagai_position": 19270
+    },
+    {
+      "headword": "reformer",
+      "ornagai_position": 19271
+    },
+    {
+      "headword": "reforms",
+      "ornagai_position": 19272
+    },
+    {
+      "headword": "refract",
+      "ornagai_position": 19273
+    },
+    {
+      "headword": "refractory",
+      "ornagai_position": 19274
+    },
+    {
+      "headword": "refrain",
+      "ornagai_position": 19275
+    },
+    {
+      "headword": "refresh",
+      "ornagai_position": 19276
+    },
+    {
+      "headword": "refreshing",
+      "ornagai_position": 19277
+    },
+    {
+      "headword": "refreshment",
+      "ornagai_position": 19278
+    },
+    {
+      "headword": "refrigerate",
+      "ornagai_position": 19279
+    },
+    {
+      "headword": "refrigerator",
+      "ornagai_position": 19280
+    },
+    {
+      "headword": "refrigerators",
+      "ornagai_position": 19281
+    },
+    {
+      "headword": "refuel",
+      "ornagai_position": 19282
+    },
+    {
+      "headword": "refuge",
+      "ornagai_position": 19283
+    },
+    {
+      "headword": "refugee camp",
+      "ornagai_position": 19285
+    },
+    {
+      "headword": "refulgent",
+      "ornagai_position": 19286
+    },
+    {
+      "headword": "refund",
+      "ornagai_position": 19287
+    },
+    {
+      "headword": "refurbish",
+      "ornagai_position": 19288
+    },
+    {
+      "headword": "refurbished",
+      "ornagai_position": 19289
+    },
+    {
+      "headword": "refusal",
+      "ornagai_position": 19290
+    },
+    {
+      "headword": "refusals",
+      "ornagai_position": 19291
+    },
+    {
+      "headword": "refused",
+      "ornagai_position": 19293
+    },
+    {
+      "headword": "refuses",
+      "ornagai_position": 19294
+    },
+    {
+      "headword": "refusing",
+      "ornagai_position": 19295
+    },
+    {
+      "headword": "refute",
+      "ornagai_position": 19296
+    },
+    {
+      "headword": "regain",
+      "ornagai_position": 19297
+    },
+    {
+      "headword": "regal",
+      "ornagai_position": 19298
+    },
+    {
+      "headword": "regale",
+      "ornagai_position": 19299
+    },
+    {
+      "headword": "regalia",
+      "ornagai_position": 19300
+    },
+    {
+      "headword": "regarded",
+      "ornagai_position": 19302
+    },
+    {
+      "headword": "regardful",
+      "ornagai_position": 19303
+    },
+    {
+      "headword": "regarding",
+      "ornagai_position": 19304
+    },
+    {
+      "headword": "regards",
+      "ornagai_position": 19305
+    },
+    {
+      "headword": "regatta",
+      "ornagai_position": 19306
+    },
+    {
+      "headword": "regency",
+      "ornagai_position": 19307
+    },
+    {
+      "headword": "regenerate",
+      "ornagai_position": 19308
+    },
+    {
+      "headword": "regent",
+      "ornagai_position": 19309
+    },
+    {
+      "headword": "regicide",
+      "ornagai_position": 19310
+    },
+    {
+      "headword": "regime",
+      "ornagai_position": 19311
+    },
+    {
+      "headword": "regimen",
+      "ornagai_position": 19312
+    },
+    {
+      "headword": "regiment",
+      "ornagai_position": 19313
+    },
+    {
+      "headword": "regimental",
+      "ornagai_position": 19314
+    },
+    {
+      "headword": "regimentation",
+      "ornagai_position": 19315
+    },
+    {
+      "headword": "regiments",
+      "ornagai_position": 19316
+    },
+    {
+      "headword": "Regina",
+      "ornagai_position": 19317
+    },
+    {
+      "headword": "regionally",
+      "ornagai_position": 19320
+    },
+    {
+      "headword": "regions",
+      "ornagai_position": 19321
+    },
+    {
+      "headword": "registered",
+      "ornagai_position": 19323
+    },
+    {
+      "headword": "registering",
+      "ornagai_position": 19324
+    },
+    {
+      "headword": "registers",
+      "ornagai_position": 19325
+    },
+    {
+      "headword": "registrar",
+      "ornagai_position": 19326
+    },
+    {
+      "headword": "registrars",
+      "ornagai_position": 19327
+    },
+    {
+      "headword": "registrations",
+      "ornagai_position": 19329
+    },
+    {
+      "headword": "registry",
+      "ornagai_position": 19330
+    },
+    {
+      "headword": "regnant",
+      "ornagai_position": 19331
+    },
+    {
+      "headword": "regretful",
+      "ornagai_position": 19333
+    },
+    {
+      "headword": "regretfully",
+      "ornagai_position": 19334
+    },
+    {
+      "headword": "regrets",
+      "ornagai_position": 19335
+    },
+    {
+      "headword": "regretted",
+      "ornagai_position": 19336
+    },
+    {
+      "headword": "regretting",
+      "ornagai_position": 19337
+    },
+    {
+      "headword": "regroup",
+      "ornagai_position": 19338
+    },
+    {
+      "headword": "regulars",
+      "ornagai_position": 19341
+    },
+    {
+      "headword": "regulated",
+      "ornagai_position": 19343
+    },
+    {
+      "headword": "regulates",
+      "ornagai_position": 19344
+    },
+    {
+      "headword": "regulating",
+      "ornagai_position": 19345
+    },
+    {
+      "headword": "regulations",
+      "ornagai_position": 19347
+    },
+    {
+      "headword": "regulator",
+      "ornagai_position": 19348
+    },
+    {
+      "headword": "regulators",
+      "ornagai_position": 19349
+    },
+    {
+      "headword": "regulatory",
+      "ornagai_position": 19350
+    },
+    {
+      "headword": "regurgitate",
+      "ornagai_position": 19351
+    },
+    {
+      "headword": "rehabilitate",
+      "ornagai_position": 19352
+    },
+    {
+      "headword": "rehearsal",
+      "ornagai_position": 19353
+    },
+    {
+      "headword": "rehearsals",
+      "ornagai_position": 19354
+    },
+    {
+      "headword": "rehearse",
+      "ornagai_position": 19355
+    },
+    {
+      "headword": "Reich",
+      "ornagai_position": 19356
+    },
+    {
+      "headword": "reign",
+      "ornagai_position": 19357
+    },
+    {
+      "headword": "reimburse",
+      "ornagai_position": 19358
+    },
+    {
+      "headword": "reimbursed",
+      "ornagai_position": 19359
+    },
+    {
+      "headword": "rein",
+      "ornagai_position": 19360
+    },
+    {
+      "headword": "reincarnate",
+      "ornagai_position": 19361
+    },
+    {
+      "headword": "reindeer",
+      "ornagai_position": 19362
+    },
+    {
+      "headword": "reindeers",
+      "ornagai_position": 19363
+    },
+    {
+      "headword": "reinforcement",
+      "ornagai_position": 19364
+    },
+    {
+      "headword": "reinforcements",
+      "ornagai_position": 19365
+    },
+    {
+      "headword": "reins",
+      "ornagai_position": 19366
+    },
+    {
+      "headword": "reinstate",
+      "ornagai_position": 19367
+    },
+    {
+      "headword": "reinsure",
+      "ornagai_position": 19368
+    },
+    {
+      "headword": "reissue",
+      "ornagai_position": 19369
+    },
+    {
+      "headword": "reiterate",
+      "ornagai_position": 19370
+    },
+    {
+      "headword": "rejected",
+      "ornagai_position": 19372
+    },
+    {
+      "headword": "rejecting",
+      "ornagai_position": 19373
+    },
+    {
+      "headword": "rejection",
+      "ornagai_position": 19374
+    },
+    {
+      "headword": "rejects",
+      "ornagai_position": 19375
+    },
+    {
+      "headword": "rejig",
+      "ornagai_position": 19376
+    },
+    {
+      "headword": "rejoice",
+      "ornagai_position": 19377
+    },
+    {
+      "headword": "rejoicing",
+      "ornagai_position": 19378
+    },
+    {
+      "headword": "rejoin",
+      "ornagai_position": 19379
+    },
+    {
+      "headword": "rejuvenate",
+      "ornagai_position": 19380
+    },
+    {
+      "headword": "rekindle",
+      "ornagai_position": 19381
+    },
+    {
+      "headword": "relapse",
+      "ornagai_position": 19382
+    },
+    {
+      "headword": "related",
+      "ornagai_position": 19384
+    },
+    {
+      "headword": "relates",
+      "ornagai_position": 19385
+    },
+    {
+      "headword": "relating",
+      "ornagai_position": 19386
+    },
+    {
+      "headword": "relationships",
+      "ornagai_position": 19389
+    },
+    {
+      "headword": "relatives",
+      "ornagai_position": 19392
+    },
+    {
+      "headword": "relativity",
+      "ornagai_position": 19393
+    },
+    {
+      "headword": "relaxation",
+      "ornagai_position": 19395
+    },
+    {
+      "headword": "relaxed",
+      "ornagai_position": 19396
+    },
+    {
+      "headword": "relaxes",
+      "ornagai_position": 19397
+    },
+    {
+      "headword": "relaxing",
+      "ornagai_position": 19398
+    },
+    {
+      "headword": "relay",
+      "ornagai_position": 19399
+    },
+    {
+      "headword": "relay race",
+      "ornagai_position": 19400
+    },
+    {
+      "headword": "relay station",
+      "ornagai_position": 19401
+    },
+    {
+      "headword": "relays",
+      "ornagai_position": 19402
+    },
+    {
+      "headword": "released",
+      "ornagai_position": 19404
+    },
+    {
+      "headword": "releases",
+      "ornagai_position": 19405
+    },
+    {
+      "headword": "releasing",
+      "ornagai_position": 19406
+    },
+    {
+      "headword": "relegate",
+      "ornagai_position": 19407
+    },
+    {
+      "headword": "relegation",
+      "ornagai_position": 19408
+    },
+    {
+      "headword": "relent",
+      "ornagai_position": 19409
+    },
+    {
+      "headword": "relentless",
+      "ornagai_position": 19410
+    },
+    {
+      "headword": "relevance",
+      "ornagai_position": 19411
+    },
+    {
+      "headword": "relevancy",
+      "ornagai_position": 19412
+    },
+    {
+      "headword": "reliability",
+      "ornagai_position": 19414
+    },
+    {
+      "headword": "reliance",
+      "ornagai_position": 19416
+    },
+    {
+      "headword": "reliant",
+      "ornagai_position": 19417
+    },
+    {
+      "headword": "relic",
+      "ornagai_position": 19418
+    },
+    {
+      "headword": "relics",
+      "ornagai_position": 19419
+    },
+    {
+      "headword": "relict",
+      "ornagai_position": 19420
+    },
+    {
+      "headword": "reliefs",
+      "ornagai_position": 19422
+    },
+    {
+      "headword": "relieve",
+      "ornagai_position": 19423
+    },
+    {
+      "headword": "religions",
+      "ornagai_position": 19425
+    },
+    {
+      "headword": "reline",
+      "ornagai_position": 19427
+    },
+    {
+      "headword": "relinquish",
+      "ornagai_position": 19428
+    },
+    {
+      "headword": "reliquary",
+      "ornagai_position": 19429
+    },
+    {
+      "headword": "relish",
+      "ornagai_position": 19430
+    },
+    {
+      "headword": "reluctant",
+      "ornagai_position": 19431
+    },
+    {
+      "headword": "rely on",
+      "ornagai_position": 19433
+    },
+    {
+      "headword": "remainder",
+      "ornagai_position": 19435
+    },
+    {
+      "headword": "remained",
+      "ornagai_position": 19436
+    },
+    {
+      "headword": "remaining",
+      "ornagai_position": 19437
+    },
+    {
+      "headword": "remains",
+      "ornagai_position": 19438
+    },
+    {
+      "headword": "remake",
+      "ornagai_position": 19439
+    },
+    {
+      "headword": "remand",
+      "ornagai_position": 19440
+    },
+    {
+      "headword": "remands",
+      "ornagai_position": 19441
+    },
+    {
+      "headword": "remarkably",
+      "ornagai_position": 19444
+    },
+    {
+      "headword": "remarked",
+      "ornagai_position": 19445
+    },
+    {
+      "headword": "remarking",
+      "ornagai_position": 19446
+    },
+    {
+      "headword": "remarks",
+      "ornagai_position": 19447
+    },
+    {
+      "headword": "remembering",
+      "ornagai_position": 19449
+    },
+    {
+      "headword": "remembers",
+      "ornagai_position": 19450
+    },
+    {
+      "headword": "reminded",
+      "ornagai_position": 19452
+    },
+    {
+      "headword": "reminding",
+      "ornagai_position": 19453
+    },
+    {
+      "headword": "reminds",
+      "ornagai_position": 19454
+    },
+    {
+      "headword": "remiss",
+      "ornagai_position": 19455
+    },
+    {
+      "headword": "remission",
+      "ornagai_position": 19456
+    },
+    {
+      "headword": "remorse",
+      "ornagai_position": 19457
+    },
+    {
+      "headword": "remorseful",
+      "ornagai_position": 19458
+    },
+    {
+      "headword": "remorseless",
+      "ornagai_position": 19459
+    },
+    {
+      "headword": "remoter",
+      "ornagai_position": 19461
+    },
+    {
+      "headword": "remotest",
+      "ornagai_position": 19462
+    },
+    {
+      "headword": "removal",
+      "ornagai_position": 19463
+    },
+    {
+      "headword": "removals",
+      "ornagai_position": 19464
+    },
+    {
+      "headword": "removed",
+      "ornagai_position": 19466
+    },
+    {
+      "headword": "removes",
+      "ornagai_position": 19467
+    },
+    {
+      "headword": "removing",
+      "ornagai_position": 19468
+    },
+    {
+      "headword": "remuneration",
+      "ornagai_position": 19469
+    },
+    {
+      "headword": "renaissance",
+      "ornagai_position": 19470
+    },
+    {
+      "headword": "renaissances",
+      "ornagai_position": 19471
+    },
+    {
+      "headword": "render",
+      "ornagai_position": 19472
+    },
+    {
+      "headword": "rendered",
+      "ornagai_position": 19473
+    },
+    {
+      "headword": "rendering",
+      "ornagai_position": 19474
+    },
+    {
+      "headword": "renders",
+      "ornagai_position": 19475
+    },
+    {
+      "headword": "rented",
+      "ornagai_position": 19477
+    },
+    {
+      "headword": "renting",
+      "ornagai_position": 19478
+    },
+    {
+      "headword": "rents",
+      "ornagai_position": 19479
+    },
+    {
+      "headword": "reoccupied",
+      "ornagai_position": 19480
+    },
+    {
+      "headword": "reoccupies",
+      "ornagai_position": 19481
+    },
+    {
+      "headword": "reoccupy",
+      "ornagai_position": 19482
+    },
+    {
+      "headword": "reoccupying",
+      "ornagai_position": 19483
+    },
+    {
+      "headword": "repaired",
+      "ornagai_position": 19485
+    },
+    {
+      "headword": "repairing",
+      "ornagai_position": 19486
+    },
+    {
+      "headword": "repairs",
+      "ornagai_position": 19487
+    },
+    {
+      "headword": "repayment",
+      "ornagai_position": 19488
+    },
+    {
+      "headword": "repayments",
+      "ornagai_position": 19489
+    },
+    {
+      "headword": "repeal",
+      "ornagai_position": 19490
+    },
+    {
+      "headword": "repealed",
+      "ornagai_position": 19491
+    },
+    {
+      "headword": "repealing",
+      "ornagai_position": 19492
+    },
+    {
+      "headword": "repeals",
+      "ornagai_position": 19493
+    },
+    {
+      "headword": "repeated",
+      "ornagai_position": 19495
+    },
+    {
+      "headword": "repeatedly",
+      "ornagai_position": 19496
+    },
+    {
+      "headword": "repeating",
+      "ornagai_position": 19497
+    },
+    {
+      "headword": "repeats",
+      "ornagai_position": 19498
+    },
+    {
+      "headword": "repel",
+      "ornagai_position": 19499
+    },
+    {
+      "headword": "repellent",
+      "ornagai_position": 19500
+    },
+    {
+      "headword": "repetition",
+      "ornagai_position": 19501
+    },
+    {
+      "headword": "repetitions",
+      "ornagai_position": 19502
+    },
+    {
+      "headword": "replaced",
+      "ornagai_position": 19504
+    },
+    {
+      "headword": "replacement",
+      "ornagai_position": 19505
+    },
+    {
+      "headword": "replacements",
+      "ornagai_position": 19506
+    },
+    {
+      "headword": "replaces",
+      "ornagai_position": 19507
+    },
+    {
+      "headword": "replacing",
+      "ornagai_position": 19508
+    },
+    {
+      "headword": "replied",
+      "ornagai_position": 19509
+    },
+    {
+      "headword": "replies",
+      "ornagai_position": 19510
+    },
+    {
+      "headword": "replying",
+      "ornagai_position": 19512
+    },
+    {
+      "headword": "reported",
+      "ornagai_position": 19514
+    },
+    {
+      "headword": "reporters",
+      "ornagai_position": 19516
+    },
+    {
+      "headword": "reporting",
+      "ornagai_position": 19517
+    },
+    {
+      "headword": "reports",
+      "ornagai_position": 19518
+    },
+    {
+      "headword": "representations",
+      "ornagai_position": 19521
+    },
+    {
+      "headword": "representatives",
+      "ornagai_position": 19523
+    },
+    {
+      "headword": "represented",
+      "ornagai_position": 19524
+    },
+    {
+      "headword": "representing",
+      "ornagai_position": 19525
+    },
+    {
+      "headword": "represents",
+      "ornagai_position": 19526
+    },
+    {
+      "headword": "reproduce",
+      "ornagai_position": 19527
+    },
+    {
+      "headword": "reproduced",
+      "ornagai_position": 19528
+    },
+    {
+      "headword": "reproduces",
+      "ornagai_position": 19529
+    },
+    {
+      "headword": "reproducing",
+      "ornagai_position": 19530
+    },
+    {
+      "headword": "republic",
+      "ornagai_position": 19531
+    },
+    {
+      "headword": "repudiate",
+      "ornagai_position": 19532
+    },
+    {
+      "headword": "repudiated",
+      "ornagai_position": 19533
+    },
+    {
+      "headword": "repudiates",
+      "ornagai_position": 19534
+    },
+    {
+      "headword": "repudiating",
+      "ornagai_position": 19535
+    },
+    {
+      "headword": "repulse",
+      "ornagai_position": 19536
+    },
+    {
+      "headword": "reputable",
+      "ornagai_position": 19537
+    },
+    {
+      "headword": "reputations",
+      "ornagai_position": 19539
+    },
+    {
+      "headword": "repute",
+      "ornagai_position": 19540
+    },
+    {
+      "headword": "requested",
+      "ornagai_position": 19542
+    },
+    {
+      "headword": "requests",
+      "ornagai_position": 19543
+    },
+    {
+      "headword": "required",
+      "ornagai_position": 19545
+    },
+    {
+      "headword": "requirements",
+      "ornagai_position": 19547
+    },
+    {
+      "headword": "requires",
+      "ornagai_position": 19548
+    },
+    {
+      "headword": "requiring",
+      "ornagai_position": 19549
+    },
+    {
+      "headword": "rescued",
+      "ornagai_position": 19551
+    },
+    {
+      "headword": "rescues",
+      "ornagai_position": 19552
+    },
+    {
+      "headword": "rescuing",
+      "ornagai_position": 19553
+    },
+    {
+      "headword": "researchers",
+      "ornagai_position": 19556
+    },
+    {
+      "headword": "researches",
+      "ornagai_position": 19557
+    },
+    {
+      "headword": "resemble",
+      "ornagai_position": 19558
+    },
+    {
+      "headword": "resembled",
+      "ornagai_position": 19559
+    },
+    {
+      "headword": "resembles",
+      "ornagai_position": 19560
+    },
+    {
+      "headword": "resembling",
+      "ornagai_position": 19561
+    },
+    {
+      "headword": "reservation",
+      "ornagai_position": 19562
+    },
+    {
+      "headword": "reservations",
+      "ornagai_position": 19563
+    },
+    {
+      "headword": "reserved",
+      "ornagai_position": 19565
+    },
+    {
+      "headword": "reserves",
+      "ornagai_position": 19566
+    },
+    {
+      "headword": "reserving",
+      "ornagai_position": 19567
+    },
+    {
+      "headword": "reservoir",
+      "ornagai_position": 19568
+    },
+    {
+      "headword": "reservoirs",
+      "ornagai_position": 19569
+    },
+    {
+      "headword": "residents",
+      "ornagai_position": 19571
+    },
+    {
+      "headword": "residing",
+      "ornagai_position": 19572
+    },
+    {
+      "headword": "residue",
+      "ornagai_position": 19573
+    },
+    {
+      "headword": "residues",
+      "ornagai_position": 19574
+    },
+    {
+      "headword": "resignation",
+      "ornagai_position": 19575
+    },
+    {
+      "headword": "resistances",
+      "ornagai_position": 19578
+    },
+    {
+      "headword": "resisted",
+      "ornagai_position": 19579
+    },
+    {
+      "headword": "resisting",
+      "ornagai_position": 19580
+    },
+    {
+      "headword": "resists",
+      "ornagai_position": 19581
+    },
+    {
+      "headword": "resolutions",
+      "ornagai_position": 19583
+    },
+    {
+      "headword": "resolved",
+      "ornagai_position": 19585
+    },
+    {
+      "headword": "resolves",
+      "ornagai_position": 19586
+    },
+    {
+      "headword": "resolving",
+      "ornagai_position": 19587
+    },
+    {
+      "headword": "resorts",
+      "ornagai_position": 19589
+    },
+    {
+      "headword": "resources",
+      "ornagai_position": 19591
+    },
+    {
+      "headword": "respected",
+      "ornagai_position": 19593
+    },
+    {
+      "headword": "respecting",
+      "ornagai_position": 19594
+    },
+    {
+      "headword": "respective",
+      "ornagai_position": 19595
+    },
+    {
+      "headword": "respects",
+      "ornagai_position": 19597
+    },
+    {
+      "headword": "responded",
+      "ornagai_position": 19599
+    },
+    {
+      "headword": "respondent",
+      "ornagai_position": 19600
+    },
+    {
+      "headword": "respondents",
+      "ornagai_position": 19601
+    },
+    {
+      "headword": "responding",
+      "ornagai_position": 19602
+    },
+    {
+      "headword": "responds",
+      "ornagai_position": 19603
+    },
+    {
+      "headword": "responses",
+      "ornagai_position": 19605
+    },
+    {
+      "headword": "responsibilities",
+      "ornagai_position": 19606
+    },
+    {
+      "headword": "responsibly",
+      "ornagai_position": 19609
+    },
+    {
+      "headword": "responsive",
+      "ornagai_position": 19610
+    },
+    {
+      "headword": "rest house",
+      "ornagai_position": 19612
+    },
+    {
+      "headword": "restaurants",
+      "ornagai_position": 19614
+    },
+    {
+      "headword": "rested",
+      "ornagai_position": 19615
+    },
+    {
+      "headword": "resting",
+      "ornagai_position": 19616
+    },
+    {
+      "headword": "restored",
+      "ornagai_position": 19618
+    },
+    {
+      "headword": "restores",
+      "ornagai_position": 19619
+    },
+    {
+      "headword": "restoring",
+      "ornagai_position": 19620
+    },
+    {
+      "headword": "restraint",
+      "ornagai_position": 19621
+    },
+    {
+      "headword": "restraints",
+      "ornagai_position": 19622
+    },
+    {
+      "headword": "restricted",
+      "ornagai_position": 19624
+    },
+    {
+      "headword": "restricting",
+      "ornagai_position": 19625
+    },
+    {
+      "headword": "restrictions",
+      "ornagai_position": 19627
+    },
+    {
+      "headword": "restricts",
+      "ornagai_position": 19628
+    },
+    {
+      "headword": "restructure",
+      "ornagai_position": 19629
+    },
+    {
+      "headword": "restructured",
+      "ornagai_position": 19630
+    },
+    {
+      "headword": "restructures",
+      "ornagai_position": 19631
+    },
+    {
+      "headword": "restructuring",
+      "ornagai_position": 19632
+    },
+    {
+      "headword": "rests",
+      "ornagai_position": 19633
+    },
+    {
+      "headword": "resulted",
+      "ornagai_position": 19635
+    },
+    {
+      "headword": "resulting",
+      "ornagai_position": 19636
+    },
+    {
+      "headword": "results",
+      "ornagai_position": 19637
+    },
+    {
+      "headword": "retailed",
+      "ornagai_position": 19639
+    },
+    {
+      "headword": "retailer",
+      "ornagai_position": 19640
+    },
+    {
+      "headword": "retailers",
+      "ornagai_position": 19641
+    },
+    {
+      "headword": "retailing",
+      "ornagai_position": 19642
+    },
+    {
+      "headword": "retails",
+      "ornagai_position": 19643
+    },
+    {
+      "headword": "retained",
+      "ornagai_position": 19645
+    },
+    {
+      "headword": "retainer",
+      "ornagai_position": 19646
+    },
+    {
+      "headword": "retainers",
+      "ornagai_position": 19647
+    },
+    {
+      "headword": "retaining",
+      "ornagai_position": 19648
+    },
+    {
+      "headword": "retains",
+      "ornagai_position": 19649
+    },
+    {
+      "headword": "retard",
+      "ornagai_position": 19650
+    },
+    {
+      "headword": "retarded",
+      "ornagai_position": 19651
+    },
+    {
+      "headword": "retention",
+      "ornagai_position": 19652
+    },
+    {
+      "headword": "retentions",
+      "ornagai_position": 19653
+    },
+    {
+      "headword": "retired",
+      "ornagai_position": 19655
+    },
+    {
+      "headword": "retirements",
+      "ornagai_position": 19657
+    },
+    {
+      "headword": "retires",
+      "ornagai_position": 19658
+    },
+    {
+      "headword": "retiring",
+      "ornagai_position": 19659
+    },
+    {
+      "headword": "retreat",
+      "ornagai_position": 19660
+    },
+    {
+      "headword": "return address",
+      "ornagai_position": 19662
+    },
+    {
+      "headword": "returned",
+      "ornagai_position": 19663
+    },
+    {
+      "headword": "returning",
+      "ornagai_position": 19664
+    },
+    {
+      "headword": "returns",
+      "ornagai_position": 19665
+    },
+    {
+      "headword": "Reunion",
+      "ornagai_position": 19666
+    },
+    {
+      "headword": "revals",
+      "ornagai_position": 19667
+    },
+    {
+      "headword": "revealed",
+      "ornagai_position": 19669
+    },
+    {
+      "headword": "revealing",
+      "ornagai_position": 19670
+    },
+    {
+      "headword": "revenues",
+      "ornagai_position": 19672
+    },
+    {
+      "headword": "reversal",
+      "ornagai_position": 19673
+    },
+    {
+      "headword": "reversals",
+      "ornagai_position": 19674
+    },
+    {
+      "headword": "reversed",
+      "ornagai_position": 19676
+    },
+    {
+      "headword": "reverses",
+      "ornagai_position": 19677
+    },
+    {
+      "headword": "reversing",
+      "ornagai_position": 19678
+    },
+    {
+      "headword": "revert",
+      "ornagai_position": 19679
+    },
+    {
+      "headword": "reviewed",
+      "ornagai_position": 19681
+    },
+    {
+      "headword": "reviewing",
+      "ornagai_position": 19682
+    },
+    {
+      "headword": "reviews",
+      "ornagai_position": 19683
+    },
+    {
+      "headword": "revised",
+      "ornagai_position": 19685
+    },
+    {
+      "headword": "revises",
+      "ornagai_position": 19686
+    },
+    {
+      "headword": "revising",
+      "ornagai_position": 19687
+    },
+    {
+      "headword": "revision",
+      "ornagai_position": 19688
+    },
+    {
+      "headword": "revisions",
+      "ornagai_position": 19689
+    },
+    {
+      "headword": "revival",
+      "ornagai_position": 19690
+    },
+    {
+      "headword": "revivals",
+      "ornagai_position": 19691
+    },
+    {
+      "headword": "revocation",
+      "ornagai_position": 19692
+    },
+    {
+      "headword": "revolt",
+      "ornagai_position": 19693
+    },
+    {
+      "headword": "revolutionary",
+      "ornagai_position": 19695
+    },
+    {
+      "headword": "revolutions",
+      "ornagai_position": 19696
+    },
+    {
+      "headword": "revolver",
+      "ornagai_position": 19697
+    },
+    {
+      "headword": "revolvers",
+      "ornagai_position": 19698
+    },
+    {
+      "headword": "revolving",
+      "ornagai_position": 19699
+    },
+    {
+      "headword": "rewarded",
+      "ornagai_position": 19701
+    },
+    {
+      "headword": "rewarding",
+      "ornagai_position": 19702
+    },
+    {
+      "headword": "rewards",
+      "ornagai_position": 19703
+    },
+    {
+      "headword": "rhetoric",
+      "ornagai_position": 19704
+    },
+    {
+      "headword": "rhinoceros",
+      "ornagai_position": 19705
+    },
+    {
+      "headword": "rhinoceroses",
+      "ornagai_position": 19706
+    },
+    {
+      "headword": "rhododendron",
+      "ornagai_position": 19707
+    },
+    {
+      "headword": "rhododendrons",
+      "ornagai_position": 19708
+    },
+    {
+      "headword": "rhythm",
+      "ornagai_position": 19709
+    },
+    {
+      "headword": "rhythmic",
+      "ornagai_position": 19710
+    },
+    {
+      "headword": "rhythms",
+      "ornagai_position": 19711
+    },
+    {
+      "headword": "rib",
+      "ornagai_position": 19712
+    },
+    {
+      "headword": "ribbon",
+      "ornagai_position": 19713
+    },
+    {
+      "headword": "ribbons",
+      "ornagai_position": 19714
+    },
+    {
+      "headword": "ribs",
+      "ornagai_position": 19715
+    },
+    {
+      "headword": "richer",
+      "ornagai_position": 19718
+    },
+    {
+      "headword": "richest",
+      "ornagai_position": 19719
+    },
+    {
+      "headword": "ridded",
+      "ornagai_position": 19721
+    },
+    {
+      "headword": "ridden",
+      "ornagai_position": 19722
+    },
+    {
+      "headword": "ridding",
+      "ornagai_position": 19723
+    },
+    {
+      "headword": "rider",
+      "ornagai_position": 19725
+    },
+    {
+      "headword": "riders",
+      "ornagai_position": 19726
+    },
+    {
+      "headword": "rides",
+      "ornagai_position": 19727
+    },
+    {
+      "headword": "ridiculous",
+      "ornagai_position": 19728
+    },
+    {
+      "headword": "riding",
+      "ornagai_position": 19729
+    },
+    {
+      "headword": "rids",
+      "ornagai_position": 19730
+    },
+    {
+      "headword": "rifle",
+      "ornagai_position": 19731
+    },
+    {
+      "headword": "rifles",
+      "ornagai_position": 19732
+    },
+    {
+      "headword": "righter",
+      "ornagai_position": 19734
+    },
+    {
+      "headword": "rightest",
+      "ornagai_position": 19735
+    },
+    {
+      "headword": "rightful",
+      "ornagai_position": 19736
+    },
+    {
+      "headword": "rightly",
+      "ornagai_position": 19737
+    },
+    {
+      "headword": "rights",
+      "ornagai_position": 19738
+    },
+    {
+      "headword": "ringed",
+      "ornagai_position": 19740
+    },
+    {
+      "headword": "ringing",
+      "ornagai_position": 19741
+    },
+    {
+      "headword": "rings",
+      "ornagai_position": 19742
+    },
+    {
+      "headword": "riot",
+      "ornagai_position": 19743
+    },
+    {
+      "headword": "riots",
+      "ornagai_position": 19744
+    },
+    {
+      "headword": "risen",
+      "ornagai_position": 19746
+    },
+    {
+      "headword": "rises",
+      "ornagai_position": 19747
+    },
+    {
+      "headword": "rising",
+      "ornagai_position": 19748
+    },
+    {
+      "headword": "risked",
+      "ornagai_position": 19750
+    },
+    {
+      "headword": "risking",
+      "ornagai_position": 19751
+    },
+    {
+      "headword": "risks",
+      "ornagai_position": 19752
+    },
+    {
+      "headword": "ritual",
+      "ornagai_position": 19753
+    },
+    {
+      "headword": "rituals",
+      "ornagai_position": 19754
+    },
+    {
+      "headword": "rivals",
+      "ornagai_position": 19756
+    },
+    {
+      "headword": "rivers",
+      "ornagai_position": 19758
+    },
+    {
+      "headword": "rivulet",
+      "ornagai_position": 19759
+    },
+    {
+      "headword": "rivulets",
+      "ornagai_position": 19760
+    },
+    {
+      "headword": "roadrunner",
+      "ornagai_position": 19762
+    },
+    {
+      "headword": "roadrunners",
+      "ornagai_position": 19763
+    },
+    {
+      "headword": "roads",
+      "ornagai_position": 19764
+    },
+    {
+      "headword": "roaring",
+      "ornagai_position": 19765
+    },
+    {
+      "headword": "roast beef",
+      "ornagai_position": 19766
+    },
+    {
+      "headword": "rob",
+      "ornagai_position": 19767
+    },
+    {
+      "headword": "robbed",
+      "ornagai_position": 19768
+    },
+    {
+      "headword": "robberies",
+      "ornagai_position": 19769
+    },
+    {
+      "headword": "robbery",
+      "ornagai_position": 19770
+    },
+    {
+      "headword": "robbing",
+      "ornagai_position": 19771
+    },
+    {
+      "headword": "robin",
+      "ornagai_position": 19772
+    },
+    {
+      "headword": "robins",
+      "ornagai_position": 19773
+    },
+    {
+      "headword": "robs",
+      "ornagai_position": 19774
+    },
+    {
+      "headword": "rock band",
+      "ornagai_position": 19776
+    },
+    {
+      "headword": "rocket",
+      "ornagai_position": 19777
+    },
+    {
+      "headword": "rockets",
+      "ornagai_position": 19778
+    },
+    {
+      "headword": "rocking chair",
+      "ornagai_position": 19779
+    },
+    {
+      "headword": "rocks",
+      "ornagai_position": 19780
+    },
+    {
+      "headword": "rode",
+      "ornagai_position": 19781
+    },
+    {
+      "headword": "rodent",
+      "ornagai_position": 19782
+    },
+    {
+      "headword": "rogue",
+      "ornagai_position": 19783
+    },
+    {
+      "headword": "roles",
+      "ornagai_position": 19785
+    },
+    {
+      "headword": "rolled",
+      "ornagai_position": 19787
+    },
+    {
+      "headword": "roller",
+      "ornagai_position": 19788
+    },
+    {
+      "headword": "rollers",
+      "ornagai_position": 19789
+    },
+    {
+      "headword": "rolling",
+      "ornagai_position": 19790
+    },
+    {
+      "headword": "rolls",
+      "ornagai_position": 19791
+    },
+    {
+      "headword": "romance",
+      "ornagai_position": 19792
+    },
+    {
+      "headword": "romances",
+      "ornagai_position": 19793
+    },
+    {
+      "headword": "roofs",
+      "ornagai_position": 19796
+    },
+    {
+      "headword": "rooms",
+      "ornagai_position": 19798
+    },
+    {
+      "headword": "rooster",
+      "ornagai_position": 19799
+    },
+    {
+      "headword": "roots",
+      "ornagai_position": 19801
+    },
+    {
+      "headword": "rope",
+      "ornagai_position": 19802
+    },
+    {
+      "headword": "ropes",
+      "ornagai_position": 19803
+    },
+    {
+      "headword": "rose apple",
+      "ornagai_position": 19805
+    },
+    {
+      "headword": "rose syrup",
+      "ornagai_position": 19806
+    },
+    {
+      "headword": "roselle",
+      "ornagai_position": 19807
+    },
+    {
+      "headword": "roses",
+      "ornagai_position": 19808
+    },
+    {
+      "headword": "rotation",
+      "ornagai_position": 19809
+    },
+    {
+      "headword": "rotations",
+      "ornagai_position": 19810
+    },
+    {
+      "headword": "rougher",
+      "ornagai_position": 19812
+    },
+    {
+      "headword": "roughest",
+      "ornagai_position": 19813
+    },
+    {
+      "headword": "rounded",
+      "ornagai_position": 19816
+    },
+    {
+      "headword": "rounder",
+      "ornagai_position": 19817
+    },
+    {
+      "headword": "roundest",
+      "ornagai_position": 19818
+    },
+    {
+      "headword": "rounds",
+      "ornagai_position": 19819
+    },
+    {
+      "headword": "rouse",
+      "ornagai_position": 19820
+    },
+    {
+      "headword": "routines",
+      "ornagai_position": 19823
+    },
+    {
+      "headword": "rover",
+      "ornagai_position": 19824
+    },
+    {
+      "headword": "rovers",
+      "ornagai_position": 19825
+    },
+    {
+      "headword": "rows",
+      "ornagai_position": 19827
+    },
+    {
+      "headword": "royalty",
+      "ornagai_position": 19829
+    },
+    {
+      "headword": "rub",
+      "ornagai_position": 19830
+    },
+    {
+      "headword": "rubbed",
+      "ornagai_position": 19831
+    },
+    {
+      "headword": "rubber",
+      "ornagai_position": 19832
+    },
+    {
+      "headword": "rubbers",
+      "ornagai_position": 19833
+    },
+    {
+      "headword": "rubbing",
+      "ornagai_position": 19834
+    },
+    {
+      "headword": "rubbish",
+      "ornagai_position": 19835
+    },
+    {
+      "headword": "rubies",
+      "ornagai_position": 19836
+    },
+    {
+      "headword": "rubs",
+      "ornagai_position": 19837
+    },
+    {
+      "headword": "ruby",
+      "ornagai_position": 19838
+    },
+    {
+      "headword": "rude",
+      "ornagai_position": 19839
+    },
+    {
+      "headword": "rudely",
+      "ornagai_position": 19840
+    },
+    {
+      "headword": "ruder",
+      "ornagai_position": 19841
+    },
+    {
+      "headword": "rudest",
+      "ornagai_position": 19842
+    },
+    {
+      "headword": "rug",
+      "ornagai_position": 19843
+    },
+    {
+      "headword": "rugs",
+      "ornagai_position": 19844
+    },
+    {
+      "headword": "ruined",
+      "ornagai_position": 19846
+    },
+    {
+      "headword": "ruining",
+      "ornagai_position": 19847
+    },
+    {
+      "headword": "ruins",
+      "ornagai_position": 19848
+    },
+    {
+      "headword": "ruled",
+      "ornagai_position": 19850
+    },
+    {
+      "headword": "ruler",
+      "ornagai_position": 19851
+    },
+    {
+      "headword": "rulers",
+      "ornagai_position": 19852
+    },
+    {
+      "headword": "rules",
+      "ornagai_position": 19853
+    },
+    {
+      "headword": "ruling",
+      "ornagai_position": 19854
+    },
+    {
+      "headword": "rumor",
+      "ornagai_position": 19855
+    },
+    {
+      "headword": "rumors",
+      "ornagai_position": 19856
+    },
+    {
+      "headword": "rumour",
+      "ornagai_position": 19857
+    },
+    {
+      "headword": "rumours",
+      "ornagai_position": 19858
+    },
+    {
+      "headword": "run the gauntlet",
+      "ornagai_position": 19860
+    },
+    {
+      "headword": "runner",
+      "ornagai_position": 19861
+    },
+    {
+      "headword": "runners",
+      "ornagai_position": 19862
+    },
+    {
+      "headword": "running",
+      "ornagai_position": 19863
+    },
+    {
+      "headword": "runs",
+      "ornagai_position": 19864
+    },
+    {
+      "headword": "rush hour",
+      "ornagai_position": 19867
+    },
+    {
+      "headword": "rushed",
+      "ornagai_position": 19868
+    },
+    {
+      "headword": "rushes",
+      "ornagai_position": 19869
+    },
+    {
+      "headword": "rushing",
+      "ornagai_position": 19870
+    },
+    {
+      "headword": "rye",
+      "ornagai_position": 19871
+    },
+    {
+      "headword": "S",
+      "ornagai_position": 19872
+    },
+    {
+      "headword": "SA",
+      "ornagai_position": 19873
+    },
+    {
+      "headword": "sabbath",
+      "ornagai_position": 19874
+    },
+    {
+      "headword": "sabbatical",
+      "ornagai_position": 19875
+    },
+    {
+      "headword": "sable",
+      "ornagai_position": 19876
+    },
+    {
+      "headword": "sabotage",
+      "ornagai_position": 19877
+    },
+    {
+      "headword": "sabre",
+      "ornagai_position": 19878
+    },
+    {
+      "headword": "sac",
+      "ornagai_position": 19879
+    },
+    {
+      "headword": "saccharin",
+      "ornagai_position": 19880
+    },
+    {
+      "headword": "sacerdotal",
+      "ornagai_position": 19881
+    },
+    {
+      "headword": "sachet",
+      "ornagai_position": 19882
+    },
+    {
+      "headword": "sack",
+      "ornagai_position": 19883
+    },
+    {
+      "headword": "sackcloth",
+      "ornagai_position": 19884
+    },
+    {
+      "headword": "sacked",
+      "ornagai_position": 19885
+    },
+    {
+      "headword": "sacking",
+      "ornagai_position": 19886
+    },
+    {
+      "headword": "sacks",
+      "ornagai_position": 19887
+    },
+    {
+      "headword": "sacrament",
+      "ornagai_position": 19888
+    },
+    {
+      "headword": "sacred",
+      "ornagai_position": 19889
+    },
+    {
+      "headword": "sacrifice",
+      "ornagai_position": 19890
+    },
+    {
+      "headword": "sacrilege",
+      "ornagai_position": 19891
+    },
+    {
+      "headword": "sacristan",
+      "ornagai_position": 19892
+    },
+    {
+      "headword": "sacristy",
+      "ornagai_position": 19893
+    },
+    {
+      "headword": "sacrosanct",
+      "ornagai_position": 19894
+    },
+    {
+      "headword": "sadder",
+      "ornagai_position": 19895
+    },
+    {
+      "headword": "saddest",
+      "ornagai_position": 19896
+    },
+    {
+      "headword": "saddle",
+      "ornagai_position": 19897
+    },
+    {
+      "headword": "sadism",
+      "ornagai_position": 19898
+    },
+    {
+      "headword": "sadly",
+      "ornagai_position": 19899
+    },
+    {
+      "headword": "sadness",
+      "ornagai_position": 19900
+    },
+    {
+      "headword": "sado-masochism",
+      "ornagai_position": 19901
+    },
+    {
+      "headword": "safari",
+      "ornagai_position": 19902
+    },
+    {
+      "headword": "safeguard",
+      "ornagai_position": 19904
+    },
+    {
+      "headword": "safely",
+      "ornagai_position": 19905
+    },
+    {
+      "headword": "safer",
+      "ornagai_position": 19906
+    },
+    {
+      "headword": "safest",
+      "ornagai_position": 19907
+    },
+    {
+      "headword": "safeties",
+      "ornagai_position": 19908
+    },
+    {
+      "headword": "safety razor",
+      "ornagai_position": 19910
+    },
+    {
+      "headword": "saffron",
+      "ornagai_position": 19911
+    },
+    {
+      "headword": "sag",
+      "ornagai_position": 19912
+    },
+    {
+      "headword": "saga",
+      "ornagai_position": 19913
+    },
+    {
+      "headword": "sagacious",
+      "ornagai_position": 19914
+    },
+    {
+      "headword": "sage",
+      "ornagai_position": 19915
+    },
+    {
+      "headword": "sagebrush",
+      "ornagai_position": 19916
+    },
+    {
+      "headword": "sages",
+      "ornagai_position": 19917
+    },
+    {
+      "headword": "sagittal",
+      "ornagai_position": 19918
+    },
+    {
+      "headword": "Sagittarius",
+      "ornagai_position": 19919
+    },
+    {
+      "headword": "sago",
+      "ornagai_position": 19920
+    },
+    {
+      "headword": "sahib",
+      "ornagai_position": 19921
+    },
+    {
+      "headword": "said",
+      "ornagai_position": 19922
+    },
+    {
+      "headword": "sailboat",
+      "ornagai_position": 19924
+    },
+    {
+      "headword": "sailcloth",
+      "ornagai_position": 19925
+    },
+    {
+      "headword": "sailed",
+      "ornagai_position": 19926
+    },
+    {
+      "headword": "sailing",
+      "ornagai_position": 19927
+    },
+    {
+      "headword": "sailor",
+      "ornagai_position": 19928
+    },
+    {
+      "headword": "sailors",
+      "ornagai_position": 19929
+    },
+    {
+      "headword": "sails",
+      "ornagai_position": 19930
+    },
+    {
+      "headword": "saint",
+      "ornagai_position": 19931
+    },
+    {
+      "headword": "saints",
+      "ornagai_position": 19932
+    },
+    {
+      "headword": "salacious",
+      "ornagai_position": 19934
+    },
+    {
+      "headword": "salad",
+      "ornagai_position": 19935
+    },
+    {
+      "headword": "salaries",
+      "ornagai_position": 19936
+    },
+    {
+      "headword": "sales",
+      "ornagai_position": 19939
+    },
+    {
+      "headword": "salesperson",
+      "ornagai_position": 19940
+    },
+    {
+      "headword": "salespersons",
+      "ornagai_position": 19941
+    },
+    {
+      "headword": "saliva",
+      "ornagai_position": 19942
+    },
+    {
+      "headword": "salmon",
+      "ornagai_position": 19943
+    },
+    {
+      "headword": "salmons",
+      "ornagai_position": 19944
+    },
+    {
+      "headword": "saltier",
+      "ornagai_position": 19946
+    },
+    {
+      "headword": "saltiest",
+      "ornagai_position": 19947
+    },
+    {
+      "headword": "salts",
+      "ornagai_position": 19948
+    },
+    {
+      "headword": "salty",
+      "ornagai_position": 19949
+    },
+    {
+      "headword": "salute",
+      "ornagai_position": 19950
+    },
+    {
+      "headword": "salvation",
+      "ornagai_position": 19951
+    },
+    {
+      "headword": "samples",
+      "ornagai_position": 19954
+    },
+    {
+      "headword": "sanctioned",
+      "ornagai_position": 19956
+    },
+    {
+      "headword": "sanctioning",
+      "ornagai_position": 19957
+    },
+    {
+      "headword": "sanctions",
+      "ornagai_position": 19958
+    },
+    {
+      "headword": "sandal",
+      "ornagai_position": 19960
+    },
+    {
+      "headword": "sandals",
+      "ornagai_position": 19961
+    },
+    {
+      "headword": "sandalwood",
+      "ornagai_position": 19962
+    },
+    {
+      "headword": "sands",
+      "ornagai_position": 19963
+    },
+    {
+      "headword": "sandstorm",
+      "ornagai_position": 19964
+    },
+    {
+      "headword": "sandwich",
+      "ornagai_position": 19965
+    },
+    {
+      "headword": "sandwiches",
+      "ornagai_position": 19966
+    },
+    {
+      "headword": "sang",
+      "ornagai_position": 19967
+    },
+    {
+      "headword": "sang-froid",
+      "ornagai_position": 19968
+    },
+    {
+      "headword": "sanguinary",
+      "ornagai_position": 19969
+    },
+    {
+      "headword": "sanguine",
+      "ornagai_position": 19970
+    },
+    {
+      "headword": "sanitary",
+      "ornagai_position": 19971
+    },
+    {
+      "headword": "sanitation",
+      "ornagai_position": 19972
+    },
+    {
+      "headword": "sanity",
+      "ornagai_position": 19973
+    },
+    {
+      "headword": "sank",
+      "ornagai_position": 19974
+    },
+    {
+      "headword": "sanserif",
+      "ornagai_position": 19975
+    },
+    {
+      "headword": "sap",
+      "ornagai_position": 19976
+    },
+    {
+      "headword": "sapient",
+      "ornagai_position": 19977
+    },
+    {
+      "headword": "sapling",
+      "ornagai_position": 19978
+    },
+    {
+      "headword": "sapodilla",
+      "ornagai_position": 19979
+    },
+    {
+      "headword": "sapper",
+      "ornagai_position": 19980
+    },
+    {
+      "headword": "sapphire",
+      "ornagai_position": 19981
+    },
+    {
+      "headword": "sapphires",
+      "ornagai_position": 19982
+    },
+    {
+      "headword": "sapwood",
+      "ornagai_position": 19983
+    },
+    {
+      "headword": "Saracen",
+      "ornagai_position": 19984
+    },
+    {
+      "headword": "sarcasm",
+      "ornagai_position": 19985
+    },
+    {
+      "headword": "sarcastic",
+      "ornagai_position": 19986
+    },
+    {
+      "headword": "sardine",
+      "ornagai_position": 19987
+    },
+    {
+      "headword": "sardines",
+      "ornagai_position": 19988
+    },
+    {
+      "headword": "sardonic",
+      "ornagai_position": 19989
+    },
+    {
+      "headword": "sarge",
+      "ornagai_position": 19990
+    },
+    {
+      "headword": "sari",
+      "ornagai_position": 19991
+    },
+    {
+      "headword": "saris",
+      "ornagai_position": 19992
+    },
+    {
+      "headword": "sarong",
+      "ornagai_position": 19993
+    },
+    {
+      "headword": "sarongs",
+      "ornagai_position": 19994
+    },
+    {
+      "headword": "sartorial",
+      "ornagai_position": 19995
+    },
+    {
+      "headword": "SAS",
+      "ornagai_position": 19996
+    },
+    {
+      "headword": "sash",
+      "ornagai_position": 19997
+    },
+    {
+      "headword": "sashay",
+      "ornagai_position": 19998
+    },
+    {
+      "headword": "sass",
+      "ornagai_position": 19999
+    },
+    {
+      "headword": "Sassenach",
+      "ornagai_position": 20000
+    },
+    {
+      "headword": "sat",
+      "ornagai_position": 20001
+    },
+    {
+      "headword": "Satan",
+      "ornagai_position": 20002
+    },
+    {
+      "headword": "Satanism",
+      "ornagai_position": 20003
+    },
+    {
+      "headword": "Satanist",
+      "ornagai_position": 20004
+    },
+    {
+      "headword": "satchel",
+      "ornagai_position": 20005
+    },
+    {
+      "headword": "sated",
+      "ornagai_position": 20006
+    },
+    {
+      "headword": "satellite",
+      "ornagai_position": 20007
+    },
+    {
+      "headword": "satellites",
+      "ornagai_position": 20008
+    },
+    {
+      "headword": "satiate",
+      "ornagai_position": 20009
+    },
+    {
+      "headword": "satiety",
+      "ornagai_position": 20010
+    },
+    {
+      "headword": "satin",
+      "ornagai_position": 20011
+    },
+    {
+      "headword": "satire",
+      "ornagai_position": 20012
+    },
+    {
+      "headword": "satires",
+      "ornagai_position": 20013
+    },
+    {
+      "headword": "satisfactory",
+      "ornagai_position": 20015
+    },
+    {
+      "headword": "satisfied",
+      "ornagai_position": 20016
+    },
+    {
+      "headword": "satisfies",
+      "ornagai_position": 20017
+    },
+    {
+      "headword": "satisfying",
+      "ornagai_position": 20019
+    },
+    {
+      "headword": "satsuma",
+      "ornagai_position": 20020
+    },
+    {
+      "headword": "saturate",
+      "ornagai_position": 20021
+    },
+    {
+      "headword": "Saturday",
+      "ornagai_position": 20022
+    },
+    {
+      "headword": "Saturn",
+      "ornagai_position": 20023
+    },
+    {
+      "headword": "saturnine",
+      "ornagai_position": 20024
+    },
+    {
+      "headword": "satyr",
+      "ornagai_position": 20025
+    },
+    {
+      "headword": "sauce",
+      "ornagai_position": 20026
+    },
+    {
+      "headword": "sauces",
+      "ornagai_position": 20027
+    },
+    {
+      "headword": "sauna",
+      "ornagai_position": 20028
+    },
+    {
+      "headword": "saunas",
+      "ornagai_position": 20029
+    },
+    {
+      "headword": "savage",
+      "ornagai_position": 20030
+    },
+    {
+      "headword": "savager",
+      "ornagai_position": 20031
+    },
+    {
+      "headword": "savages",
+      "ornagai_position": 20032
+    },
+    {
+      "headword": "savagest",
+      "ornagai_position": 20033
+    },
+    {
+      "headword": "saved",
+      "ornagai_position": 20035
+    },
+    {
+      "headword": "saves",
+      "ornagai_position": 20036
+    },
+    {
+      "headword": "saving",
+      "ornagai_position": 20037
+    },
+    {
+      "headword": "savings",
+      "ornagai_position": 20038
+    },
+    {
+      "headword": "saw",
+      "ornagai_position": 20039
+    },
+    {
+      "headword": "sawfish",
+      "ornagai_position": 20040
+    },
+    {
+      "headword": "saxophone",
+      "ornagai_position": 20041
+    },
+    {
+      "headword": "saxophones",
+      "ornagai_position": 20042
+    },
+    {
+      "headword": "saying",
+      "ornagai_position": 20044
+    },
+    {
+      "headword": "sayings",
+      "ornagai_position": 20045
+    },
+    {
+      "headword": "says",
+      "ornagai_position": 20046
+    },
+    {
+      "headword": "sb",
+      "ornagai_position": 20047
+    },
+    {
+      "headword": "scaffold",
+      "ornagai_position": 20048
+    },
+    {
+      "headword": "scaffolding",
+      "ornagai_position": 20049
+    },
+    {
+      "headword": "scalar",
+      "ornagai_position": 20050
+    },
+    {
+      "headword": "scales",
+      "ornagai_position": 20052
+    },
+    {
+      "headword": "scaling",
+      "ornagai_position": 20053
+    },
+    {
+      "headword": "scalp",
+      "ornagai_position": 20054
+    },
+    {
+      "headword": "scalps",
+      "ornagai_position": 20055
+    },
+    {
+      "headword": "scamper",
+      "ornagai_position": 20056
+    },
+    {
+      "headword": "scanned",
+      "ornagai_position": 20058
+    },
+    {
+      "headword": "scanning",
+      "ornagai_position": 20059
+    },
+    {
+      "headword": "scans",
+      "ornagai_position": 20060
+    },
+    {
+      "headword": "scar",
+      "ornagai_position": 20061
+    },
+    {
+      "headword": "scared",
+      "ornagai_position": 20063
+    },
+    {
+      "headword": "scares",
+      "ornagai_position": 20064
+    },
+    {
+      "headword": "scarf",
+      "ornagai_position": 20065
+    },
+    {
+      "headword": "scaring",
+      "ornagai_position": 20066
+    },
+    {
+      "headword": "scarlet",
+      "ornagai_position": 20067
+    },
+    {
+      "headword": "scarp",
+      "ornagai_position": 20068
+    },
+    {
+      "headword": "scarper",
+      "ornagai_position": 20069
+    },
+    {
+      "headword": "scars",
+      "ornagai_position": 20070
+    },
+    {
+      "headword": "scarves",
+      "ornagai_position": 20071
+    },
+    {
+      "headword": "scathing",
+      "ornagai_position": 20072
+    },
+    {
+      "headword": "scatter",
+      "ornagai_position": 20073
+    },
+    {
+      "headword": "scatterbrain",
+      "ornagai_position": 20074
+    },
+    {
+      "headword": "scattered",
+      "ornagai_position": 20075
+    },
+    {
+      "headword": "scattering",
+      "ornagai_position": 20076
+    },
+    {
+      "headword": "scatters",
+      "ornagai_position": 20077
+    },
+    {
+      "headword": "scatty",
+      "ornagai_position": 20078
+    },
+    {
+      "headword": "scavenge",
+      "ornagai_position": 20079
+    },
+    {
+      "headword": "scavenger",
+      "ornagai_position": 20080
+    },
+    {
+      "headword": "scavengers",
+      "ornagai_position": 20081
+    },
+    {
+      "headword": "scenario",
+      "ornagai_position": 20082
+    },
+    {
+      "headword": "scenery",
+      "ornagai_position": 20084
+    },
+    {
+      "headword": "scenes",
+      "ornagai_position": 20085
+    },
+    {
+      "headword": "scenic",
+      "ornagai_position": 20086
+    },
+    {
+      "headword": "scent",
+      "ornagai_position": 20087
+    },
+    {
+      "headword": "sceptic",
+      "ornagai_position": 20088
+    },
+    {
+      "headword": "sceptre",
+      "ornagai_position": 20089
+    },
+    {
+      "headword": "scheduled",
+      "ornagai_position": 20091
+    },
+    {
+      "headword": "schedules",
+      "ornagai_position": 20092
+    },
+    {
+      "headword": "scheduling",
+      "ornagai_position": 20093
+    },
+    {
+      "headword": "schema",
+      "ornagai_position": 20094
+    },
+    {
+      "headword": "schematic",
+      "ornagai_position": 20095
+    },
+    {
+      "headword": "schemes",
+      "ornagai_position": 20097
+    },
+    {
+      "headword": "scherzo",
+      "ornagai_position": 20098
+    },
+    {
+      "headword": "schism",
+      "ornagai_position": 20099
+    },
+    {
+      "headword": "schizoid",
+      "ornagai_position": 20100
+    },
+    {
+      "headword": "schizophrenia",
+      "ornagai_position": 20101
+    },
+    {
+      "headword": "schlepp",
+      "ornagai_position": 20102
+    },
+    {
+      "headword": "schlock",
+      "ornagai_position": 20103
+    },
+    {
+      "headword": "schmaltz",
+      "ornagai_position": 20104
+    },
+    {
+      "headword": "schmo",
+      "ornagai_position": 20105
+    },
+    {
+      "headword": "schnapps",
+      "ornagai_position": 20106
+    },
+    {
+      "headword": "scholars",
+      "ornagai_position": 20108
+    },
+    {
+      "headword": "scholarship",
+      "ornagai_position": 20109
+    },
+    {
+      "headword": "scholastic",
+      "ornagai_position": 20110
+    },
+    {
+      "headword": "scholasticism",
+      "ornagai_position": 20111
+    },
+    {
+      "headword": "schoolboy",
+      "ornagai_position": 20113
+    },
+    {
+      "headword": "schoolchild",
+      "ornagai_position": 20114
+    },
+    {
+      "headword": "schoolgirl",
+      "ornagai_position": 20115
+    },
+    {
+      "headword": "schoolhouse",
+      "ornagai_position": 20116
+    },
+    {
+      "headword": "schoolmaster",
+      "ornagai_position": 20117
+    },
+    {
+      "headword": "schools",
+      "ornagai_position": 20118
+    }
+  ],
+  "english_variety": "en-US",
+  "max_senses": 3,
+  "request_mode": "headword_array_v1",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384"
+}
