@@ -1,0 +1,4009 @@
+{
+  "batch_id": "2026-12-06-016",
+  "source": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "hard drug",
+      "ornagai_position": 11143
+    },
+    {
+      "headword": "hard going",
+      "ornagai_position": 11144
+    },
+    {
+      "headword": "hard hat",
+      "ornagai_position": 11145
+    },
+    {
+      "headword": "hard labour",
+      "ornagai_position": 11146
+    },
+    {
+      "headword": "hard lines",
+      "ornagai_position": 11147
+    },
+    {
+      "headword": "hard of hearing",
+      "ornagai_position": 11148
+    },
+    {
+      "headword": "hard rock",
+      "ornagai_position": 11149
+    },
+    {
+      "headword": "hard sell",
+      "ornagai_position": 11150
+    },
+    {
+      "headword": "hard shoulder",
+      "ornagai_position": 11151
+    },
+    {
+      "headword": "hard up",
+      "ornagai_position": 11152
+    },
+    {
+      "headword": "hard-earned",
+      "ornagai_position": 11153
+    },
+    {
+      "headword": "hard-fought",
+      "ornagai_position": 11154
+    },
+    {
+      "headword": "hard-headed",
+      "ornagai_position": 11155
+    },
+    {
+      "headword": "hard-hearted",
+      "ornagai_position": 11156
+    },
+    {
+      "headword": "hard-hitting",
+      "ornagai_position": 11157
+    },
+    {
+      "headword": "hard-liner",
+      "ornagai_position": 11158
+    },
+    {
+      "headword": "hard-luck story",
+      "ornagai_position": 11159
+    },
+    {
+      "headword": "hard-nosed",
+      "ornagai_position": 11160
+    },
+    {
+      "headword": "hard-pressed",
+      "ornagai_position": 11161
+    },
+    {
+      "headword": "hard-wearing",
+      "ornagai_position": 11162
+    },
+    {
+      "headword": "hard-won",
+      "ornagai_position": 11163
+    },
+    {
+      "headword": "hard-working",
+      "ornagai_position": 11164
+    },
+    {
+      "headword": "hardback",
+      "ornagai_position": 11165
+    },
+    {
+      "headword": "hardbitten",
+      "ornagai_position": 11166
+    },
+    {
+      "headword": "hardboard",
+      "ornagai_position": 11167
+    },
+    {
+      "headword": "harden",
+      "ornagai_position": 11168
+    },
+    {
+      "headword": "harder",
+      "ornagai_position": 11169
+    },
+    {
+      "headword": "hardest",
+      "ornagai_position": 11170
+    },
+    {
+      "headword": "hardship",
+      "ornagai_position": 11172
+    },
+    {
+      "headword": "hardware",
+      "ornagai_position": 11173
+    },
+    {
+      "headword": "hardwood",
+      "ornagai_position": 11174
+    },
+    {
+      "headword": "hardy",
+      "ornagai_position": 11175
+    },
+    {
+      "headword": "hare",
+      "ornagai_position": 11176
+    },
+    {
+      "headword": "hare-brained",
+      "ornagai_position": 11177
+    },
+    {
+      "headword": "harebell",
+      "ornagai_position": 11178
+    },
+    {
+      "headword": "harelip",
+      "ornagai_position": 11179
+    },
+    {
+      "headword": "harem",
+      "ornagai_position": 11180
+    },
+    {
+      "headword": "haricot",
+      "ornagai_position": 11181
+    },
+    {
+      "headword": "hark",
+      "ornagai_position": 11182
+    },
+    {
+      "headword": "harlequin",
+      "ornagai_position": 11183
+    },
+    {
+      "headword": "harlot",
+      "ornagai_position": 11184
+    },
+    {
+      "headword": "harmed",
+      "ornagai_position": 11186
+    },
+    {
+      "headword": "harmful",
+      "ornagai_position": 11187
+    },
+    {
+      "headword": "harming",
+      "ornagai_position": 11188
+    },
+    {
+      "headword": "harmless",
+      "ornagai_position": 11189
+    },
+    {
+      "headword": "harmlessly",
+      "ornagai_position": 11190
+    },
+    {
+      "headword": "harmlessness",
+      "ornagai_position": 11191
+    },
+    {
+      "headword": "harmonic",
+      "ornagai_position": 11192
+    },
+    {
+      "headword": "harmonica",
+      "ornagai_position": 11193
+    },
+    {
+      "headword": "harmonicas",
+      "ornagai_position": 11194
+    },
+    {
+      "headword": "harmonies",
+      "ornagai_position": 11195
+    },
+    {
+      "headword": "harmonious",
+      "ornagai_position": 11196
+    },
+    {
+      "headword": "harmonium",
+      "ornagai_position": 11197
+    },
+    {
+      "headword": "harmony",
+      "ornagai_position": 11198
+    },
+    {
+      "headword": "harms",
+      "ornagai_position": 11199
+    },
+    {
+      "headword": "harness",
+      "ornagai_position": 11200
+    },
+    {
+      "headword": "harp",
+      "ornagai_position": 11201
+    },
+    {
+      "headword": "harpist",
+      "ornagai_position": 11202
+    },
+    {
+      "headword": "harpists",
+      "ornagai_position": 11203
+    },
+    {
+      "headword": "harpoon",
+      "ornagai_position": 11204
+    },
+    {
+      "headword": "harps",
+      "ornagai_position": 11205
+    },
+    {
+      "headword": "harpsichord",
+      "ornagai_position": 11206
+    },
+    {
+      "headword": "harpy",
+      "ornagai_position": 11207
+    },
+    {
+      "headword": "harridan",
+      "ornagai_position": 11208
+    },
+    {
+      "headword": "harrier",
+      "ornagai_position": 11209
+    },
+    {
+      "headword": "harrow",
+      "ornagai_position": 11210
+    },
+    {
+      "headword": "harrowing",
+      "ornagai_position": 11211
+    },
+    {
+      "headword": "harry",
+      "ornagai_position": 11212
+    },
+    {
+      "headword": "harsh",
+      "ornagai_position": 11213
+    },
+    {
+      "headword": "hart",
+      "ornagai_position": 11214
+    },
+    {
+      "headword": "harvest",
+      "ornagai_position": 11215
+    },
+    {
+      "headword": "harvest festival",
+      "ornagai_position": 11216
+    },
+    {
+      "headword": "harvest moon",
+      "ornagai_position": 11217
+    },
+    {
+      "headword": "harvests",
+      "ornagai_position": 11218
+    },
+    {
+      "headword": "has",
+      "ornagai_position": 11219
+    },
+    {
+      "headword": "has-been",
+      "ornagai_position": 11220
+    },
+    {
+      "headword": "hash",
+      "ornagai_position": 11221
+    },
+    {
+      "headword": "haste",
+      "ornagai_position": 11222
+    },
+    {
+      "headword": "hasten",
+      "ornagai_position": 11223
+    },
+    {
+      "headword": "hastily",
+      "ornagai_position": 11224
+    },
+    {
+      "headword": "hastiness",
+      "ornagai_position": 11225
+    },
+    {
+      "headword": "hasty",
+      "ornagai_position": 11226
+    },
+    {
+      "headword": "hatch",
+      "ornagai_position": 11228
+    },
+    {
+      "headword": "hatchery",
+      "ornagai_position": 11229
+    },
+    {
+      "headword": "hatchet",
+      "ornagai_position": 11230
+    },
+    {
+      "headword": "hated",
+      "ornagai_position": 11232
+    },
+    {
+      "headword": "hateful",
+      "ornagai_position": 11233
+    },
+    {
+      "headword": "hatefully",
+      "ornagai_position": 11234
+    },
+    {
+      "headword": "hates",
+      "ornagai_position": 11235
+    },
+    {
+      "headword": "hating",
+      "ornagai_position": 11236
+    },
+    {
+      "headword": "hatless",
+      "ornagai_position": 11237
+    },
+    {
+      "headword": "hatred",
+      "ornagai_position": 11238
+    },
+    {
+      "headword": "hatreds",
+      "ornagai_position": 11239
+    },
+    {
+      "headword": "hats",
+      "ornagai_position": 11240
+    },
+    {
+      "headword": "hatter",
+      "ornagai_position": 11241
+    },
+    {
+      "headword": "haul",
+      "ornagai_position": 11242
+    },
+    {
+      "headword": "haulage",
+      "ornagai_position": 11243
+    },
+    {
+      "headword": "haunch",
+      "ornagai_position": 11244
+    },
+    {
+      "headword": "haunt",
+      "ornagai_position": 11245
+    },
+    {
+      "headword": "haunted",
+      "ornagai_position": 11246
+    },
+    {
+      "headword": "haunting",
+      "ornagai_position": 11247
+    },
+    {
+      "headword": "haunts",
+      "ornagai_position": 11248
+    },
+    {
+      "headword": "have a care",
+      "ornagai_position": 11250
+    },
+    {
+      "headword": "have a heart",
+      "ornagai_position": 11251
+    },
+    {
+      "headword": "have a mind of one's own",
+      "ornagai_position": 11252
+    },
+    {
+      "headword": "have been around",
+      "ornagai_position": 11253
+    },
+    {
+      "headword": "have eyes in the back of one's head",
+      "ornagai_position": 11254
+    },
+    {
+      "headword": "have no idea",
+      "ornagai_position": 11255
+    },
+    {
+      "headword": "have one's heart in one's boots",
+      "ornagai_position": 11256
+    },
+    {
+      "headword": "have one's heart in the right place",
+      "ornagai_position": 11257
+    },
+    {
+      "headword": "have the heart",
+      "ornagai_position": 11258
+    },
+    {
+      "headword": "haven",
+      "ornagai_position": 11259
+    },
+    {
+      "headword": "haversack",
+      "ornagai_position": 11260
+    },
+    {
+      "headword": "having",
+      "ornagai_position": 11261
+    },
+    {
+      "headword": "havoc",
+      "ornagai_position": 11262
+    },
+    {
+      "headword": "hawk",
+      "ornagai_position": 11263
+    },
+    {
+      "headword": "hawker",
+      "ornagai_position": 11264
+    },
+    {
+      "headword": "hawkers",
+      "ornagai_position": 11265
+    },
+    {
+      "headword": "hawks",
+      "ornagai_position": 11266
+    },
+    {
+      "headword": "hawser",
+      "ornagai_position": 11267
+    },
+    {
+      "headword": "hawthorn",
+      "ornagai_position": 11268
+    },
+    {
+      "headword": "hay",
+      "ornagai_position": 11269
+    },
+    {
+      "headword": "haystack",
+      "ornagai_position": 11270
+    },
+    {
+      "headword": "haze",
+      "ornagai_position": 11271
+    },
+    {
+      "headword": "hazelnut",
+      "ornagai_position": 11272
+    },
+    {
+      "headword": "hazes",
+      "ornagai_position": 11273
+    },
+    {
+      "headword": "hazy",
+      "ornagai_position": 11274
+    },
+    {
+      "headword": "headache",
+      "ornagai_position": 11277
+    },
+    {
+      "headword": "headaches",
+      "ornagai_position": 11278
+    },
+    {
+      "headword": "headed",
+      "ornagai_position": 11279
+    },
+    {
+      "headword": "heading",
+      "ornagai_position": 11280
+    },
+    {
+      "headword": "headland",
+      "ornagai_position": 11281
+    },
+    {
+      "headword": "headline",
+      "ornagai_position": 11282
+    },
+    {
+      "headword": "headlong",
+      "ornagai_position": 11283
+    },
+    {
+      "headword": "headman",
+      "ornagai_position": 11284
+    },
+    {
+      "headword": "headmaster",
+      "ornagai_position": 11285
+    },
+    {
+      "headword": "headphones",
+      "ornagai_position": 11286
+    },
+    {
+      "headword": "headquartered",
+      "ornagai_position": 11287
+    },
+    {
+      "headword": "headquarters",
+      "ornagai_position": 11288
+    },
+    {
+      "headword": "headrest",
+      "ornagai_position": 11289
+    },
+    {
+      "headword": "headroom",
+      "ornagai_position": 11290
+    },
+    {
+      "headword": "heads",
+      "ornagai_position": 11291
+    },
+    {
+      "headword": "headscarf",
+      "ornagai_position": 11292
+    },
+    {
+      "headword": "headset",
+      "ornagai_position": 11293
+    },
+    {
+      "headword": "headship",
+      "ornagai_position": 11294
+    },
+    {
+      "headword": "headstone",
+      "ornagai_position": 11295
+    },
+    {
+      "headword": "headstrong",
+      "ornagai_position": 11296
+    },
+    {
+      "headword": "headteacher",
+      "ornagai_position": 11297
+    },
+    {
+      "headword": "headwaters",
+      "ornagai_position": 11298
+    },
+    {
+      "headword": "headway",
+      "ornagai_position": 11299
+    },
+    {
+      "headword": "headword",
+      "ornagai_position": 11300
+    },
+    {
+      "headword": "heady",
+      "ornagai_position": 11301
+    },
+    {
+      "headword": "heal",
+      "ornagai_position": 11302
+    },
+    {
+      "headword": "healed",
+      "ornagai_position": 11303
+    },
+    {
+      "headword": "healing",
+      "ornagai_position": 11304
+    },
+    {
+      "headword": "heals",
+      "ornagai_position": 11305
+    },
+    {
+      "headword": "health centre",
+      "ornagai_position": 11307
+    },
+    {
+      "headword": "health farm",
+      "ornagai_position": 11308
+    },
+    {
+      "headword": "health food",
+      "ornagai_position": 11309
+    },
+    {
+      "headword": "health service",
+      "ornagai_position": 11310
+    },
+    {
+      "headword": "healthful",
+      "ornagai_position": 11311
+    },
+    {
+      "headword": "healthily",
+      "ornagai_position": 11312
+    },
+    {
+      "headword": "heap",
+      "ornagai_position": 11314
+    },
+    {
+      "headword": "hear things",
+      "ornagai_position": 11316
+    },
+    {
+      "headword": "heard",
+      "ornagai_position": 11317
+    },
+    {
+      "headword": "hearer",
+      "ornagai_position": 11318
+    },
+    {
+      "headword": "hearing",
+      "ornagai_position": 11319
+    },
+    {
+      "headword": "hearken",
+      "ornagai_position": 11320
+    },
+    {
+      "headword": "hears",
+      "ornagai_position": 11321
+    },
+    {
+      "headword": "hearsay",
+      "ornagai_position": 11322
+    },
+    {
+      "headword": "hearse",
+      "ornagai_position": 11323
+    },
+    {
+      "headword": "heart and soul",
+      "ornagai_position": 11325
+    },
+    {
+      "headword": "heart failure",
+      "ornagai_position": 11326
+    },
+    {
+      "headword": "heart-stopping",
+      "ornagai_position": 11327
+    },
+    {
+      "headword": "heart-to-heart",
+      "ornagai_position": 11328
+    },
+    {
+      "headword": "heart-warming",
+      "ornagai_position": 11329
+    },
+    {
+      "headword": "heartache",
+      "ornagai_position": 11330
+    },
+    {
+      "headword": "heartbeat",
+      "ornagai_position": 11331
+    },
+    {
+      "headword": "heartbreak",
+      "ornagai_position": 11332
+    },
+    {
+      "headword": "heartbroken",
+      "ornagai_position": 11333
+    },
+    {
+      "headword": "heartburn",
+      "ornagai_position": 11334
+    },
+    {
+      "headword": "hearten",
+      "ornagai_position": 11335
+    },
+    {
+      "headword": "heartfelt",
+      "ornagai_position": 11336
+    },
+    {
+      "headword": "hearth",
+      "ornagai_position": 11337
+    },
+    {
+      "headword": "hearthrug",
+      "ornagai_position": 11338
+    },
+    {
+      "headword": "heartily",
+      "ornagai_position": 11339
+    },
+    {
+      "headword": "heartland",
+      "ornagai_position": 11340
+    },
+    {
+      "headword": "heartless",
+      "ornagai_position": 11341
+    },
+    {
+      "headword": "heartstrings",
+      "ornagai_position": 11342
+    },
+    {
+      "headword": "heartthrob",
+      "ornagai_position": 11343
+    },
+    {
+      "headword": "hearty",
+      "ornagai_position": 11344
+    },
+    {
+      "headword": "heated",
+      "ornagai_position": 11346
+    },
+    {
+      "headword": "heatedly",
+      "ornagai_position": 11347
+    },
+    {
+      "headword": "heater",
+      "ornagai_position": 11348
+    },
+    {
+      "headword": "heath",
+      "ornagai_position": 11349
+    },
+    {
+      "headword": "Heath Robinson",
+      "ornagai_position": 11350
+    },
+    {
+      "headword": "heathen",
+      "ornagai_position": 11351
+    },
+    {
+      "headword": "heather",
+      "ornagai_position": 11352
+    },
+    {
+      "headword": "heating",
+      "ornagai_position": 11353
+    },
+    {
+      "headword": "heats",
+      "ornagai_position": 11354
+    },
+    {
+      "headword": "heatstroke",
+      "ornagai_position": 11355
+    },
+    {
+      "headword": "heatwave",
+      "ornagai_position": 11356
+    },
+    {
+      "headword": "heave",
+      "ornagai_position": 11357
+    },
+    {
+      "headword": "heaven",
+      "ornagai_position": 11358
+    },
+    {
+      "headword": "heaven-sent",
+      "ornagai_position": 11359
+    },
+    {
+      "headword": "heavenly",
+      "ornagai_position": 11360
+    },
+    {
+      "headword": "heavier",
+      "ornagai_position": 11361
+    },
+    {
+      "headword": "heaviest",
+      "ornagai_position": 11362
+    },
+    {
+      "headword": "heavy going",
+      "ornagai_position": 11365
+    },
+    {
+      "headword": "heavy industry",
+      "ornagai_position": 11366
+    },
+    {
+      "headword": "heavy metal",
+      "ornagai_position": 11367
+    },
+    {
+      "headword": "heavy-duty",
+      "ornagai_position": 11368
+    },
+    {
+      "headword": "heavy-hearted",
+      "ornagai_position": 11369
+    },
+    {
+      "headword": "heavyweight",
+      "ornagai_position": 11370
+    },
+    {
+      "headword": "Hebraic",
+      "ornagai_position": 11371
+    },
+    {
+      "headword": "Hebrew",
+      "ornagai_position": 11372
+    },
+    {
+      "headword": "heck",
+      "ornagai_position": 11373
+    },
+    {
+      "headword": "heckle",
+      "ornagai_position": 11374
+    },
+    {
+      "headword": "hedge",
+      "ornagai_position": 11375
+    },
+    {
+      "headword": "hedgehog",
+      "ornagai_position": 11376
+    },
+    {
+      "headword": "hedges",
+      "ornagai_position": 11377
+    },
+    {
+      "headword": "heed",
+      "ornagai_position": 11378
+    },
+    {
+      "headword": "heel",
+      "ornagai_position": 11379
+    },
+    {
+      "headword": "heels",
+      "ornagai_position": 11380
+    },
+    {
+      "headword": "heifer",
+      "ornagai_position": 11381
+    },
+    {
+      "headword": "heighten",
+      "ornagai_position": 11383
+    },
+    {
+      "headword": "heights",
+      "ornagai_position": 11384
+    },
+    {
+      "headword": "heir",
+      "ornagai_position": 11385
+    },
+    {
+      "headword": "held",
+      "ornagai_position": 11386
+    },
+    {
+      "headword": "helicopter",
+      "ornagai_position": 11387
+    },
+    {
+      "headword": "helicopters",
+      "ornagai_position": 11388
+    },
+    {
+      "headword": "heliport",
+      "ornagai_position": 11389
+    },
+    {
+      "headword": "helium",
+      "ornagai_position": 11390
+    },
+    {
+      "headword": "hellcat",
+      "ornagai_position": 11392
+    },
+    {
+      "headword": "hellish",
+      "ornagai_position": 11393
+    },
+    {
+      "headword": "helm",
+      "ornagai_position": 11395
+    },
+    {
+      "headword": "helmet",
+      "ornagai_position": 11396
+    },
+    {
+      "headword": "helmets",
+      "ornagai_position": 11397
+    },
+    {
+      "headword": "helped",
+      "ornagai_position": 11399
+    },
+    {
+      "headword": "helpfully",
+      "ornagai_position": 11401
+    },
+    {
+      "headword": "helpfulness",
+      "ornagai_position": 11402
+    },
+    {
+      "headword": "helping",
+      "ornagai_position": 11403
+    },
+    {
+      "headword": "helpless",
+      "ornagai_position": 11404
+    },
+    {
+      "headword": "helps",
+      "ornagai_position": 11405
+    },
+    {
+      "headword": "hem",
+      "ornagai_position": 11406
+    },
+    {
+      "headword": "hemisphere",
+      "ornagai_position": 11407
+    },
+    {
+      "headword": "hemispheres",
+      "ornagai_position": 11408
+    },
+    {
+      "headword": "hemp",
+      "ornagai_position": 11409
+    },
+    {
+      "headword": "hen",
+      "ornagai_position": 11410
+    },
+    {
+      "headword": "hen-pecked",
+      "ornagai_position": 11411
+    },
+    {
+      "headword": "henchman",
+      "ornagai_position": 11413
+    },
+    {
+      "headword": "hens",
+      "ornagai_position": 11414
+    },
+    {
+      "headword": "her",
+      "ornagai_position": 11415
+    },
+    {
+      "headword": "herald",
+      "ornagai_position": 11416
+    },
+    {
+      "headword": "herb",
+      "ornagai_position": 11417
+    },
+    {
+      "headword": "herbage",
+      "ornagai_position": 11418
+    },
+    {
+      "headword": "herbal",
+      "ornagai_position": 11419
+    },
+    {
+      "headword": "herbalist",
+      "ornagai_position": 11420
+    },
+    {
+      "headword": "herd",
+      "ornagai_position": 11421
+    },
+    {
+      "headword": "hereabouts",
+      "ornagai_position": 11423
+    },
+    {
+      "headword": "hereafter",
+      "ornagai_position": 11424
+    },
+    {
+      "headword": "hereby",
+      "ornagai_position": 11425
+    },
+    {
+      "headword": "heredity",
+      "ornagai_position": 11426
+    },
+    {
+      "headword": "herein",
+      "ornagai_position": 11427
+    },
+    {
+      "headword": "hereof",
+      "ornagai_position": 11428
+    },
+    {
+      "headword": "heresy",
+      "ornagai_position": 11429
+    },
+    {
+      "headword": "hereto",
+      "ornagai_position": 11430
+    },
+    {
+      "headword": "heretofore",
+      "ornagai_position": 11431
+    },
+    {
+      "headword": "hereupon",
+      "ornagai_position": 11432
+    },
+    {
+      "headword": "herewith",
+      "ornagai_position": 11433
+    },
+    {
+      "headword": "heritage",
+      "ornagai_position": 11434
+    },
+    {
+      "headword": "heritages",
+      "ornagai_position": 11435
+    },
+    {
+      "headword": "hermaphrodite",
+      "ornagai_position": 11436
+    },
+    {
+      "headword": "hermetic",
+      "ornagai_position": 11437
+    },
+    {
+      "headword": "hermit",
+      "ornagai_position": 11438
+    },
+    {
+      "headword": "hermits",
+      "ornagai_position": 11439
+    },
+    {
+      "headword": "hernia",
+      "ornagai_position": 11440
+    },
+    {
+      "headword": "hernias",
+      "ornagai_position": 11441
+    },
+    {
+      "headword": "heroes",
+      "ornagai_position": 11443
+    },
+    {
+      "headword": "heroic",
+      "ornagai_position": 11444
+    },
+    {
+      "headword": "heroin",
+      "ornagai_position": 11445
+    },
+    {
+      "headword": "heroism",
+      "ornagai_position": 11446
+    },
+    {
+      "headword": "heron",
+      "ornagai_position": 11447
+    },
+    {
+      "headword": "herons",
+      "ornagai_position": 11448
+    },
+    {
+      "headword": "herpes",
+      "ornagai_position": 11449
+    },
+    {
+      "headword": "Herr",
+      "ornagai_position": 11450
+    },
+    {
+      "headword": "herring",
+      "ornagai_position": 11451
+    },
+    {
+      "headword": "herring gull",
+      "ornagai_position": 11452
+    },
+    {
+      "headword": "herring-bone",
+      "ornagai_position": 11453
+    },
+    {
+      "headword": "herrings",
+      "ornagai_position": 11454
+    },
+    {
+      "headword": "hers",
+      "ornagai_position": 11455
+    },
+    {
+      "headword": "hertz",
+      "ornagai_position": 11457
+    },
+    {
+      "headword": "hesitant",
+      "ornagai_position": 11458
+    },
+    {
+      "headword": "hesitated",
+      "ornagai_position": 11460
+    },
+    {
+      "headword": "hesitates",
+      "ornagai_position": 11461
+    },
+    {
+      "headword": "hesitating",
+      "ornagai_position": 11462
+    },
+    {
+      "headword": "hesitation",
+      "ornagai_position": 11463
+    },
+    {
+      "headword": "hessian",
+      "ornagai_position": 11464
+    },
+    {
+      "headword": "het",
+      "ornagai_position": 11465
+    },
+    {
+      "headword": "heterodox",
+      "ornagai_position": 11466
+    },
+    {
+      "headword": "heterodoxy",
+      "ornagai_position": 11467
+    },
+    {
+      "headword": "heterogeneous",
+      "ornagai_position": 11468
+    },
+    {
+      "headword": "heterosexual",
+      "ornagai_position": 11469
+    },
+    {
+      "headword": "heuristic",
+      "ornagai_position": 11470
+    },
+    {
+      "headword": "heuristics",
+      "ornagai_position": 11471
+    },
+    {
+      "headword": "hew",
+      "ornagai_position": 11472
+    },
+    {
+      "headword": "hexagon",
+      "ornagai_position": 11473
+    },
+    {
+      "headword": "hexameter",
+      "ornagai_position": 11474
+    },
+    {
+      "headword": "hey",
+      "ornagai_position": 11475
+    },
+    {
+      "headword": "heyday",
+      "ornagai_position": 11476
+    },
+    {
+      "headword": "HGV",
+      "ornagai_position": 11477
+    },
+    {
+      "headword": "hi-fi",
+      "ornagai_position": 11479
+    },
+    {
+      "headword": "hiatus",
+      "ornagai_position": 11480
+    },
+    {
+      "headword": "hibernate",
+      "ornagai_position": 11481
+    },
+    {
+      "headword": "hibiscus",
+      "ornagai_position": 11482
+    },
+    {
+      "headword": "hiccup",
+      "ornagai_position": 11483
+    },
+    {
+      "headword": "hick",
+      "ornagai_position": 11484
+    },
+    {
+      "headword": "hickory",
+      "ornagai_position": 11485
+    },
+    {
+      "headword": "hid",
+      "ornagai_position": 11486
+    },
+    {
+      "headword": "hidden agenda",
+      "ornagai_position": 11487
+    },
+    {
+      "headword": "hide one's light under a bushel",
+      "ornagai_position": 11489
+    },
+    {
+      "headword": "hide-and-seek",
+      "ornagai_position": 11490
+    },
+    {
+      "headword": "hideaway",
+      "ornagai_position": 11491
+    },
+    {
+      "headword": "hidebound",
+      "ornagai_position": 11492
+    },
+    {
+      "headword": "hideous",
+      "ornagai_position": 11493
+    },
+    {
+      "headword": "hideously",
+      "ornagai_position": 11494
+    },
+    {
+      "headword": "hides",
+      "ornagai_position": 11495
+    },
+    {
+      "headword": "hiding",
+      "ornagai_position": 11496
+    },
+    {
+      "headword": "hiding-place",
+      "ornagai_position": 11497
+    },
+    {
+      "headword": "hierarchical",
+      "ornagai_position": 11498
+    },
+    {
+      "headword": "hierarchy",
+      "ornagai_position": 11499
+    },
+    {
+      "headword": "hieroglyph",
+      "ornagai_position": 11500
+    },
+    {
+      "headword": "hieroglyphics",
+      "ornagai_position": 11501
+    },
+    {
+      "headword": "higgledy-piggledy",
+      "ornagai_position": 11502
+    },
+    {
+      "headword": "high and dry",
+      "ornagai_position": 11504
+    },
+    {
+      "headword": "high and low",
+      "ornagai_position": 11505
+    },
+    {
+      "headword": "high and mighty",
+      "ornagai_position": 11506
+    },
+    {
+      "headword": "high chair",
+      "ornagai_position": 11507
+    },
+    {
+      "headword": "High Church",
+      "ornagai_position": 11508
+    },
+    {
+      "headword": "High Commission",
+      "ornagai_position": 11509
+    },
+    {
+      "headword": "high days and holidays",
+      "ornagai_position": 11510
+    },
+    {
+      "headword": "high explosive",
+      "ornagai_position": 11511
+    },
+    {
+      "headword": "high point",
+      "ornagai_position": 11512
+    },
+    {
+      "headword": "high road",
+      "ornagai_position": 11513
+    },
+    {
+      "headword": "high school",
+      "ornagai_position": 11514
+    },
+    {
+      "headword": "high season",
+      "ornagai_position": 11515
+    },
+    {
+      "headword": "high table",
+      "ornagai_position": 11516
+    },
+    {
+      "headword": "high tea",
+      "ornagai_position": 11517
+    },
+    {
+      "headword": "high technology",
+      "ornagai_position": 11518
+    },
+    {
+      "headword": "high treason",
+      "ornagai_position": 11519
+    },
+    {
+      "headword": "high-born",
+      "ornagai_position": 11520
+    },
+    {
+      "headword": "high-flown",
+      "ornagai_position": 11521
+    },
+    {
+      "headword": "high-grade",
+      "ornagai_position": 11522
+    },
+    {
+      "headword": "high-handed",
+      "ornagai_position": 11523
+    },
+    {
+      "headword": "high-level",
+      "ornagai_position": 11524
+    },
+    {
+      "headword": "high-minded",
+      "ornagai_position": 11525
+    },
+    {
+      "headword": "high-rise",
+      "ornagai_position": 11526
+    },
+    {
+      "headword": "high-speed",
+      "ornagai_position": 11527
+    },
+    {
+      "headword": "high-spirited",
+      "ornagai_position": 11528
+    },
+    {
+      "headword": "high-tech",
+      "ornagai_position": 11529
+    },
+    {
+      "headword": "high-up",
+      "ornagai_position": 11530
+    },
+    {
+      "headword": "highball",
+      "ornagai_position": 11531
+    },
+    {
+      "headword": "higher education",
+      "ornagai_position": 11532
+    },
+    {
+      "headword": "highlights",
+      "ornagai_position": 11534
+    },
+    {
+      "headword": "highness",
+      "ornagai_position": 11536
+    },
+    {
+      "headword": "highs",
+      "ornagai_position": 11537
+    },
+    {
+      "headword": "highway",
+      "ornagai_position": 11538
+    },
+    {
+      "headword": "highways",
+      "ornagai_position": 11539
+    },
+    {
+      "headword": "hijacker",
+      "ornagai_position": 11540
+    },
+    {
+      "headword": "hiking",
+      "ornagai_position": 11541
+    },
+    {
+      "headword": "hiking boots",
+      "ornagai_position": 11542
+    },
+    {
+      "headword": "hilarious",
+      "ornagai_position": 11543
+    },
+    {
+      "headword": "hilariously",
+      "ornagai_position": 11544
+    },
+    {
+      "headword": "hilarity",
+      "ornagai_position": 11545
+    },
+    {
+      "headword": "hillock",
+      "ornagai_position": 11547
+    },
+    {
+      "headword": "hills",
+      "ornagai_position": 11548
+    },
+    {
+      "headword": "hilltop",
+      "ornagai_position": 11549
+    },
+    {
+      "headword": "hilly",
+      "ornagai_position": 11550
+    },
+    {
+      "headword": "him",
+      "ornagai_position": 11551
+    },
+    {
+      "headword": "hind",
+      "ornagai_position": 11553
+    },
+    {
+      "headword": "hinder",
+      "ornagai_position": 11554
+    },
+    {
+      "headword": "hindmost",
+      "ornagai_position": 11555
+    },
+    {
+      "headword": "hindrance",
+      "ornagai_position": 11556
+    },
+    {
+      "headword": "Hindu",
+      "ornagai_position": 11557
+    },
+    {
+      "headword": "Hinduism",
+      "ornagai_position": 11558
+    },
+    {
+      "headword": "hinge",
+      "ornagai_position": 11559
+    },
+    {
+      "headword": "hinted",
+      "ornagai_position": 11561
+    },
+    {
+      "headword": "hinting",
+      "ornagai_position": 11562
+    },
+    {
+      "headword": "hints",
+      "ornagai_position": 11563
+    },
+    {
+      "headword": "hip",
+      "ornagai_position": 11564
+    },
+    {
+      "headword": "hip-pocket",
+      "ornagai_position": 11565
+    },
+    {
+      "headword": "hippopotamus",
+      "ornagai_position": 11566
+    },
+    {
+      "headword": "hippopotamuses",
+      "ornagai_position": 11567
+    },
+    {
+      "headword": "hired",
+      "ornagai_position": 11569
+    },
+    {
+      "headword": "hireling",
+      "ornagai_position": 11570
+    },
+    {
+      "headword": "hires",
+      "ornagai_position": 11571
+    },
+    {
+      "headword": "hiring",
+      "ornagai_position": 11572
+    },
+    {
+      "headword": "his",
+      "ornagai_position": 11573
+    },
+    {
+      "headword": "hiss",
+      "ornagai_position": 11574
+    },
+    {
+      "headword": "historically",
+      "ornagai_position": 11578
+    },
+    {
+      "headword": "histories",
+      "ornagai_position": 11579
+    },
+    {
+      "headword": "hit parade",
+      "ornagai_position": 11582
+    },
+    {
+      "headword": "hitch",
+      "ornagai_position": 11583
+    },
+    {
+      "headword": "hits",
+      "ornagai_position": 11584
+    },
+    {
+      "headword": "hitting",
+      "ornagai_position": 11585
+    },
+    {
+      "headword": "hive",
+      "ornagai_position": 11586
+    },
+    {
+      "headword": "hoar-frost",
+      "ornagai_position": 11587
+    },
+    {
+      "headword": "hoarding",
+      "ornagai_position": 11588
+    },
+    {
+      "headword": "hoarse",
+      "ornagai_position": 11589
+    },
+    {
+      "headword": "hoary",
+      "ornagai_position": 11590
+    },
+    {
+      "headword": "hoax",
+      "ornagai_position": 11591
+    },
+    {
+      "headword": "hob",
+      "ornagai_position": 11592
+    },
+    {
+      "headword": "hobbies",
+      "ornagai_position": 11593
+    },
+    {
+      "headword": "hobble",
+      "ornagai_position": 11594
+    },
+    {
+      "headword": "hobby",
+      "ornagai_position": 11595
+    },
+    {
+      "headword": "hobby-horse",
+      "ornagai_position": 11596
+    },
+    {
+      "headword": "hobgoblin",
+      "ornagai_position": 11597
+    },
+    {
+      "headword": "hobnail boot",
+      "ornagai_position": 11598
+    },
+    {
+      "headword": "hobnob",
+      "ornagai_position": 11599
+    },
+    {
+      "headword": "hobo",
+      "ornagai_position": 11600
+    },
+    {
+      "headword": "Hobson's choice",
+      "ornagai_position": 11601
+    },
+    {
+      "headword": "hock",
+      "ornagai_position": 11602
+    },
+    {
+      "headword": "hockey",
+      "ornagai_position": 11603
+    },
+    {
+      "headword": "hocus-pocus",
+      "ornagai_position": 11604
+    },
+    {
+      "headword": "hod",
+      "ornagai_position": 11605
+    },
+    {
+      "headword": "hoe",
+      "ornagai_position": 11606
+    },
+    {
+      "headword": "hog",
+      "ornagai_position": 11607
+    },
+    {
+      "headword": "hogwash",
+      "ornagai_position": 11608
+    },
+    {
+      "headword": "hoi polloi",
+      "ornagai_position": 11609
+    },
+    {
+      "headword": "hoick",
+      "ornagai_position": 11610
+    },
+    {
+      "headword": "hoist",
+      "ornagai_position": 11611
+    },
+    {
+      "headword": "hoity-toity",
+      "ornagai_position": 11612
+    },
+    {
+      "headword": "hokum",
+      "ornagai_position": 11613
+    },
+    {
+      "headword": "hold all the aces",
+      "ornagai_position": 11615
+    },
+    {
+      "headword": "hold the line",
+      "ornagai_position": 11616
+    },
+    {
+      "headword": "hold-up",
+      "ornagai_position": 11617
+    },
+    {
+      "headword": "holders",
+      "ornagai_position": 11619
+    },
+    {
+      "headword": "holding",
+      "ornagai_position": 11620
+    },
+    {
+      "headword": "holdings",
+      "ornagai_position": 11621
+    },
+    {
+      "headword": "holds",
+      "ornagai_position": 11622
+    },
+    {
+      "headword": "holed",
+      "ornagai_position": 11624
+    },
+    {
+      "headword": "holes",
+      "ornagai_position": 11625
+    },
+    {
+      "headword": "holidays",
+      "ornagai_position": 11627
+    },
+    {
+      "headword": "holier",
+      "ornagai_position": 11628
+    },
+    {
+      "headword": "holier-than-thou",
+      "ornagai_position": 11629
+    },
+    {
+      "headword": "holiest",
+      "ornagai_position": 11630
+    },
+    {
+      "headword": "holiness",
+      "ornagai_position": 11631
+    },
+    {
+      "headword": "holing",
+      "ornagai_position": 11632
+    },
+    {
+      "headword": "holistic",
+      "ornagai_position": 11633
+    },
+    {
+      "headword": "holler",
+      "ornagai_position": 11634
+    },
+    {
+      "headword": "hollow",
+      "ornagai_position": 11635
+    },
+    {
+      "headword": "hollower",
+      "ornagai_position": 11636
+    },
+    {
+      "headword": "hollowest",
+      "ornagai_position": 11637
+    },
+    {
+      "headword": "hollowness",
+      "ornagai_position": 11638
+    },
+    {
+      "headword": "holly",
+      "ornagai_position": 11639
+    },
+    {
+      "headword": "hollyhock",
+      "ornagai_position": 11640
+    },
+    {
+      "headword": "holocaust",
+      "ornagai_position": 11641
+    },
+    {
+      "headword": "hologram",
+      "ornagai_position": 11642
+    },
+    {
+      "headword": "hols",
+      "ornagai_position": 11643
+    },
+    {
+      "headword": "holster",
+      "ornagai_position": 11644
+    },
+    {
+      "headword": "holy",
+      "ornagai_position": 11645
+    },
+    {
+      "headword": "Holy Week",
+      "ornagai_position": 11646
+    },
+    {
+      "headword": "Holy Writ",
+      "ornagai_position": 11647
+    },
+    {
+      "headword": "homage",
+      "ornagai_position": 11648
+    },
+    {
+      "headword": "home and dry",
+      "ornagai_position": 11650
+    },
+    {
+      "headword": "home in",
+      "ornagai_position": 11651
+    },
+    {
+      "headword": "Home Secretary",
+      "ornagai_position": 11652
+    },
+    {
+      "headword": "home-grown",
+      "ornagai_position": 11653
+    },
+    {
+      "headword": "homeland",
+      "ornagai_position": 11654
+    },
+    {
+      "headword": "homeless",
+      "ornagai_position": 11655
+    },
+    {
+      "headword": "homelessness",
+      "ornagai_position": 11656
+    },
+    {
+      "headword": "homely",
+      "ornagai_position": 11657
+    },
+    {
+      "headword": "homeopathy",
+      "ornagai_position": 11658
+    },
+    {
+      "headword": "homes",
+      "ornagai_position": 11659
+    },
+    {
+      "headword": "homesick",
+      "ornagai_position": 11660
+    },
+    {
+      "headword": "homesickness",
+      "ornagai_position": 11661
+    },
+    {
+      "headword": "homespun",
+      "ornagai_position": 11662
+    },
+    {
+      "headword": "homewards",
+      "ornagai_position": 11663
+    },
+    {
+      "headword": "homework",
+      "ornagai_position": 11664
+    },
+    {
+      "headword": "homicide",
+      "ornagai_position": 11665
+    },
+    {
+      "headword": "homicides",
+      "ornagai_position": 11666
+    },
+    {
+      "headword": "homonym",
+      "ornagai_position": 11667
+    },
+    {
+      "headword": "homosexual",
+      "ornagai_position": 11668
+    },
+    {
+      "headword": "honester",
+      "ornagai_position": 11670
+    },
+    {
+      "headword": "honestest",
+      "ornagai_position": 11671
+    },
+    {
+      "headword": "honestly",
+      "ornagai_position": 11672
+    },
+    {
+      "headword": "honey",
+      "ornagai_position": 11673
+    },
+    {
+      "headword": "honeycomb",
+      "ornagai_position": 11674
+    },
+    {
+      "headword": "honeyed",
+      "ornagai_position": 11675
+    },
+    {
+      "headword": "honeymoon",
+      "ornagai_position": 11676
+    },
+    {
+      "headword": "honoraria",
+      "ornagai_position": 11677
+    },
+    {
+      "headword": "honorarium",
+      "ornagai_position": 11678
+    },
+    {
+      "headword": "honorary",
+      "ornagai_position": 11679
+    },
+    {
+      "headword": "honour",
+      "ornagai_position": 11680
+    },
+    {
+      "headword": "honourable",
+      "ornagai_position": 11681
+    },
+    {
+      "headword": "honoured",
+      "ornagai_position": 11682
+    },
+    {
+      "headword": "honouring",
+      "ornagai_position": 11683
+    },
+    {
+      "headword": "honours",
+      "ornagai_position": 11684
+    },
+    {
+      "headword": "hood",
+      "ornagai_position": 11685
+    },
+    {
+      "headword": "hoof",
+      "ornagai_position": 11686
+    },
+    {
+      "headword": "hooked",
+      "ornagai_position": 11688
+    },
+    {
+      "headword": "hooking",
+      "ornagai_position": 11689
+    },
+    {
+      "headword": "hooks",
+      "ornagai_position": 11690
+    },
+    {
+      "headword": "hookworm",
+      "ornagai_position": 11691
+    },
+    {
+      "headword": "hooky",
+      "ornagai_position": 11692
+    },
+    {
+      "headword": "hooligan",
+      "ornagai_position": 11693
+    },
+    {
+      "headword": "hop",
+      "ornagai_position": 11694
+    },
+    {
+      "headword": "hoped",
+      "ornagai_position": 11696
+    },
+    {
+      "headword": "hopeful",
+      "ornagai_position": 11697
+    },
+    {
+      "headword": "hopefulness",
+      "ornagai_position": 11699
+    },
+    {
+      "headword": "hopeless",
+      "ornagai_position": 11700
+    },
+    {
+      "headword": "hopelessly",
+      "ornagai_position": 11701
+    },
+    {
+      "headword": "hopelessness",
+      "ornagai_position": 11702
+    },
+    {
+      "headword": "hopes",
+      "ornagai_position": 11703
+    },
+    {
+      "headword": "hoping",
+      "ornagai_position": 11704
+    },
+    {
+      "headword": "horde",
+      "ornagai_position": 11705
+    },
+    {
+      "headword": "horizon",
+      "ornagai_position": 11706
+    },
+    {
+      "headword": "horizons",
+      "ornagai_position": 11707
+    },
+    {
+      "headword": "horizontal",
+      "ornagai_position": 11708
+    },
+    {
+      "headword": "horizontally",
+      "ornagai_position": 11709
+    },
+    {
+      "headword": "horn",
+      "ornagai_position": 11710
+    },
+    {
+      "headword": "hornet",
+      "ornagai_position": 11711
+    },
+    {
+      "headword": "hornets",
+      "ornagai_position": 11712
+    },
+    {
+      "headword": "hornless",
+      "ornagai_position": 11713
+    },
+    {
+      "headword": "hornlike",
+      "ornagai_position": 11714
+    },
+    {
+      "headword": "hornpipe",
+      "ornagai_position": 11715
+    },
+    {
+      "headword": "horns",
+      "ornagai_position": 11716
+    },
+    {
+      "headword": "horny",
+      "ornagai_position": 11717
+    },
+    {
+      "headword": "horoscope",
+      "ornagai_position": 11718
+    },
+    {
+      "headword": "horrendous",
+      "ornagai_position": 11719
+    },
+    {
+      "headword": "horrid",
+      "ornagai_position": 11721
+    },
+    {
+      "headword": "horrific",
+      "ornagai_position": 11722
+    },
+    {
+      "headword": "horrify",
+      "ornagai_position": 11723
+    },
+    {
+      "headword": "horrifying",
+      "ornagai_position": 11724
+    },
+    {
+      "headword": "horrifyingly",
+      "ornagai_position": 11725
+    },
+    {
+      "headword": "horror",
+      "ornagai_position": 11726
+    },
+    {
+      "headword": "horrors",
+      "ornagai_position": 11727
+    },
+    {
+      "headword": "hors de combat",
+      "ornagai_position": 11728
+    },
+    {
+      "headword": "horse sense",
+      "ornagai_position": 11730
+    },
+    {
+      "headword": "horse-drawn",
+      "ornagai_position": 11731
+    },
+    {
+      "headword": "horse-race",
+      "ornagai_position": 11732
+    },
+    {
+      "headword": "horse-trading",
+      "ornagai_position": 11733
+    },
+    {
+      "headword": "horseback",
+      "ornagai_position": 11734
+    },
+    {
+      "headword": "horsebox",
+      "ornagai_position": 11735
+    },
+    {
+      "headword": "horseflesh",
+      "ornagai_position": 11736
+    },
+    {
+      "headword": "horsefly",
+      "ornagai_position": 11737
+    },
+    {
+      "headword": "horsehair",
+      "ornagai_position": 11738
+    },
+    {
+      "headword": "horseman",
+      "ornagai_position": 11739
+    },
+    {
+      "headword": "horseplay",
+      "ornagai_position": 11740
+    },
+    {
+      "headword": "horsepower",
+      "ornagai_position": 11741
+    },
+    {
+      "headword": "horseradish",
+      "ornagai_position": 11742
+    },
+    {
+      "headword": "horseradish tree",
+      "ornagai_position": 11743
+    },
+    {
+      "headword": "horses",
+      "ornagai_position": 11744
+    },
+    {
+      "headword": "horseshoe",
+      "ornagai_position": 11745
+    },
+    {
+      "headword": "horsewhip",
+      "ornagai_position": 11746
+    },
+    {
+      "headword": "horsy",
+      "ornagai_position": 11747
+    },
+    {
+      "headword": "horticultural",
+      "ornagai_position": 11748
+    },
+    {
+      "headword": "horticulture",
+      "ornagai_position": 11749
+    },
+    {
+      "headword": "hose",
+      "ornagai_position": 11750
+    },
+    {
+      "headword": "hoses",
+      "ornagai_position": 11751
+    },
+    {
+      "headword": "hosiery",
+      "ornagai_position": 11752
+    },
+    {
+      "headword": "hospice",
+      "ornagai_position": 11753
+    },
+    {
+      "headword": "hospitable",
+      "ornagai_position": 11754
+    },
+    {
+      "headword": "hospitality",
+      "ornagai_position": 11756
+    },
+    {
+      "headword": "hospitals",
+      "ornagai_position": 11757
+    },
+    {
+      "headword": "hostage",
+      "ornagai_position": 11759
+    },
+    {
+      "headword": "hostel",
+      "ornagai_position": 11760
+    },
+    {
+      "headword": "hostelry",
+      "ornagai_position": 11761
+    },
+    {
+      "headword": "hostels",
+      "ornagai_position": 11762
+    },
+    {
+      "headword": "hostess",
+      "ornagai_position": 11763
+    },
+    {
+      "headword": "hostile",
+      "ornagai_position": 11764
+    },
+    {
+      "headword": "hostility",
+      "ornagai_position": 11765
+    },
+    {
+      "headword": "hosts",
+      "ornagai_position": 11766
+    },
+    {
+      "headword": "hot air",
+      "ornagai_position": 11768
+    },
+    {
+      "headword": "hot and bothered",
+      "ornagai_position": 11769
+    },
+    {
+      "headword": "hot cross bun",
+      "ornagai_position": 11770
+    },
+    {
+      "headword": "hot dog",
+      "ornagai_position": 11771
+    },
+    {
+      "headword": "hot favourite",
+      "ornagai_position": 11772
+    },
+    {
+      "headword": "hot flush",
+      "ornagai_position": 11773
+    },
+    {
+      "headword": "hot potato",
+      "ornagai_position": 11774
+    },
+    {
+      "headword": "hot property",
+      "ornagai_position": 11775
+    },
+    {
+      "headword": "hot spot",
+      "ornagai_position": 11776
+    },
+    {
+      "headword": "hot spring",
+      "ornagai_position": 11777
+    },
+    {
+      "headword": "hot stuff",
+      "ornagai_position": 11778
+    },
+    {
+      "headword": "hot under the collar",
+      "ornagai_position": 11779
+    },
+    {
+      "headword": "hot up",
+      "ornagai_position": 11780
+    },
+    {
+      "headword": "hot-air balloon",
+      "ornagai_position": 11781
+    },
+    {
+      "headword": "hot-blooded",
+      "ornagai_position": 11782
+    },
+    {
+      "headword": "hot-tempered",
+      "ornagai_position": 11783
+    },
+    {
+      "headword": "hot-water bottle",
+      "ornagai_position": 11784
+    },
+    {
+      "headword": "hotbed",
+      "ornagai_position": 11785
+    },
+    {
+      "headword": "hotchpotch",
+      "ornagai_position": 11786
+    },
+    {
+      "headword": "hotelier",
+      "ornagai_position": 11788
+    },
+    {
+      "headword": "hotels",
+      "ornagai_position": 11789
+    },
+    {
+      "headword": "hotfoot",
+      "ornagai_position": 11790
+    },
+    {
+      "headword": "hotfoot it",
+      "ornagai_position": 11791
+    },
+    {
+      "headword": "hothead",
+      "ornagai_position": 11792
+    },
+    {
+      "headword": "hotheaded",
+      "ornagai_position": 11793
+    },
+    {
+      "headword": "hothouse",
+      "ornagai_position": 11794
+    },
+    {
+      "headword": "hotplate",
+      "ornagai_position": 11795
+    },
+    {
+      "headword": "hotpot",
+      "ornagai_position": 11796
+    },
+    {
+      "headword": "hots",
+      "ornagai_position": 11797
+    },
+    {
+      "headword": "hotshot",
+      "ornagai_position": 11798
+    },
+    {
+      "headword": "hotter",
+      "ornagai_position": 11799
+    },
+    {
+      "headword": "hottest",
+      "ornagai_position": 11800
+    },
+    {
+      "headword": "hound",
+      "ornagai_position": 11801
+    },
+    {
+      "headword": "hourglass",
+      "ornagai_position": 11803
+    },
+    {
+      "headword": "hourly",
+      "ornagai_position": 11804
+    },
+    {
+      "headword": "hours",
+      "ornagai_position": 11805
+    },
+    {
+      "headword": "house arrest",
+      "ornagai_position": 11807
+    },
+    {
+      "headword": "house lizard",
+      "ornagai_position": 11808
+    },
+    {
+      "headword": "House of God",
+      "ornagai_position": 11809
+    },
+    {
+      "headword": "house party",
+      "ornagai_position": 11810
+    },
+    {
+      "headword": "house-proud",
+      "ornagai_position": 11811
+    },
+    {
+      "headword": "house-sit",
+      "ornagai_position": 11812
+    },
+    {
+      "headword": "house-to-house",
+      "ornagai_position": 11813
+    },
+    {
+      "headword": "house-trained",
+      "ornagai_position": 11814
+    },
+    {
+      "headword": "house-warming",
+      "ornagai_position": 11815
+    },
+    {
+      "headword": "houseboat",
+      "ornagai_position": 11816
+    },
+    {
+      "headword": "housed",
+      "ornagai_position": 11817
+    },
+    {
+      "headword": "houseful",
+      "ornagai_position": 11818
+    },
+    {
+      "headword": "households",
+      "ornagai_position": 11820
+    },
+    {
+      "headword": "housekeeper",
+      "ornagai_position": 11821
+    },
+    {
+      "headword": "housekeepers",
+      "ornagai_position": 11822
+    },
+    {
+      "headword": "houses",
+      "ornagai_position": 11823
+    },
+    {
+      "headword": "housing",
+      "ornagai_position": 11824
+    },
+    {
+      "headword": "housings",
+      "ornagai_position": 11825
+    },
+    {
+      "headword": "hovel",
+      "ornagai_position": 11826
+    },
+    {
+      "headword": "hover",
+      "ornagai_position": 11827
+    },
+    {
+      "headword": "howl",
+      "ornagai_position": 11830
+    },
+    {
+      "headword": "hp",
+      "ornagai_position": 11831
+    },
+    {
+      "headword": "hr",
+      "ornagai_position": 11832
+    },
+    {
+      "headword": "hub",
+      "ornagai_position": 11833
+    },
+    {
+      "headword": "hubbub",
+      "ornagai_position": 11834
+    },
+    {
+      "headword": "hubby",
+      "ornagai_position": 11835
+    },
+    {
+      "headword": "hubris",
+      "ornagai_position": 11836
+    },
+    {
+      "headword": "huddle",
+      "ornagai_position": 11837
+    },
+    {
+      "headword": "hue",
+      "ornagai_position": 11838
+    },
+    {
+      "headword": "hug",
+      "ornagai_position": 11839
+    },
+    {
+      "headword": "hugely",
+      "ornagai_position": 11841
+    },
+    {
+      "headword": "huger",
+      "ornagai_position": 11842
+    },
+    {
+      "headword": "hugest",
+      "ornagai_position": 11843
+    },
+    {
+      "headword": "huh",
+      "ornagai_position": 11844
+    },
+    {
+      "headword": "hull",
+      "ornagai_position": 11845
+    },
+    {
+      "headword": "hum",
+      "ornagai_position": 11846
+    },
+    {
+      "headword": "human being",
+      "ornagai_position": 11848
+    },
+    {
+      "headword": "humane",
+      "ornagai_position": 11849
+    },
+    {
+      "headword": "humanism",
+      "ornagai_position": 11850
+    },
+    {
+      "headword": "humanitarianism",
+      "ornagai_position": 11851
+    },
+    {
+      "headword": "humanity",
+      "ornagai_position": 11852
+    },
+    {
+      "headword": "humanize",
+      "ornagai_position": 11853
+    },
+    {
+      "headword": "humankind",
+      "ornagai_position": 11854
+    },
+    {
+      "headword": "humanly",
+      "ornagai_position": 11855
+    },
+    {
+      "headword": "humble",
+      "ornagai_position": 11856
+    },
+    {
+      "headword": "humbly",
+      "ornagai_position": 11857
+    },
+    {
+      "headword": "humbug",
+      "ornagai_position": 11858
+    },
+    {
+      "headword": "humdrum",
+      "ornagai_position": 11859
+    },
+    {
+      "headword": "humid",
+      "ornagai_position": 11860
+    },
+    {
+      "headword": "humidity",
+      "ornagai_position": 11861
+    },
+    {
+      "headword": "hummingbird",
+      "ornagai_position": 11862
+    },
+    {
+      "headword": "hummingbirds",
+      "ornagai_position": 11863
+    },
+    {
+      "headword": "hummocks",
+      "ornagai_position": 11864
+    },
+    {
+      "headword": "humorous",
+      "ornagai_position": 11865
+    },
+    {
+      "headword": "humour",
+      "ornagai_position": 11866
+    },
+    {
+      "headword": "hump",
+      "ornagai_position": 11867
+    },
+    {
+      "headword": "hunchback",
+      "ornagai_position": 11868
+    },
+    {
+      "headword": "hundred",
+      "ornagai_position": 11869
+    },
+    {
+      "headword": "hundredth",
+      "ornagai_position": 11870
+    },
+    {
+      "headword": "hundredths",
+      "ornagai_position": 11871
+    },
+    {
+      "headword": "hundredweight",
+      "ornagai_position": 11872
+    },
+    {
+      "headword": "hung",
+      "ornagai_position": 11873
+    },
+    {
+      "headword": "hung-over",
+      "ornagai_position": 11874
+    },
+    {
+      "headword": "hunger strike",
+      "ornagai_position": 11876
+    },
+    {
+      "headword": "hungrier",
+      "ornagai_position": 11877
+    },
+    {
+      "headword": "hungriest",
+      "ornagai_position": 11878
+    },
+    {
+      "headword": "hungrily",
+      "ornagai_position": 11879
+    },
+    {
+      "headword": "hunk",
+      "ornagai_position": 11881
+    },
+    {
+      "headword": "hunted",
+      "ornagai_position": 11883
+    },
+    {
+      "headword": "hunter",
+      "ornagai_position": 11884
+    },
+    {
+      "headword": "hunters",
+      "ornagai_position": 11885
+    },
+    {
+      "headword": "hunting",
+      "ornagai_position": 11886
+    },
+    {
+      "headword": "hunts",
+      "ornagai_position": 11887
+    },
+    {
+      "headword": "huntsman",
+      "ornagai_position": 11888
+    },
+    {
+      "headword": "hurdle",
+      "ornagai_position": 11889
+    },
+    {
+      "headword": "hurdler",
+      "ornagai_position": 11890
+    },
+    {
+      "headword": "hurdling",
+      "ornagai_position": 11891
+    },
+    {
+      "headword": "hurl",
+      "ornagai_position": 11892
+    },
+    {
+      "headword": "hurling",
+      "ornagai_position": 11893
+    },
+    {
+      "headword": "hurly-burly",
+      "ornagai_position": 11894
+    },
+    {
+      "headword": "hurrah",
+      "ornagai_position": 11895
+    },
+    {
+      "headword": "hurricane",
+      "ornagai_position": 11896
+    },
+    {
+      "headword": "hurricane lamp",
+      "ornagai_position": 11897
+    },
+    {
+      "headword": "hurricanes",
+      "ornagai_position": 11898
+    },
+    {
+      "headword": "hurried",
+      "ornagai_position": 11899
+    },
+    {
+      "headword": "hurriedly",
+      "ornagai_position": 11900
+    },
+    {
+      "headword": "hurries",
+      "ornagai_position": 11901
+    },
+    {
+      "headword": "hurry up",
+      "ornagai_position": 11903
+    },
+    {
+      "headword": "hurrying",
+      "ornagai_position": 11904
+    },
+    {
+      "headword": "hurtful",
+      "ornagai_position": 11906
+    },
+    {
+      "headword": "hurting",
+      "ornagai_position": 11907
+    },
+    {
+      "headword": "hurtle",
+      "ornagai_position": 11908
+    },
+    {
+      "headword": "hurts",
+      "ornagai_position": 11909
+    },
+    {
+      "headword": "husband and wife",
+      "ornagai_position": 11911
+    },
+    {
+      "headword": "husbandry",
+      "ornagai_position": 11912
+    },
+    {
+      "headword": "husbands",
+      "ornagai_position": 11913
+    },
+    {
+      "headword": "hush",
+      "ornagai_position": 11914
+    },
+    {
+      "headword": "hush money",
+      "ornagai_position": 11915
+    },
+    {
+      "headword": "hush-hush",
+      "ornagai_position": 11916
+    },
+    {
+      "headword": "husk",
+      "ornagai_position": 11917
+    },
+    {
+      "headword": "husky",
+      "ornagai_position": 11918
+    },
+    {
+      "headword": "hussar",
+      "ornagai_position": 11919
+    },
+    {
+      "headword": "hussy",
+      "ornagai_position": 11920
+    },
+    {
+      "headword": "hustings",
+      "ornagai_position": 11921
+    },
+    {
+      "headword": "hustle",
+      "ornagai_position": 11922
+    },
+    {
+      "headword": "hut",
+      "ornagai_position": 11923
+    },
+    {
+      "headword": "hutch",
+      "ornagai_position": 11924
+    },
+    {
+      "headword": "hutches",
+      "ornagai_position": 11925
+    },
+    {
+      "headword": "hyacinth",
+      "ornagai_position": 11926
+    },
+    {
+      "headword": "hyacinths",
+      "ornagai_position": 11927
+    },
+    {
+      "headword": "hybrid",
+      "ornagai_position": 11928
+    },
+    {
+      "headword": "hydrangea",
+      "ornagai_position": 11929
+    },
+    {
+      "headword": "hydrant",
+      "ornagai_position": 11930
+    },
+    {
+      "headword": "hydrate",
+      "ornagai_position": 11931
+    },
+    {
+      "headword": "hydraulic",
+      "ornagai_position": 11932
+    },
+    {
+      "headword": "hydraulically",
+      "ornagai_position": 11933
+    },
+    {
+      "headword": "hydraulics",
+      "ornagai_position": 11934
+    },
+    {
+      "headword": "hydrocarbon",
+      "ornagai_position": 11935
+    },
+    {
+      "headword": "hydrochloric acid",
+      "ornagai_position": 11936
+    },
+    {
+      "headword": "hydroelectric",
+      "ornagai_position": 11937
+    },
+    {
+      "headword": "hydrofoil",
+      "ornagai_position": 11938
+    },
+    {
+      "headword": "hydrogen",
+      "ornagai_position": 11939
+    },
+    {
+      "headword": "hydrogen bomb",
+      "ornagai_position": 11940
+    },
+    {
+      "headword": "hydrometer",
+      "ornagai_position": 11941
+    },
+    {
+      "headword": "hydrometers",
+      "ornagai_position": 11942
+    },
+    {
+      "headword": "hydroplane",
+      "ornagai_position": 11943
+    },
+    {
+      "headword": "hydroponics",
+      "ornagai_position": 11944
+    },
+    {
+      "headword": "hydrotherapy",
+      "ornagai_position": 11945
+    },
+    {
+      "headword": "hyena",
+      "ornagai_position": 11946
+    },
+    {
+      "headword": "hyenas",
+      "ornagai_position": 11947
+    },
+    {
+      "headword": "hygiene",
+      "ornagai_position": 11948
+    },
+    {
+      "headword": "hymen",
+      "ornagai_position": 11949
+    },
+    {
+      "headword": "hymn",
+      "ornagai_position": 11950
+    },
+    {
+      "headword": "hymn-book",
+      "ornagai_position": 11951
+    },
+    {
+      "headword": "hype",
+      "ornagai_position": 11952
+    },
+    {
+      "headword": "hyped up",
+      "ornagai_position": 11953
+    },
+    {
+      "headword": "hyper-",
+      "ornagai_position": 11954
+    },
+    {
+      "headword": "hyperactive",
+      "ornagai_position": 11955
+    },
+    {
+      "headword": "hyperbole",
+      "ornagai_position": 11956
+    },
+    {
+      "headword": "hyperinflation",
+      "ornagai_position": 11957
+    },
+    {
+      "headword": "hypermarket",
+      "ornagai_position": 11958
+    },
+    {
+      "headword": "hypertension",
+      "ornagai_position": 11959
+    },
+    {
+      "headword": "hyphen",
+      "ornagai_position": 11960
+    },
+    {
+      "headword": "hyphens",
+      "ornagai_position": 11961
+    },
+    {
+      "headword": "hypotheses",
+      "ornagai_position": 11962
+    },
+    {
+      "headword": "I ask you",
+      "ornagai_position": 11965
+    },
+    {
+      "headword": "I beg your pardon",
+      "ornagai_position": 11966
+    },
+    {
+      "headword": "I'd",
+      "ornagai_position": 11967
+    },
+    {
+      "headword": "I'm afraid",
+      "ornagai_position": 11968
+    },
+    {
+      "headword": "I'm easy",
+      "ornagai_position": 11969
+    },
+    {
+      "headword": "iambic",
+      "ornagai_position": 11970
+    },
+    {
+      "headword": "ibex",
+      "ornagai_position": 11971
+    },
+    {
+      "headword": "ibid",
+      "ornagai_position": 11972
+    },
+    {
+      "headword": "IBM",
+      "ornagai_position": 11973
+    },
+    {
+      "headword": "IC",
+      "ornagai_position": 11974
+    },
+    {
+      "headword": "ice age",
+      "ornagai_position": 11976
+    },
+    {
+      "headword": "ice hockey",
+      "ornagai_position": 11977
+    },
+    {
+      "headword": "ice lolly",
+      "ornagai_position": 11978
+    },
+    {
+      "headword": "ice over",
+      "ornagai_position": 11979
+    },
+    {
+      "headword": "ice up",
+      "ornagai_position": 11980
+    },
+    {
+      "headword": "ice-ax",
+      "ornagai_position": 11981
+    },
+    {
+      "headword": "ice-axe",
+      "ornagai_position": 11982
+    },
+    {
+      "headword": "ice-breaker",
+      "ornagai_position": 11983
+    },
+    {
+      "headword": "ice-cap",
+      "ornagai_position": 11984
+    },
+    {
+      "headword": "ice-cold",
+      "ornagai_position": 11985
+    },
+    {
+      "headword": "ice-cream",
+      "ornagai_position": 11986
+    },
+    {
+      "headword": "ice-cube",
+      "ornagai_position": 11987
+    },
+    {
+      "headword": "ice-pick",
+      "ornagai_position": 11988
+    },
+    {
+      "headword": "ice-skate",
+      "ornagai_position": 11989
+    },
+    {
+      "headword": "iceberg",
+      "ornagai_position": 11990
+    },
+    {
+      "headword": "icebox",
+      "ornagai_position": 11991
+    },
+    {
+      "headword": "iced",
+      "ornagai_position": 11992
+    },
+    {
+      "headword": "ices",
+      "ornagai_position": 11993
+    },
+    {
+      "headword": "ICI",
+      "ornagai_position": 11994
+    },
+    {
+      "headword": "icicle",
+      "ornagai_position": 11995
+    },
+    {
+      "headword": "icily",
+      "ornagai_position": 11996
+    },
+    {
+      "headword": "iciness",
+      "ornagai_position": 11997
+    },
+    {
+      "headword": "icing",
+      "ornagai_position": 11998
+    },
+    {
+      "headword": "icing on the cake",
+      "ornagai_position": 11999
+    },
+    {
+      "headword": "icing sugar",
+      "ornagai_position": 12000
+    },
+    {
+      "headword": "icon",
+      "ornagai_position": 12001
+    },
+    {
+      "headword": "iconoclasm",
+      "ornagai_position": 12002
+    },
+    {
+      "headword": "iconoclast",
+      "ornagai_position": 12003
+    },
+    {
+      "headword": "iconoclastic",
+      "ornagai_position": 12004
+    },
+    {
+      "headword": "ICU",
+      "ornagai_position": 12005
+    },
+    {
+      "headword": "icy",
+      "ornagai_position": 12006
+    },
+    {
+      "headword": "ID",
+      "ornagai_position": 12007
+    },
+    {
+      "headword": "idealise",
+      "ornagai_position": 12010
+    },
+    {
+      "headword": "idealism",
+      "ornagai_position": 12011
+    },
+    {
+      "headword": "idealist",
+      "ornagai_position": 12012
+    },
+    {
+      "headword": "idealize",
+      "ornagai_position": 12013
+    },
+    {
+      "headword": "ideally",
+      "ornagai_position": 12014
+    },
+    {
+      "headword": "ideals",
+      "ornagai_position": 12015
+    },
+    {
+      "headword": "ideas",
+      "ornagai_position": 12016
+    },
+    {
+      "headword": "identical",
+      "ornagai_position": 12017
+    },
+    {
+      "headword": "identical twin",
+      "ornagai_position": 12018
+    },
+    {
+      "headword": "identically",
+      "ornagai_position": 12019
+    },
+    {
+      "headword": "identification",
+      "ornagai_position": 12020
+    },
+    {
+      "headword": "identified",
+      "ornagai_position": 12021
+    },
+    {
+      "headword": "identifies",
+      "ornagai_position": 12022
+    },
+    {
+      "headword": "identifying",
+      "ornagai_position": 12024
+    },
+    {
+      "headword": "identities",
+      "ornagai_position": 12025
+    },
+    {
+      "headword": "identity card",
+      "ornagai_position": 12027
+    },
+    {
+      "headword": "ideogram",
+      "ornagai_position": 12028
+    },
+    {
+      "headword": "ideograph",
+      "ornagai_position": 12029
+    },
+    {
+      "headword": "ideological",
+      "ornagai_position": 12030
+    },
+    {
+      "headword": "ideologically",
+      "ornagai_position": 12031
+    },
+    {
+      "headword": "ideology",
+      "ornagai_position": 12032
+    },
+    {
+      "headword": "idiocy",
+      "ornagai_position": 12033
+    },
+    {
+      "headword": "idiolect",
+      "ornagai_position": 12034
+    },
+    {
+      "headword": "idiom",
+      "ornagai_position": 12035
+    },
+    {
+      "headword": "idiomatic",
+      "ornagai_position": 12036
+    },
+    {
+      "headword": "idiomatically",
+      "ornagai_position": 12037
+    },
+    {
+      "headword": "idioms",
+      "ornagai_position": 12038
+    },
+    {
+      "headword": "idiosyncrasy",
+      "ornagai_position": 12039
+    },
+    {
+      "headword": "idiosyncratic",
+      "ornagai_position": 12040
+    },
+    {
+      "headword": "idiot",
+      "ornagai_position": 12041
+    },
+    {
+      "headword": "idiots",
+      "ornagai_position": 12042
+    },
+    {
+      "headword": "idle",
+      "ornagai_position": 12043
+    },
+    {
+      "headword": "idleness",
+      "ornagai_position": 12044
+    },
+    {
+      "headword": "idler",
+      "ornagai_position": 12045
+    },
+    {
+      "headword": "idly",
+      "ornagai_position": 12046
+    },
+    {
+      "headword": "idol",
+      "ornagai_position": 12047
+    },
+    {
+      "headword": "idolater",
+      "ornagai_position": 12048
+    },
+    {
+      "headword": "idolatry",
+      "ornagai_position": 12049
+    },
+    {
+      "headword": "idolise",
+      "ornagai_position": 12050
+    },
+    {
+      "headword": "idolize",
+      "ornagai_position": 12051
+    },
+    {
+      "headword": "idyll",
+      "ornagai_position": 12052
+    },
+    {
+      "headword": "idyllic",
+      "ornagai_position": 12053
+    },
+    {
+      "headword": "idyllically",
+      "ornagai_position": 12054
+    },
+    {
+      "headword": "if and when",
+      "ornagai_position": 12056
+    },
+    {
+      "headword": "if anything",
+      "ornagai_position": 12057
+    },
+    {
+      "headword": "if I were you",
+      "ornagai_position": 12058
+    },
+    {
+      "headword": "if need be",
+      "ornagai_position": 12059
+    },
+    {
+      "headword": "if not",
+      "ornagai_position": 12060
+    },
+    {
+      "headword": "if only",
+      "ornagai_position": 12061
+    },
+    {
+      "headword": "if you ask me",
+      "ornagai_position": 12062
+    },
+    {
+      "headword": "iffy",
+      "ornagai_position": 12063
+    },
+    {
+      "headword": "igloo",
+      "ornagai_position": 12064
+    },
+    {
+      "headword": "igloos",
+      "ornagai_position": 12065
+    },
+    {
+      "headword": "ignite",
+      "ornagai_position": 12066
+    },
+    {
+      "headword": "ignorance",
+      "ornagai_position": 12067
+    },
+    {
+      "headword": "ignored",
+      "ornagai_position": 12069
+    },
+    {
+      "headword": "ignores",
+      "ornagai_position": 12070
+    },
+    {
+      "headword": "ignoring",
+      "ornagai_position": 12071
+    },
+    {
+      "headword": "illegalities",
+      "ornagai_position": 12074
+    },
+    {
+      "headword": "illegality",
+      "ornagai_position": 12075
+    },
+    {
+      "headword": "illegally",
+      "ornagai_position": 12076
+    },
+    {
+      "headword": "illegitimate",
+      "ornagai_position": 12077
+    },
+    {
+      "headword": "illicit",
+      "ornagai_position": 12078
+    },
+    {
+      "headword": "illiteracy",
+      "ornagai_position": 12079
+    },
+    {
+      "headword": "illiterate",
+      "ornagai_position": 12080
+    },
+    {
+      "headword": "illnesses",
+      "ornagai_position": 12082
+    },
+    {
+      "headword": "illustrated",
+      "ornagai_position": 12084
+    },
+    {
+      "headword": "illustrates",
+      "ornagai_position": 12085
+    },
+    {
+      "headword": "illustrating",
+      "ornagai_position": 12086
+    },
+    {
+      "headword": "illustrations",
+      "ornagai_position": 12088
+    },
+    {
+      "headword": "imagery",
+      "ornagai_position": 12090
+    },
+    {
+      "headword": "images",
+      "ornagai_position": 12091
+    },
+    {
+      "headword": "imaginary",
+      "ornagai_position": 12092
+    },
+    {
+      "headword": "imaginations",
+      "ornagai_position": 12094
+    },
+    {
+      "headword": "imaginative",
+      "ornagai_position": 12095
+    },
+    {
+      "headword": "imagined",
+      "ornagai_position": 12097
+    },
+    {
+      "headword": "imagines",
+      "ornagai_position": 12098
+    },
+    {
+      "headword": "imagining",
+      "ornagai_position": 12099
+    },
+    {
+      "headword": "imitation",
+      "ornagai_position": 12100
+    },
+    {
+      "headword": "immaterial",
+      "ornagai_position": 12101
+    },
+    {
+      "headword": "immature",
+      "ornagai_position": 12102
+    },
+    {
+      "headword": "immoral",
+      "ornagai_position": 12105
+    },
+    {
+      "headword": "immortal",
+      "ornagai_position": 12106
+    },
+    {
+      "headword": "immutable",
+      "ornagai_position": 12107
+    },
+    {
+      "headword": "impact",
+      "ornagai_position": 12108
+    },
+    {
+      "headword": "impacts",
+      "ornagai_position": 12109
+    },
+    {
+      "headword": "impale",
+      "ornagai_position": 12110
+    },
+    {
+      "headword": "impalpable",
+      "ornagai_position": 12111
+    },
+    {
+      "headword": "impart",
+      "ornagai_position": 12112
+    },
+    {
+      "headword": "impartial",
+      "ornagai_position": 12113
+    },
+    {
+      "headword": "impartiality",
+      "ornagai_position": 12114
+    },
+    {
+      "headword": "impartially",
+      "ornagai_position": 12115
+    },
+    {
+      "headword": "impassable",
+      "ornagai_position": 12116
+    },
+    {
+      "headword": "impasse",
+      "ornagai_position": 12117
+    },
+    {
+      "headword": "impassioned",
+      "ornagai_position": 12118
+    },
+    {
+      "headword": "impassive",
+      "ornagai_position": 12119
+    },
+    {
+      "headword": "impassively",
+      "ornagai_position": 12120
+    },
+    {
+      "headword": "impatience",
+      "ornagai_position": 12121
+    },
+    {
+      "headword": "impatient",
+      "ornagai_position": 12122
+    },
+    {
+      "headword": "impatiently",
+      "ornagai_position": 12123
+    },
+    {
+      "headword": "impeach",
+      "ornagai_position": 12124
+    },
+    {
+      "headword": "impeachable",
+      "ornagai_position": 12125
+    },
+    {
+      "headword": "impeachment",
+      "ornagai_position": 12126
+    },
+    {
+      "headword": "impeccable",
+      "ornagai_position": 12127
+    },
+    {
+      "headword": "impeccably",
+      "ornagai_position": 12128
+    },
+    {
+      "headword": "impecunious",
+      "ornagai_position": 12129
+    },
+    {
+      "headword": "impedance",
+      "ornagai_position": 12130
+    },
+    {
+      "headword": "impede",
+      "ornagai_position": 12131
+    },
+    {
+      "headword": "impediment",
+      "ornagai_position": 12132
+    },
+    {
+      "headword": "impedimenta",
+      "ornagai_position": 12133
+    },
+    {
+      "headword": "impel",
+      "ornagai_position": 12134
+    },
+    {
+      "headword": "impending",
+      "ornagai_position": 12135
+    },
+    {
+      "headword": "impenetrability",
+      "ornagai_position": 12136
+    },
+    {
+      "headword": "impenetrable",
+      "ornagai_position": 12137
+    },
+    {
+      "headword": "impenetrably",
+      "ornagai_position": 12138
+    },
+    {
+      "headword": "imperative",
+      "ornagai_position": 12139
+    },
+    {
+      "headword": "imperatives",
+      "ornagai_position": 12140
+    },
+    {
+      "headword": "imperceptible",
+      "ornagai_position": 12141
+    },
+    {
+      "headword": "imperceptibly",
+      "ornagai_position": 12142
+    },
+    {
+      "headword": "imperfect",
+      "ornagai_position": 12143
+    },
+    {
+      "headword": "imperfection",
+      "ornagai_position": 12144
+    },
+    {
+      "headword": "imperfectly",
+      "ornagai_position": 12145
+    },
+    {
+      "headword": "imperial",
+      "ornagai_position": 12146
+    },
+    {
+      "headword": "imperialism",
+      "ornagai_position": 12147
+    },
+    {
+      "headword": "imperialist",
+      "ornagai_position": 12148
+    },
+    {
+      "headword": "imperialistic",
+      "ornagai_position": 12149
+    },
+    {
+      "headword": "imperil",
+      "ornagai_position": 12150
+    },
+    {
+      "headword": "imperious",
+      "ornagai_position": 12151
+    },
+    {
+      "headword": "imperiously",
+      "ornagai_position": 12152
+    },
+    {
+      "headword": "imperishable",
+      "ornagai_position": 12153
+    },
+    {
+      "headword": "impermanence",
+      "ornagai_position": 12154
+    },
+    {
+      "headword": "impermanent",
+      "ornagai_position": 12155
+    },
+    {
+      "headword": "impermeable",
+      "ornagai_position": 12156
+    },
+    {
+      "headword": "impersonal",
+      "ornagai_position": 12157
+    },
+    {
+      "headword": "impersonality",
+      "ornagai_position": 12158
+    },
+    {
+      "headword": "impersonate",
+      "ornagai_position": 12159
+    },
+    {
+      "headword": "impersonation",
+      "ornagai_position": 12160
+    },
+    {
+      "headword": "impersonator",
+      "ornagai_position": 12161
+    },
+    {
+      "headword": "impertinence",
+      "ornagai_position": 12162
+    },
+    {
+      "headword": "impertinent",
+      "ornagai_position": 12163
+    },
+    {
+      "headword": "impertinently",
+      "ornagai_position": 12164
+    },
+    {
+      "headword": "imperturbable",
+      "ornagai_position": 12165
+    },
+    {
+      "headword": "imperturbably",
+      "ornagai_position": 12166
+    },
+    {
+      "headword": "impervious",
+      "ornagai_position": 12167
+    },
+    {
+      "headword": "impetigo",
+      "ornagai_position": 12168
+    },
+    {
+      "headword": "impetuosity",
+      "ornagai_position": 12169
+    },
+    {
+      "headword": "impetuous",
+      "ornagai_position": 12170
+    },
+    {
+      "headword": "impetuously",
+      "ornagai_position": 12171
+    },
+    {
+      "headword": "impetus",
+      "ornagai_position": 12172
+    },
+    {
+      "headword": "impiety",
+      "ornagai_position": 12173
+    },
+    {
+      "headword": "impinge",
+      "ornagai_position": 12174
+    },
+    {
+      "headword": "impious",
+      "ornagai_position": 12175
+    },
+    {
+      "headword": "impish",
+      "ornagai_position": 12176
+    },
+    {
+      "headword": "impishly",
+      "ornagai_position": 12177
+    },
+    {
+      "headword": "impishness",
+      "ornagai_position": 12178
+    },
+    {
+      "headword": "implacable",
+      "ornagai_position": 12179
+    },
+    {
+      "headword": "implacably",
+      "ornagai_position": 12180
+    },
+    {
+      "headword": "implant",
+      "ornagai_position": 12181
+    },
+    {
+      "headword": "implausible",
+      "ornagai_position": 12182
+    },
+    {
+      "headword": "implementations",
+      "ornagai_position": 12185
+    },
+    {
+      "headword": "implemented",
+      "ornagai_position": 12186
+    },
+    {
+      "headword": "implementing",
+      "ornagai_position": 12187
+    },
+    {
+      "headword": "implements",
+      "ornagai_position": 12188
+    },
+    {
+      "headword": "implicate",
+      "ornagai_position": 12189
+    },
+    {
+      "headword": "implications",
+      "ornagai_position": 12191
+    },
+    {
+      "headword": "implicit",
+      "ornagai_position": 12192
+    },
+    {
+      "headword": "implicitly",
+      "ornagai_position": 12193
+    },
+    {
+      "headword": "implied",
+      "ornagai_position": 12194
+    },
+    {
+      "headword": "implies",
+      "ornagai_position": 12195
+    },
+    {
+      "headword": "implode",
+      "ornagai_position": 12196
+    },
+    {
+      "headword": "implore",
+      "ornagai_position": 12197
+    },
+    {
+      "headword": "imploring",
+      "ornagai_position": 12198
+    },
+    {
+      "headword": "implying",
+      "ornagai_position": 12200
+    },
+    {
+      "headword": "impolite",
+      "ornagai_position": 12201
+    },
+    {
+      "headword": "impolitic",
+      "ornagai_position": 12202
+    },
+    {
+      "headword": "imponderable",
+      "ornagai_position": 12203
+    },
+    {
+      "headword": "importantly",
+      "ornagai_position": 12207
+    },
+    {
+      "headword": "importation",
+      "ornagai_position": 12208
+    },
+    {
+      "headword": "imported",
+      "ornagai_position": 12209
+    },
+    {
+      "headword": "importer",
+      "ornagai_position": 12210
+    },
+    {
+      "headword": "imports",
+      "ornagai_position": 12211
+    },
+    {
+      "headword": "importunate",
+      "ornagai_position": 12212
+    },
+    {
+      "headword": "importune",
+      "ornagai_position": 12213
+    },
+    {
+      "headword": "imposed",
+      "ornagai_position": 12215
+    },
+    {
+      "headword": "imposes",
+      "ornagai_position": 12216
+    },
+    {
+      "headword": "imposing",
+      "ornagai_position": 12217
+    },
+    {
+      "headword": "impound",
+      "ornagai_position": 12219
+    },
+    {
+      "headword": "impounded",
+      "ornagai_position": 12220
+    },
+    {
+      "headword": "impounding",
+      "ornagai_position": 12221
+    },
+    {
+      "headword": "impounds",
+      "ornagai_position": 12222
+    },
+    {
+      "headword": "impressed",
+      "ornagai_position": 12224
+    },
+    {
+      "headword": "impresses",
+      "ornagai_position": 12225
+    },
+    {
+      "headword": "impressing",
+      "ornagai_position": 12226
+    },
+    {
+      "headword": "impressions",
+      "ornagai_position": 12228
+    },
+    {
+      "headword": "imprisonment",
+      "ornagai_position": 12230
+    },
+    {
+      "headword": "imprisonments",
+      "ornagai_position": 12231
+    },
+    {
+      "headword": "improved",
+      "ornagai_position": 12233
+    },
+    {
+      "headword": "improves",
+      "ornagai_position": 12235
+    },
+    {
+      "headword": "improving",
+      "ornagai_position": 12236
+    },
+    {
+      "headword": "in a vacuum",
+      "ornagai_position": 12238
+    },
+    {
+      "headword": "in accord",
+      "ornagai_position": 12239
+    },
+    {
+      "headword": "in accordance with",
+      "ornagai_position": 12240
+    },
+    {
+      "headword": "in action",
+      "ornagai_position": 12241
+    },
+    {
+      "headword": "in addition",
+      "ornagai_position": 12242
+    }
+  ]
+}
