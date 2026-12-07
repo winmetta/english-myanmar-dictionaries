@@ -1,0 +1,4012 @@
+{
+  "batch_id": "2026-12-06-010",
+  "selection": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "championed",
+      "ornagai_position": 4390
+    },
+    {
+      "headword": "championing",
+      "ornagai_position": 4391
+    },
+    {
+      "headword": "champions",
+      "ornagai_position": 4392
+    },
+    {
+      "headword": "chanced",
+      "ornagai_position": 4394
+    },
+    {
+      "headword": "chanceries",
+      "ornagai_position": 4395
+    },
+    {
+      "headword": "chancery",
+      "ornagai_position": 4396
+    },
+    {
+      "headword": "chances",
+      "ornagai_position": 4397
+    },
+    {
+      "headword": "chancing",
+      "ornagai_position": 4398
+    },
+    {
+      "headword": "chandelier",
+      "ornagai_position": 4399
+    },
+    {
+      "headword": "chandler",
+      "ornagai_position": 4400
+    },
+    {
+      "headword": "change down",
+      "ornagai_position": 4402
+    },
+    {
+      "headword": "change hands",
+      "ornagai_position": 4403
+    },
+    {
+      "headword": "change one's spots",
+      "ornagai_position": 4404
+    },
+    {
+      "headword": "change one's tune",
+      "ornagai_position": 4405
+    },
+    {
+      "headword": "change one's ways",
+      "ornagai_position": 4406
+    },
+    {
+      "headword": "change over",
+      "ornagai_position": 4407
+    },
+    {
+      "headword": "change the subject",
+      "ornagai_position": 4408
+    },
+    {
+      "headword": "change up",
+      "ornagai_position": 4409
+    },
+    {
+      "headword": "change-over",
+      "ornagai_position": 4410
+    },
+    {
+      "headword": "changeable",
+      "ornagai_position": 4411
+    },
+    {
+      "headword": "changed",
+      "ornagai_position": 4412
+    },
+    {
+      "headword": "changeless",
+      "ornagai_position": 4413
+    },
+    {
+      "headword": "changeling",
+      "ornagai_position": 4414
+    },
+    {
+      "headword": "changes",
+      "ornagai_position": 4415
+    },
+    {
+      "headword": "changing",
+      "ornagai_position": 4416
+    },
+    {
+      "headword": "channels",
+      "ornagai_position": 4418
+    },
+    {
+      "headword": "chant",
+      "ornagai_position": 4419
+    },
+    {
+      "headword": "chaos",
+      "ornagai_position": 4420
+    },
+    {
+      "headword": "chaotic",
+      "ornagai_position": 4421
+    },
+    {
+      "headword": "chap",
+      "ornagai_position": 4422
+    },
+    {
+      "headword": "chapel",
+      "ornagai_position": 4423
+    },
+    {
+      "headword": "chapels",
+      "ornagai_position": 4424
+    },
+    {
+      "headword": "chaperon",
+      "ornagai_position": 4425
+    },
+    {
+      "headword": "chaplain",
+      "ornagai_position": 4426
+    },
+    {
+      "headword": "chaplaincy",
+      "ornagai_position": 4427
+    },
+    {
+      "headword": "chaplains",
+      "ornagai_position": 4428
+    },
+    {
+      "headword": "chaplet",
+      "ornagai_position": 4429
+    },
+    {
+      "headword": "chapter and verse",
+      "ornagai_position": 4431
+    },
+    {
+      "headword": "chapter house",
+      "ornagai_position": 4432
+    },
+    {
+      "headword": "chapters",
+      "ornagai_position": 4433
+    },
+    {
+      "headword": "char",
+      "ornagai_position": 4434
+    },
+    {
+      "headword": "charabanc",
+      "ornagai_position": 4435
+    },
+    {
+      "headword": "character actor",
+      "ornagai_position": 4437
+    },
+    {
+      "headword": "characterful",
+      "ornagai_position": 4438
+    },
+    {
+      "headword": "characteristically",
+      "ornagai_position": 4440
+    },
+    {
+      "headword": "characteristics",
+      "ornagai_position": 4441
+    },
+    {
+      "headword": "characterless",
+      "ornagai_position": 4442
+    },
+    {
+      "headword": "characters",
+      "ornagai_position": 4443
+    },
+    {
+      "headword": "charade",
+      "ornagai_position": 4444
+    },
+    {
+      "headword": "charcoal",
+      "ornagai_position": 4445
+    },
+    {
+      "headword": "charcoals",
+      "ornagai_position": 4446
+    },
+    {
+      "headword": "chard",
+      "ornagai_position": 4447
+    },
+    {
+      "headword": "charge card",
+      "ornagai_position": 4449
+    },
+    {
+      "headword": "charge-hand",
+      "ornagai_position": 4450
+    },
+    {
+      "headword": "chargeable",
+      "ornagai_position": 4451
+    },
+    {
+      "headword": "charged",
+      "ornagai_position": 4452
+    },
+    {
+      "headword": "charger",
+      "ornagai_position": 4453
+    },
+    {
+      "headword": "charges",
+      "ornagai_position": 4454
+    },
+    {
+      "headword": "charging",
+      "ornagai_position": 4455
+    },
+    {
+      "headword": "chargé d'affaires",
+      "ornagai_position": 4456
+    },
+    {
+      "headword": "chariot",
+      "ornagai_position": 4457
+    },
+    {
+      "headword": "charioteer",
+      "ornagai_position": 4458
+    },
+    {
+      "headword": "charioteers",
+      "ornagai_position": 4459
+    },
+    {
+      "headword": "charisma",
+      "ornagai_position": 4460
+    },
+    {
+      "headword": "charismatic",
+      "ornagai_position": 4461
+    },
+    {
+      "headword": "charitable",
+      "ornagai_position": 4462
+    },
+    {
+      "headword": "charities",
+      "ornagai_position": 4463
+    },
+    {
+      "headword": "charlatan",
+      "ornagai_position": 4465
+    },
+    {
+      "headword": "Charleston",
+      "ornagai_position": 4466
+    },
+    {
+      "headword": "charlie",
+      "ornagai_position": 4467
+    },
+    {
+      "headword": "charmed",
+      "ornagai_position": 4469
+    },
+    {
+      "headword": "charmer",
+      "ornagai_position": 4470
+    },
+    {
+      "headword": "charming",
+      "ornagai_position": 4471
+    },
+    {
+      "headword": "charmless",
+      "ornagai_position": 4472
+    },
+    {
+      "headword": "charms",
+      "ornagai_position": 4473
+    },
+    {
+      "headword": "charnel-house",
+      "ornagai_position": 4474
+    },
+    {
+      "headword": "charring",
+      "ornagai_position": 4475
+    },
+    {
+      "headword": "charted",
+      "ornagai_position": 4477
+    },
+    {
+      "headword": "charter",
+      "ornagai_position": 4478
+    },
+    {
+      "headword": "chartered",
+      "ornagai_position": 4479
+    },
+    {
+      "headword": "charting",
+      "ornagai_position": 4480
+    },
+    {
+      "headword": "chartreuse",
+      "ornagai_position": 4481
+    },
+    {
+      "headword": "charts",
+      "ornagai_position": 4482
+    },
+    {
+      "headword": "charwoman",
+      "ornagai_position": 4483
+    },
+    {
+      "headword": "chary",
+      "ornagai_position": 4484
+    },
+    {
+      "headword": "chased",
+      "ornagai_position": 4486
+    },
+    {
+      "headword": "chaser",
+      "ornagai_position": 4487
+    },
+    {
+      "headword": "chases",
+      "ornagai_position": 4488
+    },
+    {
+      "headword": "chasing",
+      "ornagai_position": 4489
+    },
+    {
+      "headword": "chasm",
+      "ornagai_position": 4490
+    },
+    {
+      "headword": "chasms",
+      "ornagai_position": 4491
+    },
+    {
+      "headword": "chassis",
+      "ornagai_position": 4492
+    },
+    {
+      "headword": "chaste",
+      "ornagai_position": 4493
+    },
+    {
+      "headword": "chasten",
+      "ornagai_position": 4494
+    },
+    {
+      "headword": "chastise",
+      "ornagai_position": 4495
+    },
+    {
+      "headword": "chastity",
+      "ornagai_position": 4496
+    },
+    {
+      "headword": "chasuble",
+      "ornagai_position": 4497
+    },
+    {
+      "headword": "chats",
+      "ornagai_position": 4499
+    },
+    {
+      "headword": "chatted",
+      "ornagai_position": 4500
+    },
+    {
+      "headword": "chatting",
+      "ornagai_position": 4501
+    },
+    {
+      "headword": "chatty",
+      "ornagai_position": 4502
+    },
+    {
+      "headword": "cheaper",
+      "ornagai_position": 4504
+    },
+    {
+      "headword": "cheapest",
+      "ornagai_position": 4505
+    },
+    {
+      "headword": "cheaply",
+      "ornagai_position": 4506
+    },
+    {
+      "headword": "cheat",
+      "ornagai_position": 4507
+    },
+    {
+      "headword": "cheated",
+      "ornagai_position": 4508
+    },
+    {
+      "headword": "cheating",
+      "ornagai_position": 4509
+    },
+    {
+      "headword": "cheatings",
+      "ornagai_position": 4510
+    },
+    {
+      "headword": "cheats",
+      "ornagai_position": 4511
+    },
+    {
+      "headword": "check in",
+      "ornagai_position": 4513
+    },
+    {
+      "headword": "check into",
+      "ornagai_position": 4514
+    },
+    {
+      "headword": "checked",
+      "ornagai_position": 4515
+    },
+    {
+      "headword": "checker",
+      "ornagai_position": 4516
+    },
+    {
+      "headword": "checking",
+      "ornagai_position": 4517
+    },
+    {
+      "headword": "checkout",
+      "ornagai_position": 4518
+    },
+    {
+      "headword": "checkpoint",
+      "ornagai_position": 4519
+    },
+    {
+      "headword": "checkroom",
+      "ornagai_position": 4520
+    },
+    {
+      "headword": "checks",
+      "ornagai_position": 4521
+    },
+    {
+      "headword": "Cheddar",
+      "ornagai_position": 4522
+    },
+    {
+      "headword": "cheek by jowl",
+      "ornagai_position": 4524
+    },
+    {
+      "headword": "cheek-bone",
+      "ornagai_position": 4525
+    },
+    {
+      "headword": "cheeked",
+      "ornagai_position": 4526
+    },
+    {
+      "headword": "cheekier",
+      "ornagai_position": 4527
+    },
+    {
+      "headword": "cheekiest",
+      "ornagai_position": 4528
+    },
+    {
+      "headword": "cheeking",
+      "ornagai_position": 4529
+    },
+    {
+      "headword": "cheeks",
+      "ornagai_position": 4530
+    },
+    {
+      "headword": "cheeky",
+      "ornagai_position": 4531
+    },
+    {
+      "headword": "cheep",
+      "ornagai_position": 4532
+    },
+    {
+      "headword": "cheer",
+      "ornagai_position": 4533
+    },
+    {
+      "headword": "cheerful",
+      "ornagai_position": 4534
+    },
+    {
+      "headword": "cheerfully",
+      "ornagai_position": 4535
+    },
+    {
+      "headword": "cheering",
+      "ornagai_position": 4536
+    },
+    {
+      "headword": "cheerio",
+      "ornagai_position": 4537
+    },
+    {
+      "headword": "cheerless",
+      "ornagai_position": 4538
+    },
+    {
+      "headword": "cheers",
+      "ornagai_position": 4539
+    },
+    {
+      "headword": "cheery",
+      "ornagai_position": 4540
+    },
+    {
+      "headword": "cheeseburger",
+      "ornagai_position": 4542
+    },
+    {
+      "headword": "cheesecake",
+      "ornagai_position": 4543
+    },
+    {
+      "headword": "cheesecloth",
+      "ornagai_position": 4544
+    },
+    {
+      "headword": "cheeses",
+      "ornagai_position": 4545
+    },
+    {
+      "headword": "cheesy",
+      "ornagai_position": 4546
+    },
+    {
+      "headword": "cheetah",
+      "ornagai_position": 4547
+    },
+    {
+      "headword": "chef",
+      "ornagai_position": 4548
+    },
+    {
+      "headword": "chef-d'oeuvre",
+      "ornagai_position": 4549
+    },
+    {
+      "headword": "chemical warfare",
+      "ornagai_position": 4551
+    },
+    {
+      "headword": "chemise",
+      "ornagai_position": 4552
+    },
+    {
+      "headword": "chemises",
+      "ornagai_position": 4553
+    },
+    {
+      "headword": "chemist",
+      "ornagai_position": 4554
+    },
+    {
+      "headword": "chemistry",
+      "ornagai_position": 4555
+    },
+    {
+      "headword": "chemists",
+      "ornagai_position": 4556
+    },
+    {
+      "headword": "chemotherapy",
+      "ornagai_position": 4557
+    },
+    {
+      "headword": "cheque",
+      "ornagai_position": 4558
+    },
+    {
+      "headword": "chequered",
+      "ornagai_position": 4559
+    },
+    {
+      "headword": "cheques",
+      "ornagai_position": 4560
+    },
+    {
+      "headword": "cherish",
+      "ornagai_position": 4561
+    },
+    {
+      "headword": "cheroot",
+      "ornagai_position": 4562
+    },
+    {
+      "headword": "cherries",
+      "ornagai_position": 4563
+    },
+    {
+      "headword": "cherry",
+      "ornagai_position": 4564
+    },
+    {
+      "headword": "cherub",
+      "ornagai_position": 4565
+    },
+    {
+      "headword": "cherubic",
+      "ornagai_position": 4566
+    },
+    {
+      "headword": "chervil",
+      "ornagai_position": 4567
+    },
+    {
+      "headword": "chess",
+      "ornagai_position": 4568
+    },
+    {
+      "headword": "chessboard",
+      "ornagai_position": 4569
+    },
+    {
+      "headword": "chessman",
+      "ornagai_position": 4570
+    },
+    {
+      "headword": "chest of drawers",
+      "ornagai_position": 4572
+    },
+    {
+      "headword": "chestnut",
+      "ornagai_position": 4573
+    },
+    {
+      "headword": "chestnuts",
+      "ornagai_position": 4574
+    },
+    {
+      "headword": "chests",
+      "ornagai_position": 4575
+    },
+    {
+      "headword": "chesty",
+      "ornagai_position": 4576
+    },
+    {
+      "headword": "chevron",
+      "ornagai_position": 4577
+    },
+    {
+      "headword": "chew",
+      "ornagai_position": 4578
+    },
+    {
+      "headword": "chewed",
+      "ornagai_position": 4579
+    },
+    {
+      "headword": "chewing",
+      "ornagai_position": 4580
+    },
+    {
+      "headword": "chewing-gum",
+      "ornagai_position": 4581
+    },
+    {
+      "headword": "chews",
+      "ornagai_position": 4582
+    },
+    {
+      "headword": "Chianti",
+      "ornagai_position": 4583
+    },
+    {
+      "headword": "chiaroscuro",
+      "ornagai_position": 4584
+    },
+    {
+      "headword": "chic",
+      "ornagai_position": 4585
+    },
+    {
+      "headword": "chicanery",
+      "ornagai_position": 4586
+    },
+    {
+      "headword": "chick",
+      "ornagai_position": 4587
+    },
+    {
+      "headword": "chick-pea",
+      "ornagai_position": 4588
+    },
+    {
+      "headword": "chicken out",
+      "ornagai_position": 4590
+    },
+    {
+      "headword": "chicken-feed",
+      "ornagai_position": 4591
+    },
+    {
+      "headword": "chickenpox",
+      "ornagai_position": 4592
+    },
+    {
+      "headword": "chickens",
+      "ornagai_position": 4593
+    },
+    {
+      "headword": "chicory",
+      "ornagai_position": 4594
+    },
+    {
+      "headword": "chide",
+      "ornagai_position": 4595
+    },
+    {
+      "headword": "chiefs",
+      "ornagai_position": 4597
+    },
+    {
+      "headword": "chieftain",
+      "ornagai_position": 4598
+    },
+    {
+      "headword": "chiffon",
+      "ornagai_position": 4599
+    },
+    {
+      "headword": "chignon",
+      "ornagai_position": 4600
+    },
+    {
+      "headword": "chihuahua",
+      "ornagai_position": 4601
+    },
+    {
+      "headword": "chilblain",
+      "ornagai_position": 4602
+    },
+    {
+      "headword": "child abuse",
+      "ornagai_position": 4604
+    },
+    {
+      "headword": "child benefit",
+      "ornagai_position": 4605
+    },
+    {
+      "headword": "child care",
+      "ornagai_position": 4606
+    },
+    {
+      "headword": "child's play",
+      "ornagai_position": 4607
+    },
+    {
+      "headword": "child-bearing",
+      "ornagai_position": 4608
+    },
+    {
+      "headword": "childbirth",
+      "ornagai_position": 4609
+    },
+    {
+      "headword": "childhoods",
+      "ornagai_position": 4611
+    },
+    {
+      "headword": "childish",
+      "ornagai_position": 4612
+    },
+    {
+      "headword": "childless",
+      "ornagai_position": 4613
+    },
+    {
+      "headword": "childlike",
+      "ornagai_position": 4614
+    },
+    {
+      "headword": "children",
+      "ornagai_position": 4615
+    },
+    {
+      "headword": "chilli",
+      "ornagai_position": 4616
+    },
+    {
+      "headword": "chillier",
+      "ornagai_position": 4617
+    },
+    {
+      "headword": "chillies",
+      "ornagai_position": 4618
+    },
+    {
+      "headword": "chilliest",
+      "ornagai_position": 4619
+    },
+    {
+      "headword": "chilly",
+      "ornagai_position": 4620
+    },
+    {
+      "headword": "chimpanzee",
+      "ornagai_position": 4621
+    },
+    {
+      "headword": "chimpanzees",
+      "ornagai_position": 4622
+    },
+    {
+      "headword": "chin",
+      "ornagai_position": 4623
+    },
+    {
+      "headword": "chins",
+      "ornagai_position": 4624
+    },
+    {
+      "headword": "chip shop",
+      "ornagai_position": 4626
+    },
+    {
+      "headword": "chipboard",
+      "ornagai_position": 4627
+    },
+    {
+      "headword": "chipmunk",
+      "ornagai_position": 4628
+    },
+    {
+      "headword": "chipolata",
+      "ornagai_position": 4629
+    },
+    {
+      "headword": "chipped",
+      "ornagai_position": 4630
+    },
+    {
+      "headword": "chipping",
+      "ornagai_position": 4631
+    },
+    {
+      "headword": "chippings",
+      "ornagai_position": 4632
+    },
+    {
+      "headword": "chips",
+      "ornagai_position": 4633
+    },
+    {
+      "headword": "chiropodist",
+      "ornagai_position": 4634
+    },
+    {
+      "headword": "chiropody",
+      "ornagai_position": 4635
+    },
+    {
+      "headword": "chiropractic",
+      "ornagai_position": 4636
+    },
+    {
+      "headword": "chiropractor",
+      "ornagai_position": 4637
+    },
+    {
+      "headword": "chirp",
+      "ornagai_position": 4638
+    },
+    {
+      "headword": "chirpy",
+      "ornagai_position": 4639
+    },
+    {
+      "headword": "chisel",
+      "ornagai_position": 4640
+    },
+    {
+      "headword": "chit",
+      "ornagai_position": 4641
+    },
+    {
+      "headword": "chit-chat",
+      "ornagai_position": 4642
+    },
+    {
+      "headword": "chivalrous",
+      "ornagai_position": 4643
+    },
+    {
+      "headword": "chivalry",
+      "ornagai_position": 4644
+    },
+    {
+      "headword": "chive",
+      "ornagai_position": 4645
+    },
+    {
+      "headword": "chivvy",
+      "ornagai_position": 4646
+    },
+    {
+      "headword": "chloride",
+      "ornagai_position": 4647
+    },
+    {
+      "headword": "chlorinate",
+      "ornagai_position": 4648
+    },
+    {
+      "headword": "chlorine",
+      "ornagai_position": 4649
+    },
+    {
+      "headword": "chloroform",
+      "ornagai_position": 4650
+    },
+    {
+      "headword": "chlorophyll",
+      "ornagai_position": 4651
+    },
+    {
+      "headword": "choc",
+      "ornagai_position": 4652
+    },
+    {
+      "headword": "choc-ice",
+      "ornagai_position": 4653
+    },
+    {
+      "headword": "chock-a-block",
+      "ornagai_position": 4654
+    },
+    {
+      "headword": "chock-full",
+      "ornagai_position": 4655
+    },
+    {
+      "headword": "chocolate milk",
+      "ornagai_position": 4657
+    },
+    {
+      "headword": "chocolates",
+      "ornagai_position": 4658
+    },
+    {
+      "headword": "choicer",
+      "ornagai_position": 4660
+    },
+    {
+      "headword": "choices",
+      "ornagai_position": 4661
+    },
+    {
+      "headword": "choicest",
+      "ornagai_position": 4662
+    },
+    {
+      "headword": "choir",
+      "ornagai_position": 4663
+    },
+    {
+      "headword": "choirboy",
+      "ornagai_position": 4664
+    },
+    {
+      "headword": "choirmaster",
+      "ornagai_position": 4665
+    },
+    {
+      "headword": "choke",
+      "ornagai_position": 4666
+    },
+    {
+      "headword": "choked",
+      "ornagai_position": 4667
+    },
+    {
+      "headword": "choker",
+      "ornagai_position": 4668
+    },
+    {
+      "headword": "cholera",
+      "ornagai_position": 4669
+    },
+    {
+      "headword": "choleric",
+      "ornagai_position": 4670
+    },
+    {
+      "headword": "cholesterol",
+      "ornagai_position": 4671
+    },
+    {
+      "headword": "chomp",
+      "ornagai_position": 4672
+    },
+    {
+      "headword": "choosier",
+      "ornagai_position": 4674
+    },
+    {
+      "headword": "choosiest",
+      "ornagai_position": 4675
+    },
+    {
+      "headword": "choosing",
+      "ornagai_position": 4676
+    },
+    {
+      "headword": "choosy",
+      "ornagai_position": 4677
+    },
+    {
+      "headword": "chop",
+      "ornagai_position": 4678
+    },
+    {
+      "headword": "chop-chop",
+      "ornagai_position": 4679
+    },
+    {
+      "headword": "chopped",
+      "ornagai_position": 4680
+    },
+    {
+      "headword": "chopper",
+      "ornagai_position": 4681
+    },
+    {
+      "headword": "choppers",
+      "ornagai_position": 4682
+    },
+    {
+      "headword": "chopping",
+      "ornagai_position": 4683
+    },
+    {
+      "headword": "choppy",
+      "ornagai_position": 4684
+    },
+    {
+      "headword": "chops",
+      "ornagai_position": 4685
+    },
+    {
+      "headword": "chopstick",
+      "ornagai_position": 4686
+    },
+    {
+      "headword": "choral",
+      "ornagai_position": 4687
+    },
+    {
+      "headword": "chord",
+      "ornagai_position": 4688
+    },
+    {
+      "headword": "chords",
+      "ornagai_position": 4689
+    },
+    {
+      "headword": "chore",
+      "ornagai_position": 4690
+    },
+    {
+      "headword": "choreograph",
+      "ornagai_position": 4691
+    },
+    {
+      "headword": "choreographer",
+      "ornagai_position": 4692
+    },
+    {
+      "headword": "choreography",
+      "ornagai_position": 4693
+    },
+    {
+      "headword": "chorister",
+      "ornagai_position": 4694
+    },
+    {
+      "headword": "chortle",
+      "ornagai_position": 4695
+    },
+    {
+      "headword": "chorus",
+      "ornagai_position": 4696
+    },
+    {
+      "headword": "chorus girl",
+      "ornagai_position": 4697
+    },
+    {
+      "headword": "chorused",
+      "ornagai_position": 4698
+    },
+    {
+      "headword": "choruses",
+      "ornagai_position": 4699
+    },
+    {
+      "headword": "chorusing",
+      "ornagai_position": 4700
+    },
+    {
+      "headword": "chose",
+      "ornagai_position": 4701
+    },
+    {
+      "headword": "chosen",
+      "ornagai_position": 4702
+    },
+    {
+      "headword": "chow",
+      "ornagai_position": 4703
+    },
+    {
+      "headword": "chow mein",
+      "ornagai_position": 4704
+    },
+    {
+      "headword": "chowder",
+      "ornagai_position": 4705
+    },
+    {
+      "headword": "Christian",
+      "ornagai_position": 4706
+    },
+    {
+      "headword": "Christianity",
+      "ornagai_position": 4707
+    },
+    {
+      "headword": "christians",
+      "ornagai_position": 4708
+    },
+    {
+      "headword": "Christmas",
+      "ornagai_position": 4709
+    },
+    {
+      "headword": "chromatics",
+      "ornagai_position": 4710
+    },
+    {
+      "headword": "chrome",
+      "ornagai_position": 4711
+    },
+    {
+      "headword": "chromium",
+      "ornagai_position": 4712
+    },
+    {
+      "headword": "chromosome",
+      "ornagai_position": 4713
+    },
+    {
+      "headword": "chromosomes",
+      "ornagai_position": 4714
+    },
+    {
+      "headword": "chronic",
+      "ornagai_position": 4715
+    },
+    {
+      "headword": "chronology",
+      "ornagai_position": 4716
+    },
+    {
+      "headword": "chronometer",
+      "ornagai_position": 4717
+    },
+    {
+      "headword": "chrysalis",
+      "ornagai_position": 4718
+    },
+    {
+      "headword": "chrysanthemum",
+      "ornagai_position": 4719
+    },
+    {
+      "headword": "chubby",
+      "ornagai_position": 4720
+    },
+    {
+      "headword": "chuck",
+      "ornagai_position": 4721
+    },
+    {
+      "headword": "chuckle",
+      "ornagai_position": 4722
+    },
+    {
+      "headword": "chuffed",
+      "ornagai_position": 4723
+    },
+    {
+      "headword": "chug",
+      "ornagai_position": 4724
+    },
+    {
+      "headword": "chum",
+      "ornagai_position": 4725
+    },
+    {
+      "headword": "chump",
+      "ornagai_position": 4726
+    },
+    {
+      "headword": "chunk",
+      "ornagai_position": 4727
+    },
+    {
+      "headword": "chunky",
+      "ornagai_position": 4728
+    },
+    {
+      "headword": "Churches",
+      "ornagai_position": 4730
+    },
+    {
+      "headword": "churchgoer",
+      "ornagai_position": 4731
+    },
+    {
+      "headword": "churchgoing",
+      "ornagai_position": 4732
+    },
+    {
+      "headword": "churchman",
+      "ornagai_position": 4733
+    },
+    {
+      "headword": "churchwarden",
+      "ornagai_position": 4734
+    },
+    {
+      "headword": "churchyard",
+      "ornagai_position": 4735
+    },
+    {
+      "headword": "churlish",
+      "ornagai_position": 4736
+    },
+    {
+      "headword": "churn",
+      "ornagai_position": 4737
+    },
+    {
+      "headword": "chute",
+      "ornagai_position": 4738
+    },
+    {
+      "headword": "chutney",
+      "ornagai_position": 4739
+    },
+    {
+      "headword": "château",
+      "ornagai_position": 4740
+    },
+    {
+      "headword": "CIA",
+      "ornagai_position": 4741
+    },
+    {
+      "headword": "cicada",
+      "ornagai_position": 4742
+    },
+    {
+      "headword": "CID",
+      "ornagai_position": 4743
+    },
+    {
+      "headword": "cider",
+      "ornagai_position": 4744
+    },
+    {
+      "headword": "cigar",
+      "ornagai_position": 4745
+    },
+    {
+      "headword": "cigarette-holder",
+      "ornagai_position": 4747
+    },
+    {
+      "headword": "cigarettes",
+      "ornagai_position": 4748
+    },
+    {
+      "headword": "cinch",
+      "ornagai_position": 4749
+    },
+    {
+      "headword": "cinder",
+      "ornagai_position": 4750
+    },
+    {
+      "headword": "Cinderella",
+      "ornagai_position": 4751
+    },
+    {
+      "headword": "cine",
+      "ornagai_position": 4752
+    },
+    {
+      "headword": "cinema",
+      "ornagai_position": 4753
+    },
+    {
+      "headword": "cinemas",
+      "ornagai_position": 4754
+    },
+    {
+      "headword": "cinematic",
+      "ornagai_position": 4755
+    },
+    {
+      "headword": "cinematographer",
+      "ornagai_position": 4756
+    },
+    {
+      "headword": "cinematography",
+      "ornagai_position": 4757
+    },
+    {
+      "headword": "cinnamon",
+      "ornagai_position": 4758
+    },
+    {
+      "headword": "cipher",
+      "ornagai_position": 4759
+    },
+    {
+      "headword": "circa",
+      "ornagai_position": 4760
+    },
+    {
+      "headword": "circled",
+      "ornagai_position": 4762
+    },
+    {
+      "headword": "circles",
+      "ornagai_position": 4763
+    },
+    {
+      "headword": "circlet",
+      "ornagai_position": 4764
+    },
+    {
+      "headword": "circling",
+      "ornagai_position": 4765
+    },
+    {
+      "headword": "circuit",
+      "ornagai_position": 4766
+    },
+    {
+      "headword": "circuit board",
+      "ornagai_position": 4767
+    },
+    {
+      "headword": "circuit training",
+      "ornagai_position": 4768
+    },
+    {
+      "headword": "circuit-breaker",
+      "ornagai_position": 4769
+    },
+    {
+      "headword": "circuitous",
+      "ornagai_position": 4770
+    },
+    {
+      "headword": "circuitry",
+      "ornagai_position": 4771
+    },
+    {
+      "headword": "circuits",
+      "ornagai_position": 4772
+    },
+    {
+      "headword": "circular",
+      "ornagai_position": 4773
+    },
+    {
+      "headword": "circular saw",
+      "ornagai_position": 4774
+    },
+    {
+      "headword": "circulate",
+      "ornagai_position": 4775
+    },
+    {
+      "headword": "circulation",
+      "ornagai_position": 4776
+    },
+    {
+      "headword": "circulatory",
+      "ornagai_position": 4777
+    },
+    {
+      "headword": "circumcise",
+      "ornagai_position": 4778
+    },
+    {
+      "headword": "circumcision",
+      "ornagai_position": 4779
+    },
+    {
+      "headword": "circumference",
+      "ornagai_position": 4780
+    },
+    {
+      "headword": "circumflex",
+      "ornagai_position": 4781
+    },
+    {
+      "headword": "circumlocution",
+      "ornagai_position": 4782
+    },
+    {
+      "headword": "circumnavigate",
+      "ornagai_position": 4783
+    },
+    {
+      "headword": "circumscribe",
+      "ornagai_position": 4784
+    },
+    {
+      "headword": "circumspect",
+      "ornagai_position": 4785
+    },
+    {
+      "headword": "circumstances",
+      "ornagai_position": 4787
+    },
+    {
+      "headword": "circumstantial",
+      "ornagai_position": 4788
+    },
+    {
+      "headword": "circumvent",
+      "ornagai_position": 4789
+    },
+    {
+      "headword": "cissy",
+      "ornagai_position": 4790
+    },
+    {
+      "headword": "cities",
+      "ornagai_position": 4791
+    },
+    {
+      "headword": "citizens",
+      "ornagai_position": 4793
+    },
+    {
+      "headword": "citron",
+      "ornagai_position": 4794
+    },
+    {
+      "headword": "citrons",
+      "ornagai_position": 4795
+    },
+    {
+      "headword": "civics",
+      "ornagai_position": 4797
+    },
+    {
+      "headword": "civil defence",
+      "ornagai_position": 4799
+    },
+    {
+      "headword": "civil disobedience",
+      "ornagai_position": 4800
+    },
+    {
+      "headword": "civil engineering",
+      "ornagai_position": 4801
+    },
+    {
+      "headword": "civil law",
+      "ornagai_position": 4802
+    },
+    {
+      "headword": "civil liberty",
+      "ornagai_position": 4803
+    },
+    {
+      "headword": "civil marriage",
+      "ornagai_position": 4804
+    },
+    {
+      "headword": "civil rights",
+      "ornagai_position": 4805
+    },
+    {
+      "headword": "civil servant",
+      "ornagai_position": 4806
+    },
+    {
+      "headword": "civil suit",
+      "ornagai_position": 4807
+    },
+    {
+      "headword": "civil war",
+      "ornagai_position": 4808
+    },
+    {
+      "headword": "civilians",
+      "ornagai_position": 4810
+    },
+    {
+      "headword": "civility",
+      "ornagai_position": 4811
+    },
+    {
+      "headword": "civilly",
+      "ornagai_position": 4812
+    },
+    {
+      "headword": "civvies",
+      "ornagai_position": 4813
+    },
+    {
+      "headword": "clack",
+      "ornagai_position": 4814
+    },
+    {
+      "headword": "clad",
+      "ornagai_position": 4815
+    },
+    {
+      "headword": "cladding",
+      "ornagai_position": 4816
+    },
+    {
+      "headword": "claimant",
+      "ornagai_position": 4818
+    },
+    {
+      "headword": "claimants",
+      "ornagai_position": 4819
+    },
+    {
+      "headword": "claimed",
+      "ornagai_position": 4820
+    },
+    {
+      "headword": "claiming",
+      "ornagai_position": 4821
+    },
+    {
+      "headword": "claims",
+      "ornagai_position": 4822
+    },
+    {
+      "headword": "clairvoyance",
+      "ornagai_position": 4823
+    },
+    {
+      "headword": "clam",
+      "ornagai_position": 4824
+    },
+    {
+      "headword": "clamber",
+      "ornagai_position": 4825
+    },
+    {
+      "headword": "clammy",
+      "ornagai_position": 4826
+    },
+    {
+      "headword": "clamour",
+      "ornagai_position": 4827
+    },
+    {
+      "headword": "clamp",
+      "ornagai_position": 4828
+    },
+    {
+      "headword": "clan",
+      "ornagai_position": 4829
+    },
+    {
+      "headword": "clang",
+      "ornagai_position": 4830
+    },
+    {
+      "headword": "clank",
+      "ornagai_position": 4831
+    },
+    {
+      "headword": "clannish",
+      "ornagai_position": 4832
+    },
+    {
+      "headword": "clansman",
+      "ornagai_position": 4833
+    },
+    {
+      "headword": "clap",
+      "ornagai_position": 4834
+    },
+    {
+      "headword": "clapped",
+      "ornagai_position": 4835
+    },
+    {
+      "headword": "clapper",
+      "ornagai_position": 4836
+    },
+    {
+      "headword": "clapperboard",
+      "ornagai_position": 4837
+    },
+    {
+      "headword": "clapping",
+      "ornagai_position": 4838
+    },
+    {
+      "headword": "claps",
+      "ornagai_position": 4839
+    },
+    {
+      "headword": "claptrap",
+      "ornagai_position": 4840
+    },
+    {
+      "headword": "claret",
+      "ornagai_position": 4841
+    },
+    {
+      "headword": "clarify",
+      "ornagai_position": 4842
+    },
+    {
+      "headword": "clarinet",
+      "ornagai_position": 4843
+    },
+    {
+      "headword": "clarinets",
+      "ornagai_position": 4844
+    },
+    {
+      "headword": "clarinettist",
+      "ornagai_position": 4845
+    },
+    {
+      "headword": "clarion",
+      "ornagai_position": 4846
+    },
+    {
+      "headword": "clarity",
+      "ornagai_position": 4847
+    },
+    {
+      "headword": "clash",
+      "ornagai_position": 4848
+    },
+    {
+      "headword": "clasp",
+      "ornagai_position": 4849
+    },
+    {
+      "headword": "clasp-knife",
+      "ornagai_position": 4850
+    },
+    {
+      "headword": "classed",
+      "ornagai_position": 4852
+    },
+    {
+      "headword": "classes",
+      "ornagai_position": 4853
+    },
+    {
+      "headword": "classicism",
+      "ornagai_position": 4856
+    },
+    {
+      "headword": "classicist",
+      "ornagai_position": 4857
+    },
+    {
+      "headword": "classics",
+      "ornagai_position": 4858
+    },
+    {
+      "headword": "classifiable",
+      "ornagai_position": 4859
+    },
+    {
+      "headword": "classification",
+      "ornagai_position": 4860
+    },
+    {
+      "headword": "classifications",
+      "ornagai_position": 4861
+    },
+    {
+      "headword": "classified",
+      "ornagai_position": 4862
+    },
+    {
+      "headword": "classify",
+      "ornagai_position": 4863
+    },
+    {
+      "headword": "classifying",
+      "ornagai_position": 4864
+    },
+    {
+      "headword": "classing",
+      "ornagai_position": 4865
+    },
+    {
+      "headword": "classroom",
+      "ornagai_position": 4866
+    },
+    {
+      "headword": "classrooms",
+      "ornagai_position": 4867
+    },
+    {
+      "headword": "clatter",
+      "ornagai_position": 4868
+    },
+    {
+      "headword": "clauses",
+      "ornagai_position": 4870
+    },
+    {
+      "headword": "claustrophobia",
+      "ornagai_position": 4871
+    },
+    {
+      "headword": "claustrophobic",
+      "ornagai_position": 4872
+    },
+    {
+      "headword": "clavichord",
+      "ornagai_position": 4873
+    },
+    {
+      "headword": "clavicle",
+      "ornagai_position": 4874
+    },
+    {
+      "headword": "claw",
+      "ornagai_position": 4875
+    },
+    {
+      "headword": "clay",
+      "ornagai_position": 4876
+    },
+    {
+      "headword": "clay court",
+      "ornagai_position": 4877
+    },
+    {
+      "headword": "clay pigeon",
+      "ornagai_position": 4878
+    },
+    {
+      "headword": "clayey",
+      "ornagai_position": 4879
+    },
+    {
+      "headword": "claymore",
+      "ornagai_position": 4880
+    },
+    {
+      "headword": "clean up",
+      "ornagai_position": 4882
+    },
+    {
+      "headword": "clean-cut",
+      "ornagai_position": 4883
+    },
+    {
+      "headword": "clean-shaven",
+      "ornagai_position": 4884
+    },
+    {
+      "headword": "clean-up",
+      "ornagai_position": 4885
+    },
+    {
+      "headword": "cleaned",
+      "ornagai_position": 4886
+    },
+    {
+      "headword": "cleaner",
+      "ornagai_position": 4887
+    },
+    {
+      "headword": "cleaners",
+      "ornagai_position": 4888
+    },
+    {
+      "headword": "cleanest",
+      "ornagai_position": 4889
+    },
+    {
+      "headword": "cleaning",
+      "ornagai_position": 4890
+    },
+    {
+      "headword": "cleaning lady",
+      "ornagai_position": 4891
+    },
+    {
+      "headword": "cleanliness",
+      "ornagai_position": 4892
+    },
+    {
+      "headword": "cleanly",
+      "ornagai_position": 4893
+    },
+    {
+      "headword": "cleared",
+      "ornagai_position": 4895
+    },
+    {
+      "headword": "clearer",
+      "ornagai_position": 4896
+    },
+    {
+      "headword": "clearest",
+      "ornagai_position": 4897
+    },
+    {
+      "headword": "clearing",
+      "ornagai_position": 4898
+    },
+    {
+      "headword": "cleavage",
+      "ornagai_position": 4900
+    },
+    {
+      "headword": "clemencies",
+      "ornagai_position": 4901
+    },
+    {
+      "headword": "clemency",
+      "ornagai_position": 4902
+    },
+    {
+      "headword": "clement",
+      "ornagai_position": 4903
+    },
+    {
+      "headword": "clementine",
+      "ornagai_position": 4904
+    },
+    {
+      "headword": "clench",
+      "ornagai_position": 4905
+    },
+    {
+      "headword": "clergy",
+      "ornagai_position": 4906
+    },
+    {
+      "headword": "clergyman",
+      "ornagai_position": 4907
+    },
+    {
+      "headword": "cleric",
+      "ornagai_position": 4908
+    },
+    {
+      "headword": "clerical",
+      "ornagai_position": 4909
+    },
+    {
+      "headword": "clerk",
+      "ornagai_position": 4910
+    },
+    {
+      "headword": "clerked",
+      "ornagai_position": 4911
+    },
+    {
+      "headword": "clerking",
+      "ornagai_position": 4912
+    },
+    {
+      "headword": "clerks",
+      "ornagai_position": 4913
+    },
+    {
+      "headword": "clever",
+      "ornagai_position": 4914
+    },
+    {
+      "headword": "cleverer",
+      "ornagai_position": 4915
+    },
+    {
+      "headword": "cleverest",
+      "ornagai_position": 4916
+    },
+    {
+      "headword": "cliché",
+      "ornagai_position": 4917
+    },
+    {
+      "headword": "clicked",
+      "ornagai_position": 4919
+    },
+    {
+      "headword": "clicking",
+      "ornagai_position": 4920
+    },
+    {
+      "headword": "clicks",
+      "ornagai_position": 4921
+    },
+    {
+      "headword": "client",
+      "ornagai_position": 4922
+    },
+    {
+      "headword": "clientele",
+      "ornagai_position": 4923
+    },
+    {
+      "headword": "clients",
+      "ornagai_position": 4924
+    },
+    {
+      "headword": "cliff",
+      "ornagai_position": 4925
+    },
+    {
+      "headword": "cliffs",
+      "ornagai_position": 4926
+    },
+    {
+      "headword": "climactic",
+      "ornagai_position": 4927
+    },
+    {
+      "headword": "climates",
+      "ornagai_position": 4929
+    },
+    {
+      "headword": "climatic",
+      "ornagai_position": 4930
+    },
+    {
+      "headword": "climatology",
+      "ornagai_position": 4931
+    },
+    {
+      "headword": "climax",
+      "ornagai_position": 4932
+    },
+    {
+      "headword": "climb down",
+      "ornagai_position": 4934
+    },
+    {
+      "headword": "climb-down",
+      "ornagai_position": 4935
+    },
+    {
+      "headword": "climbed",
+      "ornagai_position": 4936
+    },
+    {
+      "headword": "climber",
+      "ornagai_position": 4937
+    },
+    {
+      "headword": "climbing",
+      "ornagai_position": 4938
+    },
+    {
+      "headword": "climbings",
+      "ornagai_position": 4939
+    },
+    {
+      "headword": "clime",
+      "ornagai_position": 4940
+    },
+    {
+      "headword": "clinch",
+      "ornagai_position": 4941
+    },
+    {
+      "headword": "clincher",
+      "ornagai_position": 4942
+    },
+    {
+      "headword": "cling",
+      "ornagai_position": 4943
+    },
+    {
+      "headword": "cling film",
+      "ornagai_position": 4944
+    },
+    {
+      "headword": "clinging",
+      "ornagai_position": 4945
+    },
+    {
+      "headword": "clinic",
+      "ornagai_position": 4946
+    },
+    {
+      "headword": "clinically",
+      "ornagai_position": 4948
+    },
+    {
+      "headword": "clinics",
+      "ornagai_position": 4949
+    },
+    {
+      "headword": "clink",
+      "ornagai_position": 4950
+    },
+    {
+      "headword": "clinker",
+      "ornagai_position": 4951
+    },
+    {
+      "headword": "clinker-built",
+      "ornagai_position": 4952
+    },
+    {
+      "headword": "clip",
+      "ornagai_position": 4953
+    },
+    {
+      "headword": "clip-joint",
+      "ornagai_position": 4954
+    },
+    {
+      "headword": "clipboard",
+      "ornagai_position": 4955
+    },
+    {
+      "headword": "clipped",
+      "ornagai_position": 4956
+    },
+    {
+      "headword": "clipper",
+      "ornagai_position": 4957
+    },
+    {
+      "headword": "clipping",
+      "ornagai_position": 4958
+    },
+    {
+      "headword": "clique",
+      "ornagai_position": 4959
+    },
+    {
+      "headword": "cliquy",
+      "ornagai_position": 4960
+    },
+    {
+      "headword": "clitoris",
+      "ornagai_position": 4961
+    },
+    {
+      "headword": "clitoritis",
+      "ornagai_position": 4962
+    },
+    {
+      "headword": "cloak",
+      "ornagai_position": 4963
+    },
+    {
+      "headword": "cloak-and-dagger",
+      "ornagai_position": 4964
+    },
+    {
+      "headword": "cloakroom",
+      "ornagai_position": 4965
+    },
+    {
+      "headword": "clobber",
+      "ornagai_position": 4966
+    },
+    {
+      "headword": "cloche",
+      "ornagai_position": 4967
+    },
+    {
+      "headword": "clock radio",
+      "ornagai_position": 4969
+    },
+    {
+      "headword": "clock tower",
+      "ornagai_position": 4970
+    },
+    {
+      "headword": "clock-watcher",
+      "ornagai_position": 4971
+    },
+    {
+      "headword": "clocked",
+      "ornagai_position": 4972
+    },
+    {
+      "headword": "clocking",
+      "ornagai_position": 4973
+    },
+    {
+      "headword": "clocks",
+      "ornagai_position": 4974
+    },
+    {
+      "headword": "clockwise",
+      "ornagai_position": 4975
+    },
+    {
+      "headword": "clockwork",
+      "ornagai_position": 4976
+    },
+    {
+      "headword": "clod",
+      "ornagai_position": 4977
+    },
+    {
+      "headword": "clodhopper",
+      "ornagai_position": 4978
+    },
+    {
+      "headword": "clog",
+      "ornagai_position": 4979
+    },
+    {
+      "headword": "clogged",
+      "ornagai_position": 4980
+    },
+    {
+      "headword": "clogging",
+      "ornagai_position": 4981
+    },
+    {
+      "headword": "clogs",
+      "ornagai_position": 4982
+    },
+    {
+      "headword": "cloister",
+      "ornagai_position": 4983
+    },
+    {
+      "headword": "cloistered",
+      "ornagai_position": 4984
+    },
+    {
+      "headword": "clone",
+      "ornagai_position": 4985
+    },
+    {
+      "headword": "cloned",
+      "ornagai_position": 4986
+    },
+    {
+      "headword": "clones",
+      "ornagai_position": 4987
+    },
+    {
+      "headword": "cloning",
+      "ornagai_position": 4988
+    },
+    {
+      "headword": "clonk",
+      "ornagai_position": 4989
+    },
+    {
+      "headword": "close by",
+      "ornagai_position": 4991
+    },
+    {
+      "headword": "close down",
+      "ornagai_position": 4992
+    },
+    {
+      "headword": "close in",
+      "ornagai_position": 4993
+    },
+    {
+      "headword": "close season",
+      "ornagai_position": 4994
+    },
+    {
+      "headword": "close up",
+      "ornagai_position": 4995
+    },
+    {
+      "headword": "close-cropped",
+      "ornagai_position": 4996
+    },
+    {
+      "headword": "close-fitting",
+      "ornagai_position": 4997
+    },
+    {
+      "headword": "close-knit",
+      "ornagai_position": 4998
+    },
+    {
+      "headword": "close-set",
+      "ornagai_position": 4999
+    },
+    {
+      "headword": "close-up",
+      "ornagai_position": 5000
+    },
+    {
+      "headword": "closed",
+      "ornagai_position": 5001
+    },
+    {
+      "headword": "closed shop",
+      "ornagai_position": 5002
+    },
+    {
+      "headword": "closer",
+      "ornagai_position": 5004
+    },
+    {
+      "headword": "closest",
+      "ornagai_position": 5005
+    },
+    {
+      "headword": "closet",
+      "ornagai_position": 5006
+    },
+    {
+      "headword": "closets",
+      "ornagai_position": 5007
+    },
+    {
+      "headword": "closing",
+      "ornagai_position": 5008
+    },
+    {
+      "headword": "closing date",
+      "ornagai_position": 5009
+    },
+    {
+      "headword": "closure",
+      "ornagai_position": 5010
+    },
+    {
+      "headword": "clot",
+      "ornagai_position": 5011
+    },
+    {
+      "headword": "cloth",
+      "ornagai_position": 5012
+    },
+    {
+      "headword": "cloth cap",
+      "ornagai_position": 5013
+    },
+    {
+      "headword": "clothe",
+      "ornagai_position": 5014
+    },
+    {
+      "headword": "clothed",
+      "ornagai_position": 5015
+    },
+    {
+      "headword": "clothes-brush",
+      "ornagai_position": 5017
+    },
+    {
+      "headword": "clothes-hanger",
+      "ornagai_position": 5018
+    },
+    {
+      "headword": "clothes-peg",
+      "ornagai_position": 5019
+    },
+    {
+      "headword": "cloths",
+      "ornagai_position": 5021
+    },
+    {
+      "headword": "clotted cream",
+      "ornagai_position": 5022
+    },
+    {
+      "headword": "clouded",
+      "ornagai_position": 5024
+    },
+    {
+      "headword": "cloudier",
+      "ornagai_position": 5025
+    },
+    {
+      "headword": "cloudiest",
+      "ornagai_position": 5026
+    },
+    {
+      "headword": "clouding",
+      "ornagai_position": 5027
+    },
+    {
+      "headword": "clouds",
+      "ornagai_position": 5028
+    },
+    {
+      "headword": "cloudy",
+      "ornagai_position": 5029
+    },
+    {
+      "headword": "clove",
+      "ornagai_position": 5030
+    },
+    {
+      "headword": "cloves",
+      "ornagai_position": 5031
+    },
+    {
+      "headword": "clown",
+      "ornagai_position": 5032
+    },
+    {
+      "headword": "cloy",
+      "ornagai_position": 5033
+    },
+    {
+      "headword": "clubbed",
+      "ornagai_position": 5035
+    },
+    {
+      "headword": "clubbing",
+      "ornagai_position": 5036
+    },
+    {
+      "headword": "clubs",
+      "ornagai_position": 5037
+    },
+    {
+      "headword": "cluck",
+      "ornagai_position": 5038
+    },
+    {
+      "headword": "clue",
+      "ornagai_position": 5039
+    },
+    {
+      "headword": "clueless",
+      "ornagai_position": 5040
+    },
+    {
+      "headword": "clump",
+      "ornagai_position": 5041
+    },
+    {
+      "headword": "clunk",
+      "ornagai_position": 5042
+    },
+    {
+      "headword": "clusters",
+      "ornagai_position": 5044
+    },
+    {
+      "headword": "clutch",
+      "ornagai_position": 5045
+    },
+    {
+      "headword": "clutter",
+      "ornagai_position": 5046
+    },
+    {
+      "headword": "CND",
+      "ornagai_position": 5047
+    },
+    {
+      "headword": "co-",
+      "ornagai_position": 5048
+    },
+    {
+      "headword": "co-star",
+      "ornagai_position": 5049
+    },
+    {
+      "headword": "coached",
+      "ornagai_position": 5051
+    },
+    {
+      "headword": "coaches",
+      "ornagai_position": 5052
+    },
+    {
+      "headword": "coaching",
+      "ornagai_position": 5053
+    },
+    {
+      "headword": "coachload",
+      "ornagai_position": 5054
+    },
+    {
+      "headword": "coachman",
+      "ornagai_position": 5055
+    },
+    {
+      "headword": "coachwork",
+      "ornagai_position": 5056
+    },
+    {
+      "headword": "coagulate",
+      "ornagai_position": 5057
+    },
+    {
+      "headword": "coal gas",
+      "ornagai_position": 5059
+    },
+    {
+      "headword": "coal tar",
+      "ornagai_position": 5060
+    },
+    {
+      "headword": "coal-black",
+      "ornagai_position": 5061
+    },
+    {
+      "headword": "coal-fired",
+      "ornagai_position": 5062
+    },
+    {
+      "headword": "coal-hole",
+      "ornagai_position": 5063
+    },
+    {
+      "headword": "coalesce",
+      "ornagai_position": 5064
+    },
+    {
+      "headword": "coalface",
+      "ornagai_position": 5065
+    },
+    {
+      "headword": "coalfield",
+      "ornagai_position": 5066
+    },
+    {
+      "headword": "coalition",
+      "ornagai_position": 5067
+    },
+    {
+      "headword": "coalman",
+      "ornagai_position": 5068
+    },
+    {
+      "headword": "coalmine",
+      "ornagai_position": 5069
+    },
+    {
+      "headword": "coalminer",
+      "ornagai_position": 5070
+    },
+    {
+      "headword": "coaming",
+      "ornagai_position": 5071
+    },
+    {
+      "headword": "coarse",
+      "ornagai_position": 5072
+    },
+    {
+      "headword": "coarsen",
+      "ornagai_position": 5073
+    },
+    {
+      "headword": "coastal",
+      "ornagai_position": 5075
+    },
+    {
+      "headword": "coasted",
+      "ornagai_position": 5076
+    },
+    {
+      "headword": "coaster",
+      "ornagai_position": 5077
+    },
+    {
+      "headword": "coastguard",
+      "ornagai_position": 5078
+    },
+    {
+      "headword": "coasting",
+      "ornagai_position": 5079
+    },
+    {
+      "headword": "coastline",
+      "ornagai_position": 5080
+    },
+    {
+      "headword": "coastlines",
+      "ornagai_position": 5081
+    },
+    {
+      "headword": "coasts",
+      "ornagai_position": 5082
+    },
+    {
+      "headword": "coat of arms",
+      "ornagai_position": 5084
+    },
+    {
+      "headword": "coated",
+      "ornagai_position": 5085
+    },
+    {
+      "headword": "coating",
+      "ornagai_position": 5086
+    },
+    {
+      "headword": "coats",
+      "ornagai_position": 5087
+    },
+    {
+      "headword": "coax",
+      "ornagai_position": 5088
+    },
+    {
+      "headword": "coaxing",
+      "ornagai_position": 5089
+    },
+    {
+      "headword": "cob",
+      "ornagai_position": 5090
+    },
+    {
+      "headword": "cobalt",
+      "ornagai_position": 5091
+    },
+    {
+      "headword": "cobber",
+      "ornagai_position": 5092
+    },
+    {
+      "headword": "cobble",
+      "ornagai_position": 5093
+    },
+    {
+      "headword": "cobbler",
+      "ornagai_position": 5094
+    },
+    {
+      "headword": "cobblers",
+      "ornagai_position": 5095
+    },
+    {
+      "headword": "COBOL",
+      "ornagai_position": 5096
+    },
+    {
+      "headword": "cobra",
+      "ornagai_position": 5097
+    },
+    {
+      "headword": "cobras",
+      "ornagai_position": 5098
+    },
+    {
+      "headword": "cobweb",
+      "ornagai_position": 5099
+    },
+    {
+      "headword": "Coca-Cola",
+      "ornagai_position": 5100
+    },
+    {
+      "headword": "cocaine",
+      "ornagai_position": 5101
+    },
+    {
+      "headword": "coccyx",
+      "ornagai_position": 5102
+    },
+    {
+      "headword": "cochineal",
+      "ornagai_position": 5103
+    },
+    {
+      "headword": "cock",
+      "ornagai_position": 5104
+    },
+    {
+      "headword": "cock of the walk",
+      "ornagai_position": 5105
+    },
+    {
+      "headword": "cock-a-doodle-doo",
+      "ornagai_position": 5106
+    },
+    {
+      "headword": "cock-a-hoop",
+      "ornagai_position": 5107
+    },
+    {
+      "headword": "cock-and-bull story",
+      "ornagai_position": 5108
+    },
+    {
+      "headword": "cock-eyed",
+      "ornagai_position": 5109
+    },
+    {
+      "headword": "cock-up",
+      "ornagai_position": 5110
+    },
+    {
+      "headword": "cockatoo",
+      "ornagai_position": 5111
+    },
+    {
+      "headword": "cockatoos",
+      "ornagai_position": 5112
+    },
+    {
+      "headword": "cocked",
+      "ornagai_position": 5113
+    },
+    {
+      "headword": "cockerel",
+      "ornagai_position": 5114
+    },
+    {
+      "headword": "cockerels",
+      "ornagai_position": 5115
+    },
+    {
+      "headword": "cocking",
+      "ornagai_position": 5116
+    },
+    {
+      "headword": "cockle",
+      "ornagai_position": 5117
+    },
+    {
+      "headword": "cockroach",
+      "ornagai_position": 5118
+    },
+    {
+      "headword": "cockroaches",
+      "ornagai_position": 5119
+    },
+    {
+      "headword": "cocks",
+      "ornagai_position": 5120
+    },
+    {
+      "headword": "coconut",
+      "ornagai_position": 5121
+    },
+    {
+      "headword": "coconuts",
+      "ornagai_position": 5122
+    },
+    {
+      "headword": "coded",
+      "ornagai_position": 5124
+    },
+    {
+      "headword": "codeine",
+      "ornagai_position": 5125
+    },
+    {
+      "headword": "codes",
+      "ornagai_position": 5126
+    },
+    {
+      "headword": "codex",
+      "ornagai_position": 5127
+    },
+    {
+      "headword": "codger",
+      "ornagai_position": 5128
+    },
+    {
+      "headword": "codicil",
+      "ornagai_position": 5129
+    },
+    {
+      "headword": "codicils",
+      "ornagai_position": 5130
+    },
+    {
+      "headword": "codified",
+      "ornagai_position": 5131
+    },
+    {
+      "headword": "codify",
+      "ornagai_position": 5132
+    },
+    {
+      "headword": "codifying",
+      "ornagai_position": 5133
+    },
+    {
+      "headword": "coding",
+      "ornagai_position": 5134
+    },
+    {
+      "headword": "codswallop",
+      "ornagai_position": 5135
+    },
+    {
+      "headword": "coed",
+      "ornagai_position": 5136
+    },
+    {
+      "headword": "coeducational",
+      "ornagai_position": 5137
+    },
+    {
+      "headword": "coefficient",
+      "ornagai_position": 5138
+    },
+    {
+      "headword": "coerce",
+      "ornagai_position": 5139
+    },
+    {
+      "headword": "coercion",
+      "ornagai_position": 5140
+    },
+    {
+      "headword": "coercive",
+      "ornagai_position": 5141
+    },
+    {
+      "headword": "coexist",
+      "ornagai_position": 5142
+    },
+    {
+      "headword": "coexistence",
+      "ornagai_position": 5143
+    },
+    {
+      "headword": "coffee bar",
+      "ornagai_position": 5145
+    },
+    {
+      "headword": "coffee break",
+      "ornagai_position": 5146
+    },
+    {
+      "headword": "coffee-shop",
+      "ornagai_position": 5147
+    },
+    {
+      "headword": "coffee-table book",
+      "ornagai_position": 5148
+    },
+    {
+      "headword": "coffees",
+      "ornagai_position": 5149
+    },
+    {
+      "headword": "coffer",
+      "ornagai_position": 5150
+    },
+    {
+      "headword": "coffin",
+      "ornagai_position": 5151
+    },
+    {
+      "headword": "cog",
+      "ornagai_position": 5152
+    },
+    {
+      "headword": "cogent",
+      "ornagai_position": 5153
+    },
+    {
+      "headword": "cogitate",
+      "ornagai_position": 5154
+    },
+    {
+      "headword": "cognac",
+      "ornagai_position": 5155
+    },
+    {
+      "headword": "cognate",
+      "ornagai_position": 5156
+    },
+    {
+      "headword": "cognition",
+      "ornagai_position": 5157
+    },
+    {
+      "headword": "cognizance",
+      "ornagai_position": 5158
+    },
+    {
+      "headword": "cognizant",
+      "ornagai_position": 5159
+    },
+    {
+      "headword": "cognoscenti",
+      "ornagai_position": 5160
+    },
+    {
+      "headword": "cohabit",
+      "ornagai_position": 5161
+    },
+    {
+      "headword": "cohere",
+      "ornagai_position": 5162
+    },
+    {
+      "headword": "coherence",
+      "ornagai_position": 5163
+    },
+    {
+      "headword": "coherent",
+      "ornagai_position": 5164
+    },
+    {
+      "headword": "coherently",
+      "ornagai_position": 5165
+    },
+    {
+      "headword": "cohesion",
+      "ornagai_position": 5166
+    },
+    {
+      "headword": "cohesive",
+      "ornagai_position": 5167
+    },
+    {
+      "headword": "cohort",
+      "ornagai_position": 5168
+    },
+    {
+      "headword": "COI",
+      "ornagai_position": 5169
+    },
+    {
+      "headword": "coiffure",
+      "ornagai_position": 5170
+    },
+    {
+      "headword": "coil",
+      "ornagai_position": 5171
+    },
+    {
+      "headword": "coinage",
+      "ornagai_position": 5173
+    },
+    {
+      "headword": "coincide",
+      "ornagai_position": 5174
+    },
+    {
+      "headword": "coincided",
+      "ornagai_position": 5175
+    },
+    {
+      "headword": "coincidence",
+      "ornagai_position": 5176
+    },
+    {
+      "headword": "coincident",
+      "ornagai_position": 5177
+    },
+    {
+      "headword": "coincidental",
+      "ornagai_position": 5178
+    },
+    {
+      "headword": "coinciding",
+      "ornagai_position": 5179
+    },
+    {
+      "headword": "coined",
+      "ornagai_position": 5180
+    },
+    {
+      "headword": "coining",
+      "ornagai_position": 5181
+    },
+    {
+      "headword": "coins",
+      "ornagai_position": 5182
+    },
+    {
+      "headword": "coir",
+      "ornagai_position": 5183
+    },
+    {
+      "headword": "coitus",
+      "ornagai_position": 5184
+    },
+    {
+      "headword": "coke",
+      "ornagai_position": 5185
+    },
+    {
+      "headword": "col",
+      "ornagai_position": 5186
+    },
+    {
+      "headword": "cola",
+      "ornagai_position": 5187
+    },
+    {
+      "headword": "colander",
+      "ornagai_position": 5188
+    },
+    {
+      "headword": "colanders",
+      "ornagai_position": 5189
+    },
+    {
+      "headword": "cold chisel",
+      "ornagai_position": 5191
+    },
+    {
+      "headword": "cold comfort",
+      "ornagai_position": 5192
+    },
+    {
+      "headword": "cold cream",
+      "ornagai_position": 5193
+    },
+    {
+      "headword": "cold cuts",
+      "ornagai_position": 5194
+    },
+    {
+      "headword": "cold frame",
+      "ornagai_position": 5195
+    },
+    {
+      "headword": "cold snap",
+      "ornagai_position": 5196
+    },
+    {
+      "headword": "cold sore",
+      "ornagai_position": 5197
+    },
+    {
+      "headword": "cold storage",
+      "ornagai_position": 5198
+    },
+    {
+      "headword": "cold sweat",
+      "ornagai_position": 5199
+    },
+    {
+      "headword": "cold turkey",
+      "ornagai_position": 5200
+    },
+    {
+      "headword": "cold war",
+      "ornagai_position": 5201
+    },
+    {
+      "headword": "cold-blooded",
+      "ornagai_position": 5202
+    },
+    {
+      "headword": "cold-hearted",
+      "ornagai_position": 5203
+    },
+    {
+      "headword": "cold-shoulder",
+      "ornagai_position": 5204
+    },
+    {
+      "headword": "colder",
+      "ornagai_position": 5205
+    },
+    {
+      "headword": "coldest",
+      "ornagai_position": 5206
+    },
+    {
+      "headword": "coldly",
+      "ornagai_position": 5207
+    },
+    {
+      "headword": "coldness",
+      "ornagai_position": 5208
+    },
+    {
+      "headword": "colds",
+      "ornagai_position": 5209
+    },
+    {
+      "headword": "coleslaw",
+      "ornagai_position": 5210
+    },
+    {
+      "headword": "colic",
+      "ornagai_position": 5211
+    },
+    {
+      "headword": "colicky",
+      "ornagai_position": 5212
+    },
+    {
+      "headword": "colitis",
+      "ornagai_position": 5213
+    },
+    {
+      "headword": "collaborate",
+      "ornagai_position": 5214
+    },
+    {
+      "headword": "collaboration",
+      "ornagai_position": 5215
+    },
+    {
+      "headword": "collaborative",
+      "ornagai_position": 5216
+    },
+    {
+      "headword": "collaborator",
+      "ornagai_position": 5217
+    },
+    {
+      "headword": "collage",
+      "ornagai_position": 5218
+    },
+    {
+      "headword": "collapsed",
+      "ornagai_position": 5220
+    },
+    {
+      "headword": "collapses",
+      "ornagai_position": 5221
+    },
+    {
+      "headword": "collapsible",
+      "ornagai_position": 5222
+    },
+    {
+      "headword": "collapsing",
+      "ornagai_position": 5223
+    },
+    {
+      "headword": "collar",
+      "ornagai_position": 5224
+    },
+    {
+      "headword": "collar-bone",
+      "ornagai_position": 5225
+    },
+    {
+      "headword": "collarbone",
+      "ornagai_position": 5226
+    },
+    {
+      "headword": "collarbones",
+      "ornagai_position": 5227
+    },
+    {
+      "headword": "collard greens",
+      "ornagai_position": 5228
+    },
+    {
+      "headword": "collared",
+      "ornagai_position": 5229
+    },
+    {
+      "headword": "collaring",
+      "ornagai_position": 5230
+    },
+    {
+      "headword": "collars",
+      "ornagai_position": 5231
+    },
+    {
+      "headword": "collate",
+      "ornagai_position": 5232
+    },
+    {
+      "headword": "collateral",
+      "ornagai_position": 5233
+    },
+    {
+      "headword": "collation",
+      "ornagai_position": 5234
+    },
+    {
+      "headword": "colleagues",
+      "ornagai_position": 5236
+    },
+    {
+      "headword": "collectable",
+      "ornagai_position": 5238
+    },
+    {
+      "headword": "collected",
+      "ornagai_position": 5239
+    },
+    {
+      "headword": "collecting",
+      "ornagai_position": 5240
+    },
+    {
+      "headword": "collections",
+      "ornagai_position": 5242
+    },
+    {
+      "headword": "collective",
+      "ornagai_position": 5243
+    },
+    {
+      "headword": "collective noun",
+      "ornagai_position": 5244
+    },
+    {
+      "headword": "collectivism",
+      "ornagai_position": 5245
+    },
+    {
+      "headword": "collector",
+      "ornagai_position": 5246
+    },
+    {
+      "headword": "collectors",
+      "ornagai_position": 5247
+    },
+    {
+      "headword": "collects",
+      "ornagai_position": 5248
+    },
+    {
+      "headword": "colleges",
+      "ornagai_position": 5250
+    },
+    {
+      "headword": "collusion",
+      "ornagai_position": 5251
+    },
+    {
+      "headword": "collywobbles",
+      "ornagai_position": 5252
+    },
+    {
+      "headword": "colon",
+      "ornagai_position": 5253
+    },
+    {
+      "headword": "colonel",
+      "ornagai_position": 5254
+    },
+    {
+      "headword": "colonels",
+      "ornagai_position": 5255
+    },
+    {
+      "headword": "colonial",
+      "ornagai_position": 5256
+    },
+    {
+      "headword": "colonialism",
+      "ornagai_position": 5257
+    },
+    {
+      "headword": "colonist",
+      "ornagai_position": 5258
+    },
+    {
+      "headword": "colonnade",
+      "ornagai_position": 5259
+    },
+    {
+      "headword": "colons",
+      "ornagai_position": 5260
+    },
+    {
+      "headword": "colony",
+      "ornagai_position": 5261
+    },
+    {
+      "headword": "coloratura",
+      "ornagai_position": 5262
+    },
+    {
+      "headword": "colossus",
+      "ornagai_position": 5263
+    },
+    {
+      "headword": "colour",
+      "ornagai_position": 5264
+    },
+    {
+      "headword": "colour bar",
+      "ornagai_position": 5265
+    },
+    {
+      "headword": "colour code",
+      "ornagai_position": 5266
+    },
+    {
+      "headword": "colour pencil",
+      "ornagai_position": 5267
+    },
+    {
+      "headword": "colour scheme",
+      "ornagai_position": 5268
+    },
+    {
+      "headword": "colour supplement",
+      "ornagai_position": 5269
+    },
+    {
+      "headword": "colour-blind",
+      "ornagai_position": 5270
+    },
+    {
+      "headword": "colour-fast",
+      "ornagai_position": 5271
+    },
+    {
+      "headword": "coloured",
+      "ornagai_position": 5272
+    },
+    {
+      "headword": "colourful",
+      "ornagai_position": 5273
+    },
+    {
+      "headword": "colouring",
+      "ornagai_position": 5274
+    },
+    {
+      "headword": "colours",
+      "ornagai_position": 5275
+    },
+    {
+      "headword": "colt",
+      "ornagai_position": 5276
+    },
+    {
+      "headword": "coltish",
+      "ornagai_position": 5277
+    },
+    {
+      "headword": "columbine",
+      "ornagai_position": 5278
+    },
+    {
+      "headword": "columnist",
+      "ornagai_position": 5280
+    },
+    {
+      "headword": "columns",
+      "ornagai_position": 5281
+    },
+    {
+      "headword": "coma",
+      "ornagai_position": 5282
+    },
+    {
+      "headword": "comatose",
+      "ornagai_position": 5283
+    },
+    {
+      "headword": "comb",
+      "ornagai_position": 5284
+    },
+    {
+      "headword": "combat",
+      "ornagai_position": 5285
+    },
+    {
+      "headword": "combatant",
+      "ornagai_position": 5286
+    },
+    {
+      "headword": "combative",
+      "ornagai_position": 5287
+    },
+    {
+      "headword": "combed",
+      "ornagai_position": 5288
+    },
+    {
+      "headword": "combination lock",
+      "ornagai_position": 5290
+    },
+    {
+      "headword": "combinations",
+      "ornagai_position": 5291
+    },
+    {
+      "headword": "combined",
+      "ornagai_position": 5293
+    },
+    {
+      "headword": "combing",
+      "ornagai_position": 5294
+    },
+    {
+      "headword": "combining",
+      "ornagai_position": 5295
+    },
+    {
+      "headword": "combining form",
+      "ornagai_position": 5296
+    },
+    {
+      "headword": "combo",
+      "ornagai_position": 5297
+    },
+    {
+      "headword": "combs",
+      "ornagai_position": 5298
+    },
+    {
+      "headword": "combustible",
+      "ornagai_position": 5299
+    },
+    {
+      "headword": "combustion",
+      "ornagai_position": 5300
+    },
+    {
+      "headword": "come about",
+      "ornagai_position": 5302
+    },
+    {
+      "headword": "come across",
+      "ornagai_position": 5303
+    },
+    {
+      "headword": "come along",
+      "ornagai_position": 5304
+    },
+    {
+      "headword": "come and go",
+      "ornagai_position": 5305
+    },
+    {
+      "headword": "come apart",
+      "ornagai_position": 5306
+    },
+    {
+      "headword": "come away",
+      "ornagai_position": 5307
+    },
+    {
+      "headword": "come back",
+      "ornagai_position": 5308
+    },
+    {
+      "headword": "come clean",
+      "ornagai_position": 5309
+    },
+    {
+      "headword": "come down",
+      "ornagai_position": 5310
+    },
+    {
+      "headword": "come forward",
+      "ornagai_position": 5311
+    },
+    {
+      "headword": "come from",
+      "ornagai_position": 5312
+    },
+    {
+      "headword": "come home",
+      "ornagai_position": 5313
+    },
+    {
+      "headword": "come home to roost",
+      "ornagai_position": 5314
+    },
+    {
+      "headword": "come in",
+      "ornagai_position": 5315
+    },
+    {
+      "headword": "come it",
+      "ornagai_position": 5316
+    },
+    {
+      "headword": "come of age",
+      "ornagai_position": 5317
+    },
+    {
+      "headword": "come off",
+      "ornagai_position": 5318
+    },
+    {
+      "headword": "come off it",
+      "ornagai_position": 5319
+    },
+    {
+      "headword": "come out",
+      "ornagai_position": 5320
+    },
+    {
+      "headword": "come over",
+      "ornagai_position": 5321
+    },
+    {
+      "headword": "come round",
+      "ornagai_position": 5322
+    },
+    {
+      "headword": "come through",
+      "ornagai_position": 5323
+    },
+    {
+      "headword": "come to oneself",
+      "ornagai_position": 5324
+    },
+    {
+      "headword": "come true",
+      "ornagai_position": 5325
+    },
+    {
+      "headword": "come up",
+      "ornagai_position": 5326
+    },
+    {
+      "headword": "come what may",
+      "ornagai_position": 5327
+    },
+    {
+      "headword": "come-hither",
+      "ornagai_position": 5328
+    },
+    {
+      "headword": "come-on",
+      "ornagai_position": 5329
+    },
+    {
+      "headword": "comeback",
+      "ornagai_position": 5330
+    },
+    {
+      "headword": "comedian",
+      "ornagai_position": 5331
+    },
+    {
+      "headword": "comedies",
+      "ornagai_position": 5332
+    },
+    {
+      "headword": "comedown",
+      "ornagai_position": 5333
+    },
+    {
+      "headword": "comer",
+      "ornagai_position": 5335
+    },
+    {
+      "headword": "comet",
+      "ornagai_position": 5336
+    },
+    {
+      "headword": "comets",
+      "ornagai_position": 5337
+    },
+    {
+      "headword": "comfortably",
+      "ornagai_position": 5340
+    },
+    {
+      "headword": "comfortably off",
+      "ornagai_position": 5341
+    },
+    {
+      "headword": "comforted",
+      "ornagai_position": 5342
+    },
+    {
+      "headword": "comforter",
+      "ornagai_position": 5343
+    },
+    {
+      "headword": "comforting",
+      "ornagai_position": 5344
+    },
+    {
+      "headword": "comfortless",
+      "ornagai_position": 5345
+    },
+    {
+      "headword": "comforts",
+      "ornagai_position": 5346
+    },
+    {
+      "headword": "comfy",
+      "ornagai_position": 5347
+    },
+    {
+      "headword": "comic",
+      "ornagai_position": 5348
+    },
+    {
+      "headword": "comic strip",
+      "ornagai_position": 5349
+    },
+    {
+      "headword": "comics",
+      "ornagai_position": 5350
+    },
+    {
+      "headword": "coming",
+      "ornagai_position": 5351
+    },
+    {
+      "headword": "comings and goings",
+      "ornagai_position": 5352
+    },
+    {
+      "headword": "comma",
+      "ornagai_position": 5353
+    },
+    {
+      "headword": "command performance",
+      "ornagai_position": 5355
+    },
+    {
+      "headword": "commandant",
+      "ornagai_position": 5356
+    },
+    {
+      "headword": "commanded",
+      "ornagai_position": 5357
+    },
+    {
+      "headword": "commandeer",
+      "ornagai_position": 5358
+    },
+    {
+      "headword": "commander",
+      "ornagai_position": 5359
+    },
+    {
+      "headword": "commander-in-chief",
+      "ornagai_position": 5360
+    },
+    {
+      "headword": "commanding",
+      "ornagai_position": 5361
+    },
+    {
+      "headword": "commando",
+      "ornagai_position": 5362
+    },
+    {
+      "headword": "commands",
+      "ornagai_position": 5363
+    },
+    {
+      "headword": "commas",
+      "ornagai_position": 5364
+    },
+    {
+      "headword": "commemorate",
+      "ornagai_position": 5365
+    },
+    {
+      "headword": "commemoration",
+      "ornagai_position": 5366
+    },
+    {
+      "headword": "commemorative",
+      "ornagai_position": 5367
+    },
+    {
+      "headword": "commence",
+      "ornagai_position": 5368
+    },
+    {
+      "headword": "commend",
+      "ornagai_position": 5369
+    },
+    {
+      "headword": "commendable",
+      "ornagai_position": 5370
+    },
+    {
+      "headword": "commendation",
+      "ornagai_position": 5371
+    },
+    {
+      "headword": "commensurate",
+      "ornagai_position": 5372
+    },
+    {
+      "headword": "commentary",
+      "ornagai_position": 5374
+    },
+    {
+      "headword": "commentate",
+      "ornagai_position": 5375
+    },
+    {
+      "headword": "commentator",
+      "ornagai_position": 5376
+    },
+    {
+      "headword": "commented",
+      "ornagai_position": 5377
+    },
+    {
+      "headword": "commenting",
+      "ornagai_position": 5378
+    },
+    {
+      "headword": "comments",
+      "ornagai_position": 5379
+    },
+    {
+      "headword": "commerce",
+      "ornagai_position": 5380
+    },
+    {
+      "headword": "commercial break",
+      "ornagai_position": 5382
+    },
+    {
+      "headword": "commercialism",
+      "ornagai_position": 5383
+    },
+    {
+      "headword": "commercially",
+      "ornagai_position": 5384
+    },
+    {
+      "headword": "commiserate",
+      "ornagai_position": 5385
+    },
+    {
+      "headword": "commissariat",
+      "ornagai_position": 5386
+    },
+    {
+      "headword": "commissariats",
+      "ornagai_position": 5387
+    },
+    {
+      "headword": "commissaries",
+      "ornagai_position": 5388
+    },
+    {
+      "headword": "commissary",
+      "ornagai_position": 5389
+    },
+    {
+      "headword": "commissioned",
+      "ornagai_position": 5391
+    },
+    {
+      "headword": "commissioning",
+      "ornagai_position": 5392
+    },
+    {
+      "headword": "commissions",
+      "ornagai_position": 5393
+    },
+    {
+      "headword": "commitments",
+      "ornagai_position": 5396
+    },
+    {
+      "headword": "committed",
+      "ornagai_position": 5397
+    },
+    {
+      "headword": "committees",
+      "ornagai_position": 5399
+    },
+    {
+      "headword": "committing",
+      "ornagai_position": 5400
+    },
+    {
+      "headword": "commodities",
+      "ornagai_position": 5401
+    },
+    {
+      "headword": "commodity",
+      "ornagai_position": 5402
+    },
+    {
+      "headword": "commodore",
+      "ornagai_position": 5403
+    },
+    {
+      "headword": "commodores",
+      "ornagai_position": 5404
+    },
+    {
+      "headword": "commoner",
+      "ornagai_position": 5406
+    },
+    {
+      "headword": "commonest",
+      "ornagai_position": 5407
+    },
+    {
+      "headword": "commonly",
+      "ornagai_position": 5408
+    },
+    {
+      "headword": "commons",
+      "ornagai_position": 5409
+    },
+    {
+      "headword": "communal",
+      "ornagai_position": 5410
+    },
+    {
+      "headword": "communicant",
+      "ornagai_position": 5411
+    },
+    {
+      "headword": "communicated",
+      "ornagai_position": 5413
+    },
+    {
+      "headword": "communicating",
+      "ornagai_position": 5414
+    },
+    {
+      "headword": "communication cord",
+      "ornagai_position": 5416
+    },
+    {
+      "headword": "communications",
+      "ornagai_position": 5417
+    },
+    {
+      "headword": "communicative",
+      "ornagai_position": 5418
+    },
+    {
+      "headword": "communicator",
+      "ornagai_position": 5419
+    },
+    {
+      "headword": "communion",
+      "ornagai_position": 5420
+    },
+    {
+      "headword": "communiqué",
+      "ornagai_position": 5421
+    },
+    {
+      "headword": "communism",
+      "ornagai_position": 5422
+    },
+    {
+      "headword": "communist",
+      "ornagai_position": 5423
+    },
+    {
+      "headword": "communities",
+      "ornagai_position": 5424
+    },
+    {
+      "headword": "community centre",
+      "ornagai_position": 5426
+    },
+    {
+      "headword": "commutable",
+      "ornagai_position": 5427
+    },
+    {
+      "headword": "commutation",
+      "ornagai_position": 5428
+    },
+    {
+      "headword": "commute",
+      "ornagai_position": 5429
+    },
+    {
+      "headword": "commuted",
+      "ornagai_position": 5430
+    },
+    {
+      "headword": "commuter",
+      "ornagai_position": 5431
+    },
+    {
+      "headword": "commuting",
+      "ornagai_position": 5432
+    },
+    {
+      "headword": "compact",
+      "ornagai_position": 5433
+    },
+    {
+      "headword": "compact disc",
+      "ornagai_position": 5434
+    },
+    {
+      "headword": "compact disk",
+      "ornagai_position": 5435
+    },
+    {
+      "headword": "companies",
+      "ornagai_position": 5436
+    },
+    {
+      "headword": "companion",
+      "ornagai_position": 5437
+    },
+    {
+      "headword": "companionable",
+      "ornagai_position": 5438
+    },
+    {
+      "headword": "companions",
+      "ornagai_position": 5439
+    },
+    {
+      "headword": "companionship",
+      "ornagai_position": 5440
+    },
+    {
+      "headword": "comparable",
+      "ornagai_position": 5442
+    },
+    {
+      "headword": "comparative",
+      "ornagai_position": 5443
+    },
+    {
+      "headword": "comparatively",
+      "ornagai_position": 5444
+    },
+    {
+      "headword": "comparatives",
+      "ornagai_position": 5445
+    },
+    {
+      "headword": "compare notes",
+      "ornagai_position": 5447
+    },
+    {
+      "headword": "compared",
+      "ornagai_position": 5448
+    },
+    {
+      "headword": "comparing",
+      "ornagai_position": 5449
+    },
+    {
+      "headword": "comparisons",
+      "ornagai_position": 5451
+    },
+    {
+      "headword": "compartment",
+      "ornagai_position": 5452
+    },
+    {
+      "headword": "compass",
+      "ornagai_position": 5453
+    },
+    {
+      "headword": "compassion",
+      "ornagai_position": 5454
+    },
+    {
+      "headword": "compassionate",
+      "ornagai_position": 5455
+    },
+    {
+      "headword": "compassionate leave",
+      "ornagai_position": 5456
+    },
+    {
+      "headword": "compatibility",
+      "ornagai_position": 5457
+    },
+    {
+      "headword": "compatible",
+      "ornagai_position": 5458
+    },
+    {
+      "headword": "compatriot",
+      "ornagai_position": 5459
+    },
+    {
+      "headword": "compel",
+      "ornagai_position": 5460
+    },
+    {
+      "headword": "compelled",
+      "ornagai_position": 5461
+    },
+    {
+      "headword": "compelling",
+      "ornagai_position": 5462
+    },
+    {
+      "headword": "compendium",
+      "ornagai_position": 5463
+    },
+    {
+      "headword": "compensate",
+      "ornagai_position": 5464
+    },
+    {
+      "headword": "compensations",
+      "ornagai_position": 5466
+    },
+    {
+      "headword": "competed",
+      "ornagai_position": 5468
+    },
+    {
+      "headword": "competence",
+      "ornagai_position": 5469
+    },
+    {
+      "headword": "competences",
+      "ornagai_position": 5470
+    },
+    {
+      "headword": "competent",
+      "ornagai_position": 5471
+    },
+    {
+      "headword": "competing",
+      "ornagai_position": 5472
+    },
+    {
+      "headword": "competitions",
+      "ornagai_position": 5474
+    },
+    {
+      "headword": "competitors",
+      "ornagai_position": 5477
+    },
+    {
+      "headword": "compilation",
+      "ornagai_position": 5478
+    },
+    {
+      "headword": "compile",
+      "ornagai_position": 5479
+    },
+    {
+      "headword": "compiler",
+      "ornagai_position": 5480
+    },
+    {
+      "headword": "complacency",
+      "ornagai_position": 5481
+    },
+    {
+      "headword": "complacent",
+      "ornagai_position": 5482
+    }
+  ],
+  "english_variety": "en-US",
+  "max_senses": 3,
+  "request_mode": "headword_array_v1",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384"
+}
