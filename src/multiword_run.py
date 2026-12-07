@@ -8,7 +8,7 @@ from pathlib import Path
 
 from src.multisense import make_batch_prompt, validate, validate_batch as validate_response
 from src.multisense_run import digest, get_envelope, make_records, validate_batch, write_archive
-from src.progress import archived, generation_lock, identity, local_requests, pending_batches
+from src.progress import archived, excluded_headwords, generation_lock, identity, local_requests, pending_batches
 
 
 def save_envelope(path, text):
@@ -67,11 +67,11 @@ def obtain(directory, prompt, model):
             json.dump({'started_utc': started.isoformat(), 'wall_seconds': round(time.monotonic() - clock, 3)}, f, indent=2)
 
 
-def write_performance(path, batch, model, prompt, text, envelope, senses, timing):
+def write_performance(path, batch, model, prompt, text, envelope, senses, timing, excluded=0):
     # Wall time exists only for the run that made the request; a resumed run records null.
     wall = json.loads(timing.read_text(encoding='utf-8')) if timing.exists() else {}
     record = {'batch_id': batch['batch_id'], 'requested_model': model, 'headwords': len(batch['headwords']),
-              'senses': senses, 'wall_seconds': wall.get('wall_seconds'), 'started_utc': wall.get('started_utc'),
+              'excluded_headwords': excluded, 'senses': senses, 'wall_seconds': wall.get('wall_seconds'), 'started_utc': wall.get('started_utc'),
               'agy_duration_seconds': envelope.get('duration_seconds'), 'agy_num_turns': envelope.get('num_turns'),
               'usage': envelope.get('usage'), 'request_characters': len(prompt),
               'response_characters': len(envelope.get('response', '')), 'envelope_bytes': len(text.encode('utf-8'))}
@@ -98,13 +98,27 @@ def run(batch_path, directory, model, data, roots):
         answer = envelope['response'].strip()
         if answer.startswith('```json') and answer.endswith('```'):
             answer = answer[7:-3].strip()
-        results = validate_response(words, json.loads(answer), maximum)
+        parsed = json.loads(answer)
+        skipped = excluded_headwords(data, batch['batch_id'])
+        if skipped:
+            # Only headwords recorded as excluded for this batch may be left out of the archive.
+            if (not isinstance(parsed, list) or len(parsed) != len(words)
+                    or [item.get('headword') if isinstance(item, dict) else None for item in parsed] != words):
+                raise ValueError('Response must contain every headword exactly once')
+            for word, item in zip(words, parsed):
+                if identity(word, '', '')[0] not in skipped:
+                    validate(word, item, maximum)
+            results = parsed
+        else:
+            results = validate_response(words, parsed, maximum)
         envelope_name = batch['batch_id'] + '-batch-envelope.json'
         save_envelope(data/'runs'/envelope_name, text)
         context = {'batch':batch, 'raw_batch':raw_batch, 'candidate':candidate,
                    'wiki_meta':wiki_meta, 'model':model}
         records = []
         for position, (word, item) in enumerate(zip(words, results)):
+            if identity(word, '', '')[0] in skipped:
+                continue
             raw = json.dumps(item, ensure_ascii=False)
             response = (word.encode('utf-8').hex(), prompt, text, raw, validate(word, item, maximum))
             for record in make_records(word, response, context):
@@ -115,5 +129,6 @@ def run(batch_path, directory, model, data, roots):
         archive = data/'entries'/f"{batch['batch_id']}.jsonl"
         write_archive(archive, records)
         write_performance(data/'runs'/f"{batch['batch_id']}-batch-performance.json",
-                          batch, model, prompt, text, envelope, len(records), directory/'batch.timing.json')
+                          batch, model, prompt, text, envelope, len(records), directory/'batch.timing.json',
+                          sum(identity(w, '', '')[0] in skipped for w in words))
         return archive

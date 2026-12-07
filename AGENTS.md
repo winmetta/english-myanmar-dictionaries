@@ -97,6 +97,10 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   the generator to reuse completed results. Import and verify the results,
   archive them as JSONL, then rebuild the registry. Retain the originals and
   distinguish an archived result from a native-speaker-reviewed result.
+- `data/excluded-headwords.json` lists headwords deliberately left out (batch ID
+  and reason). Add one only after inspecting a saved response in which a single
+  headword is unusable and the rest is valid; never use it to hide a bad batch.
+  Selection, coverage checks and the registry honour it.
 - Before selecting a new batch, check existing archived senses and pending
   batch/run files to avoid duplicate requests. Preparation and generation check
   archived records, other batch files and `dist/` run requests; pass

@@ -27,7 +27,7 @@ class PrepareBatchTests(unittest.TestCase):
             batch_path = data/'batches'/'wiki-only.json'
             batch_path.write_text(json.dumps(batch),encoding='utf-8')
             source = root/'source.db'
-            build(batch_path, data/'candidates'/'ornagai-v2.jsonl', data/'pilot-headwords.json', source)
+            build(batch_path, data/'candidates'/'ornagai-v2.jsonl', data/'pilot-headwords.json', source, run_roots=[root/'runs'])
             with closing(sqlite3.connect(source)) as db:
                 info = {word:json.loads(raw) for word,raw in db.execute('SELECT headword,source_json FROM headwords')}
                 self.assertNotIn('ornagai', info['smartphone'])
@@ -66,7 +66,7 @@ class PrepareBatchTests(unittest.TestCase):
         pilot = Path('data/pilot-headwords.json')
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / 'input.db'
-            self.assertEqual(build(batch, candidates, pilot, output), 30)
+            self.assertEqual(build(batch, candidates, pilot, output, run_roots=[Path(directory)/'runs']), 30)
             with closing(sqlite3.connect(output)) as db:
                 rows = db.execute('SELECT headword, part_of_speech, english_sense FROM entries').fetchall()
                 self.assertEqual(len(rows), 30)

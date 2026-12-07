@@ -16,6 +16,21 @@ def fields(sense):
     return identity(sense['headword'], sense['part_of_speech'], sense['english_sense'])
 
 
+def excluded_headwords(data, batch_id=None):
+    """Headwords deliberately left out, recorded in data/excluded-headwords.json.
+
+    With a batch ID, only exclusions recorded for that batch are returned.
+    """
+    path = Path(data)/'excluded-headwords.json'
+    if not path.exists():
+        return set()
+    items = json.loads(path.read_text(encoding='utf-8'))
+    for item in items:
+        if not all(isinstance(item.get(k), str) and item[k].strip() for k in ('headword', 'batch_id', 'reason')):
+            raise ValueError('Each exclusion needs a headword, batch_id and reason')
+    return {identity(item['headword'], '', '')[0] for item in items if batch_id in (None, item['batch_id'])}
+
+
 def original_fields(record):
     request = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
     if 'english_sense' in request:
@@ -52,7 +67,10 @@ def completed_headword_requests(data):
         response = json.loads(raw)
         if indexes and sorted(indexes) == list(range(len(response['senses']))):
             by_request.setdefault((batch_id, prompt, envelope), set()).add(response['headword'])
-    completed = {key for key, words in by_request.items() if words == set(request_headwords(key[1]))}
+    def keys(words):
+        return {identity(word, '', '')[0] for word in words}
+    completed = {key for key, words in by_request.items()
+                 if keys(words) == keys(request_headwords(key[1])) - excluded_headwords(data, key[0])}
     return completed
 
 
@@ -73,7 +91,10 @@ def pending_batches(data, current_batch=None, current_hash=None):
             raise ValueError(f'Batch ID reused with different contents: {path}')
         if same_id:
             continue
+        skipped = excluded_headwords(data, batch['batch_id'])
         for sense in batch.get('senses', batch.get('headwords', [])):
+            if 'english_sense' not in sense and identity(sense['headword'], '', '')[0] in skipped:
+                continue
             if 'english_sense' not in sense and any(batch['batch_id'] == batch_id and sense['headword'] in request_headwords(prompt) for batch_id, prompt, _ in completed):
                 continue
             found.setdefault(fields(sense) if 'english_sense' in sense else identity(sense['headword'], '', ''), path)

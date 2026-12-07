@@ -11,7 +11,7 @@ from pathlib import Path
 from src.generate_senses import run as generate
 from src.import_single import import_batch
 from src.prepare_batch import build as prepare
-from src.progress import archived, generation_lock, identity, local_requests, pending_batches
+from src.progress import archived, excluded_headwords, generation_lock, identity, local_requests, pending_batches
 from src.headword_sources import resolve
 
 
@@ -66,7 +66,7 @@ def progress(data, roots):
     pending = {key[0] for key in pending_batches(data)} - generated
     requested = {key[0] for key in local_requests(roots)} - generated
     reserved = selected_words(data) - generated - pending - requested
-    unavailable = generated | pending | requested | reserved
+    unavailable = generated | pending | requested | reserved | excluded_headwords(data)
     eligible = [r for r in records if r['headword'] in wiki and word_key(r['headword']) not in unavailable]
     ornagai, _ = ornagai_words(data)
     eligible_ornagai = [r for r in ornagai if word_key(r['headword']) not in unavailable]

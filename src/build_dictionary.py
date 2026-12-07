@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.parse import quote
 from src.import_single import validate_response
 from src.headword_sources import resolve
+from src.progress import excluded_headwords, identity
 
 
 def validate_identity(record, word_set, ids, number):
@@ -126,19 +127,20 @@ def validate_batch_source(record, directory, candidate_metadata, wiki_metadata, 
             raise ValueError(f'Original Wiktionary headword snapshot differs on line {number}')
 
 
-def validate_batch_coverage(grouped, batches, files):
+def validate_batch_coverage(grouped, batches, files, directory=None):
     archived_ids = {batch_id for _, batch_id in grouped} | {path.stem for path in files}
     for batch in batches:
         if 'headwords' not in batch or 'senses' in batch or batch['batch_id'] not in archived_ids:
             continue
-        expected = {item['headword'] for item in batch['headwords']}
+        skipped = excluded_headwords(directory, batch['batch_id']) if directory else set()
+        expected = {item['headword'] for item in batch['headwords'] if identity(item['headword'], '', '')[0] not in skipped}
         actual = {word for word, batch_id in grouped if batch_id == batch['batch_id']}
         if actual != expected:
             raise ValueError(f"Incomplete archived headwords for batch {batch['batch_id']}")
 
 
 
-def validate_groups(records, batches, files):
+def validate_groups(records, batches, files, directory=None):
     grouped = {}
     for record in records:
         if 'response_sense_index' in record:
@@ -151,7 +153,7 @@ def validate_groups(records, batches, files):
             raise ValueError('Inconsistent records for headword response')
         if sorted(r['response_sense_index'] for r in group) != list(range(len(json.loads(original)['senses']))):
             raise ValueError('Incomplete headword response records')
-    validate_batch_coverage(grouped, batches, files)
+    validate_batch_coverage(grouped, batches, files, directory)
 
 
 def add_batch_sources(directory, batches, headwords, word_set):
@@ -201,7 +203,7 @@ def load_records(directory):
         result = validate_envelope(record, number, directory)
         validate_editorial(record, result, number)
         records.append(record)
-    validate_groups(records, batches, files)
+    validate_groups(records, batches, files, directory)
     return metadata, headwords, records
 
 
@@ -214,6 +216,7 @@ def source_digest(directory):
     files.extend(sorted((directory/'entries').glob('*.jsonl')))
     files.extend(path for path in sorted((directory/'runs').glob('*-batch-envelope.json')))
     files.extend(sorted((directory/'batches').glob('*.json')))
+    files.extend(path for path in [directory/'excluded-headwords.json'] if path.exists())
     files.extend(sorted((directory/'candidates').glob('*.jsonl')))
     files.extend(sorted((directory/'candidates').glob('*.metadata.json')))
     files.extend(sorted((directory/'candidates').glob('*.jsonl.gz')))

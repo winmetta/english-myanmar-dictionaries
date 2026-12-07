@@ -230,6 +230,12 @@ these source records using `src.build_dictionary`; nothing is published.
 Resume with the same batch, model and response directory. A saved request with
 no process output is an uncertain attempt and stops without another request.
 Invalid, truncated or incomplete output is preserved for investigation, not retried automatically.
+If every other headword in a saved response is valid and a single headword is
+unusable (for example a typo entry with no sense), record it in
+`data/excluded-headwords.json` with its batch ID and a reason, then run the same
+command again: it archives the rest from the saved response with no new request,
+skips only headwords excluded for that batch, and the registry marks them
+`excluded`. Excluded headwords are never selected again.
 A single large response may reach model output limits even when its input fits
 the context window; a failed request is not automatically split or resubmitted. If the
 archive exists but registry building failed, preserve it and build a new registry

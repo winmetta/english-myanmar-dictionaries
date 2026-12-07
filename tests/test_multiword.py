@@ -9,7 +9,7 @@ from unittest.mock import patch
 
 from src import batch_runner
 from src.build_dictionary import build
-from src.progress import identity, local_requests
+from src.progress import excluded_headwords, identity, local_requests, pending_batches
 
 
 class MultiwordTests(unittest.TestCase):
@@ -70,6 +70,35 @@ class MultiwordTests(unittest.TestCase):
         self.assertTrue(all(r['explanation']['usage_note'] == '' for r in records))
         self.assertTrue(all('"usage_note": null' in r['explanation']['raw_response'] for r in records))
         build(self.data, self.root/'dictionary.db')
+
+    def test_excluded_headword_is_left_out_but_the_rest_is_archived(self):
+        bad, good = self.words[1], self.words[0]
+        def one_bad(command, **kwargs):
+            response = self.response(command, **kwargs)
+            envelope = json.loads(response.stdout)
+            result = json.loads(envelope['response'])
+            result[1]['senses'][0].update(english_sense=None, burmese_translation=None, burmese_sense=None, usage_note='Likely a typo.')
+            envelope['response'] = json.dumps(result)
+            return SimpleNamespace(returncode=0, stdout=json.dumps(envelope))
+        with patch('src.multisense_run.subprocess.run', side_effect=one_bad) as call:
+            with self.assertRaisesRegex(ValueError, 'english_sense'):
+                batch_runner.run_batch(self.data, self.roots, 'array-test', 'model')
+            (self.data/'excluded-headwords.json').write_text(json.dumps(
+                [{'headword': bad, 'batch_id': 'array-test', 'reason': 'Model flagged a likely typo'}]))
+            batch_runner.run_batch(self.data, self.roots, 'array-test', 'model')
+            self.assertEqual(call.call_count, 1)
+        records = [json.loads(line) for line in (self.data/'entries'/'array-test.jsonl').read_text().splitlines()]
+        self.assertEqual([r['entry']['headword'] for r in records], [good])
+        self.assertEqual(records[0]['response_headword_index'], 0)
+        perf = json.loads((self.data/'runs'/'array-test-batch-performance.json').read_text())
+        self.assertEqual((perf['headwords'], perf['excluded_headwords'], perf['senses']), (2, 1, 1))
+        with sqlite3.connect(self.roots[0]/'batch-runner'/'array-test'/'registry.db') as db:
+            self.assertEqual(dict(db.execute("SELECT headword, processing_status FROM batch_headwords")), {good: 'generated', bad: 'excluded'})
+        build(self.data, self.root/'dictionary.db')
+        self.assertEqual(excluded_headwords(self.data, 'array-test'), {identity(bad, '', '')[0]})
+        self.assertEqual(excluded_headwords(self.data, 'other'), set())
+        self.assertNotIn(identity(bad, '', '')[0], {k[0] for k in pending_batches(self.data)})
+        self.assertNotIn(bad, [r['headword'] for r in batch_runner.progress(self.data, self.roots)['eligible']])
 
     def test_uncertain_batch_never_retries(self):
         with patch('src.multisense_run.subprocess.run', side_effect=TimeoutError('interrupted')) as call:
