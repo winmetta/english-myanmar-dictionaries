@@ -1,0 +1,1207 @@
+{
+  "batch_id": "2026-12-06-002",
+  "source": "NGSL 1.2 SFI rank",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "down",
+      "rank": 109
+    },
+    {
+      "headword": "show",
+      "rank": 110
+    },
+    {
+      "headword": "life",
+      "rank": 111
+    },
+    {
+      "headword": "man",
+      "rank": 112
+    },
+    {
+      "headword": "change",
+      "rank": 113
+    },
+    {
+      "headword": "place",
+      "rank": 114
+    },
+    {
+      "headword": "long",
+      "rank": 115
+    },
+    {
+      "headword": "between",
+      "rank": 116
+    },
+    {
+      "headword": "feel",
+      "rank": 117
+    },
+    {
+      "headword": "too",
+      "rank": 118
+    },
+    {
+      "headword": "still",
+      "rank": 119
+    },
+    {
+      "headword": "problem",
+      "rank": 120
+    },
+    {
+      "headword": "write",
+      "rank": 121
+    },
+    {
+      "headword": "same",
+      "rank": 122
+    },
+    {
+      "headword": "lot",
+      "rank": 123
+    },
+    {
+      "headword": "great",
+      "rank": 124
+    },
+    {
+      "headword": "try",
+      "rank": 125
+    },
+    {
+      "headword": "leave",
+      "rank": 126
+    },
+    {
+      "headword": "number",
+      "rank": 127
+    },
+    {
+      "headword": "both",
+      "rank": 128
+    },
+    {
+      "headword": "own",
+      "rank": 129
+    },
+    {
+      "headword": "part",
+      "rank": 130
+    },
+    {
+      "headword": "point",
+      "rank": 131
+    },
+    {
+      "headword": "little",
+      "rank": 132
+    },
+    {
+      "headword": "ask",
+      "rank": 134
+    },
+    {
+      "headword": "meet",
+      "rank": 135
+    },
+    {
+      "headword": "start",
+      "rank": 136
+    },
+    {
+      "headword": "talk",
+      "rank": 137
+    },
+    {
+      "headword": "something",
+      "rank": 138
+    },
+    {
+      "headword": "put",
+      "rank": 139
+    },
+    {
+      "headword": "another",
+      "rank": 140
+    },
+    {
+      "headword": "become",
+      "rank": 141
+    },
+    {
+      "headword": "interest",
+      "rank": 142
+    },
+    {
+      "headword": "country",
+      "rank": 143
+    },
+    {
+      "headword": "old",
+      "rank": 144
+    },
+    {
+      "headword": "each",
+      "rank": 145
+    },
+    {
+      "headword": "late",
+      "rank": 147
+    },
+    {
+      "headword": "high",
+      "rank": 148
+    },
+    {
+      "headword": "different",
+      "rank": 149
+    },
+    {
+      "headword": "off",
+      "rank": 150
+    },
+    {
+      "headword": "next",
+      "rank": 151
+    },
+    {
+      "headword": "end",
+      "rank": 152
+    },
+    {
+      "headword": "live",
+      "rank": 153
+    },
+    {
+      "headword": "why",
+      "rank": 154
+    },
+    {
+      "headword": "while",
+      "rank": 155
+    },
+    {
+      "headword": "world",
+      "rank": 156
+    },
+    {
+      "headword": "week",
+      "rank": 157
+    },
+    {
+      "headword": "play",
+      "rank": 158
+    },
+    {
+      "headword": "might",
+      "rank": 159
+    },
+    {
+      "headword": "must",
+      "rank": 160
+    },
+    {
+      "headword": "home",
+      "rank": 161
+    },
+    {
+      "headword": "never",
+      "rank": 162
+    },
+    {
+      "headword": "include",
+      "rank": 163
+    },
+    {
+      "headword": "course",
+      "rank": 164
+    },
+    {
+      "headword": "report",
+      "rank": 166
+    },
+    {
+      "headword": "group",
+      "rank": 167
+    },
+    {
+      "headword": "case",
+      "rank": 168
+    },
+    {
+      "headword": "woman",
+      "rank": 169
+    },
+    {
+      "headword": "around",
+      "rank": 170
+    },
+    {
+      "headword": "seem",
+      "rank": 173
+    },
+    {
+      "headword": "let",
+      "rank": 174
+    },
+    {
+      "headword": "again",
+      "rank": 175
+    },
+    {
+      "headword": "kind",
+      "rank": 176
+    },
+    {
+      "headword": "keep",
+      "rank": 177
+    },
+    {
+      "headword": "hear",
+      "rank": 178
+    },
+    {
+      "headword": "system",
+      "rank": 179
+    },
+    {
+      "headword": "every",
+      "rank": 180
+    },
+    {
+      "headword": "question",
+      "rank": 181
+    },
+    {
+      "headword": "during",
+      "rank": 182
+    },
+    {
+      "headword": "always",
+      "rank": 183
+    },
+    {
+      "headword": "big",
+      "rank": 184
+    },
+    {
+      "headword": "set",
+      "rank": 185
+    },
+    {
+      "headword": "small",
+      "rank": 186
+    },
+    {
+      "headword": "study",
+      "rank": 187
+    },
+    {
+      "headword": "follow",
+      "rank": 188
+    },
+    {
+      "headword": "begin",
+      "rank": 189
+    },
+    {
+      "headword": "important",
+      "rank": 190
+    },
+    {
+      "headword": "since",
+      "rank": 191
+    },
+    {
+      "headword": "under",
+      "rank": 193
+    },
+    {
+      "headword": "turn",
+      "rank": 194
+    },
+    {
+      "headword": "few",
+      "rank": 195
+    },
+    {
+      "headword": "bring",
+      "rank": 196
+    },
+    {
+      "headword": "early",
+      "rank": 197
+    },
+    {
+      "headword": "hand",
+      "rank": 198
+    },
+    {
+      "headword": "state",
+      "rank": 199
+    },
+    {
+      "headword": "move",
+      "rank": 200
+    },
+    {
+      "headword": "fact",
+      "rank": 202
+    },
+    {
+      "headword": "however",
+      "rank": 203
+    },
+    {
+      "headword": "area",
+      "rank": 204
+    },
+    {
+      "headword": "provide",
+      "rank": 205
+    },
+    {
+      "headword": "read",
+      "rank": 207
+    },
+    {
+      "headword": "month",
+      "rank": 209
+    },
+    {
+      "headword": "large",
+      "rank": 210
+    },
+    {
+      "headword": "business",
+      "rank": 211
+    },
+    {
+      "headword": "without",
+      "rank": 212
+    },
+    {
+      "headword": "information",
+      "rank": 213
+    },
+    {
+      "headword": "open",
+      "rank": 214
+    },
+    {
+      "headword": "order",
+      "rank": 215
+    },
+    {
+      "headword": "government",
+      "rank": 216
+    },
+    {
+      "headword": "word",
+      "rank": 217
+    },
+    {
+      "headword": "issue",
+      "rank": 218
+    },
+    {
+      "headword": "pay",
+      "rank": 220
+    },
+    {
+      "headword": "build",
+      "rank": 221
+    },
+    {
+      "headword": "hold",
+      "rank": 222
+    },
+    {
+      "headword": "service",
+      "rank": 223
+    },
+    {
+      "headword": "against",
+      "rank": 224
+    },
+    {
+      "headword": "believe",
+      "rank": 225
+    },
+    {
+      "headword": "second",
+      "rank": 226
+    },
+    {
+      "headword": "though",
+      "rank": 227
+    },
+    {
+      "headword": "increase",
+      "rank": 230
+    },
+    {
+      "headword": "job",
+      "rank": 231
+    },
+    {
+      "headword": "plan",
+      "rank": 232
+    },
+    {
+      "headword": "result",
+      "rank": 233
+    },
+    {
+      "headword": "away",
+      "rank": 234
+    },
+    {
+      "headword": "example",
+      "rank": 235
+    },
+    {
+      "headword": "happen",
+      "rank": 236
+    },
+    {
+      "headword": "offer",
+      "rank": 237
+    },
+    {
+      "headword": "young",
+      "rank": 238
+    },
+    {
+      "headword": "close",
+      "rank": 239
+    },
+    {
+      "headword": "program",
+      "rank": 240
+    },
+    {
+      "headword": "lead",
+      "rank": 241
+    },
+    {
+      "headword": "understand",
+      "rank": 243
+    },
+    {
+      "headword": "far",
+      "rank": 245
+    },
+    {
+      "headword": "today",
+      "rank": 246
+    },
+    {
+      "headword": "hour",
+      "rank": 247
+    },
+    {
+      "headword": "student",
+      "rank": 248
+    },
+    {
+      "headword": "face",
+      "rank": 249
+    },
+    {
+      "headword": "hope",
+      "rank": 250
+    },
+    {
+      "headword": "idea",
+      "rank": 251
+    },
+    {
+      "headword": "cost",
+      "rank": 252
+    },
+    {
+      "headword": "less",
+      "rank": 253
+    },
+    {
+      "headword": "until",
+      "rank": 255
+    },
+    {
+      "headword": "reason",
+      "rank": 256
+    },
+    {
+      "headword": "form",
+      "rank": 257
+    },
+    {
+      "headword": "spend",
+      "rank": 258
+    },
+    {
+      "headword": "head",
+      "rank": 259
+    },
+    {
+      "headword": "learn",
+      "rank": 261
+    },
+    {
+      "headword": "level",
+      "rank": 262
+    },
+    {
+      "headword": "person",
+      "rank": 263
+    },
+    {
+      "headword": "experience",
+      "rank": 264
+    },
+    {
+      "headword": "once",
+      "rank": 265
+    },
+    {
+      "headword": "member",
+      "rank": 266
+    },
+    {
+      "headword": "enough",
+      "rank": 267
+    },
+    {
+      "headword": "city",
+      "rank": 269
+    },
+    {
+      "headword": "able",
+      "rank": 271
+    },
+    {
+      "headword": "support",
+      "rank": 272
+    },
+    {
+      "headword": "whether",
+      "rank": 273
+    },
+    {
+      "headword": "line",
+      "rank": 274
+    },
+    {
+      "headword": "present",
+      "rank": 275
+    },
+    {
+      "headword": "side",
+      "rank": 276
+    },
+    {
+      "headword": "quite",
+      "rank": 277
+    },
+    {
+      "headword": "although",
+      "rank": 278
+    },
+    {
+      "headword": "sure",
+      "rank": 279
+    },
+    {
+      "headword": "term",
+      "rank": 280
+    },
+    {
+      "headword": "least",
+      "rank": 281
+    },
+    {
+      "headword": "age",
+      "rank": 282
+    },
+    {
+      "headword": "low",
+      "rank": 283
+    },
+    {
+      "headword": "speak",
+      "rank": 284
+    },
+    {
+      "headword": "within",
+      "rank": 285
+    },
+    {
+      "headword": "process",
+      "rank": 286
+    },
+    {
+      "headword": "public",
+      "rank": 287
+    },
+    {
+      "headword": "often",
+      "rank": 288
+    },
+    {
+      "headword": "possible",
+      "rank": 290
+    },
+    {
+      "headword": "actually",
+      "rank": 291
+    },
+    {
+      "headword": "rather",
+      "rank": 292
+    },
+    {
+      "headword": "view",
+      "rank": 293
+    },
+    {
+      "headword": "together",
+      "rank": 294
+    },
+    {
+      "headword": "consider",
+      "rank": 295
+    },
+    {
+      "headword": "price",
+      "rank": 296
+    },
+    {
+      "headword": "parent",
+      "rank": 297
+    },
+    {
+      "headword": "hard",
+      "rank": 298
+    },
+    {
+      "headword": "party",
+      "rank": 299
+    },
+    {
+      "headword": "local",
+      "rank": 300
+    },
+    {
+      "headword": "control",
+      "rank": 301
+    },
+    {
+      "headword": "already",
+      "rank": 302
+    },
+    {
+      "headword": "concern",
+      "rank": 303
+    },
+    {
+      "headword": "product",
+      "rank": 304
+    },
+    {
+      "headword": "lose",
+      "rank": 305
+    },
+    {
+      "headword": "story",
+      "rank": 306
+    },
+    {
+      "headword": "almost",
+      "rank": 307
+    },
+    {
+      "headword": "continue",
+      "rank": 308
+    },
+    {
+      "headword": "stand",
+      "rank": 309
+    },
+    {
+      "headword": "whole",
+      "rank": 310
+    },
+    {
+      "headword": "yet",
+      "rank": 311
+    },
+    {
+      "headword": "rate",
+      "rank": 312
+    },
+    {
+      "headword": "care",
+      "rank": 313
+    },
+    {
+      "headword": "expect",
+      "rank": 314
+    },
+    {
+      "headword": "effect",
+      "rank": 315
+    },
+    {
+      "headword": "sort",
+      "rank": 316
+    },
+    {
+      "headword": "ever",
+      "rank": 317
+    },
+    {
+      "headword": "anything",
+      "rank": 318
+    },
+    {
+      "headword": "cause",
+      "rank": 319
+    },
+    {
+      "headword": "fall",
+      "rank": 320
+    },
+    {
+      "headword": "deal",
+      "rank": 321
+    },
+    {
+      "headword": "send",
+      "rank": 323
+    },
+    {
+      "headword": "allow",
+      "rank": 324
+    },
+    {
+      "headword": "soon",
+      "rank": 325
+    },
+    {
+      "headword": "watch",
+      "rank": 326
+    },
+    {
+      "headword": "base",
+      "rank": 327
+    },
+    {
+      "headword": "probably",
+      "rank": 328
+    },
+    {
+      "headword": "suggest",
+      "rank": 329
+    },
+    {
+      "headword": "past",
+      "rank": 330
+    },
+    {
+      "headword": "power",
+      "rank": 331
+    },
+    {
+      "headword": "test",
+      "rank": 332
+    },
+    {
+      "headword": "visit",
+      "rank": 333
+    },
+    {
+      "headword": "center",
+      "rank": 334
+    },
+    {
+      "headword": "grow",
+      "rank": 335
+    },
+    {
+      "headword": "nothing",
+      "rank": 336
+    },
+    {
+      "headword": "return",
+      "rank": 337
+    },
+    {
+      "headword": "walk",
+      "rank": 339
+    },
+    {
+      "headword": "matter",
+      "rank": 340
+    },
+    {
+      "headword": "mind",
+      "rank": 341
+    },
+    {
+      "headword": "value",
+      "rank": 342
+    },
+    {
+      "headword": "office",
+      "rank": 343
+    },
+    {
+      "headword": "record",
+      "rank": 344
+    },
+    {
+      "headword": "stay",
+      "rank": 345
+    },
+    {
+      "headword": "force",
+      "rank": 346
+    },
+    {
+      "headword": "stop",
+      "rank": 347
+    },
+    {
+      "headword": "several",
+      "rank": 348
+    },
+    {
+      "headword": "light",
+      "rank": 349
+    },
+    {
+      "headword": "develop",
+      "rank": 350
+    },
+    {
+      "headword": "remember",
+      "rank": 351
+    },
+    {
+      "headword": "bit",
+      "rank": 352
+    },
+    {
+      "headword": "share",
+      "rank": 353
+    },
+    {
+      "headword": "real",
+      "rank": 354
+    },
+    {
+      "headword": "answer",
+      "rank": 355
+    },
+    {
+      "headword": "sit",
+      "rank": 356
+    },
+    {
+      "headword": "figure",
+      "rank": 357
+    },
+    {
+      "headword": "letter",
+      "rank": 358
+    },
+    {
+      "headword": "decide",
+      "rank": 359
+    },
+    {
+      "headword": "language",
+      "rank": 360
+    },
+    {
+      "headword": "subject",
+      "rank": 361
+    },
+    {
+      "headword": "class",
+      "rank": 362
+    },
+    {
+      "headword": "development",
+      "rank": 363
+    },
+    {
+      "headword": "town",
+      "rank": 364
+    },
+    {
+      "headword": "half",
+      "rank": 365
+    },
+    {
+      "headword": "minute",
+      "rank": 366
+    },
+    {
+      "headword": "break",
+      "rank": 368
+    },
+    {
+      "headword": "clear",
+      "rank": 369
+    },
+    {
+      "headword": "future",
+      "rank": 370
+    },
+    {
+      "headword": "either",
+      "rank": 371
+    },
+    {
+      "headword": "ago",
+      "rank": 372
+    },
+    {
+      "headword": "per",
+      "rank": 373
+    },
+    {
+      "headword": "remain",
+      "rank": 374
+    },
+    {
+      "headword": "top",
+      "rank": 375
+    },
+    {
+      "headword": "among",
+      "rank": 376
+    },
+    {
+      "headword": "win",
+      "rank": 377
+    },
+    {
+      "headword": "color",
+      "rank": 378
+    },
+    {
+      "headword": "involve",
+      "rank": 379
+    },
+    {
+      "headword": "reach",
+      "rank": 380
+    },
+    {
+      "headword": "social",
+      "rank": 381
+    },
+    {
+      "headword": "period",
+      "rank": 382
+    },
+    {
+      "headword": "across",
+      "rank": 383
+    },
+    {
+      "headword": "note",
+      "rank": 384
+    },
+    {
+      "headword": "history",
+      "rank": 385
+    },
+    {
+      "headword": "create",
+      "rank": 386
+    },
+    {
+      "headword": "drive",
+      "rank": 387
+    },
+    {
+      "headword": "along",
+      "rank": 388
+    },
+    {
+      "headword": "type",
+      "rank": 389
+    },
+    {
+      "headword": "sound",
+      "rank": 390
+    },
+    {
+      "headword": "eye",
+      "rank": 391
+    },
+    {
+      "headword": "music",
+      "rank": 392
+    },
+    {
+      "headword": "game",
+      "rank": 393
+    },
+    {
+      "headword": "political",
+      "rank": 394
+    },
+    {
+      "headword": "free",
+      "rank": 395
+    },
+    {
+      "headword": "receive",
+      "rank": 396
+    },
+    {
+      "headword": "moment",
+      "rank": 397
+    },
+    {
+      "headword": "sale",
+      "rank": 398
+    },
+    {
+      "headword": "policy",
+      "rank": 399
+    },
+    {
+      "headword": "further",
+      "rank": 400
+    },
+    {
+      "headword": "body",
+      "rank": 401
+    },
+    {
+      "headword": "require",
+      "rank": 402
+    },
+    {
+      "headword": "wait",
+      "rank": 403
+    },
+    {
+      "headword": "general",
+      "rank": 404
+    },
+    {
+      "headword": "appear",
+      "rank": 405
+    },
+    {
+      "headword": "toward",
+      "rank": 406
+    },
+    {
+      "headword": "team",
+      "rank": 407
+    },
+    {
+      "headword": "easy",
+      "rank": 408
+    },
+    {
+      "headword": "individual",
+      "rank": 409
+    },
+    {
+      "headword": "full",
+      "rank": 410
+    },
+    {
+      "headword": "black",
+      "rank": 411
+    },
+    {
+      "headword": "sense",
+      "rank": 412
+    },
+    {
+      "headword": "perhaps",
+      "rank": 413
+    },
+    {
+      "headword": "add",
+      "rank": 414
+    },
+    {
+      "headword": "rule",
+      "rank": 415
+    },
+    {
+      "headword": "pass",
+      "rank": 416
+    },
+    {
+      "headword": "produce",
+      "rank": 417
+    },
+    {
+      "headword": "sell",
+      "rank": 418
+    },
+    {
+      "headword": "short",
+      "rank": 419
+    },
+    {
+      "headword": "agree",
+      "rank": 420
+    },
+    {
+      "headword": "law",
+      "rank": 421
+    },
+    {
+      "headword": "everything",
+      "rank": 422
+    },
+    {
+      "headword": "research",
+      "rank": 423
+    },
+    {
+      "headword": "cover",
+      "rank": 424
+    },
+    {
+      "headword": "paper",
+      "rank": 425
+    },
+    {
+      "headword": "position",
+      "rank": 426
+    },
+    {
+      "headword": "near",
+      "rank": 427
+    },
+    {
+      "headword": "human",
+      "rank": 428
+    },
+    {
+      "headword": "computer",
+      "rank": 429
+    },
+    {
+      "headword": "situation",
+      "rank": 430
+    }
+  ]
+}
