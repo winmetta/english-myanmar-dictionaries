@@ -193,6 +193,18 @@ printf "%s\n" "$batch_id"
 ```
 
 `data/selections/<batch-id>.json` records the reserved headwords and ranks.
+
+Selection has two tiers. Tier 1 is NGSL rank order. When no NGSL headword is
+left, tier 2 takes Ornagai V2 headwords that exactly match an English
+Wiktionary headword, in alphabetical order (casefold, then exact spelling).
+Only headwords are used, never Ornagai definitions. A batch draws from one tier
+only and never mixes them; `select` stops with an error if the current tier has
+fewer headwords than `--count`. A tier-2 selection records `tier: ornagai`, the
+Ornagai file checksum and each word's alphabetical position. The pool includes
+rare words, inflections and some phrases: source membership says nothing about
+how common or useful a word is. There is no tier 3: the remaining English
+Wiktionary headwords are deliberately not selectable. `status` shows the
+eligible count for each tier and `generated_all_tiers`.
 IDs are assigned automatically from the local date and a sequence number.
 Prepare the headword-only batch, then run it only after checking the account,
 service, model, quota, cost and required approvals:

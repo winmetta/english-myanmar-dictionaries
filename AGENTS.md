@@ -66,6 +66,9 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
 
 ## Tracking headword and sense progress
 
+- Selection uses NGSL rank first, then Ornagai headwords with an exact Wiktionary
+  match in alphabetical order (tier 2), one tier per batch. There is no tier 3:
+  do not add the full Wiktionary list without the user's decision. See README.
 - The source pool is `data/candidates/`: the dated compressed Wiktionary
   English headword list, Ornagai candidates and ranked NGSL 1.2 headwords.
   NGSL is CC BY-SA 4.0; retain its attribution and terms. Preserve source and

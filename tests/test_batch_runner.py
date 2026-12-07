@@ -28,6 +28,9 @@ class BatchRunnerTests(unittest.TestCase):
         self.patch = patch('src.batch_runner.source_words', return_value=(self.records, {r['headword'] for r in self.records}))
         self.patch.start()
         self.addCleanup(self.patch.stop)
+        self.ornagai = patch('src.batch_runner.ornagai_words', return_value=([], 'fixture'))
+        self.ornagai.start()
+        self.addCleanup(self.ornagai.stop)
 
     def test_selection_excludes_archived_pending_requests_and_reservations(self):
         (self.data/'entries'/'old.jsonl').write_text(json.dumps({'request':{'prompt':make_prompt('one','noun','number')}})+'\n')
@@ -39,6 +42,27 @@ class BatchRunnerTests(unittest.TestCase):
         self.assertEqual(batch_runner.progress(self.data,self.roots)['eligible_headwords'], 0)
         with self.assertRaises(ValueError):
             batch_runner.select(self.data,self.roots,'other',1)
+
+    def test_tier_two_draws_alphabetically_after_ngsl_and_skips_processed(self):
+        pool = [{'headword': w, 'ornagai_position': i} for i, w in enumerate(('apple', 'Banana', 'cherry', 'date'), 1)]
+        (self.data/'entries'/'old.jsonl').write_text(json.dumps({'request': {'prompt': make_prompt('Banana', 'noun', 'fruit')}}) + '\n')
+        with patch('src.batch_runner.ornagai_words', return_value=(pool, 'hash2')):
+            # NGSL still has words: tier 2 is not used yet.
+            first = batch_runner.select(self.data, self.roots, 'first', 4)
+            self.assertEqual(json.loads(first.read_text())['source'], 'NGSL 1.2 SFI rank')
+            self.assertEqual(batch_runner.progress(self.data, self.roots)['eligible_by_tier']['ornagai'], 3)
+            self.records.clear()
+            second = batch_runner.select(self.data, self.roots, 'second', 2)
+            content = json.loads(second.read_text())
+            self.assertEqual(content['tier'], 'ornagai')
+            self.assertEqual([r['headword'] for r in content['headwords']], ['apple', 'cherry'])
+            with patch('src.batch_runner.resolve', return_value=({}, {}, {'apple', 'Banana', 'cherry', 'date'}, set())):
+                batch = json.loads(batch_runner.make_batch(self.data, self.roots, 'second').read_text())
+            self.assertEqual((batch['tier'], batch['request_mode']), ('ornagai', 'headword_array_v1'))
+            third = batch_runner.select(self.data, self.roots, 'third', 1)
+            self.assertEqual([r['headword'] for r in json.loads(third.read_text())['headwords']], ['date'])
+            with self.assertRaisesRegex(ValueError, 'current tier'):
+                batch_runner.select(self.data, self.roots, 'fourth', 1)
 
     def test_reviewed_senses_must_match_and_block_new_conflicts(self):
         batch_runner.select(self.data,self.roots,'next',2)
