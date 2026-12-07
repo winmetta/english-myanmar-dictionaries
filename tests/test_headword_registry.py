@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from contextlib import closing
 from pathlib import Path
-from shutil import copytree
+from baseline import copy_baseline
 from src.headword_registry import build
 from src.archive_batch import archive
 
@@ -14,7 +14,7 @@ from src.archive_batch import archive
 class RegistryTests(unittest.TestCase):
     def fixture(self, directory):
         data = Path(directory)/'data'
-        copytree('data', data)
+        copy_baseline(data)
         path = data/'candidates'/'wiktionary-en-2026-10-01.jsonl.gz'
         batch = json.loads((data/'batches'/'daily-us-001.json').read_text(encoding='utf-8'))
         words = {item['headword'] for item in batch['senses']} | {'bank', 'a non-ornagai example'}

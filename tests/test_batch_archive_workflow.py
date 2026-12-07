@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from contextlib import closing
 from pathlib import Path
-from shutil import copytree
+from baseline import copy_baseline
 
 from src.import_single import import_batch
 from src.prepare_batch import build
@@ -17,7 +17,7 @@ class BatchArchiveWorkflowTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             data = root / 'data'
-            copytree('data', data)
+            copy_baseline(data)
             sense = {'headword': 'apple', 'part_of_speech': 'noun',
                      'english_sense': 'a round fruit used in a test'}
             batch = data / 'batches' / 'archive-test.json'

@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from contextlib import closing
 from pathlib import Path
-from shutil import copytree
+from baseline import copy_baseline
 
 from src.prepare_batch import build, load_batch
 from src.prompt import make_prompt
@@ -19,7 +19,7 @@ class PrepareBatchTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             data = root/'data'
-            copytree('data', data)
+            copy_baseline(data)
             batch = {'batch_id':'wiki-only', 'senses':[
                 {'headword':'smartphone','part_of_speech':'noun','english_sense':'a mobile phone with advanced features'},
                 {'headword':'internet','part_of_speech':'noun','english_sense':'a worldwide computer network'},

@@ -4,7 +4,7 @@ import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
-from shutil import copytree
+from baseline import copy_baseline
 from types import SimpleNamespace
 from unittest.mock import patch
 
@@ -88,7 +88,7 @@ class BatchRunnerTests(unittest.TestCase):
     def create_multisense_fixture(self):
         self.patch.stop()
         data = self.root/'full-data'
-        copytree('data', data)
+        copy_baseline(data)
         selection = batch_runner.select(data, self.roots, None, 1)
         batch_id = selection.stem
         word = json.loads(selection.read_text())['headwords'][0]['headword']
@@ -169,7 +169,7 @@ class BatchRunnerTests(unittest.TestCase):
     def test_multisense_uncertain_request_is_not_retried(self):
         self.patch.stop()
         data = self.root/'full-data'
-        copytree('data', data)
+        copy_baseline(data)
         selection = batch_runner.select(data, self.roots, None, 1)
         batch_id = selection.stem
         batch_runner.make_batch(data, self.roots, batch_id)
@@ -205,7 +205,7 @@ class BatchRunnerTests(unittest.TestCase):
     def test_end_to_end_archives_without_real_gemini(self):
         self.patch.stop()
         data = self.root/'full-data'
-        copytree('data', data)
+        copy_baseline(data)
         selection_path = batch_runner.select(data, self.roots, 'runner-test', 1)
         selected = json.loads(selection_path.read_text())['headwords'][0]['headword']
         senses = self.root/'full-senses.json'
