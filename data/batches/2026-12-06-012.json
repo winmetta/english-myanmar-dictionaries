@@ -1,0 +1,4012 @@
+{
+  "batch_id": "2026-12-06-012",
+  "selection": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "daring",
+      "ornagai_position": 6624
+    },
+    {
+      "headword": "darker",
+      "ornagai_position": 6626
+    },
+    {
+      "headword": "darkest",
+      "ornagai_position": 6627
+    },
+    {
+      "headword": "dashboard",
+      "ornagai_position": 6628
+    },
+    {
+      "headword": "databases",
+      "ornagai_position": 6631
+    },
+    {
+      "headword": "dated",
+      "ornagai_position": 6633
+    },
+    {
+      "headword": "dates",
+      "ornagai_position": 6634
+    },
+    {
+      "headword": "dating",
+      "ornagai_position": 6635
+    },
+    {
+      "headword": "daughter-in-law",
+      "ornagai_position": 6637
+    },
+    {
+      "headword": "daughters",
+      "ornagai_position": 6638
+    },
+    {
+      "headword": "dawn",
+      "ornagai_position": 6639
+    },
+    {
+      "headword": "dawns",
+      "ornagai_position": 6640
+    },
+    {
+      "headword": "days",
+      "ornagai_position": 6642
+    },
+    {
+      "headword": "de jure",
+      "ornagai_position": 6643
+    },
+    {
+      "headword": "de luxe",
+      "ornagai_position": 6644
+    },
+    {
+      "headword": "de rigueur",
+      "ornagai_position": 6645
+    },
+    {
+      "headword": "de-ice",
+      "ornagai_position": 6646
+    },
+    {
+      "headword": "de-icer",
+      "ornagai_position": 6647
+    },
+    {
+      "headword": "deader",
+      "ornagai_position": 6649
+    },
+    {
+      "headword": "deadest",
+      "ornagai_position": 6650
+    },
+    {
+      "headword": "deaf",
+      "ornagai_position": 6651
+    },
+    {
+      "headword": "deafer",
+      "ornagai_position": 6652
+    },
+    {
+      "headword": "deafest",
+      "ornagai_position": 6653
+    },
+    {
+      "headword": "dealers",
+      "ornagai_position": 6656
+    },
+    {
+      "headword": "dealing",
+      "ornagai_position": 6657
+    },
+    {
+      "headword": "deals",
+      "ornagai_position": 6658
+    },
+    {
+      "headword": "dealt",
+      "ornagai_position": 6659
+    },
+    {
+      "headword": "dean",
+      "ornagai_position": 6660
+    },
+    {
+      "headword": "deans",
+      "ornagai_position": 6661
+    },
+    {
+      "headword": "dearer",
+      "ornagai_position": 6663
+    },
+    {
+      "headword": "dearest",
+      "ornagai_position": 6664
+    },
+    {
+      "headword": "deaths",
+      "ornagai_position": 6666
+    },
+    {
+      "headword": "debatable",
+      "ornagai_position": 6667
+    },
+    {
+      "headword": "debated",
+      "ornagai_position": 6669
+    },
+    {
+      "headword": "debater",
+      "ornagai_position": 6670
+    },
+    {
+      "headword": "debates",
+      "ornagai_position": 6671
+    },
+    {
+      "headword": "debating",
+      "ornagai_position": 6672
+    },
+    {
+      "headword": "debauch",
+      "ornagai_position": 6673
+    },
+    {
+      "headword": "debauched",
+      "ornagai_position": 6674
+    },
+    {
+      "headword": "debauchee",
+      "ornagai_position": 6675
+    },
+    {
+      "headword": "debauchery",
+      "ornagai_position": 6676
+    },
+    {
+      "headword": "debenture",
+      "ornagai_position": 6677
+    },
+    {
+      "headword": "debilitate",
+      "ornagai_position": 6678
+    },
+    {
+      "headword": "debility",
+      "ornagai_position": 6679
+    },
+    {
+      "headword": "debit",
+      "ornagai_position": 6680
+    },
+    {
+      "headword": "debonair",
+      "ornagai_position": 6681
+    },
+    {
+      "headword": "debrief",
+      "ornagai_position": 6682
+    },
+    {
+      "headword": "debriefing",
+      "ornagai_position": 6683
+    },
+    {
+      "headword": "debris",
+      "ornagai_position": 6684
+    },
+    {
+      "headword": "debt of honour",
+      "ornagai_position": 6686
+    },
+    {
+      "headword": "debtor",
+      "ornagai_position": 6687
+    },
+    {
+      "headword": "debtors",
+      "ornagai_position": 6688
+    },
+    {
+      "headword": "debts",
+      "ornagai_position": 6689
+    },
+    {
+      "headword": "debug",
+      "ornagai_position": 6690
+    },
+    {
+      "headword": "debunk",
+      "ornagai_position": 6691
+    },
+    {
+      "headword": "debut",
+      "ornagai_position": 6692
+    },
+    {
+      "headword": "debutante",
+      "ornagai_position": 6693
+    },
+    {
+      "headword": "debuts",
+      "ornagai_position": 6694
+    },
+    {
+      "headword": "Dec",
+      "ornagai_position": 6695
+    },
+    {
+      "headword": "deca",
+      "ornagai_position": 6696
+    },
+    {
+      "headword": "decadence",
+      "ornagai_position": 6698
+    },
+    {
+      "headword": "decadent",
+      "ornagai_position": 6699
+    },
+    {
+      "headword": "decades",
+      "ornagai_position": 6700
+    },
+    {
+      "headword": "decaffeinated",
+      "ornagai_position": 6701
+    },
+    {
+      "headword": "decamp",
+      "ornagai_position": 6702
+    },
+    {
+      "headword": "decant",
+      "ornagai_position": 6703
+    },
+    {
+      "headword": "decanter",
+      "ornagai_position": 6704
+    },
+    {
+      "headword": "decanters",
+      "ornagai_position": 6705
+    },
+    {
+      "headword": "decapitate",
+      "ornagai_position": 6706
+    },
+    {
+      "headword": "decapitation",
+      "ornagai_position": 6707
+    },
+    {
+      "headword": "decathlete",
+      "ornagai_position": 6708
+    },
+    {
+      "headword": "decathlon",
+      "ornagai_position": 6709
+    },
+    {
+      "headword": "decay",
+      "ornagai_position": 6710
+    },
+    {
+      "headword": "decayed",
+      "ornagai_position": 6711
+    },
+    {
+      "headword": "decaying",
+      "ornagai_position": 6712
+    },
+    {
+      "headword": "decays",
+      "ornagai_position": 6713
+    },
+    {
+      "headword": "decease",
+      "ornagai_position": 6714
+    },
+    {
+      "headword": "deceased",
+      "ornagai_position": 6715
+    },
+    {
+      "headword": "deceit",
+      "ornagai_position": 6716
+    },
+    {
+      "headword": "deceitful",
+      "ornagai_position": 6717
+    },
+    {
+      "headword": "deceive",
+      "ornagai_position": 6718
+    },
+    {
+      "headword": "decelerate",
+      "ornagai_position": 6719
+    },
+    {
+      "headword": "December",
+      "ornagai_position": 6720
+    },
+    {
+      "headword": "decency",
+      "ornagai_position": 6721
+    },
+    {
+      "headword": "decent",
+      "ornagai_position": 6722
+    },
+    {
+      "headword": "decently",
+      "ornagai_position": 6723
+    },
+    {
+      "headword": "decentralize",
+      "ornagai_position": 6724
+    },
+    {
+      "headword": "deception",
+      "ornagai_position": 6725
+    },
+    {
+      "headword": "deceptions",
+      "ornagai_position": 6726
+    },
+    {
+      "headword": "deceptive",
+      "ornagai_position": 6727
+    },
+    {
+      "headword": "deceptively",
+      "ornagai_position": 6728
+    },
+    {
+      "headword": "decibel",
+      "ornagai_position": 6729
+    },
+    {
+      "headword": "decided",
+      "ornagai_position": 6731
+    },
+    {
+      "headword": "decidedly",
+      "ornagai_position": 6732
+    },
+    {
+      "headword": "decider",
+      "ornagai_position": 6733
+    },
+    {
+      "headword": "decides",
+      "ornagai_position": 6734
+    },
+    {
+      "headword": "deciding",
+      "ornagai_position": 6735
+    },
+    {
+      "headword": "deciduous",
+      "ornagai_position": 6736
+    },
+    {
+      "headword": "decilitre",
+      "ornagai_position": 6737
+    },
+    {
+      "headword": "decimal",
+      "ornagai_position": 6738
+    },
+    {
+      "headword": "decimal fraction",
+      "ornagai_position": 6739
+    },
+    {
+      "headword": "decimal point",
+      "ornagai_position": 6740
+    },
+    {
+      "headword": "decimalize",
+      "ornagai_position": 6741
+    },
+    {
+      "headword": "decimate",
+      "ornagai_position": 6742
+    },
+    {
+      "headword": "decimation",
+      "ornagai_position": 6743
+    },
+    {
+      "headword": "decimetre",
+      "ornagai_position": 6744
+    },
+    {
+      "headword": "decipher",
+      "ornagai_position": 6745
+    },
+    {
+      "headword": "decisions",
+      "ornagai_position": 6747
+    },
+    {
+      "headword": "decisive",
+      "ornagai_position": 6748
+    },
+    {
+      "headword": "decisively",
+      "ornagai_position": 6749
+    },
+    {
+      "headword": "deck",
+      "ornagai_position": 6750
+    },
+    {
+      "headword": "deck-chair",
+      "ornagai_position": 6751
+    },
+    {
+      "headword": "decker",
+      "ornagai_position": 6752
+    },
+    {
+      "headword": "declaim",
+      "ornagai_position": 6753
+    },
+    {
+      "headword": "declamation",
+      "ornagai_position": 6754
+    },
+    {
+      "headword": "declamatory",
+      "ornagai_position": 6755
+    },
+    {
+      "headword": "declaration",
+      "ornagai_position": 6756
+    },
+    {
+      "headword": "declared",
+      "ornagai_position": 6758
+    },
+    {
+      "headword": "declares",
+      "ornagai_position": 6759
+    },
+    {
+      "headword": "declaring",
+      "ornagai_position": 6760
+    },
+    {
+      "headword": "declassify",
+      "ornagai_position": 6761
+    },
+    {
+      "headword": "declined",
+      "ornagai_position": 6763
+    },
+    {
+      "headword": "declines",
+      "ornagai_position": 6764
+    },
+    {
+      "headword": "declining",
+      "ornagai_position": 6765
+    },
+    {
+      "headword": "decode",
+      "ornagai_position": 6766
+    },
+    {
+      "headword": "decoder",
+      "ornagai_position": 6767
+    },
+    {
+      "headword": "decolonize",
+      "ornagai_position": 6768
+    },
+    {
+      "headword": "decorate",
+      "ornagai_position": 6769
+    },
+    {
+      "headword": "decorated",
+      "ornagai_position": 6770
+    },
+    {
+      "headword": "decorates",
+      "ornagai_position": 6771
+    },
+    {
+      "headword": "decorating",
+      "ornagai_position": 6772
+    },
+    {
+      "headword": "decoration",
+      "ornagai_position": 6773
+    },
+    {
+      "headword": "decorations",
+      "ornagai_position": 6774
+    },
+    {
+      "headword": "decorative",
+      "ornagai_position": 6775
+    },
+    {
+      "headword": "decreased",
+      "ornagai_position": 6777
+    },
+    {
+      "headword": "decreases",
+      "ornagai_position": 6778
+    },
+    {
+      "headword": "decreasing",
+      "ornagai_position": 6779
+    },
+    {
+      "headword": "decree",
+      "ornagai_position": 6780
+    },
+    {
+      "headword": "decrees",
+      "ornagai_position": 6781
+    },
+    {
+      "headword": "dedicated",
+      "ornagai_position": 6783
+    },
+    {
+      "headword": "dedicates",
+      "ornagai_position": 6784
+    },
+    {
+      "headword": "dedicating",
+      "ornagai_position": 6785
+    },
+    {
+      "headword": "deeper",
+      "ornagai_position": 6787
+    },
+    {
+      "headword": "deepest",
+      "ornagai_position": 6788
+    },
+    {
+      "headword": "deer",
+      "ornagai_position": 6790
+    },
+    {
+      "headword": "default",
+      "ornagai_position": 6791
+    },
+    {
+      "headword": "defaults",
+      "ornagai_position": 6792
+    },
+    {
+      "headword": "defeated",
+      "ornagai_position": 6794
+    },
+    {
+      "headword": "defeating",
+      "ornagai_position": 6795
+    },
+    {
+      "headword": "defeats",
+      "ornagai_position": 6796
+    },
+    {
+      "headword": "defence",
+      "ornagai_position": 6797
+    },
+    {
+      "headword": "defenceless",
+      "ornagai_position": 6798
+    },
+    {
+      "headword": "defences",
+      "ornagai_position": 6799
+    },
+    {
+      "headword": "defendant",
+      "ornagai_position": 6801
+    },
+    {
+      "headword": "defendants",
+      "ornagai_position": 6802
+    },
+    {
+      "headword": "defended",
+      "ornagai_position": 6803
+    },
+    {
+      "headword": "defending",
+      "ornagai_position": 6804
+    },
+    {
+      "headword": "defends",
+      "ornagai_position": 6805
+    },
+    {
+      "headword": "defenses",
+      "ornagai_position": 6807
+    },
+    {
+      "headword": "defiant",
+      "ornagai_position": 6808
+    },
+    {
+      "headword": "deficits",
+      "ornagai_position": 6810
+    },
+    {
+      "headword": "defined",
+      "ornagai_position": 6812
+    },
+    {
+      "headword": "defines",
+      "ornagai_position": 6813
+    },
+    {
+      "headword": "defining",
+      "ornagai_position": 6814
+    },
+    {
+      "headword": "definite",
+      "ornagai_position": 6815
+    },
+    {
+      "headword": "definitions",
+      "ornagai_position": 6818
+    },
+    {
+      "headword": "deflection",
+      "ornagai_position": 6819
+    },
+    {
+      "headword": "deflower",
+      "ornagai_position": 6820
+    },
+    {
+      "headword": "defraud",
+      "ornagai_position": 6821
+    },
+    {
+      "headword": "defrost",
+      "ornagai_position": 6822
+    },
+    {
+      "headword": "defunct",
+      "ornagai_position": 6823
+    },
+    {
+      "headword": "defuse",
+      "ornagai_position": 6824
+    },
+    {
+      "headword": "defy",
+      "ornagai_position": 6825
+    },
+    {
+      "headword": "deg",
+      "ornagai_position": 6826
+    },
+    {
+      "headword": "degenerate",
+      "ornagai_position": 6827
+    },
+    {
+      "headword": "degeneration",
+      "ornagai_position": 6828
+    },
+    {
+      "headword": "degenerative",
+      "ornagai_position": 6829
+    },
+    {
+      "headword": "degradation",
+      "ornagai_position": 6830
+    },
+    {
+      "headword": "degrade",
+      "ornagai_position": 6831
+    },
+    {
+      "headword": "degrading",
+      "ornagai_position": 6832
+    },
+    {
+      "headword": "degrees",
+      "ornagai_position": 6834
+    },
+    {
+      "headword": "dehumanize",
+      "ornagai_position": 6835
+    },
+    {
+      "headword": "dehydrate",
+      "ornagai_position": 6836
+    },
+    {
+      "headword": "dehydration",
+      "ornagai_position": 6837
+    },
+    {
+      "headword": "deification",
+      "ornagai_position": 6838
+    },
+    {
+      "headword": "deify",
+      "ornagai_position": 6839
+    },
+    {
+      "headword": "deign",
+      "ornagai_position": 6840
+    },
+    {
+      "headword": "deity",
+      "ornagai_position": 6841
+    },
+    {
+      "headword": "dejected",
+      "ornagai_position": 6842
+    },
+    {
+      "headword": "dejection",
+      "ornagai_position": 6843
+    },
+    {
+      "headword": "dekko",
+      "ornagai_position": 6844
+    },
+    {
+      "headword": "delayed",
+      "ornagai_position": 6846
+    },
+    {
+      "headword": "delaying",
+      "ornagai_position": 6847
+    },
+    {
+      "headword": "delays",
+      "ornagai_position": 6848
+    },
+    {
+      "headword": "delectable",
+      "ornagai_position": 6849
+    },
+    {
+      "headword": "delectation",
+      "ornagai_position": 6850
+    },
+    {
+      "headword": "delegate",
+      "ornagai_position": 6851
+    },
+    {
+      "headword": "delegated",
+      "ornagai_position": 6852
+    },
+    {
+      "headword": "delegates",
+      "ornagai_position": 6853
+    },
+    {
+      "headword": "delegating",
+      "ornagai_position": 6854
+    },
+    {
+      "headword": "delegation",
+      "ornagai_position": 6855
+    },
+    {
+      "headword": "delete",
+      "ornagai_position": 6856
+    },
+    {
+      "headword": "deleterious",
+      "ornagai_position": 6857
+    },
+    {
+      "headword": "deletion",
+      "ornagai_position": 6858
+    },
+    {
+      "headword": "deli",
+      "ornagai_position": 6859
+    },
+    {
+      "headword": "deliberate",
+      "ornagai_position": 6860
+    },
+    {
+      "headword": "deliberately",
+      "ornagai_position": 6861
+    },
+    {
+      "headword": "deliberation",
+      "ornagai_position": 6862
+    },
+    {
+      "headword": "delicacy",
+      "ornagai_position": 6863
+    },
+    {
+      "headword": "delicate",
+      "ornagai_position": 6864
+    },
+    {
+      "headword": "delicatessen",
+      "ornagai_position": 6865
+    },
+    {
+      "headword": "delicious",
+      "ornagai_position": 6866
+    },
+    {
+      "headword": "delight in",
+      "ornagai_position": 6868
+    },
+    {
+      "headword": "delighted",
+      "ornagai_position": 6869
+    },
+    {
+      "headword": "delightful",
+      "ornagai_position": 6870
+    },
+    {
+      "headword": "delighting",
+      "ornagai_position": 6871
+    },
+    {
+      "headword": "delights",
+      "ornagai_position": 6872
+    },
+    {
+      "headword": "delimit",
+      "ornagai_position": 6873
+    },
+    {
+      "headword": "delineate",
+      "ornagai_position": 6874
+    },
+    {
+      "headword": "delinquency",
+      "ornagai_position": 6875
+    },
+    {
+      "headword": "delinquent",
+      "ornagai_position": 6876
+    },
+    {
+      "headword": "delirious",
+      "ornagai_position": 6877
+    },
+    {
+      "headword": "delirium",
+      "ornagai_position": 6878
+    },
+    {
+      "headword": "deliverance",
+      "ornagai_position": 6880
+    },
+    {
+      "headword": "delivered",
+      "ornagai_position": 6881
+    },
+    {
+      "headword": "deliveries",
+      "ornagai_position": 6882
+    },
+    {
+      "headword": "delivering",
+      "ornagai_position": 6883
+    },
+    {
+      "headword": "delivers",
+      "ornagai_position": 6884
+    },
+    {
+      "headword": "dell",
+      "ornagai_position": 6886
+    },
+    {
+      "headword": "delphinium",
+      "ornagai_position": 6887
+    },
+    {
+      "headword": "delta",
+      "ornagai_position": 6888
+    },
+    {
+      "headword": "deltas",
+      "ornagai_position": 6889
+    },
+    {
+      "headword": "delude",
+      "ornagai_position": 6890
+    },
+    {
+      "headword": "deluge",
+      "ornagai_position": 6891
+    },
+    {
+      "headword": "delusion",
+      "ornagai_position": 6892
+    },
+    {
+      "headword": "delusive",
+      "ornagai_position": 6893
+    },
+    {
+      "headword": "delve",
+      "ornagai_position": 6894
+    },
+    {
+      "headword": "Dem",
+      "ornagai_position": 6895
+    },
+    {
+      "headword": "demagogic",
+      "ornagai_position": 6896
+    },
+    {
+      "headword": "demagogue",
+      "ornagai_position": 6897
+    },
+    {
+      "headword": "demagogy",
+      "ornagai_position": 6898
+    },
+    {
+      "headword": "demanded",
+      "ornagai_position": 6900
+    },
+    {
+      "headword": "demanding",
+      "ornagai_position": 6901
+    },
+    {
+      "headword": "demands",
+      "ornagai_position": 6902
+    },
+    {
+      "headword": "demarcate",
+      "ornagai_position": 6903
+    },
+    {
+      "headword": "demarcation",
+      "ornagai_position": 6904
+    },
+    {
+      "headword": "demise",
+      "ornagai_position": 6905
+    },
+    {
+      "headword": "demises",
+      "ornagai_position": 6906
+    },
+    {
+      "headword": "demolish",
+      "ornagai_position": 6907
+    },
+    {
+      "headword": "demonstrated",
+      "ornagai_position": 6909
+    },
+    {
+      "headword": "demonstrates",
+      "ornagai_position": 6910
+    },
+    {
+      "headword": "demonstrating",
+      "ornagai_position": 6911
+    },
+    {
+      "headword": "demonstrator",
+      "ornagai_position": 6912
+    },
+    {
+      "headword": "demonstrators",
+      "ornagai_position": 6913
+    },
+    {
+      "headword": "den",
+      "ornagai_position": 6914
+    },
+    {
+      "headword": "denial",
+      "ornagai_position": 6915
+    },
+    {
+      "headword": "denials",
+      "ornagai_position": 6916
+    },
+    {
+      "headword": "denied",
+      "ornagai_position": 6917
+    },
+    {
+      "headword": "denies",
+      "ornagai_position": 6918
+    },
+    {
+      "headword": "dens",
+      "ornagai_position": 6919
+    },
+    {
+      "headword": "dense",
+      "ornagai_position": 6920
+    },
+    {
+      "headword": "densities",
+      "ornagai_position": 6921
+    },
+    {
+      "headword": "dentist",
+      "ornagai_position": 6923
+    },
+    {
+      "headword": "dentists",
+      "ornagai_position": 6924
+    },
+    {
+      "headword": "denying",
+      "ornagai_position": 6926
+    },
+    {
+      "headword": "departments",
+      "ornagai_position": 6928
+    },
+    {
+      "headword": "departure",
+      "ornagai_position": 6929
+    },
+    {
+      "headword": "departures",
+      "ornagai_position": 6930
+    },
+    {
+      "headword": "depended",
+      "ornagai_position": 6932
+    },
+    {
+      "headword": "depending",
+      "ornagai_position": 6934
+    },
+    {
+      "headword": "depends",
+      "ornagai_position": 6935
+    },
+    {
+      "headword": "depict",
+      "ornagai_position": 6936
+    },
+    {
+      "headword": "depicted",
+      "ornagai_position": 6937
+    },
+    {
+      "headword": "depicting",
+      "ornagai_position": 6938
+    },
+    {
+      "headword": "depicts",
+      "ornagai_position": 6939
+    },
+    {
+      "headword": "depopulate",
+      "ornagai_position": 6940
+    },
+    {
+      "headword": "deport",
+      "ornagai_position": 6941
+    },
+    {
+      "headword": "deportations",
+      "ornagai_position": 6942
+    },
+    {
+      "headword": "deportment",
+      "ornagai_position": 6943
+    },
+    {
+      "headword": "depose",
+      "ornagai_position": 6944
+    },
+    {
+      "headword": "deposit account",
+      "ornagai_position": 6946
+    },
+    {
+      "headword": "deposit slip",
+      "ornagai_position": 6947
+    },
+    {
+      "headword": "deposited",
+      "ornagai_position": 6948
+    },
+    {
+      "headword": "depositing",
+      "ornagai_position": 6949
+    },
+    {
+      "headword": "deposition",
+      "ornagai_position": 6950
+    },
+    {
+      "headword": "depositions",
+      "ornagai_position": 6951
+    },
+    {
+      "headword": "depositor",
+      "ornagai_position": 6952
+    },
+    {
+      "headword": "depository",
+      "ornagai_position": 6953
+    },
+    {
+      "headword": "deposits",
+      "ornagai_position": 6954
+    },
+    {
+      "headword": "depot",
+      "ornagai_position": 6955
+    },
+    {
+      "headword": "depots",
+      "ornagai_position": 6956
+    },
+    {
+      "headword": "deprave",
+      "ornagai_position": 6957
+    },
+    {
+      "headword": "depraved",
+      "ornagai_position": 6958
+    },
+    {
+      "headword": "depravity",
+      "ornagai_position": 6959
+    },
+    {
+      "headword": "deprecate",
+      "ornagai_position": 6960
+    },
+    {
+      "headword": "deprecated",
+      "ornagai_position": 6961
+    },
+    {
+      "headword": "deprecating",
+      "ornagai_position": 6962
+    },
+    {
+      "headword": "deprecatory",
+      "ornagai_position": 6963
+    },
+    {
+      "headword": "depreciate",
+      "ornagai_position": 6964
+    },
+    {
+      "headword": "depreciation",
+      "ornagai_position": 6965
+    },
+    {
+      "headword": "depredation",
+      "ornagai_position": 6966
+    },
+    {
+      "headword": "depressed",
+      "ornagai_position": 6968
+    },
+    {
+      "headword": "depresses",
+      "ornagai_position": 6969
+    },
+    {
+      "headword": "depressing",
+      "ornagai_position": 6970
+    },
+    {
+      "headword": "depressingly",
+      "ornagai_position": 6971
+    },
+    {
+      "headword": "depressive",
+      "ornagai_position": 6973
+    },
+    {
+      "headword": "deprivation",
+      "ornagai_position": 6974
+    },
+    {
+      "headword": "deprive",
+      "ornagai_position": 6975
+    },
+    {
+      "headword": "deprived",
+      "ornagai_position": 6976
+    },
+    {
+      "headword": "deputation",
+      "ornagai_position": 6978
+    },
+    {
+      "headword": "depute",
+      "ornagai_position": 6979
+    },
+    {
+      "headword": "deputize",
+      "ornagai_position": 6980
+    },
+    {
+      "headword": "deputy",
+      "ornagai_position": 6981
+    },
+    {
+      "headword": "derail",
+      "ornagai_position": 6982
+    },
+    {
+      "headword": "deranged",
+      "ornagai_position": 6983
+    },
+    {
+      "headword": "derby",
+      "ornagai_position": 6984
+    },
+    {
+      "headword": "deregulate",
+      "ornagai_position": 6985
+    },
+    {
+      "headword": "derelict",
+      "ornagai_position": 6986
+    },
+    {
+      "headword": "dereliction",
+      "ornagai_position": 6987
+    },
+    {
+      "headword": "deride",
+      "ornagai_position": 6988
+    },
+    {
+      "headword": "derision",
+      "ornagai_position": 6989
+    },
+    {
+      "headword": "derisive",
+      "ornagai_position": 6990
+    },
+    {
+      "headword": "derisory",
+      "ornagai_position": 6991
+    },
+    {
+      "headword": "derivation",
+      "ornagai_position": 6992
+    },
+    {
+      "headword": "derivative",
+      "ornagai_position": 6993
+    },
+    {
+      "headword": "derivatives",
+      "ornagai_position": 6994
+    },
+    {
+      "headword": "derived",
+      "ornagai_position": 6996
+    },
+    {
+      "headword": "derives",
+      "ornagai_position": 6997
+    },
+    {
+      "headword": "deriving",
+      "ornagai_position": 6998
+    },
+    {
+      "headword": "derm",
+      "ornagai_position": 6999
+    },
+    {
+      "headword": "dermatitis",
+      "ornagai_position": 7000
+    },
+    {
+      "headword": "dermatologist",
+      "ornagai_position": 7001
+    },
+    {
+      "headword": "dermatology",
+      "ornagai_position": 7002
+    },
+    {
+      "headword": "derogatory",
+      "ornagai_position": 7003
+    },
+    {
+      "headword": "derrick",
+      "ornagai_position": 7004
+    },
+    {
+      "headword": "derring-do",
+      "ornagai_position": 7005
+    },
+    {
+      "headword": "derv",
+      "ornagai_position": 7006
+    },
+    {
+      "headword": "dervish",
+      "ornagai_position": 7007
+    },
+    {
+      "headword": "DES",
+      "ornagai_position": 7008
+    },
+    {
+      "headword": "desalination",
+      "ornagai_position": 7009
+    },
+    {
+      "headword": "descale",
+      "ornagai_position": 7010
+    },
+    {
+      "headword": "descant",
+      "ornagai_position": 7011
+    },
+    {
+      "headword": "descend",
+      "ornagai_position": 7012
+    },
+    {
+      "headword": "descendant",
+      "ornagai_position": 7013
+    },
+    {
+      "headword": "descent",
+      "ornagai_position": 7014
+    },
+    {
+      "headword": "described",
+      "ornagai_position": 7016
+    },
+    {
+      "headword": "describes",
+      "ornagai_position": 7017
+    },
+    {
+      "headword": "describing",
+      "ornagai_position": 7018
+    },
+    {
+      "headword": "descriptions",
+      "ornagai_position": 7020
+    },
+    {
+      "headword": "descriptive",
+      "ornagai_position": 7021
+    },
+    {
+      "headword": "desecrate",
+      "ornagai_position": 7022
+    },
+    {
+      "headword": "desecration",
+      "ornagai_position": 7023
+    },
+    {
+      "headword": "desegregate",
+      "ornagai_position": 7024
+    },
+    {
+      "headword": "deselect",
+      "ornagai_position": 7025
+    },
+    {
+      "headword": "deselection",
+      "ornagai_position": 7026
+    },
+    {
+      "headword": "deserted",
+      "ornagai_position": 7028
+    },
+    {
+      "headword": "deserter",
+      "ornagai_position": 7029
+    },
+    {
+      "headword": "deserters",
+      "ornagai_position": 7030
+    },
+    {
+      "headword": "deserting",
+      "ornagai_position": 7031
+    },
+    {
+      "headword": "deserts",
+      "ornagai_position": 7032
+    },
+    {
+      "headword": "deserved",
+      "ornagai_position": 7034
+    },
+    {
+      "headword": "deserves",
+      "ornagai_position": 7035
+    },
+    {
+      "headword": "deserving",
+      "ornagai_position": 7036
+    },
+    {
+      "headword": "designation",
+      "ornagai_position": 7038
+    },
+    {
+      "headword": "designed",
+      "ornagai_position": 7039
+    },
+    {
+      "headword": "designers",
+      "ornagai_position": 7041
+    },
+    {
+      "headword": "designing",
+      "ornagai_position": 7042
+    },
+    {
+      "headword": "designs",
+      "ornagai_position": 7043
+    },
+    {
+      "headword": "desired",
+      "ornagai_position": 7045
+    },
+    {
+      "headword": "desires",
+      "ornagai_position": 7046
+    },
+    {
+      "headword": "desiring",
+      "ornagai_position": 7047
+    },
+    {
+      "headword": "desks",
+      "ornagai_position": 7049
+    },
+    {
+      "headword": "despair",
+      "ornagai_position": 7050
+    },
+    {
+      "headword": "desperate",
+      "ornagai_position": 7051
+    },
+    {
+      "headword": "desperately",
+      "ornagai_position": 7052
+    },
+    {
+      "headword": "destiny",
+      "ornagai_position": 7054
+    },
+    {
+      "headword": "destroyed",
+      "ornagai_position": 7056
+    },
+    {
+      "headword": "destroyer",
+      "ornagai_position": 7057
+    },
+    {
+      "headword": "destroyers",
+      "ornagai_position": 7058
+    },
+    {
+      "headword": "destroying",
+      "ornagai_position": 7059
+    },
+    {
+      "headword": "destroys",
+      "ornagai_position": 7060
+    },
+    {
+      "headword": "detachment",
+      "ornagai_position": 7062
+    },
+    {
+      "headword": "detachments",
+      "ornagai_position": 7063
+    },
+    {
+      "headword": "detailed",
+      "ornagai_position": 7065
+    },
+    {
+      "headword": "details",
+      "ornagai_position": 7066
+    },
+    {
+      "headword": "detected",
+      "ornagai_position": 7068
+    },
+    {
+      "headword": "detecting",
+      "ornagai_position": 7069
+    },
+    {
+      "headword": "detects",
+      "ornagai_position": 7070
+    },
+    {
+      "headword": "detention",
+      "ornagai_position": 7071
+    },
+    {
+      "headword": "detentions",
+      "ornagai_position": 7072
+    },
+    {
+      "headword": "determinations",
+      "ornagai_position": 7074
+    },
+    {
+      "headword": "determined",
+      "ornagai_position": 7076
+    },
+    {
+      "headword": "determiner",
+      "ornagai_position": 7077
+    },
+    {
+      "headword": "determiners",
+      "ornagai_position": 7078
+    },
+    {
+      "headword": "determines",
+      "ornagai_position": 7079
+    },
+    {
+      "headword": "determining",
+      "ornagai_position": 7080
+    },
+    {
+      "headword": "deuce",
+      "ornagai_position": 7081
+    },
+    {
+      "headword": "Deutschmark",
+      "ornagai_position": 7082
+    },
+    {
+      "headword": "devaluation",
+      "ornagai_position": 7083
+    },
+    {
+      "headword": "devalue",
+      "ornagai_position": 7084
+    },
+    {
+      "headword": "devastate",
+      "ornagai_position": 7085
+    },
+    {
+      "headword": "devastating",
+      "ornagai_position": 7086
+    },
+    {
+      "headword": "developed",
+      "ornagai_position": 7088
+    },
+    {
+      "headword": "developer",
+      "ornagai_position": 7089
+    },
+    {
+      "headword": "developing",
+      "ornagai_position": 7090
+    },
+    {
+      "headword": "developmental",
+      "ornagai_position": 7092
+    },
+    {
+      "headword": "developments",
+      "ornagai_position": 7093
+    },
+    {
+      "headword": "develops",
+      "ornagai_position": 7094
+    },
+    {
+      "headword": "deviant",
+      "ornagai_position": 7095
+    },
+    {
+      "headword": "deviate",
+      "ornagai_position": 7096
+    },
+    {
+      "headword": "deviation",
+      "ornagai_position": 7097
+    },
+    {
+      "headword": "devices",
+      "ornagai_position": 7099
+    },
+    {
+      "headword": "devil",
+      "ornagai_position": 7100
+    },
+    {
+      "headword": "devil's advocate",
+      "ornagai_position": 7101
+    },
+    {
+      "headword": "devil-may-care",
+      "ornagai_position": 7102
+    },
+    {
+      "headword": "devilish",
+      "ornagai_position": 7103
+    },
+    {
+      "headword": "devilment",
+      "ornagai_position": 7104
+    },
+    {
+      "headword": "devious",
+      "ornagai_position": 7105
+    },
+    {
+      "headword": "devise",
+      "ornagai_position": 7106
+    },
+    {
+      "headword": "devising",
+      "ornagai_position": 7107
+    },
+    {
+      "headword": "devoid",
+      "ornagai_position": 7108
+    },
+    {
+      "headword": "devolution",
+      "ornagai_position": 7109
+    },
+    {
+      "headword": "devolve",
+      "ornagai_position": 7110
+    },
+    {
+      "headword": "devoted",
+      "ornagai_position": 7112
+    },
+    {
+      "headword": "devotee",
+      "ornagai_position": 7113
+    },
+    {
+      "headword": "devotees",
+      "ornagai_position": 7114
+    },
+    {
+      "headword": "devotes",
+      "ornagai_position": 7115
+    },
+    {
+      "headword": "devoting",
+      "ornagai_position": 7116
+    },
+    {
+      "headword": "devotion",
+      "ornagai_position": 7117
+    },
+    {
+      "headword": "devotional",
+      "ornagai_position": 7118
+    },
+    {
+      "headword": "devotions",
+      "ornagai_position": 7119
+    },
+    {
+      "headword": "devour",
+      "ornagai_position": 7120
+    },
+    {
+      "headword": "devout",
+      "ornagai_position": 7121
+    },
+    {
+      "headword": "dew",
+      "ornagai_position": 7122
+    },
+    {
+      "headword": "dewy",
+      "ornagai_position": 7123
+    },
+    {
+      "headword": "dewy-eyed",
+      "ornagai_position": 7124
+    },
+    {
+      "headword": "dexterity",
+      "ornagai_position": 7125
+    },
+    {
+      "headword": "dexterous",
+      "ornagai_position": 7126
+    },
+    {
+      "headword": "dextrose",
+      "ornagai_position": 7127
+    },
+    {
+      "headword": "di",
+      "ornagai_position": 7128
+    },
+    {
+      "headword": "diabetes",
+      "ornagai_position": 7129
+    },
+    {
+      "headword": "diabetic",
+      "ornagai_position": 7130
+    },
+    {
+      "headword": "diabolic",
+      "ornagai_position": 7131
+    },
+    {
+      "headword": "diabolical",
+      "ornagai_position": 7132
+    },
+    {
+      "headword": "diadem",
+      "ornagai_position": 7133
+    },
+    {
+      "headword": "diagnose",
+      "ornagai_position": 7134
+    },
+    {
+      "headword": "diagnoses",
+      "ornagai_position": 7135
+    },
+    {
+      "headword": "diagnosis",
+      "ornagai_position": 7136
+    },
+    {
+      "headword": "diagnostic",
+      "ornagai_position": 7137
+    },
+    {
+      "headword": "diagonal",
+      "ornagai_position": 7138
+    },
+    {
+      "headword": "diagonally",
+      "ornagai_position": 7139
+    },
+    {
+      "headword": "diagram",
+      "ornagai_position": 7140
+    },
+    {
+      "headword": "dial",
+      "ornagai_position": 7141
+    },
+    {
+      "headword": "dialect",
+      "ornagai_position": 7142
+    },
+    {
+      "headword": "dialectic",
+      "ornagai_position": 7143
+    },
+    {
+      "headword": "dialects",
+      "ornagai_position": 7144
+    },
+    {
+      "headword": "dialling code",
+      "ornagai_position": 7145
+    },
+    {
+      "headword": "dialling tone",
+      "ornagai_position": 7146
+    },
+    {
+      "headword": "dialogue",
+      "ornagai_position": 7147
+    },
+    {
+      "headword": "dialogues",
+      "ornagai_position": 7148
+    },
+    {
+      "headword": "dialysis",
+      "ornagai_position": 7149
+    },
+    {
+      "headword": "diamanté",
+      "ornagai_position": 7150
+    },
+    {
+      "headword": "diameter",
+      "ornagai_position": 7151
+    },
+    {
+      "headword": "diameters",
+      "ornagai_position": 7152
+    },
+    {
+      "headword": "diametrically",
+      "ornagai_position": 7153
+    },
+    {
+      "headword": "diamond",
+      "ornagai_position": 7154
+    },
+    {
+      "headword": "diamond jubilee",
+      "ornagai_position": 7155
+    },
+    {
+      "headword": "diamond wedding",
+      "ornagai_position": 7156
+    },
+    {
+      "headword": "diamonds",
+      "ornagai_position": 7157
+    },
+    {
+      "headword": "diaper",
+      "ornagai_position": 7158
+    },
+    {
+      "headword": "diaphanous",
+      "ornagai_position": 7159
+    },
+    {
+      "headword": "diaphragm",
+      "ornagai_position": 7160
+    },
+    {
+      "headword": "diaries",
+      "ornagai_position": 7161
+    },
+    {
+      "headword": "diarist",
+      "ornagai_position": 7162
+    },
+    {
+      "headword": "diarrhoea",
+      "ornagai_position": 7163
+    },
+    {
+      "headword": "diary",
+      "ornagai_position": 7164
+    },
+    {
+      "headword": "diaspora",
+      "ornagai_position": 7165
+    },
+    {
+      "headword": "diatonic",
+      "ornagai_position": 7166
+    },
+    {
+      "headword": "diatribe",
+      "ornagai_position": 7167
+    },
+    {
+      "headword": "dice",
+      "ornagai_position": 7168
+    },
+    {
+      "headword": "dice with death",
+      "ornagai_position": 7169
+    },
+    {
+      "headword": "dict",
+      "ornagai_position": 7170
+    },
+    {
+      "headword": "dictionaries",
+      "ornagai_position": 7171
+    },
+    {
+      "headword": "Dictionary",
+      "ornagai_position": 7172
+    },
+    {
+      "headword": "did",
+      "ornagai_position": 7173
+    },
+    {
+      "headword": "died",
+      "ornagai_position": 7175
+    },
+    {
+      "headword": "dieing",
+      "ornagai_position": 7176
+    },
+    {
+      "headword": "dies",
+      "ornagai_position": 7177
+    },
+    {
+      "headword": "diets",
+      "ornagai_position": 7179
+    },
+    {
+      "headword": "differed",
+      "ornagai_position": 7181
+    },
+    {
+      "headword": "differences",
+      "ornagai_position": 7183
+    },
+    {
+      "headword": "differing",
+      "ornagai_position": 7186
+    },
+    {
+      "headword": "differs",
+      "ornagai_position": 7187
+    },
+    {
+      "headword": "difficulties",
+      "ornagai_position": 7189
+    },
+    {
+      "headword": "diffuse",
+      "ornagai_position": 7191
+    },
+    {
+      "headword": "digest",
+      "ornagai_position": 7193
+    },
+    {
+      "headword": "digger",
+      "ornagai_position": 7194
+    },
+    {
+      "headword": "digs",
+      "ornagai_position": 7196
+    },
+    {
+      "headword": "dimensions",
+      "ornagai_position": 7198
+    },
+    {
+      "headword": "dimple",
+      "ornagai_position": 7199
+    },
+    {
+      "headword": "dimples",
+      "ornagai_position": 7200
+    },
+    {
+      "headword": "dinar",
+      "ornagai_position": 7201
+    },
+    {
+      "headword": "dine",
+      "ornagai_position": 7202
+    },
+    {
+      "headword": "dine out",
+      "ornagai_position": 7203
+    },
+    {
+      "headword": "diner",
+      "ornagai_position": 7204
+    },
+    {
+      "headword": "ding-dong",
+      "ornagai_position": 7205
+    },
+    {
+      "headword": "dinghy",
+      "ornagai_position": 7206
+    },
+    {
+      "headword": "dingo",
+      "ornagai_position": 7207
+    },
+    {
+      "headword": "dingy",
+      "ornagai_position": 7208
+    },
+    {
+      "headword": "dining room",
+      "ornagai_position": 7209
+    },
+    {
+      "headword": "dining-room",
+      "ornagai_position": 7210
+    },
+    {
+      "headword": "dining-table",
+      "ornagai_position": 7211
+    },
+    {
+      "headword": "dinky",
+      "ornagai_position": 7212
+    },
+    {
+      "headword": "dinner jacket",
+      "ornagai_position": 7214
+    },
+    {
+      "headword": "dinner service",
+      "ornagai_position": 7215
+    },
+    {
+      "headword": "dinner-party",
+      "ornagai_position": 7216
+    },
+    {
+      "headword": "dinners",
+      "ornagai_position": 7217
+    },
+    {
+      "headword": "dinosaur",
+      "ornagai_position": 7218
+    },
+    {
+      "headword": "dint",
+      "ornagai_position": 7219
+    },
+    {
+      "headword": "diocese",
+      "ornagai_position": 7220
+    },
+    {
+      "headword": "dioxide",
+      "ornagai_position": 7221
+    },
+    {
+      "headword": "dioxin",
+      "ornagai_position": 7222
+    },
+    {
+      "headword": "dip",
+      "ornagai_position": 7223
+    },
+    {
+      "headword": "diphtheria",
+      "ornagai_position": 7224
+    },
+    {
+      "headword": "diphthong",
+      "ornagai_position": 7225
+    },
+    {
+      "headword": "diploma",
+      "ornagai_position": 7226
+    },
+    {
+      "headword": "diplomacy",
+      "ornagai_position": 7227
+    },
+    {
+      "headword": "diplomas",
+      "ornagai_position": 7228
+    },
+    {
+      "headword": "diplomat",
+      "ornagai_position": 7229
+    },
+    {
+      "headword": "diplomatic",
+      "ornagai_position": 7230
+    },
+    {
+      "headword": "diplomatic bag",
+      "ornagai_position": 7231
+    },
+    {
+      "headword": "diplomatic corps",
+      "ornagai_position": 7232
+    },
+    {
+      "headword": "diplomatic immunity",
+      "ornagai_position": 7233
+    },
+    {
+      "headword": "diplomatist",
+      "ornagai_position": 7234
+    },
+    {
+      "headword": "dipper",
+      "ornagai_position": 7235
+    },
+    {
+      "headword": "dipsomaniac",
+      "ornagai_position": 7236
+    },
+    {
+      "headword": "dipstick",
+      "ornagai_position": 7237
+    },
+    {
+      "headword": "dire",
+      "ornagai_position": 7238
+    },
+    {
+      "headword": "direct access",
+      "ornagai_position": 7240
+    },
+    {
+      "headword": "direct action",
+      "ornagai_position": 7241
+    },
+    {
+      "headword": "direct current",
+      "ornagai_position": 7242
+    },
+    {
+      "headword": "direct debit",
+      "ornagai_position": 7243
+    },
+    {
+      "headword": "direct object",
+      "ornagai_position": 7244
+    },
+    {
+      "headword": "directed",
+      "ornagai_position": 7245
+    },
+    {
+      "headword": "directing",
+      "ornagai_position": 7246
+    },
+    {
+      "headword": "directional",
+      "ornagai_position": 7248
+    },
+    {
+      "headword": "directions",
+      "ornagai_position": 7249
+    },
+    {
+      "headword": "directive",
+      "ornagai_position": 7250
+    },
+    {
+      "headword": "directives",
+      "ornagai_position": 7251
+    },
+    {
+      "headword": "directories",
+      "ornagai_position": 7254
+    },
+    {
+      "headword": "directors",
+      "ornagai_position": 7255
+    },
+    {
+      "headword": "directory",
+      "ornagai_position": 7256
+    },
+    {
+      "headword": "directs",
+      "ornagai_position": 7257
+    },
+    {
+      "headword": "dirge",
+      "ornagai_position": 7258
+    },
+    {
+      "headword": "dirndl",
+      "ornagai_position": 7259
+    },
+    {
+      "headword": "dirt",
+      "ornagai_position": 7260
+    },
+    {
+      "headword": "dirtier",
+      "ornagai_position": 7261
+    },
+    {
+      "headword": "dirtiest",
+      "ornagai_position": 7262
+    },
+    {
+      "headword": "dis-",
+      "ornagai_position": 7264
+    },
+    {
+      "headword": "disability",
+      "ornagai_position": 7265
+    },
+    {
+      "headword": "disabled",
+      "ornagai_position": 7266
+    },
+    {
+      "headword": "disabuse",
+      "ornagai_position": 7267
+    },
+    {
+      "headword": "disadvantage",
+      "ornagai_position": 7268
+    },
+    {
+      "headword": "disadvantageous",
+      "ornagai_position": 7269
+    },
+    {
+      "headword": "disadvantages",
+      "ornagai_position": 7270
+    },
+    {
+      "headword": "disaffected",
+      "ornagai_position": 7271
+    },
+    {
+      "headword": "disaffection",
+      "ornagai_position": 7272
+    },
+    {
+      "headword": "disagreeable",
+      "ornagai_position": 7274
+    },
+    {
+      "headword": "disagreed",
+      "ornagai_position": 7275
+    },
+    {
+      "headword": "disagreeing",
+      "ornagai_position": 7276
+    },
+    {
+      "headword": "disagreement",
+      "ornagai_position": 7277
+    },
+    {
+      "headword": "disagreements",
+      "ornagai_position": 7278
+    },
+    {
+      "headword": "disagrees",
+      "ornagai_position": 7279
+    },
+    {
+      "headword": "disallow",
+      "ornagai_position": 7280
+    },
+    {
+      "headword": "disappearance",
+      "ornagai_position": 7282
+    },
+    {
+      "headword": "disappeared",
+      "ornagai_position": 7283
+    },
+    {
+      "headword": "disappearing",
+      "ornagai_position": 7284
+    },
+    {
+      "headword": "disappears",
+      "ornagai_position": 7285
+    },
+    {
+      "headword": "disappointed",
+      "ornagai_position": 7287
+    },
+    {
+      "headword": "disappointing",
+      "ornagai_position": 7288
+    },
+    {
+      "headword": "disappointingly",
+      "ornagai_position": 7289
+    },
+    {
+      "headword": "disappointment",
+      "ornagai_position": 7290
+    },
+    {
+      "headword": "disappointments",
+      "ornagai_position": 7291
+    },
+    {
+      "headword": "disappoints",
+      "ornagai_position": 7292
+    },
+    {
+      "headword": "disapprobation",
+      "ornagai_position": 7293
+    },
+    {
+      "headword": "disapproval",
+      "ornagai_position": 7294
+    },
+    {
+      "headword": "disapprove",
+      "ornagai_position": 7295
+    },
+    {
+      "headword": "disapproved",
+      "ornagai_position": 7296
+    },
+    {
+      "headword": "disapproves",
+      "ornagai_position": 7297
+    },
+    {
+      "headword": "disapproving",
+      "ornagai_position": 7298
+    },
+    {
+      "headword": "disapprovingly",
+      "ornagai_position": 7299
+    },
+    {
+      "headword": "disarm",
+      "ornagai_position": 7300
+    },
+    {
+      "headword": "disarmament",
+      "ornagai_position": 7301
+    },
+    {
+      "headword": "disarming",
+      "ornagai_position": 7302
+    },
+    {
+      "headword": "disarrange",
+      "ornagai_position": 7303
+    },
+    {
+      "headword": "disarray",
+      "ornagai_position": 7304
+    },
+    {
+      "headword": "disasters",
+      "ornagai_position": 7306
+    },
+    {
+      "headword": "disc",
+      "ornagai_position": 7307
+    },
+    {
+      "headword": "discharge",
+      "ornagai_position": 7308
+    },
+    {
+      "headword": "discharged",
+      "ornagai_position": 7309
+    },
+    {
+      "headword": "discharges",
+      "ornagai_position": 7310
+    },
+    {
+      "headword": "discharging",
+      "ornagai_position": 7311
+    },
+    {
+      "headword": "disciplines",
+      "ornagai_position": 7313
+    },
+    {
+      "headword": "disclose",
+      "ornagai_position": 7314
+    },
+    {
+      "headword": "disclosed",
+      "ornagai_position": 7315
+    },
+    {
+      "headword": "discloses",
+      "ornagai_position": 7316
+    },
+    {
+      "headword": "disclosing",
+      "ornagai_position": 7317
+    },
+    {
+      "headword": "disclosure",
+      "ornagai_position": 7318
+    },
+    {
+      "headword": "disclosures",
+      "ornagai_position": 7319
+    },
+    {
+      "headword": "discontinuing",
+      "ornagai_position": 7320
+    },
+    {
+      "headword": "discounts",
+      "ornagai_position": 7322
+    },
+    {
+      "headword": "discourse",
+      "ornagai_position": 7323
+    },
+    {
+      "headword": "discourses",
+      "ornagai_position": 7324
+    },
+    {
+      "headword": "discovered",
+      "ornagai_position": 7326
+    },
+    {
+      "headword": "discovering",
+      "ornagai_position": 7327
+    },
+    {
+      "headword": "discovers",
+      "ornagai_position": 7328
+    },
+    {
+      "headword": "discretion",
+      "ornagai_position": 7330
+    },
+    {
+      "headword": "discs",
+      "ornagai_position": 7331
+    },
+    {
+      "headword": "discursive",
+      "ornagai_position": 7332
+    },
+    {
+      "headword": "discussed",
+      "ornagai_position": 7334
+    },
+    {
+      "headword": "discusses",
+      "ornagai_position": 7335
+    },
+    {
+      "headword": "discussing",
+      "ornagai_position": 7336
+    },
+    {
+      "headword": "discussions",
+      "ornagai_position": 7338
+    },
+    {
+      "headword": "diseases",
+      "ornagai_position": 7340
+    },
+    {
+      "headword": "disguise",
+      "ornagai_position": 7341
+    },
+    {
+      "headword": "disgust",
+      "ornagai_position": 7342
+    },
+    {
+      "headword": "disgusted",
+      "ornagai_position": 7343
+    },
+    {
+      "headword": "disgusting",
+      "ornagai_position": 7344
+    },
+    {
+      "headword": "disgusts",
+      "ornagai_position": 7345
+    },
+    {
+      "headword": "dishes",
+      "ornagai_position": 7347
+    },
+    {
+      "headword": "dishonest",
+      "ornagai_position": 7348
+    },
+    {
+      "headword": "dishonestly",
+      "ornagai_position": 7349
+    },
+    {
+      "headword": "dishtowel",
+      "ornagai_position": 7350
+    },
+    {
+      "headword": "dishwasher",
+      "ornagai_position": 7351
+    },
+    {
+      "headword": "dishwater",
+      "ornagai_position": 7352
+    },
+    {
+      "headword": "dishy",
+      "ornagai_position": 7353
+    },
+    {
+      "headword": "disillusion",
+      "ornagai_position": 7354
+    },
+    {
+      "headword": "disillusioned",
+      "ornagai_position": 7355
+    },
+    {
+      "headword": "disillusionment",
+      "ornagai_position": 7356
+    },
+    {
+      "headword": "disincentive",
+      "ornagai_position": 7357
+    },
+    {
+      "headword": "disinclination",
+      "ornagai_position": 7358
+    },
+    {
+      "headword": "disinclined",
+      "ornagai_position": 7359
+    },
+    {
+      "headword": "disinfect",
+      "ornagai_position": 7360
+    },
+    {
+      "headword": "disinfectant",
+      "ornagai_position": 7361
+    },
+    {
+      "headword": "disinformation",
+      "ornagai_position": 7362
+    },
+    {
+      "headword": "disingenuous",
+      "ornagai_position": 7363
+    },
+    {
+      "headword": "disinherit",
+      "ornagai_position": 7364
+    },
+    {
+      "headword": "disintegrate",
+      "ornagai_position": 7365
+    },
+    {
+      "headword": "disinter",
+      "ornagai_position": 7366
+    },
+    {
+      "headword": "disinterest",
+      "ornagai_position": 7367
+    },
+    {
+      "headword": "disinterested",
+      "ornagai_position": 7368
+    },
+    {
+      "headword": "disinvestment",
+      "ornagai_position": 7369
+    },
+    {
+      "headword": "disjointed",
+      "ornagai_position": 7370
+    },
+    {
+      "headword": "diskette",
+      "ornagai_position": 7372
+    },
+    {
+      "headword": "disks",
+      "ornagai_position": 7373
+    },
+    {
+      "headword": "dislike",
+      "ornagai_position": 7374
+    },
+    {
+      "headword": "disliked",
+      "ornagai_position": 7375
+    },
+    {
+      "headword": "dislikes",
+      "ornagai_position": 7376
+    },
+    {
+      "headword": "disliking",
+      "ornagai_position": 7377
+    },
+    {
+      "headword": "dislocate",
+      "ornagai_position": 7378
+    },
+    {
+      "headword": "dislodge",
+      "ornagai_position": 7379
+    },
+    {
+      "headword": "disloyal",
+      "ornagai_position": 7380
+    },
+    {
+      "headword": "dismal",
+      "ornagai_position": 7381
+    },
+    {
+      "headword": "dismantle",
+      "ornagai_position": 7382
+    },
+    {
+      "headword": "dismay",
+      "ornagai_position": 7383
+    },
+    {
+      "headword": "dismember",
+      "ornagai_position": 7384
+    },
+    {
+      "headword": "dismissal",
+      "ornagai_position": 7386
+    },
+    {
+      "headword": "dismissals",
+      "ornagai_position": 7387
+    },
+    {
+      "headword": "dismissed",
+      "ornagai_position": 7388
+    },
+    {
+      "headword": "dismisses",
+      "ornagai_position": 7389
+    },
+    {
+      "headword": "dismissing",
+      "ornagai_position": 7390
+    },
+    {
+      "headword": "dismissive",
+      "ornagai_position": 7391
+    },
+    {
+      "headword": "dismount",
+      "ornagai_position": 7392
+    },
+    {
+      "headword": "disobedience",
+      "ornagai_position": 7393
+    },
+    {
+      "headword": "disobedient",
+      "ornagai_position": 7394
+    },
+    {
+      "headword": "disobey",
+      "ornagai_position": 7395
+    },
+    {
+      "headword": "disorderly",
+      "ornagai_position": 7397
+    },
+    {
+      "headword": "disorders",
+      "ornagai_position": 7398
+    },
+    {
+      "headword": "disorganise",
+      "ornagai_position": 7399
+    },
+    {
+      "headword": "disorganised",
+      "ornagai_position": 7400
+    },
+    {
+      "headword": "disorganize",
+      "ornagai_position": 7401
+    },
+    {
+      "headword": "disorganized",
+      "ornagai_position": 7402
+    },
+    {
+      "headword": "disorientate",
+      "ornagai_position": 7403
+    },
+    {
+      "headword": "disown",
+      "ornagai_position": 7404
+    },
+    {
+      "headword": "disparage",
+      "ornagai_position": 7405
+    },
+    {
+      "headword": "disparate",
+      "ornagai_position": 7406
+    },
+    {
+      "headword": "disparity",
+      "ornagai_position": 7407
+    },
+    {
+      "headword": "dispassionate",
+      "ornagai_position": 7408
+    },
+    {
+      "headword": "dispatch",
+      "ornagai_position": 7409
+    },
+    {
+      "headword": "dispatcher",
+      "ornagai_position": 7410
+    },
+    {
+      "headword": "dispel",
+      "ornagai_position": 7411
+    },
+    {
+      "headword": "dispensable",
+      "ornagai_position": 7412
+    },
+    {
+      "headword": "dispensaries",
+      "ornagai_position": 7413
+    },
+    {
+      "headword": "dispensary",
+      "ornagai_position": 7414
+    },
+    {
+      "headword": "dispensation",
+      "ornagai_position": 7415
+    },
+    {
+      "headword": "dispense",
+      "ornagai_position": 7416
+    },
+    {
+      "headword": "dispenser",
+      "ornagai_position": 7417
+    },
+    {
+      "headword": "dispersal",
+      "ornagai_position": 7418
+    },
+    {
+      "headword": "disperse",
+      "ornagai_position": 7419
+    },
+    {
+      "headword": "dispersion",
+      "ornagai_position": 7420
+    },
+    {
+      "headword": "dispirit",
+      "ornagai_position": 7421
+    },
+    {
+      "headword": "displace",
+      "ornagai_position": 7422
+    },
+    {
+      "headword": "displacement",
+      "ornagai_position": 7423
+    },
+    {
+      "headword": "displayed",
+      "ornagai_position": 7425
+    },
+    {
+      "headword": "displaying",
+      "ornagai_position": 7426
+    },
+    {
+      "headword": "displays",
+      "ornagai_position": 7427
+    },
+    {
+      "headword": "displease",
+      "ornagai_position": 7428
+    },
+    {
+      "headword": "displeasure",
+      "ornagai_position": 7429
+    },
+    {
+      "headword": "disposable",
+      "ornagai_position": 7430
+    },
+    {
+      "headword": "disposal",
+      "ornagai_position": 7431
+    },
+    {
+      "headword": "disposals",
+      "ornagai_position": 7432
+    },
+    {
+      "headword": "dispose",
+      "ornagai_position": 7433
+    },
+    {
+      "headword": "disposed",
+      "ornagai_position": 7434
+    },
+    {
+      "headword": "disposition",
+      "ornagai_position": 7435
+    },
+    {
+      "headword": "dispossess",
+      "ornagai_position": 7436
+    },
+    {
+      "headword": "disputed",
+      "ornagai_position": 7438
+    },
+    {
+      "headword": "disputes",
+      "ornagai_position": 7439
+    },
+    {
+      "headword": "disputing",
+      "ornagai_position": 7440
+    },
+    {
+      "headword": "dissolve",
+      "ornagai_position": 7441
+    },
+    {
+      "headword": "dissolves",
+      "ornagai_position": 7442
+    },
+    {
+      "headword": "distances",
+      "ornagai_position": 7444
+    },
+    {
+      "headword": "distilleries",
+      "ornagai_position": 7446
+    },
+    {
+      "headword": "distillery",
+      "ornagai_position": 7447
+    },
+    {
+      "headword": "distincter",
+      "ornagai_position": 7449
+    },
+    {
+      "headword": "distinctest",
+      "ornagai_position": 7450
+    },
+    {
+      "headword": "distinctions",
+      "ornagai_position": 7452
+    },
+    {
+      "headword": "distinctive",
+      "ornagai_position": 7453
+    },
+    {
+      "headword": "distinguished",
+      "ornagai_position": 7455
+    },
+    {
+      "headword": "distinguishes",
+      "ornagai_position": 7456
+    },
+    {
+      "headword": "distinguishing",
+      "ornagai_position": 7457
+    },
+    {
+      "headword": "distress",
+      "ornagai_position": 7458
+    },
+    {
+      "headword": "distributed",
+      "ornagai_position": 7460
+    },
+    {
+      "headword": "distributes",
+      "ornagai_position": 7461
+    },
+    {
+      "headword": "distributing",
+      "ornagai_position": 7462
+    },
+    {
+      "headword": "distribution",
+      "ornagai_position": 7463
+    },
+    {
+      "headword": "distributions",
+      "ornagai_position": 7464
+    },
+    {
+      "headword": "districts",
+      "ornagai_position": 7466
+    },
+    {
+      "headword": "disturbed",
+      "ornagai_position": 7468
+    },
+    {
+      "headword": "disturbing",
+      "ornagai_position": 7469
+    },
+    {
+      "headword": "disturbs",
+      "ornagai_position": 7470
+    },
+    {
+      "headword": "diva",
+      "ornagai_position": 7471
+    },
+    {
+      "headword": "divan",
+      "ornagai_position": 7472
+    },
+    {
+      "headword": "divans",
+      "ornagai_position": 7473
+    },
+    {
+      "headword": "dive",
+      "ornagai_position": 7474
+    },
+    {
+      "headword": "dive-bomb",
+      "ornagai_position": 7475
+    },
+    {
+      "headword": "diver",
+      "ornagai_position": 7476
+    },
+    {
+      "headword": "diverge",
+      "ornagai_position": 7477
+    },
+    {
+      "headword": "divergence",
+      "ornagai_position": 7478
+    },
+    {
+      "headword": "divergent",
+      "ornagai_position": 7479
+    },
+    {
+      "headword": "divers",
+      "ornagai_position": 7480
+    },
+    {
+      "headword": "diverse",
+      "ornagai_position": 7481
+    },
+    {
+      "headword": "diversify",
+      "ornagai_position": 7482
+    },
+    {
+      "headword": "diversion",
+      "ornagai_position": 7483
+    },
+    {
+      "headword": "divert",
+      "ornagai_position": 7485
+    },
+    {
+      "headword": "diverting",
+      "ornagai_position": 7486
+    },
+    {
+      "headword": "divest",
+      "ornagai_position": 7487
+    },
+    {
+      "headword": "divided",
+      "ornagai_position": 7489
+    },
+    {
+      "headword": "dividend",
+      "ornagai_position": 7490
+    },
+    {
+      "headword": "dividends",
+      "ornagai_position": 7491
+    },
+    {
+      "headword": "divider",
+      "ornagai_position": 7492
+    },
+    {
+      "headword": "dividers",
+      "ornagai_position": 7493
+    },
+    {
+      "headword": "divides",
+      "ornagai_position": 7494
+    },
+    {
+      "headword": "dividing",
+      "ornagai_position": 7495
+    },
+    {
+      "headword": "dividing line",
+      "ornagai_position": 7496
+    },
+    {
+      "headword": "divination",
+      "ornagai_position": 7497
+    },
+    {
+      "headword": "divine",
+      "ornagai_position": 7498
+    },
+    {
+      "headword": "diving",
+      "ornagai_position": 7499
+    },
+    {
+      "headword": "diving-board",
+      "ornagai_position": 7500
+    },
+    {
+      "headword": "divinity",
+      "ornagai_position": 7501
+    },
+    {
+      "headword": "divisible",
+      "ornagai_position": 7502
+    },
+    {
+      "headword": "division sign",
+      "ornagai_position": 7504
+    },
+    {
+      "headword": "divisional",
+      "ornagai_position": 7505
+    },
+    {
+      "headword": "divisions",
+      "ornagai_position": 7506
+    },
+    {
+      "headword": "divisive",
+      "ornagai_position": 7507
+    },
+    {
+      "headword": "divorced",
+      "ornagai_position": 7509
+    },
+    {
+      "headword": "divorcees",
+      "ornagai_position": 7510
+    },
+    {
+      "headword": "divorces",
+      "ornagai_position": 7511
+    },
+    {
+      "headword": "divorcing",
+      "ornagai_position": 7512
+    },
+    {
+      "headword": "divot",
+      "ornagai_position": 7513
+    },
+    {
+      "headword": "divulge",
+      "ornagai_position": 7514
+    },
+    {
+      "headword": "dizzy",
+      "ornagai_position": 7515
+    },
+    {
+      "headword": "DNA",
+      "ornagai_position": 7516
+    },
+    {
+      "headword": "do one's nut",
+      "ornagai_position": 7518
+    },
+    {
+      "headword": "doc",
+      "ornagai_position": 7519
+    },
+    {
+      "headword": "docile",
+      "ornagai_position": 7520
+    },
+    {
+      "headword": "dock",
+      "ornagai_position": 7521
+    },
+    {
+      "headword": "docket",
+      "ornagai_position": 7522
+    },
+    {
+      "headword": "dockland",
+      "ornagai_position": 7523
+    },
+    {
+      "headword": "dockyard",
+      "ornagai_position": 7524
+    },
+    {
+      "headword": "doctoral",
+      "ornagai_position": 7526
+    },
+    {
+      "headword": "doctorate",
+      "ornagai_position": 7527
+    },
+    {
+      "headword": "doctors",
+      "ornagai_position": 7528
+    },
+    {
+      "headword": "doctrinaire",
+      "ornagai_position": 7529
+    },
+    {
+      "headword": "doctrinal",
+      "ornagai_position": 7530
+    },
+    {
+      "headword": "doctrine",
+      "ornagai_position": 7531
+    },
+    {
+      "headword": "documentary",
+      "ornagai_position": 7533
+    },
+    {
+      "headword": "documents",
+      "ornagai_position": 7534
+    },
+    {
+      "headword": "dodder",
+      "ornagai_position": 7535
+    },
+    {
+      "headword": "doddering",
+      "ornagai_position": 7536
+    },
+    {
+      "headword": "doddle",
+      "ornagai_position": 7537
+    },
+    {
+      "headword": "dodge",
+      "ornagai_position": 7538
+    },
+    {
+      "headword": "dodgems",
+      "ornagai_position": 7539
+    },
+    {
+      "headword": "dodger",
+      "ornagai_position": 7540
+    },
+    {
+      "headword": "dodgy",
+      "ornagai_position": 7541
+    },
+    {
+      "headword": "dodo",
+      "ornagai_position": 7542
+    },
+    {
+      "headword": "doe",
+      "ornagai_position": 7543
+    },
+    {
+      "headword": "doer",
+      "ornagai_position": 7544
+    },
+    {
+      "headword": "does",
+      "ornagai_position": 7545
+    },
+    {
+      "headword": "dogged",
+      "ornagai_position": 7547
+    },
+    {
+      "headword": "dogs",
+      "ornagai_position": 7548
+    },
+    {
+      "headword": "doing",
+      "ornagai_position": 7549
+    },
+    {
+      "headword": "doings",
+      "ornagai_position": 7550
+    },
+    {
+      "headword": "dole",
+      "ornagai_position": 7551
+    },
+    {
+      "headword": "doll",
+      "ornagai_position": 7552
+    },
+    {
+      "headword": "dollars",
+      "ornagai_position": 7554
+    },
+    {
+      "headword": "dolphin",
+      "ornagai_position": 7555
+    },
+    {
+      "headword": "dolphins",
+      "ornagai_position": 7556
+    },
+    {
+      "headword": "domain",
+      "ornagai_position": 7557
+    },
+    {
+      "headword": "domains",
+      "ornagai_position": 7558
+    },
+    {
+      "headword": "dome",
+      "ornagai_position": 7559
+    },
+    {
+      "headword": "domes",
+      "ornagai_position": 7560
+    },
+    {
+      "headword": "domesticate",
+      "ornagai_position": 7562
+    },
+    {
+      "headword": "dominant",
+      "ornagai_position": 7563
+    },
+    {
+      "headword": "dominants",
+      "ornagai_position": 7564
+    },
+    {
+      "headword": "dominated",
+      "ornagai_position": 7566
+    },
+    {
+      "headword": "dominates",
+      "ornagai_position": 7567
+    },
+    {
+      "headword": "dominating",
+      "ornagai_position": 7568
+    },
+    {
+      "headword": "donation",
+      "ornagai_position": 7569
+    },
+    {
+      "headword": "done",
+      "ornagai_position": 7570
+    },
+    {
+      "headword": "donor",
+      "ornagai_position": 7571
+    },
+    {
+      "headword": "donors",
+      "ornagai_position": 7572
+    },
+    {
+      "headword": "doom",
+      "ornagai_position": 7573
+    },
+    {
+      "headword": "doorman",
+      "ornagai_position": 7575
+    },
+    {
+      "headword": "doormen",
+      "ornagai_position": 7576
+    },
+    {
+      "headword": "doors",
+      "ornagai_position": 7577
+    },
+    {
+      "headword": "dormitories",
+      "ornagai_position": 7578
+    },
+    {
+      "headword": "dormitory",
+      "ornagai_position": 7579
+    },
+    {
+      "headword": "dormouse",
+      "ornagai_position": 7580
+    },
+    {
+      "headword": "dorsal",
+      "ornagai_position": 7581
+    },
+    {
+      "headword": "dory",
+      "ornagai_position": 7582
+    },
+    {
+      "headword": "dosage",
+      "ornagai_position": 7583
+    },
+    {
+      "headword": "dose",
+      "ornagai_position": 7584
+    },
+    {
+      "headword": "doses",
+      "ornagai_position": 7585
+    },
+    {
+      "headword": "doss",
+      "ornagai_position": 7586
+    },
+    {
+      "headword": "doss-house",
+      "ornagai_position": 7587
+    },
+    {
+      "headword": "dosser",
+      "ornagai_position": 7588
+    },
+    {
+      "headword": "dossier",
+      "ornagai_position": 7589
+    },
+    {
+      "headword": "dot",
+      "ornagai_position": 7590
+    },
+    {
+      "headword": "dotage",
+      "ornagai_position": 7591
+    },
+    {
+      "headword": "dote",
+      "ornagai_position": 7592
+    },
+    {
+      "headword": "doting",
+      "ornagai_position": 7593
+    },
+    {
+      "headword": "dots",
+      "ornagai_position": 7594
+    },
+    {
+      "headword": "dotted line",
+      "ornagai_position": 7595
+    },
+    {
+      "headword": "dottle",
+      "ornagai_position": 7596
+    },
+    {
+      "headword": "dotty",
+      "ornagai_position": 7597
+    },
+    {
+      "headword": "double act",
+      "ornagai_position": 7599
+    },
+    {
+      "headword": "double agent",
+      "ornagai_position": 7600
+    },
+    {
+      "headword": "double back",
+      "ornagai_position": 7601
+    },
+    {
+      "headword": "double bill",
+      "ornagai_position": 7602
+    },
+    {
+      "headword": "double bluff",
+      "ornagai_position": 7603
+    },
+    {
+      "headword": "double chin",
+      "ornagai_position": 7604
+    },
+    {
+      "headword": "double cream",
+      "ornagai_position": 7605
+    },
+    {
+      "headword": "double Dutch",
+      "ornagai_position": 7606
+    },
+    {
+      "headword": "double entendre",
+      "ornagai_position": 7607
+    },
+    {
+      "headword": "double life",
+      "ornagai_position": 7608
+    },
+    {
+      "headword": "double or quits",
+      "ornagai_position": 7609
+    },
+    {
+      "headword": "double take",
+      "ornagai_position": 7610
+    },
+    {
+      "headword": "double time",
+      "ornagai_position": 7611
+    },
+    {
+      "headword": "double up",
+      "ornagai_position": 7612
+    },
+    {
+      "headword": "double-bass",
+      "ornagai_position": 7613
+    },
+    {
+      "headword": "double-book",
+      "ornagai_position": 7614
+    },
+    {
+      "headword": "double-breasted",
+      "ornagai_position": 7615
+    },
+    {
+      "headword": "double-check",
+      "ornagai_position": 7616
+    },
+    {
+      "headword": "double-cross",
+      "ornagai_position": 7617
+    },
+    {
+      "headword": "double-dealer",
+      "ornagai_position": 7618
+    },
+    {
+      "headword": "double-decker",
+      "ornagai_position": 7619
+    },
+    {
+      "headword": "double-edged",
+      "ornagai_position": 7620
+    },
+    {
+      "headword": "double-glaze",
+      "ornagai_position": 7621
+    },
+    {
+      "headword": "double-jointed",
+      "ornagai_position": 7622
+    },
+    {
+      "headword": "double-park",
+      "ornagai_position": 7623
+    },
+    {
+      "headword": "double-quick",
+      "ornagai_position": 7624
+    },
+    {
+      "headword": "double-talk",
+      "ornagai_position": 7625
+    },
+    {
+      "headword": "doubled",
+      "ornagai_position": 7626
+    },
+    {
+      "headword": "doubles",
+      "ornagai_position": 7627
+    },
+    {
+      "headword": "doublet",
+      "ornagai_position": 7628
+    },
+    {
+      "headword": "doubling",
+      "ornagai_position": 7629
+    },
+    {
+      "headword": "doubly",
+      "ornagai_position": 7630
+    },
+    {
+      "headword": "doubted",
+      "ornagai_position": 7632
+    },
+    {
+      "headword": "doubtful",
+      "ornagai_position": 7633
+    },
+    {
+      "headword": "doubting",
+      "ornagai_position": 7634
+    },
+    {
+      "headword": "doubting Thomas",
+      "ornagai_position": 7635
+    },
+    {
+      "headword": "doubtless",
+      "ornagai_position": 7636
+    },
+    {
+      "headword": "doubts",
+      "ornagai_position": 7637
+    },
+    {
+      "headword": "dough",
+      "ornagai_position": 7638
+    },
+    {
+      "headword": "doughnut",
+      "ornagai_position": 7639
+    },
+    {
+      "headword": "doughty",
+      "ornagai_position": 7640
+    },
+    {
+      "headword": "dour",
+      "ornagai_position": 7641
+    },
+    {
+      "headword": "douse",
+      "ornagai_position": 7642
+    },
+    {
+      "headword": "dove",
+      "ornagai_position": 7643
+    },
+    {
+      "headword": "dovecote",
+      "ornagai_position": 7644
+    },
+    {
+      "headword": "dovecotes",
+      "ornagai_position": 7645
+    },
+    {
+      "headword": "doves",
+      "ornagai_position": 7646
+    },
+    {
+      "headword": "dovetail",
+      "ornagai_position": 7647
+    },
+    {
+      "headword": "dowager",
+      "ornagai_position": 7648
+    },
+    {
+      "headword": "dowdy",
+      "ornagai_position": 7649
+    },
+    {
+      "headword": "down at heel",
+      "ornagai_position": 7651
+    },
+    {
+      "headword": "down in the mouth",
+      "ornagai_position": 7652
+    },
+    {
+      "headword": "down time",
+      "ornagai_position": 7653
+    },
+    {
+      "headword": "down tools",
+      "ornagai_position": 7654
+    },
+    {
+      "headword": "down under",
+      "ornagai_position": 7655
+    },
+    {
+      "headword": "Down's syndrome",
+      "ornagai_position": 7656
+    },
+    {
+      "headword": "down-and-out",
+      "ornagai_position": 7657
+    },
+    {
+      "headword": "down-to-earth",
+      "ornagai_position": 7658
+    },
+    {
+      "headword": "downbeat",
+      "ornagai_position": 7659
+    },
+    {
+      "headword": "downcast",
+      "ornagai_position": 7660
+    },
+    {
+      "headword": "downer",
+      "ornagai_position": 7661
+    },
+    {
+      "headword": "downfall",
+      "ornagai_position": 7662
+    },
+    {
+      "headword": "downgrade",
+      "ornagai_position": 7663
+    },
+    {
+      "headword": "downhearted",
+      "ornagai_position": 7664
+    },
+    {
+      "headword": "downhill",
+      "ornagai_position": 7665
+    },
+    {
+      "headword": "Downing Street",
+      "ornagai_position": 7666
+    },
+    {
+      "headword": "download",
+      "ornagai_position": 7667
+    },
+    {
+      "headword": "downplay",
+      "ornagai_position": 7668
+    },
+    {
+      "headword": "downpour",
+      "ornagai_position": 7669
+    },
+    {
+      "headword": "downright",
+      "ornagai_position": 7670
+    },
+    {
+      "headword": "downs",
+      "ornagai_position": 7671
+    },
+    {
+      "headword": "downside",
+      "ornagai_position": 7672
+    },
+    {
+      "headword": "downstairs",
+      "ornagai_position": 7673
+    },
+    {
+      "headword": "downstream",
+      "ornagai_position": 7674
+    },
+    {
+      "headword": "downtown",
+      "ornagai_position": 7675
+    },
+    {
+      "headword": "downtrodden",
+      "ornagai_position": 7676
+    },
+    {
+      "headword": "downturn",
+      "ornagai_position": 7677
+    },
+    {
+      "headword": "downward",
+      "ornagai_position": 7678
+    },
+    {
+      "headword": "downwards",
+      "ornagai_position": 7679
+    },
+    {
+      "headword": "downwind",
+      "ornagai_position": 7680
+    },
+    {
+      "headword": "downy",
+      "ornagai_position": 7681
+    },
+    {
+      "headword": "dowries",
+      "ornagai_position": 7682
+    },
+    {
+      "headword": "dowry",
+      "ornagai_position": 7683
+    },
+    {
+      "headword": "dowse",
+      "ornagai_position": 7684
+    },
+    {
+      "headword": "doyen",
+      "ornagai_position": 7685
+    },
+    {
+      "headword": "doze",
+      "ornagai_position": 7686
+    },
+    {
+      "headword": "doze off",
+      "ornagai_position": 7687
+    },
+    {
+      "headword": "dozens",
+      "ornagai_position": 7689
+    },
+    {
+      "headword": "drab",
+      "ornagai_position": 7690
+    },
+    {
+      "headword": "draconian",
+      "ornagai_position": 7691
+    },
+    {
+      "headword": "drafted",
+      "ornagai_position": 7693
+    },
+    {
+      "headword": "drafting",
+      "ornagai_position": 7694
+    },
+    {
+      "headword": "drafts",
+      "ornagai_position": 7695
+    },
+    {
+      "headword": "dragon",
+      "ornagai_position": 7697
+    },
+    {
+      "headword": "dragonflies",
+      "ornagai_position": 7698
+    },
+    {
+      "headword": "dragonfly",
+      "ornagai_position": 7699
+    },
+    {
+      "headword": "drags",
+      "ornagai_position": 7700
+    },
+    {
+      "headword": "dramas",
+      "ornagai_position": 7702
+    },
+    {
+      "headword": "dramatist",
+      "ornagai_position": 7705
+    },
+    {
+      "headword": "dramatists",
+      "ornagai_position": 7706
+    },
+    {
+      "headword": "draught",
+      "ornagai_position": 7707
+    },
+    {
+      "headword": "draughts",
+      "ornagai_position": 7708
+    },
+    {
+      "headword": "drawer",
+      "ornagai_position": 7710
+    },
+    {
+      "headword": "drawing",
+      "ornagai_position": 7711
+    },
+    {
+      "headword": "draws",
+      "ornagai_position": 7712
+    },
+    {
+      "headword": "dressed",
+      "ornagai_position": 7715
+    },
+    {
+      "headword": "dresser",
+      "ornagai_position": 7716
+    },
+    {
+      "headword": "dressers",
+      "ornagai_position": 7717
+    },
+    {
+      "headword": "dressing table",
+      "ornagai_position": 7718
+    },
+    {
+      "headword": "dressy",
+      "ornagai_position": 7719
+    },
+    {
+      "headword": "drier",
+      "ornagai_position": 7720
+    },
+    {
+      "headword": "drift",
+      "ornagai_position": 7721
+    },
+    {
+      "headword": "driftwood",
+      "ornagai_position": 7722
+    },
+    {
+      "headword": "drill",
+      "ornagai_position": 7723
+    },
+    {
+      "headword": "drink-driver",
+      "ornagai_position": 7725
+    },
+    {
+      "headword": "drinkable",
+      "ornagai_position": 7726
+    },
+    {
+      "headword": "drinker",
+      "ornagai_position": 7727
+    },
+    {
+      "headword": "drinking",
+      "ornagai_position": 7728
+    },
+    {
+      "headword": "drip",
+      "ornagai_position": 7729
+    },
+    {
+      "headword": "drip-dry",
+      "ornagai_position": 7730
+    },
+    {
+      "headword": "dripping",
+      "ornagai_position": 7731
+    },
+    {
+      "headword": "drive off",
+      "ornagai_position": 7733
+    },
+    {
+      "headword": "drive-in",
+      "ornagai_position": 7734
+    },
+    {
+      "headword": "drivel",
+      "ornagai_position": 7735
+    },
+    {
+      "headword": "driving",
+      "ornagai_position": 7737
+    },
+    {
+      "headword": "driving test",
+      "ornagai_position": 7738
+    },
+    {
+      "headword": "drizzle",
+      "ornagai_position": 7739
+    },
+    {
+      "headword": "drogue",
+      "ornagai_position": 7740
+    },
+    {
+      "headword": "droll",
+      "ornagai_position": 7741
+    },
+    {
+      "headword": "dromedary",
+      "ornagai_position": 7742
+    },
+    {
+      "headword": "drone",
+      "ornagai_position": 7743
+    },
+    {
+      "headword": "drool",
+      "ornagai_position": 7744
+    },
+    {
+      "headword": "droop",
+      "ornagai_position": 7745
+    },
+    {
+      "headword": "drop off",
+      "ornagai_position": 7747
+    },
+    {
+      "headword": "drop out",
+      "ornagai_position": 7748
+    },
+    {
+      "headword": "droplet",
+      "ornagai_position": 7749
+    },
+    {
+      "headword": "dropper",
+      "ornagai_position": 7750
+    },
+    {
+      "headword": "droppings",
+      "ornagai_position": 7751
+    },
+    {
+      "headword": "drops",
+      "ornagai_position": 7752
+    },
+    {
+      "headword": "dross",
+      "ornagai_position": 7753
+    },
+    {
+      "headword": "drought",
+      "ornagai_position": 7754
+    },
+    {
+      "headword": "drove",
+      "ornagai_position": 7755
+    },
+    {
+      "headword": "drover",
+      "ornagai_position": 7756
+    },
+    {
+      "headword": "drown",
+      "ornagai_position": 7757
+    },
+    {
+      "headword": "drowsy",
+      "ornagai_position": 7758
+    }
+  ],
+  "english_variety": "en-US",
+  "max_senses": 3,
+  "request_mode": "headword_array_v1",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384"
+}
