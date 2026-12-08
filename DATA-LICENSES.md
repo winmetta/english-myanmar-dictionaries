@@ -15,8 +15,7 @@ notice of changes.
 This choice covers the dictionary data, not publication. Readiness to publish
 does not include human review: reviewing the AI-generated words is a separate
 process. Records stay `unreviewed` until a native speaker reviews them, and a
-published release must say so. The open points below must be settled before a
-release is published.
+published release must say so.
 
 ## Upstream sources
 
@@ -67,9 +66,7 @@ or submitted in model prompts under this repository's current rules.
   these terms before each release, and check which terms apply to the account
   that ran the generation (a Workspace or Cloud account follows the terms its
   administrator accepted, which may be stricter on competing models).
-- Still to check before publishing: a contributor agreement under which
-  reviewers license their edits to Win Metta under the same license. The Ornagai
-  headword list is MIT, but its upstream MZ Dictionary provenance is not
+- The Ornagai headword list is MIT, but its upstream MZ Dictionary provenance is not
   independently established; only headwords are used.
 - Do not describe the data as verified or reviewed unless a record's review status
   says so, whatever the license.
