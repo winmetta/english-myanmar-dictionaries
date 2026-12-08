@@ -27,15 +27,18 @@ def package(database, directory):
     subprocess.run(['zstd','-19','--no-progress','-o',str(archive),str(database)], check=True)
     manifest = {'format':'english-myanmar-pilot-v1', 'database_sha256':digest(database),
                 'archive':archive.name,'archive_sha256':digest(archive), 'entries':count,
-                'explanations':explanations,'review_status':'unreviewed; native-speaker review required',
+                'explanations':explanations,'review_status':'unreviewed; AI-generated',
                 'data_license':'CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)', 'metadata':metadata}
     (directory/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    (directory/'RELEASE_NOTES.md').write_text('''# English–Myanmar pilot: local review candidate
+    (directory/'RELEASE_NOTES.md').write_text('''# English–Myanmar dictionary data: release candidate
 
-This is unreviewed AI-generated data, not a publication-ready dictionary.
+This data is AI-generated and unreviewed. It has not been checked by a Burmese
+reader and is not a verified dictionary.
 The input headwords were selected from English Wiktionary via Wiktextract / Kaikki;
 entry-specific attribution and source metadata are retained in the database.
-Burmese accuracy requires native-speaker review before publication.
+Human review is a separate process; each record's review status says whether it
+has been reviewed. The copyright status of AI-generated text differs between
+countries; users must work out the rules that apply to them.
 The data is licensed under CC BY-SA 4.0; see LICENSE-DATA.md for the license and
 suggested attribution.
 See manifest.json and SHA256SUMS for counts and integrity information.
