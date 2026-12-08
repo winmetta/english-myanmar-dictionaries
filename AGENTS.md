@@ -10,6 +10,10 @@ belong in GitHub Releases after review. Full JSON database exports are local
 previews. Run `python3 -m unittest discover -s tests -v`. Follow workspace rules
 for cloud writes, repository settings, commits and publication.
 
+The dictionary data is licensed CC BY-SA 4.0 (LICENSE-DATA.md); code is MIT.
+Do not add non-commercial or otherwise incompatible data, and keep upstream
+attribution (DATA-LICENSES.md).
+
 CI runs `checks`; Dependabot checks GitHub Actions monthly.
 
 ## Gemini dictionary generation

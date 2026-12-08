@@ -9,6 +9,9 @@ independently verified.
 
 ## Data and distribution
 
+The dictionary data is licensed under [CC BY-SA 4.0](LICENSE-DATA.md); the code is
+MIT. See [DATA-LICENSES.md](DATA-LICENSES.md) for upstream sources and open points.
+
 The Git repository contains the source input list, JSONL dictionary records,
 prompts, scripts and tests.
 SQLite databases are kept out of Git history. Like
@@ -390,9 +393,9 @@ python3 -m src.package_release --database dist/dictionary.db \
   --output dist/release-pilot-review
 ```
 
-The package includes a manifest with counts and checksums. The current candidate
-is unreviewed and its data license has not been determined; it must not be
-published as a verified dictionary. Publishing a GitHub Release is a production
+The package includes a manifest with counts and checksums, the data license
+([CC BY-SA 4.0](LICENSE-DATA.md)) and its attribution notice. The current candidate
+is unreviewed; it must not be published as a verified dictionary. Publishing a GitHub Release is a production
 change and requires explicit approval for the concrete release.
 
 ## Verify
