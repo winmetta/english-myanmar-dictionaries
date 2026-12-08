@@ -44,7 +44,7 @@ model IDs as independently verified execution records.
 ```sh
 python3 -m src.build_dictionary --data data --output dist/dictionary.db
 python3 -m src.package_release --database dist/dictionary.db \
-  --output dist/release-review
+  --output dist/release-0.1.0
 ```
 
 The database keeps each batch's full response once in `response_envelopes`;
@@ -390,10 +390,16 @@ review candidate without overwriting an existing directory:
 
 ```sh
 python3 -m src.package_release --database dist/dictionary.db \
-  --output dist/release-pilot-review
+  --output dist/release-0.1.0
 ```
 
-The package includes a manifest with counts and checksums, the data license
+Releases use SemVer, read from the `VERSION` file and tagged `vX.Y.Z`. While
+the version starts with `0` the data is a pre-release. Bump the major version for
+a schema change that breaks queries, the minor version when batches or headwords
+are added, and the patch version for fixes or merged review edits. The manifest
+`format` (`english-myanmar-dictionary-v1`) is the schema version and is separate
+from the data version. The package includes a manifest with the version, source
+commit, counts and checksums, the data license
 ([CC BY-SA 4.0](LICENSE-DATA.md)) and its attribution notice. The current candidate
 is unreviewed; a release must label it as unreviewed machine output, not a
 verified dictionary. Human review is a separate process and is not a condition

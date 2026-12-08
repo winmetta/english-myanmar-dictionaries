@@ -3,6 +3,7 @@ import argparse
 from contextlib import closing
 import hashlib
 import json
+import re
 import shutil
 import sqlite3
 import subprocess
@@ -14,6 +15,24 @@ def digest(path):
         return hashlib.file_digest(stream, 'sha256').hexdigest()
 
 
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def read_version():
+    version = (ROOT / 'VERSION').read_text(encoding='utf-8').strip()
+    if not re.fullmatch(r'\d+\.\d+\.\d+', version):
+        raise ValueError(f'VERSION must look like 0.1.0, got {version!r}')
+    return version
+
+
+def source_commit():
+    try:
+        return subprocess.run(['git', '-C', str(ROOT), 'rev-parse', 'HEAD'], check=True,
+                              capture_output=True, text=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return None
+
+
 def package(database, directory):
     database, directory = Path(database).resolve(), Path(directory).resolve()
     with closing(sqlite3.connect(database.as_uri() + '?mode=ro', uri=True)) as db:
@@ -22,15 +41,17 @@ def package(database, directory):
         metadata = dict(db.execute('SELECT key,value FROM meta'))
         count = db.execute('SELECT count(*) FROM entries').fetchone()[0]
         explanations = db.execute('SELECT count(*) FROM sense_explanations').fetchone()[0]
+    version = read_version()
     directory.mkdir(parents=True, exist_ok=False)
-    archive = directory / 'english-myanmar-pilot.db.zst'
+    archive = directory / f'english-myanmar-dictionary-{version}.db.zst'
     subprocess.run(['zstd','-19','--no-progress','-o',str(archive),str(database)], check=True)
-    manifest = {'format':'english-myanmar-pilot-v1', 'database_sha256':digest(database),
+    manifest = {'format':'english-myanmar-dictionary-v1', 'version':version,
+                'source_commit':source_commit(), 'database_sha256':digest(database),
                 'archive':archive.name,'archive_sha256':digest(archive), 'entries':count,
                 'explanations':explanations,'review_status':'unreviewed; AI-generated',
                 'data_license':'CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)', 'metadata':metadata}
     (directory/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    (directory/'RELEASE_NOTES.md').write_text('''# English–Myanmar dictionary data: release candidate
+    (directory/'RELEASE_NOTES.md').write_text(f'''# English–Myanmar dictionary data {version}: release candidate
 
 This data is AI-generated and unreviewed. It has not been checked by a Burmese
 reader and is not a verified dictionary.
