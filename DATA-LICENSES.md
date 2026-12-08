@@ -54,8 +54,9 @@ or submitted in model prompts under this repository's current rules.
 - The English senses, Burmese translations and explanations were drafted by an
   AI model (`gemini-4-hydrogen-low` through the Antigravity CLI). Whether purely
   machine-generated text is protected by copyright varies by country. Win Metta
-  licenses it under CC BY-SA 4.0 to the extent it holds any rights, and human
-  review edits add protectable contributions.
+  does not take a position on this: the data is marked as AI-generated, and users
+  must work out the copyright rules that apply to them. Win Metta licenses it
+  under CC BY-SA 4.0 to the extent it holds any rights.
 - Gemini terms (checked 2026-12-07, Gemini API Additional Terms effective
   2026-03-23, <https://aistudio.google.com/docs/terms>): Google does not claim
   ownership of generated content and does not ban sharing or licensing it; the

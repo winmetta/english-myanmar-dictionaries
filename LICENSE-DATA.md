@@ -22,7 +22,9 @@ sources, their licenses and the status of AI-generated text.
 > CC BY-SA 4.0. Headwords are drawn from English Wiktionary (CC BY-SA 4.0), the
 > New General Service List 1.2 (CC BY-SA 4.0) and the Ornagai V2 headword list
 > (MIT). Burmese text and English senses are AI-generated drafts and are not
-> verified unless a record's review status says so.
+> verified unless a record's review status says so. The copyright status of
+> AI-generated text differs between countries; users must work out the rules that
+> apply to them.
 
 Indicate any changes you make. The review status of each record is part of the
 data; do not present unreviewed text as verified.
