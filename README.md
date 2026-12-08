@@ -33,7 +33,7 @@ entries, editorial notes, AI responses and review statuses. See [DATA-LICENSES.m
 
 `data/entries/pilot.jsonl` holds one record per English sense. Each retains the
 editorial entry, original translation, explanation, raw model response, requested
-model, response checksums and the `agy` response envelope. The input list
+model, response checksums and the response envelope from `agy`, Google's command-line agent tool, which runs the Gemini model the data is generated with after a Google sign-in. The input list
 and source metadata live in `data/pilot-headwords.json` and
 `data/source-metadata.json`; the original initial response and envelope are in
 `data/runs/`. The exact full CLI request was not captured for the pilot: the
