@@ -51,7 +51,7 @@ or submitted in model prompts under this repository's current rules.
 ## AI-generated text and open points
 
 - The English senses, Burmese translations and explanations were drafted by an
-  AI model (`gemini-4-hydrogen-low` through the Antigravity CLI). Whether purely
+  AI model (`gemini-4-hydrogen-low` through the `agy` tool). Whether purely
   machine-generated text is protected by copyright varies by country. Win Metta
   does not take a position on this: the data is marked as AI-generated, and users
   must work out the copyright rules that apply to them. Win Metta licenses it

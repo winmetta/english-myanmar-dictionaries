@@ -33,7 +33,7 @@ entries, editorial notes, AI responses and review statuses. See [DATA-LICENSES.m
 
 `data/entries/pilot.jsonl` holds one record per English sense. Each retains the
 editorial entry, original translation, explanation, raw model response, requested
-model, response checksums and the Antigravity response envelope. The input list
+model, response checksums and the response envelope from `agy`, Google's command-line agent tool, which runs the Gemini model the data is generated with after a Google sign-in. The input list
 and source metadata live in `data/pilot-headwords.json` and
 `data/source-metadata.json`; the original initial response and envelope are in
 `data/runs/`. The exact full CLI request was not captured for the pilot: the
@@ -332,7 +332,7 @@ python3 -m src.prompt --headword bank --part-of-speech noun \
 ```
 
 For an approved run, `src.generate_senses` submits one sense at a time to the
-signed-in Antigravity CLI. It binds each new response directory to the source
+signed-in `agy` tool. It binds each new response directory to the source
 checksum, requested model and prompt version. It reuses completed responses and
 existing envelopes; an invalid envelope stops the run without submitting another
 request. Preserve that envelope and choose a new response directory if a retry
@@ -353,7 +353,7 @@ responses and corrections remain unchanged. The importer verifies the run
 manifest and exact sense inputs, records each run in `generation_runs`, keeps
 the old database unchanged, and marks new explanations unreviewed. Before cloud
 runs follow the workspace's account, billing and approval rules. The prior
-Antigravity pilot incurred substantial agent-context overhead; assess quota and
+`agy` pilot incurred substantial agent-context overhead; assess quota and
 cost before using this approach at scale. The validator checks output structure,
 not accuracy or complete Unicode correctness. A Burmese speaker must review it.
 
