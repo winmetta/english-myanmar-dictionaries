@@ -1,0 +1,4012 @@
+{
+  "batch_id": "2026-12-06-018",
+  "selection": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "lackey",
+      "ornagai_position": 13354
+    },
+    {
+      "headword": "lacking",
+      "ornagai_position": 13355
+    },
+    {
+      "headword": "lacklustre",
+      "ornagai_position": 13356
+    },
+    {
+      "headword": "lacks",
+      "ornagai_position": 13357
+    },
+    {
+      "headword": "laconic",
+      "ornagai_position": 13358
+    },
+    {
+      "headword": "laconically",
+      "ornagai_position": 13359
+    },
+    {
+      "headword": "lacquer",
+      "ornagai_position": 13360
+    },
+    {
+      "headword": "lacquered",
+      "ornagai_position": 13361
+    },
+    {
+      "headword": "lacrosse",
+      "ornagai_position": 13362
+    },
+    {
+      "headword": "lactation",
+      "ornagai_position": 13363
+    },
+    {
+      "headword": "lactic acid",
+      "ornagai_position": 13364
+    },
+    {
+      "headword": "lactose",
+      "ornagai_position": 13365
+    },
+    {
+      "headword": "lacuna",
+      "ornagai_position": 13366
+    },
+    {
+      "headword": "lacy",
+      "ornagai_position": 13367
+    },
+    {
+      "headword": "lad",
+      "ornagai_position": 13368
+    },
+    {
+      "headword": "ladder",
+      "ornagai_position": 13369
+    },
+    {
+      "headword": "laddie",
+      "ornagai_position": 13370
+    },
+    {
+      "headword": "laden",
+      "ornagai_position": 13371
+    },
+    {
+      "headword": "Ladies",
+      "ornagai_position": 13372
+    },
+    {
+      "headword": "ladies and gentlemen",
+      "ornagai_position": 13373
+    },
+    {
+      "headword": "ladle",
+      "ornagai_position": 13374
+    },
+    {
+      "headword": "ladles",
+      "ornagai_position": 13375
+    },
+    {
+      "headword": "lads",
+      "ornagai_position": 13376
+    },
+    {
+      "headword": "lady-in-waiting",
+      "ornagai_position": 13378
+    },
+    {
+      "headword": "lady-killer",
+      "ornagai_position": 13379
+    },
+    {
+      "headword": "ladybird",
+      "ornagai_position": 13380
+    },
+    {
+      "headword": "ladybug",
+      "ornagai_position": 13381
+    },
+    {
+      "headword": "ladybugs",
+      "ornagai_position": 13382
+    },
+    {
+      "headword": "ladylike",
+      "ornagai_position": 13383
+    },
+    {
+      "headword": "ladyship",
+      "ornagai_position": 13384
+    },
+    {
+      "headword": "lager",
+      "ornagai_position": 13385
+    },
+    {
+      "headword": "lager lout",
+      "ornagai_position": 13386
+    },
+    {
+      "headword": "laggard",
+      "ornagai_position": 13387
+    },
+    {
+      "headword": "lagoon",
+      "ornagai_position": 13388
+    },
+    {
+      "headword": "lagoons",
+      "ornagai_position": 13389
+    },
+    {
+      "headword": "laid",
+      "ornagai_position": 13390
+    },
+    {
+      "headword": "laid-back",
+      "ornagai_position": 13391
+    },
+    {
+      "headword": "lain",
+      "ornagai_position": 13392
+    },
+    {
+      "headword": "lair",
+      "ornagai_position": 13393
+    },
+    {
+      "headword": "laird",
+      "ornagai_position": 13394
+    },
+    {
+      "headword": "laissez-faire",
+      "ornagai_position": 13395
+    },
+    {
+      "headword": "laity",
+      "ornagai_position": 13396
+    },
+    {
+      "headword": "lakes",
+      "ornagai_position": 13398
+    },
+    {
+      "headword": "lakh",
+      "ornagai_position": 13399
+    },
+    {
+      "headword": "lamb",
+      "ornagai_position": 13400
+    },
+    {
+      "headword": "lambs",
+      "ornagai_position": 13401
+    },
+    {
+      "headword": "lamp",
+      "ornagai_position": 13402
+    },
+    {
+      "headword": "lamps",
+      "ornagai_position": 13403
+    },
+    {
+      "headword": "lance",
+      "ornagai_position": 13404
+    },
+    {
+      "headword": "lancers",
+      "ornagai_position": 13405
+    },
+    {
+      "headword": "lances",
+      "ornagai_position": 13406
+    },
+    {
+      "headword": "landlord",
+      "ornagai_position": 13408
+    },
+    {
+      "headword": "landlords",
+      "ornagai_position": 13409
+    },
+    {
+      "headword": "lands",
+      "ornagai_position": 13410
+    },
+    {
+      "headword": "landscapes",
+      "ornagai_position": 13412
+    },
+    {
+      "headword": "landslide",
+      "ornagai_position": 13413
+    },
+    {
+      "headword": "landslides",
+      "ornagai_position": 13414
+    },
+    {
+      "headword": "lane",
+      "ornagai_position": 13415
+    },
+    {
+      "headword": "lanes",
+      "ornagai_position": 13416
+    },
+    {
+      "headword": "languages",
+      "ornagai_position": 13418
+    },
+    {
+      "headword": "lapel",
+      "ornagai_position": 13419
+    },
+    {
+      "headword": "lapels",
+      "ornagai_position": 13420
+    },
+    {
+      "headword": "lapidist",
+      "ornagai_position": 13421
+    },
+    {
+      "headword": "laptop",
+      "ornagai_position": 13422
+    },
+    {
+      "headword": "laptops",
+      "ornagai_position": 13423
+    },
+    {
+      "headword": "lapwing",
+      "ornagai_position": 13424
+    },
+    {
+      "headword": "lapwings",
+      "ornagai_position": 13425
+    },
+    {
+      "headword": "larger",
+      "ornagai_position": 13428
+    },
+    {
+      "headword": "largest",
+      "ornagai_position": 13429
+    },
+    {
+      "headword": "lark",
+      "ornagai_position": 13430
+    },
+    {
+      "headword": "larks",
+      "ornagai_position": 13431
+    },
+    {
+      "headword": "larva",
+      "ornagai_position": 13432
+    },
+    {
+      "headword": "larvas",
+      "ornagai_position": 13433
+    },
+    {
+      "headword": "laser",
+      "ornagai_position": 13434
+    },
+    {
+      "headword": "lasers",
+      "ornagai_position": 13435
+    },
+    {
+      "headword": "lash",
+      "ornagai_position": 13436
+    },
+    {
+      "headword": "lashes",
+      "ornagai_position": 13437
+    },
+    {
+      "headword": "last but not least",
+      "ornagai_position": 13439
+    },
+    {
+      "headword": "last in, first out",
+      "ornagai_position": 13440
+    },
+    {
+      "headword": "last name",
+      "ornagai_position": 13441
+    },
+    {
+      "headword": "lasted",
+      "ornagai_position": 13442
+    },
+    {
+      "headword": "lasting",
+      "ornagai_position": 13443
+    },
+    {
+      "headword": "lastly",
+      "ornagai_position": 13444
+    },
+    {
+      "headword": "lasts",
+      "ornagai_position": 13445
+    },
+    {
+      "headword": "lat",
+      "ornagai_position": 13446
+    },
+    {
+      "headword": "latch",
+      "ornagai_position": 13447
+    },
+    {
+      "headword": "latch on",
+      "ornagai_position": 13448
+    },
+    {
+      "headword": "late in the day",
+      "ornagai_position": 13450
+    },
+    {
+      "headword": "latecomer",
+      "ornagai_position": 13451
+    },
+    {
+      "headword": "lately",
+      "ornagai_position": 13452
+    },
+    {
+      "headword": "lateness",
+      "ornagai_position": 13453
+    },
+    {
+      "headword": "latent",
+      "ornagai_position": 13454
+    },
+    {
+      "headword": "later",
+      "ornagai_position": 13455
+    },
+    {
+      "headword": "later on",
+      "ornagai_position": 13456
+    },
+    {
+      "headword": "lateral",
+      "ornagai_position": 13457
+    },
+    {
+      "headword": "lateral thinking",
+      "ornagai_position": 13458
+    },
+    {
+      "headword": "latest",
+      "ornagai_position": 13459
+    },
+    {
+      "headword": "latex",
+      "ornagai_position": 13460
+    },
+    {
+      "headword": "lath",
+      "ornagai_position": 13461
+    },
+    {
+      "headword": "lathe",
+      "ornagai_position": 13462
+    },
+    {
+      "headword": "lather",
+      "ornagai_position": 13463
+    },
+    {
+      "headword": "Latin",
+      "ornagai_position": 13464
+    },
+    {
+      "headword": "Latin America",
+      "ornagai_position": 13465
+    },
+    {
+      "headword": "Latin American",
+      "ornagai_position": 13466
+    },
+    {
+      "headword": "Latino",
+      "ornagai_position": 13467
+    },
+    {
+      "headword": "latitude",
+      "ornagai_position": 13468
+    },
+    {
+      "headword": "latitudes",
+      "ornagai_position": 13469
+    },
+    {
+      "headword": "latrine",
+      "ornagai_position": 13470
+    },
+    {
+      "headword": "latter-day",
+      "ornagai_position": 13472
+    },
+    {
+      "headword": "latterly",
+      "ornagai_position": 13473
+    },
+    {
+      "headword": "lattice",
+      "ornagai_position": 13474
+    },
+    {
+      "headword": "laud",
+      "ornagai_position": 13475
+    },
+    {
+      "headword": "laudable",
+      "ornagai_position": 13476
+    },
+    {
+      "headword": "laudanum",
+      "ornagai_position": 13477
+    },
+    {
+      "headword": "laudatory",
+      "ornagai_position": 13478
+    },
+    {
+      "headword": "laugh all the way to the bank",
+      "ornagai_position": 13480
+    },
+    {
+      "headword": "laugh at",
+      "ornagai_position": 13481
+    },
+    {
+      "headword": "laugh on the other side of one's face",
+      "ornagai_position": 13482
+    },
+    {
+      "headword": "laugh up one's sleeve",
+      "ornagai_position": 13483
+    },
+    {
+      "headword": "laughable",
+      "ornagai_position": 13484
+    },
+    {
+      "headword": "laughably",
+      "ornagai_position": 13485
+    },
+    {
+      "headword": "laughed",
+      "ornagai_position": 13486
+    },
+    {
+      "headword": "laughing",
+      "ornagai_position": 13487
+    },
+    {
+      "headword": "laughing-gas",
+      "ornagai_position": 13488
+    },
+    {
+      "headword": "laughing-stock",
+      "ornagai_position": 13489
+    },
+    {
+      "headword": "laughingly",
+      "ornagai_position": 13490
+    },
+    {
+      "headword": "launch pad",
+      "ornagai_position": 13493
+    },
+    {
+      "headword": "launched",
+      "ornagai_position": 13494
+    },
+    {
+      "headword": "launcher",
+      "ornagai_position": 13495
+    },
+    {
+      "headword": "launches",
+      "ornagai_position": 13496
+    },
+    {
+      "headword": "launching",
+      "ornagai_position": 13497
+    },
+    {
+      "headword": "launder",
+      "ornagai_position": 13498
+    },
+    {
+      "headword": "launderette",
+      "ornagai_position": 13499
+    },
+    {
+      "headword": "laundries",
+      "ornagai_position": 13500
+    },
+    {
+      "headword": "laundry",
+      "ornagai_position": 13501
+    },
+    {
+      "headword": "laurel",
+      "ornagai_position": 13502
+    },
+    {
+      "headword": "laurel wreath",
+      "ornagai_position": 13503
+    },
+    {
+      "headword": "lava",
+      "ornagai_position": 13504
+    },
+    {
+      "headword": "lavatorial",
+      "ornagai_position": 13505
+    },
+    {
+      "headword": "lavatory",
+      "ornagai_position": 13506
+    },
+    {
+      "headword": "lavender",
+      "ornagai_position": 13507
+    },
+    {
+      "headword": "lavish",
+      "ornagai_position": 13508
+    },
+    {
+      "headword": "lavishly",
+      "ornagai_position": 13509
+    },
+    {
+      "headword": "law and order",
+      "ornagai_position": 13511
+    },
+    {
+      "headword": "law-abiding",
+      "ornagai_position": 13512
+    },
+    {
+      "headword": "lawbreaker",
+      "ornagai_position": 13513
+    },
+    {
+      "headword": "lawcourt",
+      "ornagai_position": 13514
+    },
+    {
+      "headword": "lawful",
+      "ornagai_position": 13515
+    },
+    {
+      "headword": "lawfully",
+      "ornagai_position": 13516
+    },
+    {
+      "headword": "lawless",
+      "ornagai_position": 13517
+    },
+    {
+      "headword": "lawmaker",
+      "ornagai_position": 13518
+    },
+    {
+      "headword": "lawn",
+      "ornagai_position": 13519
+    },
+    {
+      "headword": "lawnmower",
+      "ornagai_position": 13520
+    },
+    {
+      "headword": "lawns",
+      "ornagai_position": 13521
+    },
+    {
+      "headword": "laws",
+      "ornagai_position": 13522
+    },
+    {
+      "headword": "lawsuit",
+      "ornagai_position": 13523
+    },
+    {
+      "headword": "lawyers",
+      "ornagai_position": 13525
+    },
+    {
+      "headword": "lax",
+      "ornagai_position": 13526
+    },
+    {
+      "headword": "laxative",
+      "ornagai_position": 13527
+    },
+    {
+      "headword": "laxity",
+      "ornagai_position": 13528
+    },
+    {
+      "headword": "lay down the law",
+      "ornagai_position": 13530
+    },
+    {
+      "headword": "lay into",
+      "ornagai_position": 13531
+    },
+    {
+      "headword": "lay it on",
+      "ornagai_position": 13532
+    },
+    {
+      "headword": "lay off",
+      "ornagai_position": 13533
+    },
+    {
+      "headword": "lay over",
+      "ornagai_position": 13534
+    },
+    {
+      "headword": "lay-by",
+      "ornagai_position": 13535
+    },
+    {
+      "headword": "lay-off",
+      "ornagai_position": 13536
+    },
+    {
+      "headword": "layabout",
+      "ornagai_position": 13537
+    },
+    {
+      "headword": "layers",
+      "ornagai_position": 13539
+    },
+    {
+      "headword": "layette",
+      "ornagai_position": 13540
+    },
+    {
+      "headword": "laying",
+      "ornagai_position": 13541
+    },
+    {
+      "headword": "layman",
+      "ornagai_position": 13542
+    },
+    {
+      "headword": "layout",
+      "ornagai_position": 13543
+    },
+    {
+      "headword": "lays",
+      "ornagai_position": 13544
+    },
+    {
+      "headword": "lazier",
+      "ornagai_position": 13545
+    },
+    {
+      "headword": "laziest",
+      "ornagai_position": 13546
+    },
+    {
+      "headword": "leaded",
+      "ornagai_position": 13549
+    },
+    {
+      "headword": "leaders",
+      "ornagai_position": 13551
+    },
+    {
+      "headword": "leading",
+      "ornagai_position": 13553
+    },
+    {
+      "headword": "leads",
+      "ornagai_position": 13554
+    },
+    {
+      "headword": "leaf",
+      "ornagai_position": 13555
+    },
+    {
+      "headword": "leagues",
+      "ornagai_position": 13557
+    },
+    {
+      "headword": "leak",
+      "ornagai_position": 13558
+    },
+    {
+      "headword": "lean over backwards",
+      "ornagai_position": 13560
+    },
+    {
+      "headword": "leaning",
+      "ornagai_position": 13561
+    },
+    {
+      "headword": "leans",
+      "ornagai_position": 13562
+    },
+    {
+      "headword": "leant",
+      "ornagai_position": 13563
+    },
+    {
+      "headword": "leap year",
+      "ornagai_position": 13565
+    },
+    {
+      "headword": "leaping",
+      "ornagai_position": 13566
+    },
+    {
+      "headword": "leaps",
+      "ornagai_position": 13567
+    },
+    {
+      "headword": "leapt",
+      "ornagai_position": 13568
+    },
+    {
+      "headword": "learned",
+      "ornagai_position": 13570
+    },
+    {
+      "headword": "learning",
+      "ornagai_position": 13571
+    },
+    {
+      "headword": "learns",
+      "ornagai_position": 13572
+    },
+    {
+      "headword": "lease",
+      "ornagai_position": 13573
+    },
+    {
+      "headword": "leased",
+      "ornagai_position": 13574
+    },
+    {
+      "headword": "leases",
+      "ornagai_position": 13575
+    },
+    {
+      "headword": "leaves",
+      "ornagai_position": 13579
+    },
+    {
+      "headword": "leaving",
+      "ornagai_position": 13580
+    },
+    {
+      "headword": "lecturer",
+      "ornagai_position": 13582
+    },
+    {
+      "headword": "lecturers",
+      "ornagai_position": 13583
+    },
+    {
+      "headword": "lectures",
+      "ornagai_position": 13584
+    },
+    {
+      "headword": "led",
+      "ornagai_position": 13585
+    },
+    {
+      "headword": "leech",
+      "ornagai_position": 13586
+    },
+    {
+      "headword": "leeches",
+      "ornagai_position": 13587
+    },
+    {
+      "headword": "leek",
+      "ornagai_position": 13588
+    },
+    {
+      "headword": "leeks",
+      "ornagai_position": 13589
+    },
+    {
+      "headword": "lefter",
+      "ornagai_position": 13591
+    },
+    {
+      "headword": "leftest",
+      "ornagai_position": 13592
+    },
+    {
+      "headword": "lefts",
+      "ornagai_position": 13593
+    },
+    {
+      "headword": "legacy",
+      "ornagai_position": 13595
+    },
+    {
+      "headword": "legally",
+      "ornagai_position": 13597
+    },
+    {
+      "headword": "legatee",
+      "ornagai_position": 13598
+    },
+    {
+      "headword": "legatees",
+      "ornagai_position": 13599
+    },
+    {
+      "headword": "legend",
+      "ornagai_position": 13600
+    },
+    {
+      "headword": "legendary",
+      "ornagai_position": 13601
+    },
+    {
+      "headword": "legends",
+      "ornagai_position": 13602
+    },
+    {
+      "headword": "legislate",
+      "ornagai_position": 13603
+    },
+    {
+      "headword": "legislative",
+      "ornagai_position": 13605
+    },
+    {
+      "headword": "legislature",
+      "ornagai_position": 13606
+    },
+    {
+      "headword": "legislatures",
+      "ornagai_position": 13607
+    },
+    {
+      "headword": "legitimacy",
+      "ornagai_position": 13608
+    },
+    {
+      "headword": "legitimate",
+      "ornagai_position": 13609
+    },
+    {
+      "headword": "legitimately",
+      "ornagai_position": 13610
+    },
+    {
+      "headword": "legitimise",
+      "ornagai_position": 13611
+    },
+    {
+      "headword": "legitimize",
+      "ornagai_position": 13612
+    },
+    {
+      "headword": "legless",
+      "ornagai_position": 13613
+    },
+    {
+      "headword": "Lego",
+      "ornagai_position": 13614
+    },
+    {
+      "headword": "legs",
+      "ornagai_position": 13615
+    },
+    {
+      "headword": "legume",
+      "ornagai_position": 13616
+    },
+    {
+      "headword": "legwork",
+      "ornagai_position": 13617
+    },
+    {
+      "headword": "leisure",
+      "ornagai_position": 13618
+    },
+    {
+      "headword": "leisure centre",
+      "ornagai_position": 13619
+    },
+    {
+      "headword": "leisured",
+      "ornagai_position": 13620
+    },
+    {
+      "headword": "leisurely",
+      "ornagai_position": 13621
+    },
+    {
+      "headword": "leitmotif",
+      "ornagai_position": 13622
+    },
+    {
+      "headword": "lemming",
+      "ornagai_position": 13623
+    },
+    {
+      "headword": "lemon",
+      "ornagai_position": 13624
+    },
+    {
+      "headword": "lemon curd",
+      "ornagai_position": 13625
+    },
+    {
+      "headword": "lemon yellow",
+      "ornagai_position": 13626
+    },
+    {
+      "headword": "lemonade",
+      "ornagai_position": 13627
+    },
+    {
+      "headword": "lemongrass",
+      "ornagai_position": 13628
+    },
+    {
+      "headword": "lemons",
+      "ornagai_position": 13629
+    },
+    {
+      "headword": "lemony",
+      "ornagai_position": 13630
+    },
+    {
+      "headword": "lemur",
+      "ornagai_position": 13631
+    },
+    {
+      "headword": "lend an ear",
+      "ornagai_position": 13633
+    },
+    {
+      "headword": "lend itself to",
+      "ornagai_position": 13634
+    },
+    {
+      "headword": "lender",
+      "ornagai_position": 13635
+    },
+    {
+      "headword": "lenders",
+      "ornagai_position": 13636
+    },
+    {
+      "headword": "lending",
+      "ornagai_position": 13637
+    },
+    {
+      "headword": "lending library",
+      "ornagai_position": 13638
+    },
+    {
+      "headword": "lends",
+      "ornagai_position": 13639
+    },
+    {
+      "headword": "lengthen",
+      "ornagai_position": 13641
+    },
+    {
+      "headword": "lengths",
+      "ornagai_position": 13642
+    },
+    {
+      "headword": "lengthy",
+      "ornagai_position": 13643
+    },
+    {
+      "headword": "leniency",
+      "ornagai_position": 13644
+    },
+    {
+      "headword": "lenient",
+      "ornagai_position": 13645
+    },
+    {
+      "headword": "leniently",
+      "ornagai_position": 13646
+    },
+    {
+      "headword": "lens",
+      "ornagai_position": 13647
+    },
+    {
+      "headword": "Lent",
+      "ornagai_position": 13648
+    },
+    {
+      "headword": "lentil",
+      "ornagai_position": 13649
+    },
+    {
+      "headword": "lentils",
+      "ornagai_position": 13650
+    },
+    {
+      "headword": "Leo",
+      "ornagai_position": 13651
+    },
+    {
+      "headword": "leonine",
+      "ornagai_position": 13652
+    },
+    {
+      "headword": "leopard",
+      "ornagai_position": 13653
+    },
+    {
+      "headword": "leopards",
+      "ornagai_position": 13654
+    },
+    {
+      "headword": "leotard",
+      "ornagai_position": 13655
+    },
+    {
+      "headword": "leper",
+      "ornagai_position": 13656
+    },
+    {
+      "headword": "leprechaun",
+      "ornagai_position": 13657
+    },
+    {
+      "headword": "leprosy",
+      "ornagai_position": 13658
+    },
+    {
+      "headword": "lesbian",
+      "ornagai_position": 13659
+    },
+    {
+      "headword": "lesbianism",
+      "ornagai_position": 13660
+    },
+    {
+      "headword": "lesion",
+      "ornagai_position": 13661
+    },
+    {
+      "headword": "less and less",
+      "ornagai_position": 13663
+    },
+    {
+      "headword": "lessee",
+      "ornagai_position": 13664
+    },
+    {
+      "headword": "lessen",
+      "ornagai_position": 13665
+    },
+    {
+      "headword": "lesser",
+      "ornagai_position": 13666
+    },
+    {
+      "headword": "lessness",
+      "ornagai_position": 13667
+    },
+    {
+      "headword": "lessons",
+      "ornagai_position": 13669
+    },
+    {
+      "headword": "lessor",
+      "ornagai_position": 13670
+    },
+    {
+      "headword": "lessors",
+      "ornagai_position": 13671
+    },
+    {
+      "headword": "lest",
+      "ornagai_position": 13672
+    },
+    {
+      "headword": "let alone",
+      "ornagai_position": 13674
+    },
+    {
+      "headword": "let be",
+      "ornagai_position": 13675
+    },
+    {
+      "headword": "let on",
+      "ornagai_position": 13676
+    },
+    {
+      "headword": "let one's hair down",
+      "ornagai_position": 13677
+    },
+    {
+      "headword": "let oneself go",
+      "ornagai_position": 13678
+    },
+    {
+      "headword": "let up",
+      "ornagai_position": 13679
+    },
+    {
+      "headword": "let-down",
+      "ornagai_position": 13680
+    },
+    {
+      "headword": "let-out",
+      "ornagai_position": 13681
+    },
+    {
+      "headword": "let-up",
+      "ornagai_position": 13682
+    },
+    {
+      "headword": "lethal",
+      "ornagai_position": 13683
+    },
+    {
+      "headword": "lethargic",
+      "ornagai_position": 13684
+    },
+    {
+      "headword": "lethargy",
+      "ornagai_position": 13685
+    },
+    {
+      "headword": "lets",
+      "ornagai_position": 13686
+    },
+    {
+      "headword": "letter of credit",
+      "ornagai_position": 13688
+    },
+    {
+      "headword": "letter-box",
+      "ornagai_position": 13689
+    },
+    {
+      "headword": "letterhead",
+      "ornagai_position": 13690
+    },
+    {
+      "headword": "lettering",
+      "ornagai_position": 13691
+    },
+    {
+      "headword": "letters",
+      "ornagai_position": 13692
+    },
+    {
+      "headword": "letting",
+      "ornagai_position": 13693
+    },
+    {
+      "headword": "lettuce",
+      "ornagai_position": 13694
+    },
+    {
+      "headword": "lettuces",
+      "ornagai_position": 13695
+    },
+    {
+      "headword": "leukaemia",
+      "ornagai_position": 13696
+    },
+    {
+      "headword": "leukemia",
+      "ornagai_position": 13697
+    },
+    {
+      "headword": "levee",
+      "ornagai_position": 13698
+    },
+    {
+      "headword": "level pegging",
+      "ornagai_position": 13700
+    },
+    {
+      "headword": "level-headed",
+      "ornagai_position": 13701
+    },
+    {
+      "headword": "leveller",
+      "ornagai_position": 13702
+    },
+    {
+      "headword": "levellest",
+      "ornagai_position": 13703
+    },
+    {
+      "headword": "levels",
+      "ornagai_position": 13704
+    },
+    {
+      "headword": "lever",
+      "ornagai_position": 13705
+    },
+    {
+      "headword": "leverage",
+      "ornagai_position": 13706
+    },
+    {
+      "headword": "leveraged buyout",
+      "ornagai_position": 13707
+    },
+    {
+      "headword": "leveret",
+      "ornagai_position": 13708
+    },
+    {
+      "headword": "leviathan",
+      "ornagai_position": 13709
+    },
+    {
+      "headword": "levitate",
+      "ornagai_position": 13710
+    },
+    {
+      "headword": "levitation",
+      "ornagai_position": 13711
+    },
+    {
+      "headword": "levity",
+      "ornagai_position": 13712
+    },
+    {
+      "headword": "levy",
+      "ornagai_position": 13713
+    },
+    {
+      "headword": "lewd",
+      "ornagai_position": 13714
+    },
+    {
+      "headword": "lexical",
+      "ornagai_position": 13715
+    },
+    {
+      "headword": "lexicographer",
+      "ornagai_position": 13716
+    },
+    {
+      "headword": "lexicographers",
+      "ornagai_position": 13717
+    },
+    {
+      "headword": "lexicography",
+      "ornagai_position": 13718
+    },
+    {
+      "headword": "lexicon",
+      "ornagai_position": 13719
+    },
+    {
+      "headword": "lexicons",
+      "ornagai_position": 13720
+    },
+    {
+      "headword": "lexis",
+      "ornagai_position": 13721
+    },
+    {
+      "headword": "liabilities",
+      "ornagai_position": 13722
+    },
+    {
+      "headword": "liable",
+      "ornagai_position": 13724
+    },
+    {
+      "headword": "liars",
+      "ornagai_position": 13725
+    },
+    {
+      "headword": "libel",
+      "ornagai_position": 13726
+    },
+    {
+      "headword": "libels",
+      "ornagai_position": 13727
+    },
+    {
+      "headword": "Libra",
+      "ornagai_position": 13728
+    },
+    {
+      "headword": "librarian",
+      "ornagai_position": 13729
+    },
+    {
+      "headword": "libraries",
+      "ornagai_position": 13730
+    },
+    {
+      "headword": "licence",
+      "ornagai_position": 13732
+    },
+    {
+      "headword": "licences",
+      "ornagai_position": 13733
+    },
+    {
+      "headword": "licensed",
+      "ornagai_position": 13735
+    },
+    {
+      "headword": "licenses",
+      "ornagai_position": 13736
+    },
+    {
+      "headword": "licensing",
+      "ornagai_position": 13737
+    },
+    {
+      "headword": "lichen",
+      "ornagai_position": 13738
+    },
+    {
+      "headword": "lichens",
+      "ornagai_position": 13739
+    },
+    {
+      "headword": "lid",
+      "ornagai_position": 13740
+    },
+    {
+      "headword": "lids",
+      "ornagai_position": 13741
+    },
+    {
+      "headword": "lien",
+      "ornagai_position": 13743
+    },
+    {
+      "headword": "liens",
+      "ornagai_position": 13744
+    },
+    {
+      "headword": "lies",
+      "ornagai_position": 13745
+    },
+    {
+      "headword": "lifeless",
+      "ornagai_position": 13747
+    },
+    {
+      "headword": "lifted",
+      "ornagai_position": 13749
+    },
+    {
+      "headword": "lifting",
+      "ornagai_position": 13750
+    },
+    {
+      "headword": "lifts",
+      "ornagai_position": 13751
+    },
+    {
+      "headword": "ligament",
+      "ornagai_position": 13752
+    },
+    {
+      "headword": "ligaments",
+      "ornagai_position": 13753
+    },
+    {
+      "headword": "lighted",
+      "ornagai_position": 13755
+    },
+    {
+      "headword": "lighter",
+      "ornagai_position": 13756
+    },
+    {
+      "headword": "lightest",
+      "ornagai_position": 13757
+    },
+    {
+      "headword": "lighting",
+      "ornagai_position": 13758
+    },
+    {
+      "headword": "lightly",
+      "ornagai_position": 13759
+    },
+    {
+      "headword": "lightning",
+      "ornagai_position": 13760
+    },
+    {
+      "headword": "lights",
+      "ornagai_position": 13761
+    },
+    {
+      "headword": "like the clappers",
+      "ornagai_position": 13763
+    },
+    {
+      "headword": "like the devil",
+      "ornagai_position": 13764
+    },
+    {
+      "headword": "liked",
+      "ornagai_position": 13765
+    },
+    {
+      "headword": "likelier",
+      "ornagai_position": 13766
+    },
+    {
+      "headword": "likeliest",
+      "ornagai_position": 13767
+    },
+    {
+      "headword": "likelihood",
+      "ornagai_position": 13768
+    },
+    {
+      "headword": "liken",
+      "ornagai_position": 13770
+    },
+    {
+      "headword": "likeness",
+      "ornagai_position": 13771
+    },
+    {
+      "headword": "likes",
+      "ornagai_position": 13772
+    },
+    {
+      "headword": "likewise",
+      "ornagai_position": 13773
+    },
+    {
+      "headword": "liking",
+      "ornagai_position": 13774
+    },
+    {
+      "headword": "lilac",
+      "ornagai_position": 13775
+    },
+    {
+      "headword": "lilies",
+      "ornagai_position": 13776
+    },
+    {
+      "headword": "lilliputian",
+      "ornagai_position": 13777
+    },
+    {
+      "headword": "lilo",
+      "ornagai_position": 13778
+    },
+    {
+      "headword": "lilt",
+      "ornagai_position": 13779
+    },
+    {
+      "headword": "lilting",
+      "ornagai_position": 13780
+    },
+    {
+      "headword": "lily",
+      "ornagai_position": 13781
+    },
+    {
+      "headword": "lily of the valley",
+      "ornagai_position": 13782
+    },
+    {
+      "headword": "lily-livered",
+      "ornagai_position": 13783
+    },
+    {
+      "headword": "limb",
+      "ornagai_position": 13784
+    },
+    {
+      "headword": "limber",
+      "ornagai_position": 13785
+    },
+    {
+      "headword": "limbo",
+      "ornagai_position": 13786
+    },
+    {
+      "headword": "lime",
+      "ornagai_position": 13787
+    },
+    {
+      "headword": "limelight",
+      "ornagai_position": 13788
+    },
+    {
+      "headword": "limerick",
+      "ornagai_position": 13789
+    },
+    {
+      "headword": "limes",
+      "ornagai_position": 13790
+    },
+    {
+      "headword": "limestone",
+      "ornagai_position": 13791
+    },
+    {
+      "headword": "limitations",
+      "ornagai_position": 13794
+    },
+    {
+      "headword": "limited",
+      "ornagai_position": 13795
+    },
+    {
+      "headword": "limited edition",
+      "ornagai_position": 13796
+    },
+    {
+      "headword": "limiting",
+      "ornagai_position": 13797
+    },
+    {
+      "headword": "limitless",
+      "ornagai_position": 13798
+    },
+    {
+      "headword": "limits",
+      "ornagai_position": 13799
+    },
+    {
+      "headword": "limo",
+      "ornagai_position": 13800
+    },
+    {
+      "headword": "limousine",
+      "ornagai_position": 13801
+    },
+    {
+      "headword": "limpet",
+      "ornagai_position": 13802
+    },
+    {
+      "headword": "limpid",
+      "ornagai_position": 13803
+    },
+    {
+      "headword": "linchpin",
+      "ornagai_position": 13804
+    },
+    {
+      "headword": "linctus",
+      "ornagai_position": 13805
+    },
+    {
+      "headword": "linden",
+      "ornagai_position": 13806
+    },
+    {
+      "headword": "line printer",
+      "ornagai_position": 13808
+    },
+    {
+      "headword": "line up",
+      "ornagai_position": 13809
+    },
+    {
+      "headword": "line-up",
+      "ornagai_position": 13810
+    },
+    {
+      "headword": "lineage",
+      "ornagai_position": 13811
+    },
+    {
+      "headword": "lineal",
+      "ornagai_position": 13812
+    },
+    {
+      "headword": "lineaments",
+      "ornagai_position": 13813
+    },
+    {
+      "headword": "linear",
+      "ornagai_position": 13814
+    },
+    {
+      "headword": "lined",
+      "ornagai_position": 13815
+    },
+    {
+      "headword": "linen",
+      "ornagai_position": 13816
+    },
+    {
+      "headword": "lines",
+      "ornagai_position": 13817
+    },
+    {
+      "headword": "linesman",
+      "ornagai_position": 13818
+    },
+    {
+      "headword": "ling",
+      "ornagai_position": 13819
+    },
+    {
+      "headword": "linger",
+      "ornagai_position": 13820
+    },
+    {
+      "headword": "lingerie",
+      "ornagai_position": 13821
+    },
+    {
+      "headword": "lingering",
+      "ornagai_position": 13822
+    },
+    {
+      "headword": "lingeringly",
+      "ornagai_position": 13823
+    },
+    {
+      "headword": "lingo",
+      "ornagai_position": 13824
+    },
+    {
+      "headword": "lingua franca",
+      "ornagai_position": 13825
+    },
+    {
+      "headword": "linguist",
+      "ornagai_position": 13826
+    },
+    {
+      "headword": "linguistic",
+      "ornagai_position": 13827
+    },
+    {
+      "headword": "linguistics",
+      "ornagai_position": 13828
+    },
+    {
+      "headword": "liniment",
+      "ornagai_position": 13829
+    },
+    {
+      "headword": "lining",
+      "ornagai_position": 13830
+    },
+    {
+      "headword": "link up",
+      "ornagai_position": 13832
+    },
+    {
+      "headword": "link-up",
+      "ornagai_position": 13833
+    },
+    {
+      "headword": "linkage",
+      "ornagai_position": 13834
+    },
+    {
+      "headword": "linked",
+      "ornagai_position": 13835
+    },
+    {
+      "headword": "linking",
+      "ornagai_position": 13836
+    },
+    {
+      "headword": "linkman",
+      "ornagai_position": 13837
+    },
+    {
+      "headword": "links",
+      "ornagai_position": 13838
+    },
+    {
+      "headword": "linnet",
+      "ornagai_position": 13839
+    },
+    {
+      "headword": "lino",
+      "ornagai_position": 13840
+    },
+    {
+      "headword": "linoleum",
+      "ornagai_position": 13841
+    },
+    {
+      "headword": "linseed",
+      "ornagai_position": 13842
+    },
+    {
+      "headword": "linseed oil",
+      "ornagai_position": 13843
+    },
+    {
+      "headword": "lint",
+      "ornagai_position": 13844
+    },
+    {
+      "headword": "lintel",
+      "ornagai_position": 13845
+    },
+    {
+      "headword": "lion",
+      "ornagai_position": 13846
+    },
+    {
+      "headword": "lions",
+      "ornagai_position": 13847
+    },
+    {
+      "headword": "lip-read",
+      "ornagai_position": 13849
+    },
+    {
+      "headword": "lip-service",
+      "ornagai_position": 13850
+    },
+    {
+      "headword": "lips",
+      "ornagai_position": 13851
+    },
+    {
+      "headword": "lipstick",
+      "ornagai_position": 13852
+    },
+    {
+      "headword": "liquefaction",
+      "ornagai_position": 13853
+    },
+    {
+      "headword": "liquefy",
+      "ornagai_position": 13854
+    },
+    {
+      "headword": "liqueur",
+      "ornagai_position": 13855
+    },
+    {
+      "headword": "liqueurs",
+      "ornagai_position": 13856
+    },
+    {
+      "headword": "liquidate",
+      "ornagai_position": 13858
+    },
+    {
+      "headword": "liquidation",
+      "ornagai_position": 13859
+    },
+    {
+      "headword": "liquidator",
+      "ornagai_position": 13860
+    },
+    {
+      "headword": "liquidity",
+      "ornagai_position": 13861
+    },
+    {
+      "headword": "liquids",
+      "ornagai_position": 13862
+    },
+    {
+      "headword": "liquorice",
+      "ornagai_position": 13863
+    },
+    {
+      "headword": "liquorices",
+      "ornagai_position": 13864
+    },
+    {
+      "headword": "lira",
+      "ornagai_position": 13865
+    },
+    {
+      "headword": "lisp",
+      "ornagai_position": 13866
+    },
+    {
+      "headword": "lissom",
+      "ornagai_position": 13867
+    },
+    {
+      "headword": "listed",
+      "ornagai_position": 13869
+    },
+    {
+      "headword": "listened",
+      "ornagai_position": 13871
+    },
+    {
+      "headword": "listeners",
+      "ornagai_position": 13873
+    },
+    {
+      "headword": "listening",
+      "ornagai_position": 13874
+    },
+    {
+      "headword": "listens",
+      "ornagai_position": 13875
+    },
+    {
+      "headword": "listing",
+      "ornagai_position": 13876
+    },
+    {
+      "headword": "listless",
+      "ornagai_position": 13877
+    },
+    {
+      "headword": "lists",
+      "ornagai_position": 13878
+    },
+    {
+      "headword": "litany",
+      "ornagai_position": 13879
+    },
+    {
+      "headword": "literacy",
+      "ornagai_position": 13880
+    },
+    {
+      "headword": "literal",
+      "ornagai_position": 13881
+    },
+    {
+      "headword": "literati",
+      "ornagai_position": 13884
+    },
+    {
+      "headword": "liters",
+      "ornagai_position": 13886
+    },
+    {
+      "headword": "lithoscope",
+      "ornagai_position": 13887
+    },
+    {
+      "headword": "litre",
+      "ornagai_position": 13888
+    },
+    {
+      "headword": "litter",
+      "ornagai_position": 13889
+    },
+    {
+      "headword": "litters",
+      "ornagai_position": 13890
+    },
+    {
+      "headword": "littler",
+      "ornagai_position": 13892
+    },
+    {
+      "headword": "littlest",
+      "ornagai_position": 13893
+    },
+    {
+      "headword": "lived",
+      "ornagai_position": 13895
+    },
+    {
+      "headword": "lively",
+      "ornagai_position": 13896
+    },
+    {
+      "headword": "liver",
+      "ornagai_position": 13897
+    },
+    {
+      "headword": "livers",
+      "ornagai_position": 13898
+    },
+    {
+      "headword": "lives",
+      "ornagai_position": 13899
+    },
+    {
+      "headword": "livest",
+      "ornagai_position": 13900
+    },
+    {
+      "headword": "living",
+      "ornagai_position": 13901
+    },
+    {
+      "headword": "living-room",
+      "ornagai_position": 13902
+    },
+    {
+      "headword": "lizard",
+      "ornagai_position": 13903
+    },
+    {
+      "headword": "lizards",
+      "ornagai_position": 13904
+    },
+    {
+      "headword": "loaded",
+      "ornagai_position": 13906
+    },
+    {
+      "headword": "loading",
+      "ornagai_position": 13907
+    },
+    {
+      "headword": "loads",
+      "ornagai_position": 13908
+    },
+    {
+      "headword": "loafer",
+      "ornagai_position": 13909
+    },
+    {
+      "headword": "loafers",
+      "ornagai_position": 13910
+    },
+    {
+      "headword": "loans",
+      "ornagai_position": 13912
+    },
+    {
+      "headword": "loathe",
+      "ornagai_position": 13913
+    },
+    {
+      "headword": "loathing",
+      "ornagai_position": 13914
+    },
+    {
+      "headword": "loathsome",
+      "ornagai_position": 13915
+    },
+    {
+      "headword": "lob",
+      "ornagai_position": 13916
+    },
+    {
+      "headword": "lobbied",
+      "ornagai_position": 13917
+    },
+    {
+      "headword": "lobby",
+      "ornagai_position": 13918
+    },
+    {
+      "headword": "lobbyist",
+      "ornagai_position": 13919
+    },
+    {
+      "headword": "lobe",
+      "ornagai_position": 13920
+    },
+    {
+      "headword": "lobelia",
+      "ornagai_position": 13921
+    },
+    {
+      "headword": "lobotomy",
+      "ornagai_position": 13922
+    },
+    {
+      "headword": "lobster",
+      "ornagai_position": 13923
+    },
+    {
+      "headword": "lobsters",
+      "ornagai_position": 13924
+    },
+    {
+      "headword": "local authority",
+      "ornagai_position": 13926
+    },
+    {
+      "headword": "local colour",
+      "ornagai_position": 13927
+    },
+    {
+      "headword": "local government",
+      "ornagai_position": 13928
+    },
+    {
+      "headword": "local time",
+      "ornagai_position": 13929
+    },
+    {
+      "headword": "locale",
+      "ornagai_position": 13930
+    },
+    {
+      "headword": "locality",
+      "ornagai_position": 13931
+    },
+    {
+      "headword": "localization",
+      "ornagai_position": 13932
+    },
+    {
+      "headword": "localize",
+      "ornagai_position": 13933
+    },
+    {
+      "headword": "locally",
+      "ornagai_position": 13934
+    },
+    {
+      "headword": "located",
+      "ornagai_position": 13936
+    },
+    {
+      "headword": "locates",
+      "ornagai_position": 13937
+    },
+    {
+      "headword": "locating",
+      "ornagai_position": 13938
+    },
+    {
+      "headword": "locations",
+      "ornagai_position": 13940
+    },
+    {
+      "headword": "loch",
+      "ornagai_position": 13941
+    },
+    {
+      "headword": "loci",
+      "ornagai_position": 13942
+    },
+    {
+      "headword": "lock away",
+      "ornagai_position": 13944
+    },
+    {
+      "headword": "lock up",
+      "ornagai_position": 13945
+    },
+    {
+      "headword": "lock, stock and barrel",
+      "ornagai_position": 13946
+    },
+    {
+      "headword": "lock-up",
+      "ornagai_position": 13947
+    },
+    {
+      "headword": "lockable",
+      "ornagai_position": 13948
+    },
+    {
+      "headword": "locked",
+      "ornagai_position": 13949
+    },
+    {
+      "headword": "locker",
+      "ornagai_position": 13950
+    },
+    {
+      "headword": "locker-room",
+      "ornagai_position": 13951
+    },
+    {
+      "headword": "locket",
+      "ornagai_position": 13952
+    },
+    {
+      "headword": "lockets",
+      "ornagai_position": 13953
+    },
+    {
+      "headword": "locking",
+      "ornagai_position": 13954
+    },
+    {
+      "headword": "lockjaw",
+      "ornagai_position": 13955
+    },
+    {
+      "headword": "lockout",
+      "ornagai_position": 13956
+    },
+    {
+      "headword": "locks",
+      "ornagai_position": 13957
+    },
+    {
+      "headword": "locksmith",
+      "ornagai_position": 13958
+    },
+    {
+      "headword": "locksmiths",
+      "ornagai_position": 13959
+    },
+    {
+      "headword": "locomotion",
+      "ornagai_position": 13960
+    },
+    {
+      "headword": "locomotive",
+      "ornagai_position": 13961
+    },
+    {
+      "headword": "locum",
+      "ornagai_position": 13962
+    },
+    {
+      "headword": "locus",
+      "ornagai_position": 13963
+    },
+    {
+      "headword": "locust",
+      "ornagai_position": 13964
+    },
+    {
+      "headword": "locusts",
+      "ornagai_position": 13965
+    },
+    {
+      "headword": "locution",
+      "ornagai_position": 13966
+    },
+    {
+      "headword": "lode",
+      "ornagai_position": 13967
+    },
+    {
+      "headword": "lodestar",
+      "ornagai_position": 13968
+    },
+    {
+      "headword": "lodestone",
+      "ornagai_position": 13969
+    },
+    {
+      "headword": "lodge",
+      "ornagai_position": 13970
+    },
+    {
+      "headword": "lodger",
+      "ornagai_position": 13971
+    },
+    {
+      "headword": "lodging",
+      "ornagai_position": 13972
+    },
+    {
+      "headword": "lodging-house",
+      "ornagai_position": 13973
+    },
+    {
+      "headword": "lodgings",
+      "ornagai_position": 13974
+    },
+    {
+      "headword": "loft",
+      "ornagai_position": 13975
+    },
+    {
+      "headword": "lofted",
+      "ornagai_position": 13976
+    },
+    {
+      "headword": "loftily",
+      "ornagai_position": 13977
+    },
+    {
+      "headword": "loftiness",
+      "ornagai_position": 13978
+    },
+    {
+      "headword": "lofty",
+      "ornagai_position": 13979
+    },
+    {
+      "headword": "log cabin",
+      "ornagai_position": 13981
+    },
+    {
+      "headword": "log in",
+      "ornagai_position": 13982
+    },
+    {
+      "headword": "log off",
+      "ornagai_position": 13983
+    },
+    {
+      "headword": "loganberry",
+      "ornagai_position": 13984
+    },
+    {
+      "headword": "logarithm",
+      "ornagai_position": 13985
+    },
+    {
+      "headword": "logarithmic",
+      "ornagai_position": 13986
+    },
+    {
+      "headword": "logbook",
+      "ornagai_position": 13987
+    },
+    {
+      "headword": "loggerheads",
+      "ornagai_position": 13988
+    },
+    {
+      "headword": "loggia",
+      "ornagai_position": 13989
+    },
+    {
+      "headword": "logging",
+      "ornagai_position": 13990
+    },
+    {
+      "headword": "logical",
+      "ornagai_position": 13992
+    },
+    {
+      "headword": "logically",
+      "ornagai_position": 13993
+    },
+    {
+      "headword": "logician",
+      "ornagai_position": 13994
+    },
+    {
+      "headword": "logistics",
+      "ornagai_position": 13995
+    },
+    {
+      "headword": "logo",
+      "ornagai_position": 13996
+    },
+    {
+      "headword": "logy",
+      "ornagai_position": 13997
+    },
+    {
+      "headword": "loin",
+      "ornagai_position": 13998
+    },
+    {
+      "headword": "loincloth",
+      "ornagai_position": 13999
+    },
+    {
+      "headword": "loins",
+      "ornagai_position": 14000
+    },
+    {
+      "headword": "loiter",
+      "ornagai_position": 14001
+    },
+    {
+      "headword": "loll",
+      "ornagai_position": 14002
+    },
+    {
+      "headword": "lollipop",
+      "ornagai_position": 14003
+    },
+    {
+      "headword": "lollipop man",
+      "ornagai_position": 14004
+    },
+    {
+      "headword": "lollop",
+      "ornagai_position": 14005
+    },
+    {
+      "headword": "lolly",
+      "ornagai_position": 14006
+    },
+    {
+      "headword": "lone",
+      "ornagai_position": 14007
+    },
+    {
+      "headword": "lonelier",
+      "ornagai_position": 14008
+    },
+    {
+      "headword": "loneliest",
+      "ornagai_position": 14009
+    },
+    {
+      "headword": "loneliness",
+      "ornagai_position": 14010
+    },
+    {
+      "headword": "lonely",
+      "ornagai_position": 14011
+    },
+    {
+      "headword": "loner",
+      "ornagai_position": 14012
+    },
+    {
+      "headword": "lonesome",
+      "ornagai_position": 14013
+    },
+    {
+      "headword": "long division",
+      "ornagai_position": 14015
+    },
+    {
+      "headword": "long drink",
+      "ornagai_position": 14016
+    },
+    {
+      "headword": "long haul",
+      "ornagai_position": 14017
+    },
+    {
+      "headword": "long in the tooth",
+      "ornagai_position": 14018
+    },
+    {
+      "headword": "long johns",
+      "ornagai_position": 14019
+    },
+    {
+      "headword": "long odds",
+      "ornagai_position": 14020
+    },
+    {
+      "headword": "long vacation",
+      "ornagai_position": 14021
+    },
+    {
+      "headword": "long wave",
+      "ornagai_position": 14022
+    },
+    {
+      "headword": "long weekend",
+      "ornagai_position": 14023
+    },
+    {
+      "headword": "long-haul",
+      "ornagai_position": 14024
+    },
+    {
+      "headword": "long-life",
+      "ornagai_position": 14025
+    },
+    {
+      "headword": "long-lost",
+      "ornagai_position": 14026
+    },
+    {
+      "headword": "long-range",
+      "ornagai_position": 14027
+    },
+    {
+      "headword": "long-running",
+      "ornagai_position": 14028
+    },
+    {
+      "headword": "long-term",
+      "ornagai_position": 14029
+    },
+    {
+      "headword": "longbow",
+      "ornagai_position": 14030
+    },
+    {
+      "headword": "longer",
+      "ornagai_position": 14031
+    },
+    {
+      "headword": "longest",
+      "ornagai_position": 14032
+    },
+    {
+      "headword": "longevity",
+      "ornagai_position": 14033
+    },
+    {
+      "headword": "longhand",
+      "ornagai_position": 14034
+    },
+    {
+      "headword": "longing",
+      "ornagai_position": 14035
+    },
+    {
+      "headword": "longingly",
+      "ornagai_position": 14036
+    },
+    {
+      "headword": "longitude",
+      "ornagai_position": 14037
+    },
+    {
+      "headword": "longitudes",
+      "ornagai_position": 14038
+    },
+    {
+      "headword": "longitudinal",
+      "ornagai_position": 14039
+    },
+    {
+      "headword": "longitudinally",
+      "ornagai_position": 14040
+    },
+    {
+      "headword": "loo",
+      "ornagai_position": 14041
+    },
+    {
+      "headword": "loofah",
+      "ornagai_position": 14042
+    },
+    {
+      "headword": "look ahead",
+      "ornagai_position": 14044
+    },
+    {
+      "headword": "look back",
+      "ornagai_position": 14045
+    },
+    {
+      "headword": "look here",
+      "ornagai_position": 14046
+    },
+    {
+      "headword": "look on",
+      "ornagai_position": 14047
+    },
+    {
+      "headword": "look out",
+      "ornagai_position": 14048
+    },
+    {
+      "headword": "look up",
+      "ornagai_position": 14049
+    },
+    {
+      "headword": "look-alike",
+      "ornagai_position": 14050
+    },
+    {
+      "headword": "look-in",
+      "ornagai_position": 14051
+    },
+    {
+      "headword": "looked",
+      "ornagai_position": 14052
+    },
+    {
+      "headword": "looker",
+      "ornagai_position": 14053
+    },
+    {
+      "headword": "looking",
+      "ornagai_position": 14054
+    },
+    {
+      "headword": "looking-glass",
+      "ornagai_position": 14055
+    },
+    {
+      "headword": "lookout",
+      "ornagai_position": 14056
+    },
+    {
+      "headword": "looks",
+      "ornagai_position": 14057
+    },
+    {
+      "headword": "loom",
+      "ornagai_position": 14058
+    },
+    {
+      "headword": "loony",
+      "ornagai_position": 14059
+    },
+    {
+      "headword": "loop",
+      "ornagai_position": 14060
+    },
+    {
+      "headword": "loop the loop",
+      "ornagai_position": 14061
+    },
+    {
+      "headword": "loophole",
+      "ornagai_position": 14062
+    },
+    {
+      "headword": "loopy",
+      "ornagai_position": 14063
+    },
+    {
+      "headword": "loose box",
+      "ornagai_position": 14065
+    },
+    {
+      "headword": "loose end",
+      "ornagai_position": 14066
+    },
+    {
+      "headword": "loose-leaf",
+      "ornagai_position": 14067
+    },
+    {
+      "headword": "loosely",
+      "ornagai_position": 14068
+    },
+    {
+      "headword": "loosen",
+      "ornagai_position": 14069
+    },
+    {
+      "headword": "looser",
+      "ornagai_position": 14070
+    },
+    {
+      "headword": "loosest",
+      "ornagai_position": 14071
+    },
+    {
+      "headword": "loot",
+      "ornagai_position": 14072
+    },
+    {
+      "headword": "looter",
+      "ornagai_position": 14073
+    },
+    {
+      "headword": "lop",
+      "ornagai_position": 14074
+    },
+    {
+      "headword": "lope",
+      "ornagai_position": 14075
+    },
+    {
+      "headword": "lopsided",
+      "ornagai_position": 14076
+    },
+    {
+      "headword": "loquacious",
+      "ornagai_position": 14077
+    },
+    {
+      "headword": "loquacity",
+      "ornagai_position": 14078
+    },
+    {
+      "headword": "lord",
+      "ornagai_position": 14079
+    },
+    {
+      "headword": "lordly",
+      "ornagai_position": 14080
+    },
+    {
+      "headword": "lords",
+      "ornagai_position": 14081
+    },
+    {
+      "headword": "lordship",
+      "ornagai_position": 14082
+    },
+    {
+      "headword": "lore",
+      "ornagai_position": 14083
+    },
+    {
+      "headword": "lorgnette",
+      "ornagai_position": 14084
+    },
+    {
+      "headword": "lorries",
+      "ornagai_position": 14085
+    },
+    {
+      "headword": "lorry",
+      "ornagai_position": 14086
+    },
+    {
+      "headword": "lose count",
+      "ornagai_position": 14088
+    },
+    {
+      "headword": "lose face",
+      "ornagai_position": 14089
+    },
+    {
+      "headword": "lose heart",
+      "ornagai_position": 14090
+    },
+    {
+      "headword": "lose one's bearings",
+      "ornagai_position": 14091
+    },
+    {
+      "headword": "lose one's cool",
+      "ornagai_position": 14092
+    },
+    {
+      "headword": "lose one's head",
+      "ornagai_position": 14093
+    },
+    {
+      "headword": "lose one's heart",
+      "ornagai_position": 14094
+    },
+    {
+      "headword": "lose one's marbles",
+      "ornagai_position": 14095
+    },
+    {
+      "headword": "lose one's mind",
+      "ornagai_position": 14096
+    },
+    {
+      "headword": "lose one's way",
+      "ornagai_position": 14097
+    },
+    {
+      "headword": "lose out",
+      "ornagai_position": 14098
+    },
+    {
+      "headword": "lose the thread",
+      "ornagai_position": 14099
+    },
+    {
+      "headword": "lose touch",
+      "ornagai_position": 14100
+    },
+    {
+      "headword": "loser",
+      "ornagai_position": 14101
+    },
+    {
+      "headword": "loses",
+      "ornagai_position": 14102
+    },
+    {
+      "headword": "losing",
+      "ornagai_position": 14103
+    },
+    {
+      "headword": "loss-making",
+      "ornagai_position": 14105
+    },
+    {
+      "headword": "losses",
+      "ornagai_position": 14106
+    },
+    {
+      "headword": "lost",
+      "ornagai_position": 14107
+    },
+    {
+      "headword": "lost cause",
+      "ornagai_position": 14108
+    },
+    {
+      "headword": "lost property",
+      "ornagai_position": 14109
+    },
+    {
+      "headword": "lotion",
+      "ornagai_position": 14111
+    },
+    {
+      "headword": "lottery",
+      "ornagai_position": 14112
+    },
+    {
+      "headword": "lotto",
+      "ornagai_position": 14113
+    },
+    {
+      "headword": "lotus",
+      "ornagai_position": 14114
+    },
+    {
+      "headword": "lotus position",
+      "ornagai_position": 14115
+    },
+    {
+      "headword": "lotuses",
+      "ornagai_position": 14116
+    },
+    {
+      "headword": "loud hailer",
+      "ornagai_position": 14118
+    },
+    {
+      "headword": "louder",
+      "ornagai_position": 14119
+    },
+    {
+      "headword": "loudest",
+      "ornagai_position": 14120
+    },
+    {
+      "headword": "loudly",
+      "ornagai_position": 14121
+    },
+    {
+      "headword": "lough",
+      "ornagai_position": 14122
+    },
+    {
+      "headword": "lounge",
+      "ornagai_position": 14123
+    },
+    {
+      "headword": "lounge suit",
+      "ornagai_position": 14124
+    },
+    {
+      "headword": "lounger",
+      "ornagai_position": 14125
+    },
+    {
+      "headword": "louse",
+      "ornagai_position": 14126
+    },
+    {
+      "headword": "lousy",
+      "ornagai_position": 14127
+    },
+    {
+      "headword": "lout",
+      "ornagai_position": 14128
+    },
+    {
+      "headword": "loutish",
+      "ornagai_position": 14129
+    },
+    {
+      "headword": "louvre",
+      "ornagai_position": 14130
+    },
+    {
+      "headword": "louvred",
+      "ornagai_position": 14131
+    },
+    {
+      "headword": "lovable",
+      "ornagai_position": 14132
+    },
+    {
+      "headword": "love affair",
+      "ornagai_position": 14134
+    },
+    {
+      "headword": "love-child",
+      "ornagai_position": 14135
+    },
+    {
+      "headword": "love-match",
+      "ornagai_position": 14136
+    },
+    {
+      "headword": "loved",
+      "ornagai_position": 14137
+    },
+    {
+      "headword": "loveless",
+      "ornagai_position": 14138
+    },
+    {
+      "headword": "lovelier",
+      "ornagai_position": 14139
+    },
+    {
+      "headword": "loveliest",
+      "ornagai_position": 14140
+    },
+    {
+      "headword": "lovelorn",
+      "ornagai_position": 14141
+    },
+    {
+      "headword": "lovemaking",
+      "ornagai_position": 14143
+    },
+    {
+      "headword": "lovers",
+      "ornagai_position": 14145
+    },
+    {
+      "headword": "loves",
+      "ornagai_position": 14146
+    },
+    {
+      "headword": "lovesick",
+      "ornagai_position": 14147
+    },
+    {
+      "headword": "loving",
+      "ornagai_position": 14148
+    },
+    {
+      "headword": "lovingly",
+      "ornagai_position": 14149
+    },
+    {
+      "headword": "low season",
+      "ornagai_position": 14151
+    },
+    {
+      "headword": "low-down",
+      "ornagai_position": 14152
+    },
+    {
+      "headword": "low-key",
+      "ornagai_position": 14153
+    },
+    {
+      "headword": "low-lying",
+      "ornagai_position": 14154
+    },
+    {
+      "headword": "low-paid",
+      "ornagai_position": 14155
+    },
+    {
+      "headword": "low-pitched",
+      "ornagai_position": 14156
+    },
+    {
+      "headword": "low-water mark",
+      "ornagai_position": 14157
+    },
+    {
+      "headword": "lowbrow",
+      "ornagai_position": 14158
+    },
+    {
+      "headword": "lower",
+      "ornagai_position": 14159
+    },
+    {
+      "headword": "lower case",
+      "ornagai_position": 14160
+    },
+    {
+      "headword": "lowermost",
+      "ornagai_position": 14161
+    },
+    {
+      "headword": "lowland",
+      "ornagai_position": 14162
+    },
+    {
+      "headword": "lowlander",
+      "ornagai_position": 14163
+    },
+    {
+      "headword": "lowly",
+      "ornagai_position": 14164
+    },
+    {
+      "headword": "loyal",
+      "ornagai_position": 14165
+    },
+    {
+      "headword": "loyaler",
+      "ornagai_position": 14166
+    },
+    {
+      "headword": "loyalest",
+      "ornagai_position": 14167
+    },
+    {
+      "headword": "loyalist",
+      "ornagai_position": 14168
+    },
+    {
+      "headword": "loyally",
+      "ornagai_position": 14169
+    },
+    {
+      "headword": "loyalty",
+      "ornagai_position": 14170
+    },
+    {
+      "headword": "lozenge",
+      "ornagai_position": 14171
+    },
+    {
+      "headword": "LP",
+      "ornagai_position": 14172
+    },
+    {
+      "headword": "LSD",
+      "ornagai_position": 14173
+    },
+    {
+      "headword": "lubricant",
+      "ornagai_position": 14174
+    },
+    {
+      "headword": "lubricate",
+      "ornagai_position": 14175
+    },
+    {
+      "headword": "lubrication",
+      "ornagai_position": 14176
+    },
+    {
+      "headword": "lubricious",
+      "ornagai_position": 14177
+    },
+    {
+      "headword": "lucid",
+      "ornagai_position": 14178
+    },
+    {
+      "headword": "lucidity",
+      "ornagai_position": 14179
+    },
+    {
+      "headword": "lucidly",
+      "ornagai_position": 14180
+    },
+    {
+      "headword": "luckier",
+      "ornagai_position": 14182
+    },
+    {
+      "headword": "luckiest",
+      "ornagai_position": 14183
+    },
+    {
+      "headword": "luckily",
+      "ornagai_position": 14184
+    },
+    {
+      "headword": "luckless",
+      "ornagai_position": 14185
+    },
+    {
+      "headword": "lucky dip",
+      "ornagai_position": 14187
+    },
+    {
+      "headword": "lucrative",
+      "ornagai_position": 14188
+    },
+    {
+      "headword": "lucre",
+      "ornagai_position": 14189
+    },
+    {
+      "headword": "Luddite",
+      "ornagai_position": 14190
+    },
+    {
+      "headword": "ludicrous",
+      "ornagai_position": 14191
+    },
+    {
+      "headword": "ludicrously",
+      "ornagai_position": 14192
+    },
+    {
+      "headword": "ludo",
+      "ornagai_position": 14193
+    },
+    {
+      "headword": "lug",
+      "ornagai_position": 14194
+    },
+    {
+      "headword": "luggage",
+      "ornagai_position": 14195
+    },
+    {
+      "headword": "lugubrious",
+      "ornagai_position": 14196
+    },
+    {
+      "headword": "lugworm",
+      "ornagai_position": 14197
+    },
+    {
+      "headword": "lukewarm",
+      "ornagai_position": 14198
+    },
+    {
+      "headword": "lull",
+      "ornagai_position": 14199
+    },
+    {
+      "headword": "lullaby",
+      "ornagai_position": 14200
+    },
+    {
+      "headword": "lumbago",
+      "ornagai_position": 14201
+    },
+    {
+      "headword": "lumbar",
+      "ornagai_position": 14202
+    },
+    {
+      "headword": "lumbar puncture",
+      "ornagai_position": 14203
+    },
+    {
+      "headword": "lumber",
+      "ornagai_position": 14204
+    },
+    {
+      "headword": "lumberjack",
+      "ornagai_position": 14205
+    },
+    {
+      "headword": "lumberyard",
+      "ornagai_position": 14206
+    },
+    {
+      "headword": "luminary",
+      "ornagai_position": 14207
+    },
+    {
+      "headword": "luminosity",
+      "ornagai_position": 14208
+    },
+    {
+      "headword": "luminous",
+      "ornagai_position": 14209
+    },
+    {
+      "headword": "lump",
+      "ornagai_position": 14210
+    },
+    {
+      "headword": "lump it",
+      "ornagai_position": 14211
+    },
+    {
+      "headword": "lump sum",
+      "ornagai_position": 14212
+    },
+    {
+      "headword": "lumpish",
+      "ornagai_position": 14213
+    },
+    {
+      "headword": "lumps",
+      "ornagai_position": 14214
+    },
+    {
+      "headword": "lumpy",
+      "ornagai_position": 14215
+    },
+    {
+      "headword": "lunacy",
+      "ornagai_position": 14216
+    },
+    {
+      "headword": "lunar",
+      "ornagai_position": 14217
+    },
+    {
+      "headword": "lunar month",
+      "ornagai_position": 14218
+    },
+    {
+      "headword": "lunatic",
+      "ornagai_position": 14219
+    },
+    {
+      "headword": "lunatic asylum",
+      "ornagai_position": 14220
+    },
+    {
+      "headword": "lunch-time",
+      "ornagai_position": 14222
+    },
+    {
+      "headword": "luncheon",
+      "ornagai_position": 14223
+    },
+    {
+      "headword": "luncheon meat",
+      "ornagai_position": 14224
+    },
+    {
+      "headword": "luncheon voucher",
+      "ornagai_position": 14225
+    },
+    {
+      "headword": "lunches",
+      "ornagai_position": 14226
+    },
+    {
+      "headword": "lung",
+      "ornagai_position": 14227
+    },
+    {
+      "headword": "lunge",
+      "ornagai_position": 14228
+    },
+    {
+      "headword": "lungs",
+      "ornagai_position": 14229
+    },
+    {
+      "headword": "lupin",
+      "ornagai_position": 14230
+    },
+    {
+      "headword": "lurch",
+      "ornagai_position": 14231
+    },
+    {
+      "headword": "lure",
+      "ornagai_position": 14232
+    },
+    {
+      "headword": "Lurex",
+      "ornagai_position": 14233
+    },
+    {
+      "headword": "lurid",
+      "ornagai_position": 14234
+    },
+    {
+      "headword": "lurk",
+      "ornagai_position": 14235
+    },
+    {
+      "headword": "luscious",
+      "ornagai_position": 14236
+    },
+    {
+      "headword": "lush",
+      "ornagai_position": 14237
+    },
+    {
+      "headword": "lust",
+      "ornagai_position": 14238
+    },
+    {
+      "headword": "lustful",
+      "ornagai_position": 14239
+    },
+    {
+      "headword": "lustily",
+      "ornagai_position": 14240
+    },
+    {
+      "headword": "lustre",
+      "ornagai_position": 14241
+    },
+    {
+      "headword": "lustrous",
+      "ornagai_position": 14242
+    },
+    {
+      "headword": "lusty",
+      "ornagai_position": 14243
+    },
+    {
+      "headword": "lute",
+      "ornagai_position": 14244
+    },
+    {
+      "headword": "lutenist",
+      "ornagai_position": 14245
+    },
+    {
+      "headword": "luxuriant",
+      "ornagai_position": 14246
+    },
+    {
+      "headword": "luxuriate",
+      "ornagai_position": 14247
+    },
+    {
+      "headword": "luxurious",
+      "ornagai_position": 14248
+    },
+    {
+      "headword": "lychee",
+      "ornagai_position": 14250
+    },
+    {
+      "headword": "lychees",
+      "ornagai_position": 14251
+    },
+    {
+      "headword": "Lycra",
+      "ornagai_position": 14252
+    },
+    {
+      "headword": "lymph",
+      "ornagai_position": 14253
+    },
+    {
+      "headword": "lymphatic",
+      "ornagai_position": 14254
+    },
+    {
+      "headword": "lynch",
+      "ornagai_position": 14255
+    },
+    {
+      "headword": "lynch mob",
+      "ornagai_position": 14256
+    },
+    {
+      "headword": "lynx",
+      "ornagai_position": 14257
+    },
+    {
+      "headword": "lyre",
+      "ornagai_position": 14258
+    },
+    {
+      "headword": "lyric",
+      "ornagai_position": 14259
+    },
+    {
+      "headword": "lyrical",
+      "ornagai_position": 14260
+    },
+    {
+      "headword": "lyricism",
+      "ornagai_position": 14261
+    },
+    {
+      "headword": "lyricist",
+      "ornagai_position": 14262
+    },
+    {
+      "headword": "lyrics",
+      "ornagai_position": 14263
+    },
+    {
+      "headword": "M",
+      "ornagai_position": 14264
+    },
+    {
+      "headword": "MA",
+      "ornagai_position": 14265
+    },
+    {
+      "headword": "ma'am",
+      "ornagai_position": 14266
+    },
+    {
+      "headword": "Mac",
+      "ornagai_position": 14267
+    },
+    {
+      "headword": "macabre",
+      "ornagai_position": 14268
+    },
+    {
+      "headword": "macadam",
+      "ornagai_position": 14269
+    },
+    {
+      "headword": "macaroni",
+      "ornagai_position": 14270
+    },
+    {
+      "headword": "macaroon",
+      "ornagai_position": 14271
+    },
+    {
+      "headword": "macaw",
+      "ornagai_position": 14272
+    },
+    {
+      "headword": "mace",
+      "ornagai_position": 14273
+    },
+    {
+      "headword": "Mach",
+      "ornagai_position": 14274
+    },
+    {
+      "headword": "machete",
+      "ornagai_position": 14275
+    },
+    {
+      "headword": "machiavellian",
+      "ornagai_position": 14276
+    },
+    {
+      "headword": "machination",
+      "ornagai_position": 14277
+    },
+    {
+      "headword": "machine tool",
+      "ornagai_position": 14279
+    },
+    {
+      "headword": "machine-gun",
+      "ornagai_position": 14280
+    },
+    {
+      "headword": "machine-readable",
+      "ornagai_position": 14281
+    },
+    {
+      "headword": "machined",
+      "ornagai_position": 14282
+    },
+    {
+      "headword": "machinery",
+      "ornagai_position": 14283
+    },
+    {
+      "headword": "machines",
+      "ornagai_position": 14284
+    },
+    {
+      "headword": "machining",
+      "ornagai_position": 14285
+    },
+    {
+      "headword": "machinist",
+      "ornagai_position": 14286
+    },
+    {
+      "headword": "machismo",
+      "ornagai_position": 14287
+    },
+    {
+      "headword": "macintosh",
+      "ornagai_position": 14288
+    },
+    {
+      "headword": "mackerel",
+      "ornagai_position": 14289
+    },
+    {
+      "headword": "mackerels",
+      "ornagai_position": 14290
+    },
+    {
+      "headword": "mackintosh",
+      "ornagai_position": 14291
+    },
+    {
+      "headword": "macro",
+      "ornagai_position": 14292
+    },
+    {
+      "headword": "macrobiotic",
+      "ornagai_position": 14293
+    },
+    {
+      "headword": "macrobiotics",
+      "ornagai_position": 14294
+    },
+    {
+      "headword": "macrocosm",
+      "ornagai_position": 14295
+    },
+    {
+      "headword": "macroeconomic",
+      "ornagai_position": 14296
+    },
+    {
+      "headword": "macroeconomics",
+      "ornagai_position": 14297
+    },
+    {
+      "headword": "madam",
+      "ornagai_position": 14299
+    },
+    {
+      "headword": "Madame",
+      "ornagai_position": 14300
+    },
+    {
+      "headword": "madcap",
+      "ornagai_position": 14301
+    },
+    {
+      "headword": "madden",
+      "ornagai_position": 14302
+    },
+    {
+      "headword": "maddening",
+      "ornagai_position": 14303
+    },
+    {
+      "headword": "maddeningly",
+      "ornagai_position": 14304
+    },
+    {
+      "headword": "madder",
+      "ornagai_position": 14305
+    },
+    {
+      "headword": "maddest",
+      "ornagai_position": 14306
+    },
+    {
+      "headword": "made",
+      "ornagai_position": 14307
+    },
+    {
+      "headword": "made of money",
+      "ornagai_position": 14308
+    },
+    {
+      "headword": "made-up",
+      "ornagai_position": 14309
+    },
+    {
+      "headword": "Madeira",
+      "ornagai_position": 14310
+    },
+    {
+      "headword": "Mademoiselle",
+      "ornagai_position": 14311
+    },
+    {
+      "headword": "madhouse",
+      "ornagai_position": 14312
+    },
+    {
+      "headword": "madly",
+      "ornagai_position": 14313
+    },
+    {
+      "headword": "madman",
+      "ornagai_position": 14314
+    },
+    {
+      "headword": "madness",
+      "ornagai_position": 14315
+    },
+    {
+      "headword": "madonna",
+      "ornagai_position": 14316
+    },
+    {
+      "headword": "madrigal",
+      "ornagai_position": 14317
+    },
+    {
+      "headword": "maelstrom",
+      "ornagai_position": 14318
+    },
+    {
+      "headword": "Mafia",
+      "ornagai_position": 14319
+    },
+    {
+      "headword": "magazines",
+      "ornagai_position": 14321
+    },
+    {
+      "headword": "magenta",
+      "ornagai_position": 14322
+    },
+    {
+      "headword": "maggot",
+      "ornagai_position": 14323
+    },
+    {
+      "headword": "Magi",
+      "ornagai_position": 14324
+    },
+    {
+      "headword": "magic carpet",
+      "ornagai_position": 14326
+    },
+    {
+      "headword": "magic eye",
+      "ornagai_position": 14327
+    },
+    {
+      "headword": "magical",
+      "ornagai_position": 14328
+    },
+    {
+      "headword": "magician",
+      "ornagai_position": 14329
+    },
+    {
+      "headword": "magisterial",
+      "ornagai_position": 14330
+    },
+    {
+      "headword": "magisterially",
+      "ornagai_position": 14331
+    },
+    {
+      "headword": "magistrate",
+      "ornagai_position": 14332
+    },
+    {
+      "headword": "magma",
+      "ornagai_position": 14333
+    },
+    {
+      "headword": "magnanimity",
+      "ornagai_position": 14334
+    },
+    {
+      "headword": "magnanimous",
+      "ornagai_position": 14335
+    },
+    {
+      "headword": "magnanimously",
+      "ornagai_position": 14336
+    },
+    {
+      "headword": "magnate",
+      "ornagai_position": 14337
+    },
+    {
+      "headword": "magnesia",
+      "ornagai_position": 14338
+    },
+    {
+      "headword": "magnesium",
+      "ornagai_position": 14339
+    },
+    {
+      "headword": "magnet",
+      "ornagai_position": 14340
+    },
+    {
+      "headword": "magnetic",
+      "ornagai_position": 14341
+    },
+    {
+      "headword": "magnetic field",
+      "ornagai_position": 14342
+    },
+    {
+      "headword": "magnetism",
+      "ornagai_position": 14343
+    },
+    {
+      "headword": "magnificent",
+      "ornagai_position": 14344
+    },
+    {
+      "headword": "magnitude",
+      "ornagai_position": 14345
+    },
+    {
+      "headword": "magnitudes",
+      "ornagai_position": 14346
+    },
+    {
+      "headword": "magnolia",
+      "ornagai_position": 14347
+    },
+    {
+      "headword": "mahogany",
+      "ornagai_position": 14348
+    },
+    {
+      "headword": "maid",
+      "ornagai_position": 14349
+    },
+    {
+      "headword": "maiden",
+      "ornagai_position": 14350
+    },
+    {
+      "headword": "maidens",
+      "ornagai_position": 14351
+    },
+    {
+      "headword": "maids",
+      "ornagai_position": 14352
+    },
+    {
+      "headword": "maidservant",
+      "ornagai_position": 14353
+    },
+    {
+      "headword": "maidservants",
+      "ornagai_position": 14354
+    },
+    {
+      "headword": "mailbox",
+      "ornagai_position": 14356
+    },
+    {
+      "headword": "mailed",
+      "ornagai_position": 14357
+    },
+    {
+      "headword": "mailing",
+      "ornagai_position": 14358
+    },
+    {
+      "headword": "mails",
+      "ornagai_position": 14359
+    },
+    {
+      "headword": "mainer",
+      "ornagai_position": 14361
+    },
+    {
+      "headword": "mainest",
+      "ornagai_position": 14362
+    },
+    {
+      "headword": "mainstream",
+      "ornagai_position": 14364
+    },
+    {
+      "headword": "mainstreams",
+      "ornagai_position": 14365
+    },
+    {
+      "headword": "maintained",
+      "ornagai_position": 14367
+    },
+    {
+      "headword": "maintaining",
+      "ornagai_position": 14368
+    },
+    {
+      "headword": "maintains",
+      "ornagai_position": 14369
+    },
+    {
+      "headword": "maize",
+      "ornagai_position": 14371
+    },
+    {
+      "headword": "majorities",
+      "ornagai_position": 14373
+    },
+    {
+      "headword": "majors",
+      "ornagai_position": 14375
+    },
+    {
+      "headword": "make a mountain out of a molehill",
+      "ornagai_position": 14377
+    },
+    {
+      "headword": "make a move",
+      "ornagai_position": 14378
+    },
+    {
+      "headword": "make a night of it",
+      "ornagai_position": 14379
+    },
+    {
+      "headword": "make amends",
+      "ornagai_position": 14380
+    },
+    {
+      "headword": "make an exhibition of oneself",
+      "ornagai_position": 14381
+    },
+    {
+      "headword": "make believe",
+      "ornagai_position": 14382
+    },
+    {
+      "headword": "make love",
+      "ornagai_position": 14383
+    },
+    {
+      "headword": "make merry",
+      "ornagai_position": 14384
+    },
+    {
+      "headword": "make money",
+      "ornagai_position": 14385
+    },
+    {
+      "headword": "make noises",
+      "ornagai_position": 14386
+    },
+    {
+      "headword": "make up",
+      "ornagai_position": 14387
+    },
+    {
+      "headword": "make up for lost time",
+      "ornagai_position": 14388
+    },
+    {
+      "headword": "make up one's mind",
+      "ornagai_position": 14389
+    },
+    {
+      "headword": "makers",
+      "ornagai_position": 14391
+    },
+    {
+      "headword": "makes",
+      "ornagai_position": 14392
+    },
+    {
+      "headword": "making",
+      "ornagai_position": 14393
+    },
+    {
+      "headword": "males",
+      "ornagai_position": 14395
+    },
+    {
+      "headword": "mall",
+      "ornagai_position": 14396
+    },
+    {
+      "headword": "mallard",
+      "ornagai_position": 14397
+    },
+    {
+      "headword": "mallards",
+      "ornagai_position": 14398
+    },
+    {
+      "headword": "mallow",
+      "ornagai_position": 14399
+    },
+    {
+      "headword": "malls",
+      "ornagai_position": 14400
+    },
+    {
+      "headword": "malnourished",
+      "ornagai_position": 14401
+    },
+    {
+      "headword": "malnutrition",
+      "ornagai_position": 14402
+    },
+    {
+      "headword": "malodorous",
+      "ornagai_position": 14403
+    },
+    {
+      "headword": "malpractice",
+      "ornagai_position": 14404
+    },
+    {
+      "headword": "malt",
+      "ornagai_position": 14405
+    },
+    {
+      "headword": "malted milk",
+      "ornagai_position": 14406
+    },
+    {
+      "headword": "maltreat",
+      "ornagai_position": 14407
+    },
+    {
+      "headword": "mam",
+      "ornagai_position": 14408
+    },
+    {
+      "headword": "mama",
+      "ornagai_position": 14409
+    },
+    {
+      "headword": "mamba",
+      "ornagai_position": 14410
+    },
+    {
+      "headword": "mamma",
+      "ornagai_position": 14411
+    },
+    {
+      "headword": "mammal",
+      "ornagai_position": 14412
+    },
+    {
+      "headword": "mammals",
+      "ornagai_position": 14413
+    },
+    {
+      "headword": "mammary",
+      "ornagai_position": 14414
+    },
+    {
+      "headword": "Mammon",
+      "ornagai_position": 14415
+    },
+    {
+      "headword": "mammoth",
+      "ornagai_position": 14416
+    },
+    {
+      "headword": "mammy",
+      "ornagai_position": 14417
+    },
+    {
+      "headword": "man and boy",
+      "ornagai_position": 14419
+    },
+    {
+      "headword": "man of letters",
+      "ornagai_position": 14420
+    },
+    {
+      "headword": "man-eater",
+      "ornagai_position": 14421
+    },
+    {
+      "headword": "man-eating",
+      "ornagai_position": 14422
+    },
+    {
+      "headword": "man-hour",
+      "ornagai_position": 14423
+    },
+    {
+      "headword": "man-made",
+      "ornagai_position": 14424
+    },
+    {
+      "headword": "man-of-war",
+      "ornagai_position": 14425
+    },
+    {
+      "headword": "man-servant",
+      "ornagai_position": 14426
+    },
+    {
+      "headword": "manacle",
+      "ornagai_position": 14427
+    },
+    {
+      "headword": "manageable",
+      "ornagai_position": 14429
+    },
+    {
+      "headword": "managed",
+      "ornagai_position": 14430
+    },
+    {
+      "headword": "manageress",
+      "ornagai_position": 14433
+    },
+    {
+      "headword": "managerial",
+      "ornagai_position": 14434
+    },
+    {
+      "headword": "managers",
+      "ornagai_position": 14435
+    },
+    {
+      "headword": "manages",
+      "ornagai_position": 14436
+    },
+    {
+      "headword": "managing",
+      "ornagai_position": 14437
+    },
+    {
+      "headword": "managing director",
+      "ornagai_position": 14438
+    },
+    {
+      "headword": "mandarin",
+      "ornagai_position": 14439
+    },
+    {
+      "headword": "mandate",
+      "ornagai_position": 14440
+    },
+    {
+      "headword": "mandated",
+      "ornagai_position": 14441
+    },
+    {
+      "headword": "mandatory",
+      "ornagai_position": 14442
+    },
+    {
+      "headword": "mandible",
+      "ornagai_position": 14443
+    },
+    {
+      "headword": "mandolin",
+      "ornagai_position": 14444
+    },
+    {
+      "headword": "mandrake",
+      "ornagai_position": 14445
+    },
+    {
+      "headword": "mane",
+      "ornagai_position": 14446
+    },
+    {
+      "headword": "manful",
+      "ornagai_position": 14447
+    },
+    {
+      "headword": "mang",
+      "ornagai_position": 14448
+    },
+    {
+      "headword": "manga",
+      "ornagai_position": 14449
+    },
+    {
+      "headword": "manganese",
+      "ornagai_position": 14450
+    },
+    {
+      "headword": "mange",
+      "ornagai_position": 14451
+    },
+    {
+      "headword": "mange-tout",
+      "ornagai_position": 14452
+    },
+    {
+      "headword": "manger",
+      "ornagai_position": 14453
+    },
+    {
+      "headword": "mangle",
+      "ornagai_position": 14454
+    },
+    {
+      "headword": "mango",
+      "ornagai_position": 14455
+    },
+    {
+      "headword": "mangoes",
+      "ornagai_position": 14456
+    },
+    {
+      "headword": "mangrove",
+      "ornagai_position": 14457
+    }
+  ],
+  "english_variety": "en-US",
+  "max_senses": 3,
+  "request_mode": "headword_array_v1",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384"
+}

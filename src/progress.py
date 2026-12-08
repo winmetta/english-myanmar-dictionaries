@@ -16,13 +16,28 @@ def fields(sense):
     return identity(sense['headword'], sense['part_of_speech'], sense['english_sense'])
 
 
+def excluded_headwords(data, batch_id=None):
+    """Headwords deliberately left out, recorded in data/excluded-headwords.json.
+
+    With a batch ID, only exclusions recorded for that batch are returned.
+    """
+    path = Path(data)/'excluded-headwords.json'
+    if not path.exists():
+        return set()
+    items = json.loads(path.read_text(encoding='utf-8'))
+    for item in items:
+        if not all(isinstance(item.get(k), str) and item[k].strip() for k in ('headword', 'batch_id', 'reason')):
+            raise ValueError('Each exclusion needs a headword, batch_id and reason')
+    return {identity(item['headword'], '', '')[0] for item in items if batch_id in (None, item['batch_id'])}
+
+
 def original_fields(record):
     request = json.loads(record['request']['prompt'].rsplit('\n\nInput: ', 1)[1])
     if 'english_sense' in request:
         return fields(request)
     response = json.loads(record['explanation']['raw_response'])
     sense = response['senses'][record['response_sense_index']]
-    return fields(dict(sense, headword=request['headword']))
+    return fields(dict(sense, headword=request.get('headword', record['entry']['headword'])))
 
 
 def archived(data):
@@ -36,23 +51,32 @@ def archived(data):
 
 
 def completed_headword_requests(data):
-    from src.build_dictionary import validate_editorial, validate_envelope
+    from src.build_dictionary import read_run_file, validate_editorial, validate_envelope
     groups = {}
     for path in sorted((Path(data)/'entries').glob('*.jsonl')):
         for line in path.read_text(encoding='utf-8').splitlines():
             record = json.loads(line)
             if 'response_sense_index' not in record:
                 continue
-            validate_editorial(record, validate_envelope(record, 0), 0)
+            validate_editorial(record, validate_envelope(record, 0, data), 0)
             request = record['request']
-            key = (request['input_metadata']['batch_id'], request['prompt'], record['explanation']['raw_response'], record['response_envelope_original'])
+            key = (request['input_metadata']['batch_id'], request['prompt'], record['explanation']['raw_response'], record.get('response_envelope_original') if 'response_envelope_reference' not in record else read_run_file(Path(data)/'runs'/record['response_envelope_reference']))
             groups.setdefault(key, []).append(record['response_sense_index'])
-    completed = set()
+    by_request = {}
     for (batch_id, prompt, raw, envelope), indexes in groups.items():
         response = json.loads(raw)
         if indexes and sorted(indexes) == list(range(len(response['senses']))):
-            completed.add((batch_id, prompt, envelope))
+            by_request.setdefault((batch_id, prompt, envelope), set()).add(response['headword'])
+    def keys(words):
+        return {identity(word, '', '')[0] for word in words}
+    completed = {key for key, words in by_request.items()
+                 if keys(words) == keys(request_headwords(key[1])) - excluded_headwords(data, key[0])}
     return completed
+
+
+def request_headwords(prompt):
+    request = json.loads(prompt.rsplit('\n\nInput: ', 1)[1])
+    return request['headwords'] if 'headwords' in request else [request['headword']]
 
 
 def pending_batches(data, current_batch=None, current_hash=None):
@@ -67,8 +91,11 @@ def pending_batches(data, current_batch=None, current_hash=None):
             raise ValueError(f'Batch ID reused with different contents: {path}')
         if same_id:
             continue
+        skipped = excluded_headwords(data, batch['batch_id'])
         for sense in batch.get('senses', batch.get('headwords', [])):
-            if 'english_sense' not in sense and any(batch['batch_id'] == batch_id and json.loads(prompt.rsplit('\n\nInput: ', 1)[1])['headword'] == sense['headword'] for batch_id, prompt, _ in completed):
+            if 'english_sense' not in sense and identity(sense['headword'], '', '')[0] in skipped:
+                continue
+            if 'english_sense' not in sense and any(batch['batch_id'] == batch_id and sense['headword'] in request_headwords(prompt) for batch_id, prompt, _ in completed):
                 continue
             found.setdefault(fields(sense) if 'english_sense' in sense else identity(sense['headword'], '', ''), path)
     return found
@@ -93,10 +120,11 @@ def local_requests(roots, exclude_directory=None, data=None):
                 if envelope_path.exists() and (text, envelope_path.read_text(encoding='utf-8')) in completed:
                     continue
                 request = json.loads(text.rsplit('\n\nInput: ', 1)[1])
-                key = fields(request) if 'english_sense' in request else identity(request['headword'], '', '')
+                keys = [fields(request)] if 'english_sense' in request else [identity(word, '', '') for word in request_headwords(text)]
             except (IndexError, KeyError, ValueError, TypeError) as error:
                 raise ValueError(f'Cannot verify saved request: {path}') from error
-            found.setdefault(key, path)
+            for key in keys:
+                found.setdefault(key, path)
     return found
 
 

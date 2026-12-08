@@ -1,0 +1,4012 @@
+{
+  "batch_id": "2026-12-06-021",
+  "selection": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "pail",
+      "ornagai_position": 16692
+    },
+    {
+      "headword": "pained",
+      "ornagai_position": 16694
+    },
+    {
+      "headword": "painful",
+      "ornagai_position": 16695
+    },
+    {
+      "headword": "painfully",
+      "ornagai_position": 16696
+    },
+    {
+      "headword": "paining",
+      "ornagai_position": 16697
+    },
+    {
+      "headword": "painkiller",
+      "ornagai_position": 16698
+    },
+    {
+      "headword": "painkilling",
+      "ornagai_position": 16699
+    },
+    {
+      "headword": "painless",
+      "ornagai_position": 16700
+    },
+    {
+      "headword": "painlessly",
+      "ornagai_position": 16701
+    },
+    {
+      "headword": "pains",
+      "ornagai_position": 16702
+    },
+    {
+      "headword": "painstaking",
+      "ornagai_position": 16703
+    },
+    {
+      "headword": "painstakingly",
+      "ornagai_position": 16704
+    },
+    {
+      "headword": "paint out",
+      "ornagai_position": 16706
+    },
+    {
+      "headword": "paint over",
+      "ornagai_position": 16707
+    },
+    {
+      "headword": "paint the town red",
+      "ornagai_position": 16708
+    },
+    {
+      "headword": "paintbrush",
+      "ornagai_position": 16709
+    },
+    {
+      "headword": "painted",
+      "ornagai_position": 16710
+    },
+    {
+      "headword": "painter",
+      "ornagai_position": 16711
+    },
+    {
+      "headword": "painters",
+      "ornagai_position": 16712
+    },
+    {
+      "headword": "painting",
+      "ornagai_position": 16713
+    },
+    {
+      "headword": "paints",
+      "ornagai_position": 16714
+    },
+    {
+      "headword": "paintwork",
+      "ornagai_position": 16715
+    },
+    {
+      "headword": "pair up",
+      "ornagai_position": 16717
+    },
+    {
+      "headword": "Paisley",
+      "ornagai_position": 16718
+    },
+    {
+      "headword": "pajamas",
+      "ornagai_position": 16719
+    },
+    {
+      "headword": "pal",
+      "ornagai_position": 16720
+    },
+    {
+      "headword": "palace",
+      "ornagai_position": 16721
+    },
+    {
+      "headword": "palaces",
+      "ornagai_position": 16722
+    },
+    {
+      "headword": "palate",
+      "ornagai_position": 16723
+    },
+    {
+      "headword": "palates",
+      "ornagai_position": 16724
+    },
+    {
+      "headword": "paler",
+      "ornagai_position": 16726
+    },
+    {
+      "headword": "palest",
+      "ornagai_position": 16727
+    },
+    {
+      "headword": "pally",
+      "ornagai_position": 16728
+    },
+    {
+      "headword": "palm",
+      "ornagai_position": 16729
+    },
+    {
+      "headword": "palm sugar",
+      "ornagai_position": 16730
+    },
+    {
+      "headword": "palm wine",
+      "ornagai_position": 16731
+    },
+    {
+      "headword": "palmed",
+      "ornagai_position": 16732
+    },
+    {
+      "headword": "palming",
+      "ornagai_position": 16733
+    },
+    {
+      "headword": "palmira",
+      "ornagai_position": 16734
+    },
+    {
+      "headword": "palmist",
+      "ornagai_position": 16735
+    },
+    {
+      "headword": "palmists",
+      "ornagai_position": 16736
+    },
+    {
+      "headword": "palms",
+      "ornagai_position": 16737
+    },
+    {
+      "headword": "pan",
+      "ornagai_position": 16738
+    },
+    {
+      "headword": "pancakes",
+      "ornagai_position": 16739
+    },
+    {
+      "headword": "pancreas",
+      "ornagai_position": 16740
+    },
+    {
+      "headword": "pancreases",
+      "ornagai_position": 16741
+    },
+    {
+      "headword": "panda",
+      "ornagai_position": 16742
+    },
+    {
+      "headword": "pandas",
+      "ornagai_position": 16743
+    },
+    {
+      "headword": "pandemic",
+      "ornagai_position": 16744
+    },
+    {
+      "headword": "pander",
+      "ornagai_position": 16745
+    },
+    {
+      "headword": "panels",
+      "ornagai_position": 16747
+    },
+    {
+      "headword": "panned",
+      "ornagai_position": 16749
+    },
+    {
+      "headword": "panning",
+      "ornagai_position": 16750
+    },
+    {
+      "headword": "pans",
+      "ornagai_position": 16751
+    },
+    {
+      "headword": "pant",
+      "ornagai_position": 16752
+    },
+    {
+      "headword": "panted",
+      "ornagai_position": 16753
+    },
+    {
+      "headword": "pantheon",
+      "ornagai_position": 16754
+    },
+    {
+      "headword": "panther",
+      "ornagai_position": 16755
+    },
+    {
+      "headword": "panties",
+      "ornagai_position": 16756
+    },
+    {
+      "headword": "pantile",
+      "ornagai_position": 16757
+    },
+    {
+      "headword": "panting",
+      "ornagai_position": 16758
+    },
+    {
+      "headword": "pantomime",
+      "ornagai_position": 16759
+    },
+    {
+      "headword": "pantry",
+      "ornagai_position": 16760
+    },
+    {
+      "headword": "pants",
+      "ornagai_position": 16761
+    },
+    {
+      "headword": "pap",
+      "ornagai_position": 16762
+    },
+    {
+      "headword": "papa",
+      "ornagai_position": 16763
+    },
+    {
+      "headword": "papacy",
+      "ornagai_position": 16764
+    },
+    {
+      "headword": "papal",
+      "ornagai_position": 16765
+    },
+    {
+      "headword": "papaya",
+      "ornagai_position": 16766
+    },
+    {
+      "headword": "papayas",
+      "ornagai_position": 16767
+    },
+    {
+      "headword": "paper over",
+      "ornagai_position": 16769
+    },
+    {
+      "headword": "paper round",
+      "ornagai_position": 16770
+    },
+    {
+      "headword": "paper tiger",
+      "ornagai_position": 16771
+    },
+    {
+      "headword": "paper-chase",
+      "ornagai_position": 16772
+    },
+    {
+      "headword": "paper-knife",
+      "ornagai_position": 16773
+    },
+    {
+      "headword": "paper-money",
+      "ornagai_position": 16774
+    },
+    {
+      "headword": "paper-thin",
+      "ornagai_position": 16775
+    },
+    {
+      "headword": "paperback",
+      "ornagai_position": 16776
+    },
+    {
+      "headword": "papered",
+      "ornagai_position": 16777
+    },
+    {
+      "headword": "papering",
+      "ornagai_position": 16778
+    },
+    {
+      "headword": "papers",
+      "ornagai_position": 16779
+    },
+    {
+      "headword": "paperweight",
+      "ornagai_position": 16780
+    },
+    {
+      "headword": "paperwork",
+      "ornagai_position": 16781
+    },
+    {
+      "headword": "papery",
+      "ornagai_position": 16782
+    },
+    {
+      "headword": "papist",
+      "ornagai_position": 16783
+    },
+    {
+      "headword": "paprika",
+      "ornagai_position": 16784
+    },
+    {
+      "headword": "papyrus",
+      "ornagai_position": 16785
+    },
+    {
+      "headword": "para",
+      "ornagai_position": 16786
+    },
+    {
+      "headword": "parable",
+      "ornagai_position": 16787
+    },
+    {
+      "headword": "parabola",
+      "ornagai_position": 16788
+    },
+    {
+      "headword": "parabolic",
+      "ornagai_position": 16789
+    },
+    {
+      "headword": "parachute",
+      "ornagai_position": 16790
+    },
+    {
+      "headword": "parachutes",
+      "ornagai_position": 16791
+    },
+    {
+      "headword": "parachutist",
+      "ornagai_position": 16792
+    },
+    {
+      "headword": "parade",
+      "ornagai_position": 16793
+    },
+    {
+      "headword": "paraded",
+      "ornagai_position": 16794
+    },
+    {
+      "headword": "parades",
+      "ornagai_position": 16795
+    },
+    {
+      "headword": "paradigm",
+      "ornagai_position": 16796
+    },
+    {
+      "headword": "parading",
+      "ornagai_position": 16797
+    },
+    {
+      "headword": "paradise",
+      "ornagai_position": 16798
+    },
+    {
+      "headword": "paradox",
+      "ornagai_position": 16799
+    },
+    {
+      "headword": "paraffin",
+      "ornagai_position": 16800
+    },
+    {
+      "headword": "paraffin wax",
+      "ornagai_position": 16801
+    },
+    {
+      "headword": "paragon",
+      "ornagai_position": 16802
+    },
+    {
+      "headword": "paragraphs",
+      "ornagai_position": 16804
+    },
+    {
+      "headword": "parakeet",
+      "ornagai_position": 16805
+    },
+    {
+      "headword": "parakeets",
+      "ornagai_position": 16806
+    },
+    {
+      "headword": "parallel bars",
+      "ornagai_position": 16808
+    },
+    {
+      "headword": "paralleled",
+      "ornagai_position": 16809
+    },
+    {
+      "headword": "paralleling",
+      "ornagai_position": 16810
+    },
+    {
+      "headword": "parallelism",
+      "ornagai_position": 16811
+    },
+    {
+      "headword": "parallelled",
+      "ornagai_position": 16812
+    },
+    {
+      "headword": "parallelling",
+      "ornagai_position": 16813
+    },
+    {
+      "headword": "parallelogram",
+      "ornagai_position": 16814
+    },
+    {
+      "headword": "parallels",
+      "ornagai_position": 16815
+    },
+    {
+      "headword": "paralyses",
+      "ornagai_position": 16816
+    },
+    {
+      "headword": "paralysis",
+      "ornagai_position": 16817
+    },
+    {
+      "headword": "paralytic",
+      "ornagai_position": 16818
+    },
+    {
+      "headword": "paramedic",
+      "ornagai_position": 16819
+    },
+    {
+      "headword": "paramedical",
+      "ornagai_position": 16820
+    },
+    {
+      "headword": "paramedics",
+      "ornagai_position": 16821
+    },
+    {
+      "headword": "parameter",
+      "ornagai_position": 16822
+    },
+    {
+      "headword": "parameters",
+      "ornagai_position": 16823
+    },
+    {
+      "headword": "paramilitary",
+      "ornagai_position": 16824
+    },
+    {
+      "headword": "paramount",
+      "ornagai_position": 16825
+    },
+    {
+      "headword": "paranoia",
+      "ornagai_position": 16826
+    },
+    {
+      "headword": "paranoid",
+      "ornagai_position": 16827
+    },
+    {
+      "headword": "paranormal",
+      "ornagai_position": 16828
+    },
+    {
+      "headword": "parapet",
+      "ornagai_position": 16829
+    },
+    {
+      "headword": "paraphernalia",
+      "ornagai_position": 16830
+    },
+    {
+      "headword": "paraphrase",
+      "ornagai_position": 16831
+    },
+    {
+      "headword": "paraplegia",
+      "ornagai_position": 16832
+    },
+    {
+      "headword": "paraplegic",
+      "ornagai_position": 16833
+    },
+    {
+      "headword": "parapsychology",
+      "ornagai_position": 16834
+    },
+    {
+      "headword": "paraquat",
+      "ornagai_position": 16835
+    },
+    {
+      "headword": "parasite",
+      "ornagai_position": 16836
+    },
+    {
+      "headword": "pardon",
+      "ornagai_position": 16837
+    },
+    {
+      "headword": "pardoned",
+      "ornagai_position": 16838
+    },
+    {
+      "headword": "pardoning",
+      "ornagai_position": 16839
+    },
+    {
+      "headword": "pardons",
+      "ornagai_position": 16840
+    },
+    {
+      "headword": "parentheses",
+      "ornagai_position": 16842
+    },
+    {
+      "headword": "parenthesis",
+      "ornagai_position": 16843
+    },
+    {
+      "headword": "parents",
+      "ornagai_position": 16844
+    },
+    {
+      "headword": "parked",
+      "ornagai_position": 16846
+    },
+    {
+      "headword": "parking",
+      "ornagai_position": 16847
+    },
+    {
+      "headword": "parks",
+      "ornagai_position": 16848
+    },
+    {
+      "headword": "parliament",
+      "ornagai_position": 16849
+    },
+    {
+      "headword": "parliaments",
+      "ornagai_position": 16850
+    },
+    {
+      "headword": "parlour",
+      "ornagai_position": 16851
+    },
+    {
+      "headword": "parlours",
+      "ornagai_position": 16852
+    },
+    {
+      "headword": "parr",
+      "ornagai_position": 16853
+    },
+    {
+      "headword": "parrot",
+      "ornagai_position": 16854
+    },
+    {
+      "headword": "parroted",
+      "ornagai_position": 16855
+    },
+    {
+      "headword": "parroting",
+      "ornagai_position": 16856
+    },
+    {
+      "headword": "parrots",
+      "ornagai_position": 16857
+    },
+    {
+      "headword": "parsley",
+      "ornagai_position": 16858
+    },
+    {
+      "headword": "part of speech",
+      "ornagai_position": 16860
+    },
+    {
+      "headword": "parted",
+      "ornagai_position": 16861
+    },
+    {
+      "headword": "participants",
+      "ornagai_position": 16863
+    },
+    {
+      "headword": "participated",
+      "ornagai_position": 16865
+    },
+    {
+      "headword": "participating",
+      "ornagai_position": 16866
+    },
+    {
+      "headword": "participle",
+      "ornagai_position": 16867
+    },
+    {
+      "headword": "participles",
+      "ornagai_position": 16868
+    },
+    {
+      "headword": "particle",
+      "ornagai_position": 16869
+    },
+    {
+      "headword": "particles",
+      "ornagai_position": 16870
+    },
+    {
+      "headword": "particularity",
+      "ornagai_position": 16872
+    },
+    {
+      "headword": "partied",
+      "ornagai_position": 16874
+    },
+    {
+      "headword": "parties",
+      "ornagai_position": 16875
+    },
+    {
+      "headword": "parting",
+      "ornagai_position": 16876
+    },
+    {
+      "headword": "partition",
+      "ornagai_position": 16877
+    },
+    {
+      "headword": "partitioned",
+      "ornagai_position": 16878
+    },
+    {
+      "headword": "partitioning",
+      "ornagai_position": 16879
+    },
+    {
+      "headword": "partitions",
+      "ornagai_position": 16880
+    },
+    {
+      "headword": "partnered",
+      "ornagai_position": 16883
+    },
+    {
+      "headword": "partnering",
+      "ornagai_position": 16884
+    },
+    {
+      "headword": "partners",
+      "ornagai_position": 16885
+    },
+    {
+      "headword": "partridge",
+      "ornagai_position": 16887
+    },
+    {
+      "headword": "partridges",
+      "ornagai_position": 16888
+    },
+    {
+      "headword": "parts",
+      "ornagai_position": 16889
+    },
+    {
+      "headword": "passed",
+      "ornagai_position": 16893
+    },
+    {
+      "headword": "passim",
+      "ornagai_position": 16895
+    },
+    {
+      "headword": "passing",
+      "ornagai_position": 16896
+    },
+    {
+      "headword": "passion-flower",
+      "ornagai_position": 16898
+    },
+    {
+      "headword": "passionate",
+      "ornagai_position": 16899
+    },
+    {
+      "headword": "passionately",
+      "ornagai_position": 16900
+    },
+    {
+      "headword": "passionless",
+      "ornagai_position": 16901
+    },
+    {
+      "headword": "passions",
+      "ornagai_position": 16902
+    },
+    {
+      "headword": "passive",
+      "ornagai_position": 16903
+    },
+    {
+      "headword": "passive resistance",
+      "ornagai_position": 16904
+    },
+    {
+      "headword": "passive smoking",
+      "ornagai_position": 16905
+    },
+    {
+      "headword": "passively",
+      "ornagai_position": 16906
+    },
+    {
+      "headword": "passiveness",
+      "ornagai_position": 16907
+    },
+    {
+      "headword": "passkey",
+      "ornagai_position": 16908
+    },
+    {
+      "headword": "Passover",
+      "ornagai_position": 16909
+    },
+    {
+      "headword": "passport",
+      "ornagai_position": 16910
+    },
+    {
+      "headword": "passports",
+      "ornagai_position": 16911
+    },
+    {
+      "headword": "password",
+      "ornagai_position": 16912
+    },
+    {
+      "headword": "past it",
+      "ornagai_position": 16914
+    },
+    {
+      "headword": "past master",
+      "ornagai_position": 16915
+    },
+    {
+      "headword": "past participle",
+      "ornagai_position": 16916
+    },
+    {
+      "headword": "pasta",
+      "ornagai_position": 16917
+    },
+    {
+      "headword": "paste",
+      "ornagai_position": 16918
+    },
+    {
+      "headword": "pasteboard",
+      "ornagai_position": 16919
+    },
+    {
+      "headword": "pastel",
+      "ornagai_position": 16920
+    },
+    {
+      "headword": "pastels",
+      "ornagai_position": 16921
+    },
+    {
+      "headword": "pastern",
+      "ornagai_position": 16922
+    },
+    {
+      "headword": "pastiche",
+      "ornagai_position": 16923
+    },
+    {
+      "headword": "pastille",
+      "ornagai_position": 16924
+    },
+    {
+      "headword": "pastime",
+      "ornagai_position": 16925
+    },
+    {
+      "headword": "pasting",
+      "ornagai_position": 16926
+    },
+    {
+      "headword": "pastor",
+      "ornagai_position": 16927
+    },
+    {
+      "headword": "pastoral",
+      "ornagai_position": 16928
+    },
+    {
+      "headword": "pastrami",
+      "ornagai_position": 16929
+    },
+    {
+      "headword": "pastry",
+      "ornagai_position": 16930
+    },
+    {
+      "headword": "pasture",
+      "ornagai_position": 16931
+    },
+    {
+      "headword": "pastured",
+      "ornagai_position": 16932
+    },
+    {
+      "headword": "pastureland",
+      "ornagai_position": 16933
+    },
+    {
+      "headword": "pastures",
+      "ornagai_position": 16934
+    },
+    {
+      "headword": "pasturing",
+      "ornagai_position": 16935
+    },
+    {
+      "headword": "pasty",
+      "ornagai_position": 16936
+    },
+    {
+      "headword": "pat",
+      "ornagai_position": 16937
+    },
+    {
+      "headword": "patch",
+      "ornagai_position": 16938
+    },
+    {
+      "headword": "patchouli",
+      "ornagai_position": 16939
+    },
+    {
+      "headword": "patchwork",
+      "ornagai_position": 16940
+    },
+    {
+      "headword": "patchy",
+      "ornagai_position": 16941
+    },
+    {
+      "headword": "pate",
+      "ornagai_position": 16942
+    },
+    {
+      "headword": "patella",
+      "ornagai_position": 16943
+    },
+    {
+      "headword": "patent",
+      "ornagai_position": 16944
+    },
+    {
+      "headword": "patent leather",
+      "ornagai_position": 16945
+    },
+    {
+      "headword": "patent office",
+      "ornagai_position": 16946
+    },
+    {
+      "headword": "patentee",
+      "ornagai_position": 16947
+    },
+    {
+      "headword": "patently",
+      "ornagai_position": 16948
+    },
+    {
+      "headword": "paterfamilias",
+      "ornagai_position": 16949
+    },
+    {
+      "headword": "paternal",
+      "ornagai_position": 16950
+    },
+    {
+      "headword": "paternalism",
+      "ornagai_position": 16951
+    },
+    {
+      "headword": "paternalistic",
+      "ornagai_position": 16952
+    },
+    {
+      "headword": "paternity",
+      "ornagai_position": 16953
+    },
+    {
+      "headword": "paternity leave",
+      "ornagai_position": 16954
+    },
+    {
+      "headword": "paternity suit",
+      "ornagai_position": 16955
+    },
+    {
+      "headword": "pathetic",
+      "ornagai_position": 16957
+    },
+    {
+      "headword": "pathetically",
+      "ornagai_position": 16958
+    },
+    {
+      "headword": "pathfinder",
+      "ornagai_position": 16959
+    },
+    {
+      "headword": "pathic",
+      "ornagai_position": 16960
+    },
+    {
+      "headword": "pathless",
+      "ornagai_position": 16961
+    },
+    {
+      "headword": "pathological",
+      "ornagai_position": 16962
+    },
+    {
+      "headword": "pathologically",
+      "ornagai_position": 16963
+    },
+    {
+      "headword": "pathologies",
+      "ornagai_position": 16964
+    },
+    {
+      "headword": "pathologist",
+      "ornagai_position": 16965
+    },
+    {
+      "headword": "pathology",
+      "ornagai_position": 16966
+    },
+    {
+      "headword": "pathos",
+      "ornagai_position": 16967
+    },
+    {
+      "headword": "paths",
+      "ornagai_position": 16968
+    },
+    {
+      "headword": "patience",
+      "ornagai_position": 16969
+    },
+    {
+      "headword": "patiently",
+      "ornagai_position": 16971
+    },
+    {
+      "headword": "patients",
+      "ornagai_position": 16972
+    },
+    {
+      "headword": "patio",
+      "ornagai_position": 16973
+    },
+    {
+      "headword": "patios",
+      "ornagai_position": 16974
+    },
+    {
+      "headword": "patriotic",
+      "ornagai_position": 16975
+    },
+    {
+      "headword": "patriotism",
+      "ornagai_position": 16976
+    },
+    {
+      "headword": "patterned",
+      "ornagai_position": 16978
+    },
+    {
+      "headword": "patterning",
+      "ornagai_position": 16979
+    },
+    {
+      "headword": "patterns",
+      "ornagai_position": 16980
+    },
+    {
+      "headword": "patties",
+      "ornagai_position": 16981
+    },
+    {
+      "headword": "pauper",
+      "ornagai_position": 16982
+    },
+    {
+      "headword": "paupers",
+      "ornagai_position": 16983
+    },
+    {
+      "headword": "paused",
+      "ornagai_position": 16985
+    },
+    {
+      "headword": "pauses",
+      "ornagai_position": 16986
+    },
+    {
+      "headword": "pausing",
+      "ornagai_position": 16987
+    },
+    {
+      "headword": "pavilion",
+      "ornagai_position": 16988
+    },
+    {
+      "headword": "pavilions",
+      "ornagai_position": 16989
+    },
+    {
+      "headword": "payable",
+      "ornagai_position": 16991
+    },
+    {
+      "headword": "paying",
+      "ornagai_position": 16992
+    },
+    {
+      "headword": "payments",
+      "ornagai_position": 16994
+    },
+    {
+      "headword": "PC",
+      "ornagai_position": 16995
+    },
+    {
+      "headword": "PCs",
+      "ornagai_position": 16996
+    },
+    {
+      "headword": "pea",
+      "ornagai_position": 16997
+    },
+    {
+      "headword": "peaceful",
+      "ornagai_position": 16999
+    },
+    {
+      "headword": "peach",
+      "ornagai_position": 17000
+    },
+    {
+      "headword": "peaches",
+      "ornagai_position": 17001
+    },
+    {
+      "headword": "peacock",
+      "ornagai_position": 17002
+    },
+    {
+      "headword": "peacocks",
+      "ornagai_position": 17003
+    },
+    {
+      "headword": "peahen",
+      "ornagai_position": 17004
+    },
+    {
+      "headword": "peahens",
+      "ornagai_position": 17005
+    },
+    {
+      "headword": "peaked",
+      "ornagai_position": 17007
+    },
+    {
+      "headword": "peaking",
+      "ornagai_position": 17008
+    },
+    {
+      "headword": "peaks",
+      "ornagai_position": 17009
+    },
+    {
+      "headword": "peanut",
+      "ornagai_position": 17010
+    },
+    {
+      "headword": "pear",
+      "ornagai_position": 17011
+    },
+    {
+      "headword": "pearl",
+      "ornagai_position": 17012
+    },
+    {
+      "headword": "pearls",
+      "ornagai_position": 17013
+    },
+    {
+      "headword": "pears",
+      "ornagai_position": 17014
+    },
+    {
+      "headword": "peas",
+      "ornagai_position": 17015
+    },
+    {
+      "headword": "peasant",
+      "ornagai_position": 17016
+    },
+    {
+      "headword": "peckish",
+      "ornagai_position": 17017
+    },
+    {
+      "headword": "peculiar",
+      "ornagai_position": 17018
+    },
+    {
+      "headword": "peculiarity",
+      "ornagai_position": 17019
+    },
+    {
+      "headword": "peculiarly",
+      "ornagai_position": 17020
+    },
+    {
+      "headword": "pecuniary",
+      "ornagai_position": 17021
+    },
+    {
+      "headword": "pedagogic",
+      "ornagai_position": 17022
+    },
+    {
+      "headword": "pedagogue",
+      "ornagai_position": 17023
+    },
+    {
+      "headword": "pedagogy",
+      "ornagai_position": 17024
+    },
+    {
+      "headword": "pedal",
+      "ornagai_position": 17025
+    },
+    {
+      "headword": "pedal bin",
+      "ornagai_position": 17026
+    },
+    {
+      "headword": "pedant",
+      "ornagai_position": 17027
+    },
+    {
+      "headword": "pedantic",
+      "ornagai_position": 17028
+    },
+    {
+      "headword": "pedantry",
+      "ornagai_position": 17029
+    },
+    {
+      "headword": "peddle",
+      "ornagai_position": 17030
+    },
+    {
+      "headword": "peddler",
+      "ornagai_position": 17031
+    },
+    {
+      "headword": "pedestal",
+      "ornagai_position": 17032
+    },
+    {
+      "headword": "pedestrian",
+      "ornagai_position": 17033
+    },
+    {
+      "headword": "pedestrian crossing",
+      "ornagai_position": 17034
+    },
+    {
+      "headword": "pedestrian precinct",
+      "ornagai_position": 17035
+    },
+    {
+      "headword": "pedicure",
+      "ornagai_position": 17036
+    },
+    {
+      "headword": "pedigree",
+      "ornagai_position": 17037
+    },
+    {
+      "headword": "pediment",
+      "ornagai_position": 17038
+    },
+    {
+      "headword": "pee",
+      "ornagai_position": 17039
+    },
+    {
+      "headword": "peek",
+      "ornagai_position": 17040
+    },
+    {
+      "headword": "peel",
+      "ornagai_position": 17041
+    },
+    {
+      "headword": "peel off",
+      "ornagai_position": 17042
+    },
+    {
+      "headword": "peeler",
+      "ornagai_position": 17043
+    },
+    {
+      "headword": "peelings",
+      "ornagai_position": 17044
+    },
+    {
+      "headword": "peep",
+      "ornagai_position": 17045
+    },
+    {
+      "headword": "peep-show",
+      "ornagai_position": 17046
+    },
+    {
+      "headword": "peer group",
+      "ornagai_position": 17048
+    },
+    {
+      "headword": "peerage",
+      "ornagai_position": 17049
+    },
+    {
+      "headword": "peerless",
+      "ornagai_position": 17050
+    },
+    {
+      "headword": "peeve",
+      "ornagai_position": 17051
+    },
+    {
+      "headword": "peeved",
+      "ornagai_position": 17052
+    },
+    {
+      "headword": "peevish",
+      "ornagai_position": 17053
+    },
+    {
+      "headword": "peg",
+      "ornagai_position": 17054
+    },
+    {
+      "headword": "peg away",
+      "ornagai_position": 17055
+    },
+    {
+      "headword": "peg out",
+      "ornagai_position": 17056
+    },
+    {
+      "headword": "peg-leg",
+      "ornagai_position": 17057
+    },
+    {
+      "headword": "pejorative",
+      "ornagai_position": 17058
+    },
+    {
+      "headword": "Pekinese",
+      "ornagai_position": 17059
+    },
+    {
+      "headword": "pelagic",
+      "ornagai_position": 17060
+    },
+    {
+      "headword": "pelican",
+      "ornagai_position": 17061
+    },
+    {
+      "headword": "pelican crossing",
+      "ornagai_position": 17062
+    },
+    {
+      "headword": "pelicans",
+      "ornagai_position": 17063
+    },
+    {
+      "headword": "pellagra",
+      "ornagai_position": 17064
+    },
+    {
+      "headword": "pellet",
+      "ornagai_position": 17065
+    },
+    {
+      "headword": "pellucid",
+      "ornagai_position": 17066
+    },
+    {
+      "headword": "pelmet",
+      "ornagai_position": 17067
+    },
+    {
+      "headword": "pelt",
+      "ornagai_position": 17068
+    },
+    {
+      "headword": "pelvic",
+      "ornagai_position": 17069
+    },
+    {
+      "headword": "pelvis",
+      "ornagai_position": 17070
+    },
+    {
+      "headword": "pen-friend",
+      "ornagai_position": 17072
+    },
+    {
+      "headword": "pen-name",
+      "ornagai_position": 17073
+    },
+    {
+      "headword": "pen-pusher",
+      "ornagai_position": 17074
+    },
+    {
+      "headword": "penal",
+      "ornagai_position": 17075
+    },
+    {
+      "headword": "penal code",
+      "ornagai_position": 17076
+    },
+    {
+      "headword": "penalties",
+      "ornagai_position": 17077
+    },
+    {
+      "headword": "penalty area",
+      "ornagai_position": 17079
+    },
+    {
+      "headword": "penalty shoot-out",
+      "ornagai_position": 17080
+    },
+    {
+      "headword": "penance",
+      "ornagai_position": 17081
+    },
+    {
+      "headword": "pence",
+      "ornagai_position": 17082
+    },
+    {
+      "headword": "penchant",
+      "ornagai_position": 17083
+    },
+    {
+      "headword": "pencil",
+      "ornagai_position": 17084
+    },
+    {
+      "headword": "pencil in",
+      "ornagai_position": 17085
+    },
+    {
+      "headword": "pencil-sharpener",
+      "ornagai_position": 17086
+    },
+    {
+      "headword": "penciled",
+      "ornagai_position": 17087
+    },
+    {
+      "headword": "penciling",
+      "ornagai_position": 17088
+    },
+    {
+      "headword": "pencilled",
+      "ornagai_position": 17089
+    },
+    {
+      "headword": "pencilling",
+      "ornagai_position": 17090
+    },
+    {
+      "headword": "pencils",
+      "ornagai_position": 17091
+    },
+    {
+      "headword": "pendant",
+      "ornagai_position": 17092
+    },
+    {
+      "headword": "pendants",
+      "ornagai_position": 17093
+    },
+    {
+      "headword": "pending",
+      "ornagai_position": 17094
+    },
+    {
+      "headword": "pendulous",
+      "ornagai_position": 17095
+    },
+    {
+      "headword": "pendulum",
+      "ornagai_position": 17096
+    },
+    {
+      "headword": "penetrable",
+      "ornagai_position": 17097
+    },
+    {
+      "headword": "penetrate",
+      "ornagai_position": 17098
+    },
+    {
+      "headword": "penetrating",
+      "ornagai_position": 17099
+    },
+    {
+      "headword": "penetration",
+      "ornagai_position": 17100
+    },
+    {
+      "headword": "penetrative",
+      "ornagai_position": 17101
+    },
+    {
+      "headword": "penguin",
+      "ornagai_position": 17102
+    },
+    {
+      "headword": "penguins",
+      "ornagai_position": 17103
+    },
+    {
+      "headword": "penicillin",
+      "ornagai_position": 17104
+    },
+    {
+      "headword": "peninsula",
+      "ornagai_position": 17105
+    },
+    {
+      "headword": "peninsular",
+      "ornagai_position": 17106
+    },
+    {
+      "headword": "peninsulas",
+      "ornagai_position": 17107
+    },
+    {
+      "headword": "penis",
+      "ornagai_position": 17108
+    },
+    {
+      "headword": "penises",
+      "ornagai_position": 17109
+    },
+    {
+      "headword": "penned",
+      "ornagai_position": 17110
+    },
+    {
+      "headword": "penning",
+      "ornagai_position": 17111
+    },
+    {
+      "headword": "penny",
+      "ornagai_position": 17112
+    },
+    {
+      "headword": "pens",
+      "ornagai_position": 17113
+    },
+    {
+      "headword": "pensions",
+      "ornagai_position": 17115
+    },
+    {
+      "headword": "peon",
+      "ornagai_position": 17116
+    },
+    {
+      "headword": "peopled",
+      "ornagai_position": 17118
+    },
+    {
+      "headword": "peopling",
+      "ornagai_position": 17119
+    },
+    {
+      "headword": "pepper",
+      "ornagai_position": 17120
+    },
+    {
+      "headword": "peppered",
+      "ornagai_position": 17121
+    },
+    {
+      "headword": "peppering",
+      "ornagai_position": 17122
+    },
+    {
+      "headword": "peppers",
+      "ornagai_position": 17123
+    },
+    {
+      "headword": "perceived",
+      "ornagai_position": 17125
+    },
+    {
+      "headword": "perceiving",
+      "ornagai_position": 17126
+    },
+    {
+      "headword": "percentages",
+      "ornagai_position": 17129
+    },
+    {
+      "headword": "percents",
+      "ornagai_position": 17130
+    },
+    {
+      "headword": "perceptions",
+      "ornagai_position": 17132
+    },
+    {
+      "headword": "perch",
+      "ornagai_position": 17133
+    },
+    {
+      "headword": "perched",
+      "ornagai_position": 17134
+    },
+    {
+      "headword": "perches",
+      "ornagai_position": 17135
+    },
+    {
+      "headword": "perching",
+      "ornagai_position": 17136
+    },
+    {
+      "headword": "peregrine",
+      "ornagai_position": 17137
+    },
+    {
+      "headword": "perfected",
+      "ornagai_position": 17139
+    },
+    {
+      "headword": "perfecting",
+      "ornagai_position": 17140
+    },
+    {
+      "headword": "performances",
+      "ornagai_position": 17144
+    },
+    {
+      "headword": "performed",
+      "ornagai_position": 17145
+    },
+    {
+      "headword": "performer",
+      "ornagai_position": 17146
+    },
+    {
+      "headword": "performers",
+      "ornagai_position": 17147
+    },
+    {
+      "headword": "performing",
+      "ornagai_position": 17148
+    },
+    {
+      "headword": "perfume",
+      "ornagai_position": 17149
+    },
+    {
+      "headword": "perfumed",
+      "ornagai_position": 17150
+    },
+    {
+      "headword": "perfumery",
+      "ornagai_position": 17151
+    },
+    {
+      "headword": "perfumes",
+      "ornagai_position": 17152
+    },
+    {
+      "headword": "perfuming",
+      "ornagai_position": 17153
+    },
+    {
+      "headword": "periodic",
+      "ornagai_position": 17156
+    },
+    {
+      "headword": "periodically",
+      "ornagai_position": 17157
+    },
+    {
+      "headword": "periods",
+      "ornagai_position": 17158
+    },
+    {
+      "headword": "peripatetic",
+      "ornagai_position": 17159
+    },
+    {
+      "headword": "peripatetics",
+      "ornagai_position": 17160
+    },
+    {
+      "headword": "peripheral",
+      "ornagai_position": 17161
+    },
+    {
+      "headword": "periphery",
+      "ornagai_position": 17162
+    },
+    {
+      "headword": "periscope",
+      "ornagai_position": 17163
+    },
+    {
+      "headword": "periscopes",
+      "ornagai_position": 17164
+    },
+    {
+      "headword": "perish",
+      "ornagai_position": 17165
+    },
+    {
+      "headword": "perish the thought",
+      "ornagai_position": 17166
+    },
+    {
+      "headword": "perishable",
+      "ornagai_position": 17167
+    },
+    {
+      "headword": "perishables",
+      "ornagai_position": 17168
+    },
+    {
+      "headword": "perishing",
+      "ornagai_position": 17169
+    },
+    {
+      "headword": "peritonitis",
+      "ornagai_position": 17170
+    },
+    {
+      "headword": "periwinkle",
+      "ornagai_position": 17171
+    },
+    {
+      "headword": "perjure",
+      "ornagai_position": 17172
+    },
+    {
+      "headword": "perjuries",
+      "ornagai_position": 17173
+    },
+    {
+      "headword": "perjury",
+      "ornagai_position": 17174
+    },
+    {
+      "headword": "perk",
+      "ornagai_position": 17175
+    },
+    {
+      "headword": "perk up",
+      "ornagai_position": 17176
+    },
+    {
+      "headword": "perky",
+      "ornagai_position": 17177
+    },
+    {
+      "headword": "permafrost",
+      "ornagai_position": 17178
+    },
+    {
+      "headword": "permanence",
+      "ornagai_position": 17179
+    },
+    {
+      "headword": "permanent teeth",
+      "ornagai_position": 17181
+    },
+    {
+      "headword": "permanently",
+      "ornagai_position": 17182
+    },
+    {
+      "headword": "permeability",
+      "ornagai_position": 17183
+    },
+    {
+      "headword": "permeable",
+      "ornagai_position": 17184
+    },
+    {
+      "headword": "permeate",
+      "ornagai_position": 17185
+    },
+    {
+      "headword": "permeation",
+      "ornagai_position": 17186
+    },
+    {
+      "headword": "permissible",
+      "ornagai_position": 17187
+    },
+    {
+      "headword": "permissions",
+      "ornagai_position": 17189
+    },
+    {
+      "headword": "permissive",
+      "ornagai_position": 17190
+    },
+    {
+      "headword": "permissiveness",
+      "ornagai_position": 17191
+    },
+    {
+      "headword": "permits",
+      "ornagai_position": 17193
+    },
+    {
+      "headword": "permitted",
+      "ornagai_position": 17194
+    },
+    {
+      "headword": "permitting",
+      "ornagai_position": 17195
+    },
+    {
+      "headword": "permutation",
+      "ornagai_position": 17196
+    },
+    {
+      "headword": "pernicious",
+      "ornagai_position": 17197
+    },
+    {
+      "headword": "pernickety",
+      "ornagai_position": 17198
+    },
+    {
+      "headword": "peroration",
+      "ornagai_position": 17199
+    },
+    {
+      "headword": "perpendicular",
+      "ornagai_position": 17200
+    },
+    {
+      "headword": "perpetrate",
+      "ornagai_position": 17201
+    },
+    {
+      "headword": "perpetrated",
+      "ornagai_position": 17202
+    },
+    {
+      "headword": "perpetrating",
+      "ornagai_position": 17203
+    },
+    {
+      "headword": "perpetration",
+      "ornagai_position": 17204
+    },
+    {
+      "headword": "perpetrator",
+      "ornagai_position": 17205
+    },
+    {
+      "headword": "perpetual",
+      "ornagai_position": 17206
+    },
+    {
+      "headword": "perpetual motion",
+      "ornagai_position": 17207
+    },
+    {
+      "headword": "perpetually",
+      "ornagai_position": 17208
+    },
+    {
+      "headword": "perplex",
+      "ornagai_position": 17209
+    },
+    {
+      "headword": "perplexity",
+      "ornagai_position": 17210
+    },
+    {
+      "headword": "perquisite",
+      "ornagai_position": 17211
+    },
+    {
+      "headword": "perry",
+      "ornagai_position": 17212
+    },
+    {
+      "headword": "pers",
+      "ornagai_position": 17213
+    },
+    {
+      "headword": "persecute",
+      "ornagai_position": 17214
+    },
+    {
+      "headword": "persecution",
+      "ornagai_position": 17215
+    },
+    {
+      "headword": "persecution complex",
+      "ornagai_position": 17216
+    },
+    {
+      "headword": "persecutor",
+      "ornagai_position": 17217
+    },
+    {
+      "headword": "perseverance",
+      "ornagai_position": 17218
+    },
+    {
+      "headword": "persevere",
+      "ornagai_position": 17219
+    },
+    {
+      "headword": "persevering",
+      "ornagai_position": 17220
+    },
+    {
+      "headword": "Persian cat",
+      "ornagai_position": 17221
+    },
+    {
+      "headword": "persimmon",
+      "ornagai_position": 17222
+    },
+    {
+      "headword": "persimmons",
+      "ornagai_position": 17223
+    },
+    {
+      "headword": "persist",
+      "ornagai_position": 17224
+    },
+    {
+      "headword": "persistence",
+      "ornagai_position": 17225
+    },
+    {
+      "headword": "persistent",
+      "ornagai_position": 17226
+    },
+    {
+      "headword": "person-to-person",
+      "ornagai_position": 17228
+    },
+    {
+      "headword": "persona",
+      "ornagai_position": 17229
+    },
+    {
+      "headword": "personable",
+      "ornagai_position": 17230
+    },
+    {
+      "headword": "personage",
+      "ornagai_position": 17231
+    },
+    {
+      "headword": "personal assistant",
+      "ornagai_position": 17233
+    },
+    {
+      "headword": "personal column",
+      "ornagai_position": 17234
+    },
+    {
+      "headword": "personal computer",
+      "ornagai_position": 17235
+    },
+    {
+      "headword": "personal pronoun",
+      "ornagai_position": 17236
+    },
+    {
+      "headword": "personalities",
+      "ornagai_position": 17237
+    },
+    {
+      "headword": "personality cult",
+      "ornagai_position": 17239
+    },
+    {
+      "headword": "personification",
+      "ornagai_position": 17241
+    },
+    {
+      "headword": "personify",
+      "ornagai_position": 17242
+    },
+    {
+      "headword": "personnel carrier",
+      "ornagai_position": 17244
+    },
+    {
+      "headword": "personnels",
+      "ornagai_position": 17245
+    },
+    {
+      "headword": "persons",
+      "ornagai_position": 17246
+    },
+    {
+      "headword": "perspectives",
+      "ornagai_position": 17248
+    },
+    {
+      "headword": "perspex",
+      "ornagai_position": 17249
+    },
+    {
+      "headword": "perspicacious",
+      "ornagai_position": 17250
+    },
+    {
+      "headword": "perspicaciously",
+      "ornagai_position": 17251
+    },
+    {
+      "headword": "perspicacity",
+      "ornagai_position": 17252
+    },
+    {
+      "headword": "perspiration",
+      "ornagai_position": 17253
+    },
+    {
+      "headword": "perspire",
+      "ornagai_position": 17254
+    },
+    {
+      "headword": "persuasion",
+      "ornagai_position": 17256
+    },
+    {
+      "headword": "persuasive",
+      "ornagai_position": 17257
+    },
+    {
+      "headword": "persuasiveness",
+      "ornagai_position": 17258
+    },
+    {
+      "headword": "pert",
+      "ornagai_position": 17259
+    },
+    {
+      "headword": "pertain",
+      "ornagai_position": 17260
+    },
+    {
+      "headword": "pertly",
+      "ornagai_position": 17261
+    },
+    {
+      "headword": "pertness",
+      "ornagai_position": 17262
+    },
+    {
+      "headword": "perusal",
+      "ornagai_position": 17263
+    },
+    {
+      "headword": "pervasive",
+      "ornagai_position": 17264
+    },
+    {
+      "headword": "pestle",
+      "ornagai_position": 17265
+    },
+    {
+      "headword": "pestles",
+      "ornagai_position": 17266
+    },
+    {
+      "headword": "pet",
+      "ornagai_position": 17267
+    },
+    {
+      "headword": "petition",
+      "ornagai_position": 17268
+    },
+    {
+      "headword": "petitioned",
+      "ornagai_position": 17269
+    },
+    {
+      "headword": "petitioning",
+      "ornagai_position": 17270
+    },
+    {
+      "headword": "petitions",
+      "ornagai_position": 17271
+    },
+    {
+      "headword": "petrol",
+      "ornagai_position": 17272
+    },
+    {
+      "headword": "pets",
+      "ornagai_position": 17273
+    },
+    {
+      "headword": "petted",
+      "ornagai_position": 17274
+    },
+    {
+      "headword": "petting",
+      "ornagai_position": 17275
+    },
+    {
+      "headword": "petunia",
+      "ornagai_position": 17276
+    },
+    {
+      "headword": "petunias",
+      "ornagai_position": 17277
+    },
+    {
+      "headword": "pH",
+      "ornagai_position": 17278
+    },
+    {
+      "headword": "phalange",
+      "ornagai_position": 17279
+    },
+    {
+      "headword": "phalanges",
+      "ornagai_position": 17280
+    },
+    {
+      "headword": "phalanx",
+      "ornagai_position": 17281
+    },
+    {
+      "headword": "phalanxes",
+      "ornagai_position": 17282
+    },
+    {
+      "headword": "pharmacist",
+      "ornagai_position": 17283
+    },
+    {
+      "headword": "pharmacists",
+      "ornagai_position": 17284
+    },
+    {
+      "headword": "phased",
+      "ornagai_position": 17286
+    },
+    {
+      "headword": "phases",
+      "ornagai_position": 17287
+    },
+    {
+      "headword": "phasing",
+      "ornagai_position": 17288
+    },
+    {
+      "headword": "pheasant",
+      "ornagai_position": 17289
+    },
+    {
+      "headword": "pheasants",
+      "ornagai_position": 17290
+    },
+    {
+      "headword": "phenomena",
+      "ornagai_position": 17291
+    },
+    {
+      "headword": "philanthropic",
+      "ornagai_position": 17293
+    },
+    {
+      "headword": "philanthropist",
+      "ornagai_position": 17294
+    },
+    {
+      "headword": "philanthropy",
+      "ornagai_position": 17295
+    },
+    {
+      "headword": "philatelist",
+      "ornagai_position": 17296
+    },
+    {
+      "headword": "phile",
+      "ornagai_position": 17297
+    },
+    {
+      "headword": "philharmonic",
+      "ornagai_position": 17298
+    },
+    {
+      "headword": "philistine",
+      "ornagai_position": 17299
+    },
+    {
+      "headword": "philistinism",
+      "ornagai_position": 17300
+    },
+    {
+      "headword": "philological",
+      "ornagai_position": 17301
+    },
+    {
+      "headword": "philologist",
+      "ornagai_position": 17302
+    },
+    {
+      "headword": "philology",
+      "ornagai_position": 17303
+    },
+    {
+      "headword": "philosopher",
+      "ornagai_position": 17304
+    },
+    {
+      "headword": "philosophically",
+      "ornagai_position": 17305
+    },
+    {
+      "headword": "philosophies",
+      "ornagai_position": 17306
+    },
+    {
+      "headword": "phlegm",
+      "ornagai_position": 17308
+    },
+    {
+      "headword": "phlegmatic",
+      "ornagai_position": 17309
+    },
+    {
+      "headword": "phlox",
+      "ornagai_position": 17310
+    },
+    {
+      "headword": "phloxes",
+      "ornagai_position": 17311
+    },
+    {
+      "headword": "phobia",
+      "ornagai_position": 17312
+    },
+    {
+      "headword": "phoenix",
+      "ornagai_position": 17313
+    },
+    {
+      "headword": "phone box",
+      "ornagai_position": 17315
+    },
+    {
+      "headword": "phone call",
+      "ornagai_position": 17316
+    },
+    {
+      "headword": "phone in",
+      "ornagai_position": 17317
+    },
+    {
+      "headword": "phone-in",
+      "ornagai_position": 17318
+    },
+    {
+      "headword": "phoned",
+      "ornagai_position": 17319
+    },
+    {
+      "headword": "phoneme",
+      "ornagai_position": 17320
+    },
+    {
+      "headword": "phonemic",
+      "ornagai_position": 17321
+    },
+    {
+      "headword": "phones",
+      "ornagai_position": 17322
+    },
+    {
+      "headword": "phonetic",
+      "ornagai_position": 17323
+    },
+    {
+      "headword": "phonetics",
+      "ornagai_position": 17324
+    },
+    {
+      "headword": "phoney",
+      "ornagai_position": 17325
+    },
+    {
+      "headword": "phoney war",
+      "ornagai_position": 17326
+    },
+    {
+      "headword": "phoning",
+      "ornagai_position": 17327
+    },
+    {
+      "headword": "phooey",
+      "ornagai_position": 17328
+    },
+    {
+      "headword": "phosphate",
+      "ornagai_position": 17329
+    },
+    {
+      "headword": "phosphorescent",
+      "ornagai_position": 17330
+    },
+    {
+      "headword": "photocopied",
+      "ornagai_position": 17331
+    },
+    {
+      "headword": "photocopier",
+      "ornagai_position": 17332
+    },
+    {
+      "headword": "photocopies",
+      "ornagai_position": 17333
+    },
+    {
+      "headword": "photocopy",
+      "ornagai_position": 17334
+    },
+    {
+      "headword": "photocopying",
+      "ornagai_position": 17335
+    },
+    {
+      "headword": "photofit",
+      "ornagai_position": 17336
+    },
+    {
+      "headword": "photogenic",
+      "ornagai_position": 17337
+    },
+    {
+      "headword": "photographed",
+      "ornagai_position": 17339
+    },
+    {
+      "headword": "photographer",
+      "ornagai_position": 17340
+    },
+    {
+      "headword": "photographers",
+      "ornagai_position": 17341
+    },
+    {
+      "headword": "photographic",
+      "ornagai_position": 17342
+    },
+    {
+      "headword": "photographing",
+      "ornagai_position": 17343
+    },
+    {
+      "headword": "photographs",
+      "ornagai_position": 17344
+    },
+    {
+      "headword": "photography",
+      "ornagai_position": 17345
+    },
+    {
+      "headword": "photon",
+      "ornagai_position": 17346
+    },
+    {
+      "headword": "photosynthesis",
+      "ornagai_position": 17347
+    },
+    {
+      "headword": "phrasal",
+      "ornagai_position": 17348
+    },
+    {
+      "headword": "phrasal verb",
+      "ornagai_position": 17349
+    },
+    {
+      "headword": "phrase book",
+      "ornagai_position": 17351
+    },
+    {
+      "headword": "phraseology",
+      "ornagai_position": 17352
+    },
+    {
+      "headword": "phrasing",
+      "ornagai_position": 17353
+    },
+    {
+      "headword": "phylum",
+      "ornagai_position": 17354
+    },
+    {
+      "headword": "physicality",
+      "ornagai_position": 17356
+    },
+    {
+      "headword": "physically",
+      "ornagai_position": 17357
+    },
+    {
+      "headword": "physician",
+      "ornagai_position": 17358
+    },
+    {
+      "headword": "physicist",
+      "ornagai_position": 17359
+    },
+    {
+      "headword": "physics",
+      "ornagai_position": 17360
+    },
+    {
+      "headword": "physiognomies",
+      "ornagai_position": 17361
+    },
+    {
+      "headword": "physiognomy",
+      "ornagai_position": 17362
+    },
+    {
+      "headword": "physiological",
+      "ornagai_position": 17363
+    },
+    {
+      "headword": "physiologies",
+      "ornagai_position": 17364
+    },
+    {
+      "headword": "physiologist",
+      "ornagai_position": 17365
+    },
+    {
+      "headword": "physiology",
+      "ornagai_position": 17366
+    },
+    {
+      "headword": "physiotherapist",
+      "ornagai_position": 17367
+    },
+    {
+      "headword": "physique",
+      "ornagai_position": 17368
+    },
+    {
+      "headword": "pi",
+      "ornagai_position": 17369
+    },
+    {
+      "headword": "pian",
+      "ornagai_position": 17370
+    },
+    {
+      "headword": "pianist",
+      "ornagai_position": 17371
+    },
+    {
+      "headword": "pianists",
+      "ornagai_position": 17372
+    },
+    {
+      "headword": "pianos",
+      "ornagai_position": 17374
+    },
+    {
+      "headword": "piazza",
+      "ornagai_position": 17375
+    },
+    {
+      "headword": "pic",
+      "ornagai_position": 17376
+    },
+    {
+      "headword": "picaresque",
+      "ornagai_position": 17377
+    },
+    {
+      "headword": "piccolo",
+      "ornagai_position": 17378
+    },
+    {
+      "headword": "piccolos",
+      "ornagai_position": 17379
+    },
+    {
+      "headword": "pick a fight",
+      "ornagai_position": 17381
+    },
+    {
+      "headword": "pick and choose",
+      "ornagai_position": 17382
+    },
+    {
+      "headword": "pick at",
+      "ornagai_position": 17383
+    },
+    {
+      "headword": "pick off",
+      "ornagai_position": 17384
+    },
+    {
+      "headword": "pick on",
+      "ornagai_position": 17385
+    },
+    {
+      "headword": "pick out",
+      "ornagai_position": 17386
+    },
+    {
+      "headword": "pick over",
+      "ornagai_position": 17387
+    },
+    {
+      "headword": "pick up",
+      "ornagai_position": 17388
+    },
+    {
+      "headword": "pick up speed",
+      "ornagai_position": 17389
+    },
+    {
+      "headword": "pick up the pieces",
+      "ornagai_position": 17390
+    },
+    {
+      "headword": "pick-up",
+      "ornagai_position": 17391
+    },
+    {
+      "headword": "pick-your-own",
+      "ornagai_position": 17392
+    },
+    {
+      "headword": "picker",
+      "ornagai_position": 17393
+    },
+    {
+      "headword": "picket",
+      "ornagai_position": 17394
+    },
+    {
+      "headword": "picket line",
+      "ornagai_position": 17395
+    },
+    {
+      "headword": "picketing",
+      "ornagai_position": 17396
+    },
+    {
+      "headword": "pickings",
+      "ornagai_position": 17397
+    },
+    {
+      "headword": "Pickle",
+      "ornagai_position": 17398
+    },
+    {
+      "headword": "picks",
+      "ornagai_position": 17399
+    },
+    {
+      "headword": "picnic",
+      "ornagai_position": 17400
+    },
+    {
+      "headword": "pictured",
+      "ornagai_position": 17402
+    },
+    {
+      "headword": "pictures",
+      "ornagai_position": 17403
+    },
+    {
+      "headword": "picturing",
+      "ornagai_position": 17404
+    },
+    {
+      "headword": "pieces",
+      "ornagai_position": 17406
+    },
+    {
+      "headword": "pierced earring",
+      "ornagai_position": 17407
+    },
+    {
+      "headword": "pigeon",
+      "ornagai_position": 17409
+    },
+    {
+      "headword": "pigeon pea",
+      "ornagai_position": 17410
+    },
+    {
+      "headword": "pigeons",
+      "ornagai_position": 17411
+    },
+    {
+      "headword": "pigheaded",
+      "ornagai_position": 17412
+    },
+    {
+      "headword": "pigs",
+      "ornagai_position": 17413
+    },
+    {
+      "headword": "pigsties",
+      "ornagai_position": 17414
+    },
+    {
+      "headword": "pigsty",
+      "ornagai_position": 17415
+    },
+    {
+      "headword": "piled",
+      "ornagai_position": 17417
+    },
+    {
+      "headword": "piles",
+      "ornagai_position": 17418
+    },
+    {
+      "headword": "piling",
+      "ornagai_position": 17419
+    },
+    {
+      "headword": "pill",
+      "ornagai_position": 17420
+    },
+    {
+      "headword": "pillow",
+      "ornagai_position": 17421
+    },
+    {
+      "headword": "pillowed",
+      "ornagai_position": 17422
+    },
+    {
+      "headword": "pillowing",
+      "ornagai_position": 17423
+    },
+    {
+      "headword": "pillows",
+      "ornagai_position": 17424
+    },
+    {
+      "headword": "pills",
+      "ornagai_position": 17425
+    },
+    {
+      "headword": "piloted",
+      "ornagai_position": 17427
+    },
+    {
+      "headword": "piloting",
+      "ornagai_position": 17428
+    },
+    {
+      "headword": "pilots",
+      "ornagai_position": 17429
+    },
+    {
+      "headword": "pimple",
+      "ornagai_position": 17430
+    },
+    {
+      "headword": "pimples",
+      "ornagai_position": 17431
+    },
+    {
+      "headword": "pin",
+      "ornagai_position": 17432
+    },
+    {
+      "headword": "pinafore",
+      "ornagai_position": 17433
+    },
+    {
+      "headword": "pinafores",
+      "ornagai_position": 17434
+    },
+    {
+      "headword": "pineapple",
+      "ornagai_position": 17435
+    },
+    {
+      "headword": "pineapple juice",
+      "ornagai_position": 17436
+    },
+    {
+      "headword": "pineapples",
+      "ornagai_position": 17437
+    },
+    {
+      "headword": "ping",
+      "ornagai_position": 17438
+    },
+    {
+      "headword": "pinion",
+      "ornagai_position": 17439
+    },
+    {
+      "headword": "pink gin",
+      "ornagai_position": 17441
+    },
+    {
+      "headword": "pinkie",
+      "ornagai_position": 17442
+    },
+    {
+      "headword": "pinking",
+      "ornagai_position": 17443
+    },
+    {
+      "headword": "pinkish",
+      "ornagai_position": 17444
+    },
+    {
+      "headword": "pinnacle",
+      "ornagai_position": 17445
+    },
+    {
+      "headword": "pinned",
+      "ornagai_position": 17446
+    },
+    {
+      "headword": "pinnies",
+      "ornagai_position": 17447
+    },
+    {
+      "headword": "pinning",
+      "ornagai_position": 17448
+    },
+    {
+      "headword": "pinny",
+      "ornagai_position": 17449
+    },
+    {
+      "headword": "pinpoint",
+      "ornagai_position": 17450
+    },
+    {
+      "headword": "pinprick",
+      "ornagai_position": 17451
+    },
+    {
+      "headword": "pins",
+      "ornagai_position": 17452
+    },
+    {
+      "headword": "pinstripe",
+      "ornagai_position": 17453
+    },
+    {
+      "headword": "pint",
+      "ornagai_position": 17454
+    },
+    {
+      "headword": "pint-sized",
+      "ornagai_position": 17455
+    },
+    {
+      "headword": "pints",
+      "ornagai_position": 17456
+    },
+    {
+      "headword": "pioneer",
+      "ornagai_position": 17457
+    },
+    {
+      "headword": "pioneered",
+      "ornagai_position": 17458
+    },
+    {
+      "headword": "pioneering",
+      "ornagai_position": 17459
+    },
+    {
+      "headword": "pioneers",
+      "ornagai_position": 17460
+    },
+    {
+      "headword": "pious",
+      "ornagai_position": 17461
+    },
+    {
+      "headword": "pip",
+      "ornagai_position": 17462
+    },
+    {
+      "headword": "pipe down",
+      "ornagai_position": 17464
+    },
+    {
+      "headword": "pipe up",
+      "ornagai_position": 17465
+    },
+    {
+      "headword": "piped",
+      "ornagai_position": 17466
+    },
+    {
+      "headword": "piped music",
+      "ornagai_position": 17467
+    },
+    {
+      "headword": "pipedream",
+      "ornagai_position": 17468
+    },
+    {
+      "headword": "pipeline",
+      "ornagai_position": 17469
+    },
+    {
+      "headword": "piper",
+      "ornagai_position": 17470
+    },
+    {
+      "headword": "pipes",
+      "ornagai_position": 17471
+    },
+    {
+      "headword": "pipette",
+      "ornagai_position": 17472
+    },
+    {
+      "headword": "pipework",
+      "ornagai_position": 17473
+    },
+    {
+      "headword": "piping",
+      "ornagai_position": 17474
+    },
+    {
+      "headword": "piping hot",
+      "ornagai_position": 17475
+    },
+    {
+      "headword": "pipit",
+      "ornagai_position": 17476
+    },
+    {
+      "headword": "pippin",
+      "ornagai_position": 17477
+    },
+    {
+      "headword": "pipsqueak",
+      "ornagai_position": 17478
+    },
+    {
+      "headword": "piquancy",
+      "ornagai_position": 17479
+    },
+    {
+      "headword": "piquant",
+      "ornagai_position": 17480
+    },
+    {
+      "headword": "pique",
+      "ornagai_position": 17481
+    },
+    {
+      "headword": "piqued",
+      "ornagai_position": 17482
+    },
+    {
+      "headword": "piracy",
+      "ornagai_position": 17483
+    },
+    {
+      "headword": "piranha",
+      "ornagai_position": 17484
+    },
+    {
+      "headword": "pirate",
+      "ornagai_position": 17485
+    },
+    {
+      "headword": "piratical",
+      "ornagai_position": 17486
+    },
+    {
+      "headword": "pirouette",
+      "ornagai_position": 17487
+    },
+    {
+      "headword": "Pisces",
+      "ornagai_position": 17488
+    },
+    {
+      "headword": "piss",
+      "ornagai_position": 17489
+    },
+    {
+      "headword": "piss about",
+      "ornagai_position": 17490
+    },
+    {
+      "headword": "piss down",
+      "ornagai_position": 17491
+    },
+    {
+      "headword": "piss off",
+      "ornagai_position": 17492
+    },
+    {
+      "headword": "piss oneself",
+      "ornagai_position": 17493
+    },
+    {
+      "headword": "piss-up",
+      "ornagai_position": 17494
+    },
+    {
+      "headword": "pissed",
+      "ornagai_position": 17495
+    },
+    {
+      "headword": "pissed as a newt",
+      "ornagai_position": 17496
+    },
+    {
+      "headword": "piste",
+      "ornagai_position": 17497
+    },
+    {
+      "headword": "pistol",
+      "ornagai_position": 17498
+    },
+    {
+      "headword": "pistols",
+      "ornagai_position": 17499
+    },
+    {
+      "headword": "piston",
+      "ornagai_position": 17500
+    },
+    {
+      "headword": "pit",
+      "ornagai_position": 17501
+    },
+    {
+      "headword": "pit stop",
+      "ornagai_position": 17502
+    },
+    {
+      "headword": "pitch in",
+      "ornagai_position": 17504
+    },
+    {
+      "headword": "pitch-black",
+      "ornagai_position": 17505
+    },
+    {
+      "headword": "pitch-dark",
+      "ornagai_position": 17506
+    },
+    {
+      "headword": "pitched",
+      "ornagai_position": 17507
+    },
+    {
+      "headword": "pitched battle",
+      "ornagai_position": 17508
+    },
+    {
+      "headword": "pitcher",
+      "ornagai_position": 17509
+    },
+    {
+      "headword": "pitches",
+      "ornagai_position": 17510
+    },
+    {
+      "headword": "pitchfork",
+      "ornagai_position": 17511
+    },
+    {
+      "headword": "pitching",
+      "ornagai_position": 17512
+    },
+    {
+      "headword": "piteous",
+      "ornagai_position": 17513
+    },
+    {
+      "headword": "piteously",
+      "ornagai_position": 17514
+    },
+    {
+      "headword": "pitfall",
+      "ornagai_position": 17515
+    },
+    {
+      "headword": "pith",
+      "ornagai_position": 17516
+    },
+    {
+      "headword": "pitiable",
+      "ornagai_position": 17517
+    },
+    {
+      "headword": "pitied",
+      "ornagai_position": 17518
+    },
+    {
+      "headword": "pities",
+      "ornagai_position": 17519
+    },
+    {
+      "headword": "pitiful",
+      "ornagai_position": 17520
+    },
+    {
+      "headword": "pitifully",
+      "ornagai_position": 17521
+    },
+    {
+      "headword": "pitiless",
+      "ornagai_position": 17522
+    },
+    {
+      "headword": "pitilessly",
+      "ornagai_position": 17523
+    },
+    {
+      "headword": "piton",
+      "ornagai_position": 17524
+    },
+    {
+      "headword": "pittance",
+      "ornagai_position": 17525
+    },
+    {
+      "headword": "pity",
+      "ornagai_position": 17526
+    },
+    {
+      "headword": "pitying",
+      "ornagai_position": 17527
+    },
+    {
+      "headword": "pizza",
+      "ornagai_position": 17528
+    },
+    {
+      "headword": "pizzas",
+      "ornagai_position": 17529
+    },
+    {
+      "headword": "placed",
+      "ornagai_position": 17531
+    },
+    {
+      "headword": "places",
+      "ornagai_position": 17532
+    },
+    {
+      "headword": "placing",
+      "ornagai_position": 17533
+    },
+    {
+      "headword": "plague",
+      "ornagai_position": 17534
+    },
+    {
+      "headword": "plagued",
+      "ornagai_position": 17535
+    },
+    {
+      "headword": "plagues",
+      "ornagai_position": 17536
+    },
+    {
+      "headword": "plaguing",
+      "ornagai_position": 17537
+    },
+    {
+      "headword": "plainer",
+      "ornagai_position": 17539
+    },
+    {
+      "headword": "plainest",
+      "ornagai_position": 17540
+    },
+    {
+      "headword": "plains",
+      "ornagai_position": 17541
+    },
+    {
+      "headword": "plaint",
+      "ornagai_position": 17542
+    },
+    {
+      "headword": "plaintiff",
+      "ornagai_position": 17543
+    },
+    {
+      "headword": "plaintiffs",
+      "ornagai_position": 17544
+    },
+    {
+      "headword": "plaints",
+      "ornagai_position": 17545
+    },
+    {
+      "headword": "planed",
+      "ornagai_position": 17548
+    },
+    {
+      "headword": "planes",
+      "ornagai_position": 17549
+    },
+    {
+      "headword": "planetary",
+      "ornagai_position": 17551
+    },
+    {
+      "headword": "planets",
+      "ornagai_position": 17552
+    },
+    {
+      "headword": "planing",
+      "ornagai_position": 17553
+    },
+    {
+      "headword": "planned",
+      "ornagai_position": 17554
+    },
+    {
+      "headword": "planning",
+      "ornagai_position": 17555
+    },
+    {
+      "headword": "plans",
+      "ornagai_position": 17556
+    },
+    {
+      "headword": "planted",
+      "ornagai_position": 17558
+    },
+    {
+      "headword": "planting",
+      "ornagai_position": 17559
+    },
+    {
+      "headword": "plants",
+      "ornagai_position": 17560
+    },
+    {
+      "headword": "plasma",
+      "ornagai_position": 17561
+    },
+    {
+      "headword": "plasmas",
+      "ornagai_position": 17562
+    },
+    {
+      "headword": "plastics",
+      "ornagai_position": 17564
+    },
+    {
+      "headword": "plateau",
+      "ornagai_position": 17566
+    },
+    {
+      "headword": "plateaus",
+      "ornagai_position": 17567
+    },
+    {
+      "headword": "plateaux",
+      "ornagai_position": 17568
+    },
+    {
+      "headword": "plated",
+      "ornagai_position": 17569
+    },
+    {
+      "headword": "plates",
+      "ornagai_position": 17570
+    },
+    {
+      "headword": "platforms",
+      "ornagai_position": 17572
+    },
+    {
+      "headword": "plating",
+      "ornagai_position": 17573
+    },
+    {
+      "headword": "play for time",
+      "ornagai_position": 17575
+    },
+    {
+      "headword": "play hard to get",
+      "ornagai_position": 17576
+    },
+    {
+      "headword": "play possum",
+      "ornagai_position": 17577
+    },
+    {
+      "headword": "play to the gallery",
+      "ornagai_position": 17578
+    },
+    {
+      "headword": "played",
+      "ornagai_position": 17579
+    },
+    {
+      "headword": "players",
+      "ornagai_position": 17581
+    },
+    {
+      "headword": "playing",
+      "ornagai_position": 17582
+    },
+    {
+      "headword": "playmate",
+      "ornagai_position": 17583
+    },
+    {
+      "headword": "plays",
+      "ornagai_position": 17584
+    },
+    {
+      "headword": "plaything",
+      "ornagai_position": 17585
+    },
+    {
+      "headword": "playtime",
+      "ornagai_position": 17586
+    },
+    {
+      "headword": "playwright",
+      "ornagai_position": 17587
+    },
+    {
+      "headword": "playwrights",
+      "ornagai_position": 17588
+    },
+    {
+      "headword": "plaza",
+      "ornagai_position": 17589
+    },
+    {
+      "headword": "PLC",
+      "ornagai_position": 17590
+    },
+    {
+      "headword": "plea",
+      "ornagai_position": 17591
+    },
+    {
+      "headword": "plead",
+      "ornagai_position": 17592
+    },
+    {
+      "headword": "pleaded",
+      "ornagai_position": 17593
+    },
+    {
+      "headword": "pleading",
+      "ornagai_position": 17594
+    },
+    {
+      "headword": "pleadingly",
+      "ornagai_position": 17595
+    },
+    {
+      "headword": "pleas",
+      "ornagai_position": 17596
+    },
+    {
+      "headword": "pleasanter",
+      "ornagai_position": 17598
+    },
+    {
+      "headword": "pleasantest",
+      "ornagai_position": 17599
+    },
+    {
+      "headword": "pleasantly",
+      "ornagai_position": 17600
+    },
+    {
+      "headword": "pleasantry",
+      "ornagai_position": 17601
+    },
+    {
+      "headword": "please God",
+      "ornagai_position": 17603
+    },
+    {
+      "headword": "please yourself",
+      "ornagai_position": 17604
+    },
+    {
+      "headword": "pleased",
+      "ornagai_position": 17605
+    },
+    {
+      "headword": "pleased as Punch",
+      "ornagai_position": 17606
+    },
+    {
+      "headword": "pleasing",
+      "ornagai_position": 17607
+    },
+    {
+      "headword": "pleasingly",
+      "ornagai_position": 17608
+    },
+    {
+      "headword": "pleasurable",
+      "ornagai_position": 17609
+    },
+    {
+      "headword": "pleasure boat",
+      "ornagai_position": 17611
+    },
+    {
+      "headword": "pleasures",
+      "ornagai_position": 17612
+    },
+    {
+      "headword": "pleat",
+      "ornagai_position": 17613
+    },
+    {
+      "headword": "pleated",
+      "ornagai_position": 17614
+    },
+    {
+      "headword": "plebeian",
+      "ornagai_position": 17615
+    },
+    {
+      "headword": "plebiscite",
+      "ornagai_position": 17616
+    },
+    {
+      "headword": "plebs",
+      "ornagai_position": 17617
+    },
+    {
+      "headword": "plectrum",
+      "ornagai_position": 17618
+    },
+    {
+      "headword": "pledge",
+      "ornagai_position": 17619
+    },
+    {
+      "headword": "pledges",
+      "ornagai_position": 17620
+    },
+    {
+      "headword": "plenary",
+      "ornagai_position": 17621
+    },
+    {
+      "headword": "plenipotentiary",
+      "ornagai_position": 17622
+    },
+    {
+      "headword": "plenties",
+      "ornagai_position": 17623
+    },
+    {
+      "headword": "plentiful",
+      "ornagai_position": 17624
+    },
+    {
+      "headword": "plentifully",
+      "ornagai_position": 17625
+    },
+    {
+      "headword": "plethora",
+      "ornagai_position": 17627
+    },
+    {
+      "headword": "pleurisy",
+      "ornagai_position": 17628
+    },
+    {
+      "headword": "pliable",
+      "ornagai_position": 17629
+    },
+    {
+      "headword": "pliers",
+      "ornagai_position": 17630
+    },
+    {
+      "headword": "plight",
+      "ornagai_position": 17631
+    },
+    {
+      "headword": "plinth",
+      "ornagai_position": 17632
+    },
+    {
+      "headword": "plod",
+      "ornagai_position": 17633
+    },
+    {
+      "headword": "plodder",
+      "ornagai_position": 17634
+    },
+    {
+      "headword": "plodding",
+      "ornagai_position": 17635
+    },
+    {
+      "headword": "plonk",
+      "ornagai_position": 17636
+    },
+    {
+      "headword": "plop",
+      "ornagai_position": 17637
+    },
+    {
+      "headword": "plots",
+      "ornagai_position": 17639
+    },
+    {
+      "headword": "plotted",
+      "ornagai_position": 17640
+    },
+    {
+      "headword": "plotting",
+      "ornagai_position": 17641
+    },
+    {
+      "headword": "plough",
+      "ornagai_position": 17642
+    },
+    {
+      "headword": "ploughed",
+      "ornagai_position": 17643
+    },
+    {
+      "headword": "ploughing",
+      "ornagai_position": 17644
+    },
+    {
+      "headword": "ploughs",
+      "ornagai_position": 17645
+    },
+    {
+      "headword": "ploughshare",
+      "ornagai_position": 17646
+    },
+    {
+      "headword": "plover",
+      "ornagai_position": 17647
+    },
+    {
+      "headword": "plow",
+      "ornagai_position": 17648
+    },
+    {
+      "headword": "plowed",
+      "ornagai_position": 17649
+    },
+    {
+      "headword": "plowing",
+      "ornagai_position": 17650
+    },
+    {
+      "headword": "plows",
+      "ornagai_position": 17651
+    },
+    {
+      "headword": "ploy",
+      "ornagai_position": 17652
+    },
+    {
+      "headword": "pluck",
+      "ornagai_position": 17653
+    },
+    {
+      "headword": "pluck up",
+      "ornagai_position": 17654
+    },
+    {
+      "headword": "plucky",
+      "ornagai_position": 17655
+    },
+    {
+      "headword": "plug",
+      "ornagai_position": 17656
+    },
+    {
+      "headword": "plugged",
+      "ornagai_position": 17657
+    },
+    {
+      "headword": "plugging",
+      "ornagai_position": 17658
+    },
+    {
+      "headword": "plughole",
+      "ornagai_position": 17659
+    },
+    {
+      "headword": "plugs",
+      "ornagai_position": 17660
+    },
+    {
+      "headword": "plum",
+      "ornagai_position": 17661
+    },
+    {
+      "headword": "plumage",
+      "ornagai_position": 17662
+    },
+    {
+      "headword": "plumb",
+      "ornagai_position": 17663
+    },
+    {
+      "headword": "plumber",
+      "ornagai_position": 17664
+    },
+    {
+      "headword": "plumbers",
+      "ornagai_position": 17665
+    },
+    {
+      "headword": "plumbing",
+      "ornagai_position": 17666
+    },
+    {
+      "headword": "plums",
+      "ornagai_position": 17667
+    },
+    {
+      "headword": "plunder",
+      "ornagai_position": 17668
+    },
+    {
+      "headword": "plural",
+      "ornagai_position": 17669
+    },
+    {
+      "headword": "plurals",
+      "ornagai_position": 17670
+    },
+    {
+      "headword": "pluses",
+      "ornagai_position": 17672
+    },
+    {
+      "headword": "plush",
+      "ornagai_position": 17673
+    },
+    {
+      "headword": "pluto",
+      "ornagai_position": 17674
+    },
+    {
+      "headword": "pneumonia",
+      "ornagai_position": 17675
+    },
+    {
+      "headword": "pneumonias",
+      "ornagai_position": 17676
+    },
+    {
+      "headword": "pocketed",
+      "ornagai_position": 17678
+    },
+    {
+      "headword": "pocketing",
+      "ornagai_position": 17679
+    },
+    {
+      "headword": "pockets",
+      "ornagai_position": 17680
+    },
+    {
+      "headword": "podium",
+      "ornagai_position": 17681
+    },
+    {
+      "headword": "poems",
+      "ornagai_position": 17683
+    },
+    {
+      "headword": "poetess",
+      "ornagai_position": 17685
+    },
+    {
+      "headword": "poetesses",
+      "ornagai_position": 17686
+    },
+    {
+      "headword": "poetic",
+      "ornagai_position": 17687
+    },
+    {
+      "headword": "poetries",
+      "ornagai_position": 17688
+    },
+    {
+      "headword": "poets",
+      "ornagai_position": 17690
+    },
+    {
+      "headword": "poinsettia",
+      "ornagai_position": 17691
+    },
+    {
+      "headword": "poinsettias",
+      "ornagai_position": 17692
+    },
+    {
+      "headword": "pointed",
+      "ornagai_position": 17694
+    },
+    {
+      "headword": "pointing",
+      "ornagai_position": 17695
+    },
+    {
+      "headword": "points",
+      "ornagai_position": 17696
+    },
+    {
+      "headword": "poison",
+      "ornagai_position": 17697
+    },
+    {
+      "headword": "poisoned",
+      "ornagai_position": 17698
+    },
+    {
+      "headword": "poisoning",
+      "ornagai_position": 17699
+    },
+    {
+      "headword": "poisonous",
+      "ornagai_position": 17700
+    },
+    {
+      "headword": "poisons",
+      "ornagai_position": 17701
+    },
+    {
+      "headword": "pol",
+      "ornagai_position": 17702
+    },
+    {
+      "headword": "polar bear",
+      "ornagai_position": 17703
+    },
+    {
+      "headword": "pole",
+      "ornagai_position": 17704
+    },
+    {
+      "headword": "pole star",
+      "ornagai_position": 17705
+    },
+    {
+      "headword": "pole vault",
+      "ornagai_position": 17706
+    },
+    {
+      "headword": "poled",
+      "ornagai_position": 17707
+    },
+    {
+      "headword": "poles",
+      "ornagai_position": 17708
+    },
+    {
+      "headword": "police officer",
+      "ornagai_position": 17710
+    },
+    {
+      "headword": "policed",
+      "ornagai_position": 17711
+    },
+    {
+      "headword": "policeman",
+      "ornagai_position": 17712
+    },
+    {
+      "headword": "policemen",
+      "ornagai_position": 17713
+    },
+    {
+      "headword": "polices",
+      "ornagai_position": 17714
+    },
+    {
+      "headword": "policies",
+      "ornagai_position": 17715
+    },
+    {
+      "headword": "policing",
+      "ornagai_position": 17716
+    },
+    {
+      "headword": "policyholder",
+      "ornagai_position": 17718
+    },
+    {
+      "headword": "poling",
+      "ornagai_position": 17719
+    },
+    {
+      "headword": "polish",
+      "ornagai_position": 17720
+    },
+    {
+      "headword": "polish off",
+      "ornagai_position": 17721
+    },
+    {
+      "headword": "polish up",
+      "ornagai_position": 17722
+    },
+    {
+      "headword": "polished",
+      "ornagai_position": 17723
+    },
+    {
+      "headword": "polisher",
+      "ornagai_position": 17724
+    },
+    {
+      "headword": "polishers",
+      "ornagai_position": 17725
+    },
+    {
+      "headword": "polishes",
+      "ornagai_position": 17726
+    },
+    {
+      "headword": "polishing",
+      "ornagai_position": 17727
+    },
+    {
+      "headword": "polite",
+      "ornagai_position": 17728
+    },
+    {
+      "headword": "politely",
+      "ornagai_position": 17729
+    },
+    {
+      "headword": "politer",
+      "ornagai_position": 17730
+    },
+    {
+      "headword": "politest",
+      "ornagai_position": 17731
+    },
+    {
+      "headword": "political correctness",
+      "ornagai_position": 17733
+    },
+    {
+      "headword": "political geography",
+      "ornagai_position": 17734
+    },
+    {
+      "headword": "political science",
+      "ornagai_position": 17735
+    },
+    {
+      "headword": "politically",
+      "ornagai_position": 17736
+    },
+    {
+      "headword": "politically correct",
+      "ornagai_position": 17737
+    },
+    {
+      "headword": "politicians",
+      "ornagai_position": 17739
+    },
+    {
+      "headword": "politicking",
+      "ornagai_position": 17740
+    },
+    {
+      "headword": "polity",
+      "ornagai_position": 17742
+    },
+    {
+      "headword": "polka",
+      "ornagai_position": 17743
+    },
+    {
+      "headword": "polka dot",
+      "ornagai_position": 17744
+    },
+    {
+      "headword": "poll tax",
+      "ornagai_position": 17746
+    },
+    {
+      "headword": "pollard",
+      "ornagai_position": 17747
+    },
+    {
+      "headword": "pollen",
+      "ornagai_position": 17748
+    },
+    {
+      "headword": "pollen count",
+      "ornagai_position": 17749
+    },
+    {
+      "headword": "pollinate",
+      "ornagai_position": 17750
+    },
+    {
+      "headword": "polling",
+      "ornagai_position": 17751
+    },
+    {
+      "headword": "pollster",
+      "ornagai_position": 17752
+    },
+    {
+      "headword": "pollutant",
+      "ornagai_position": 17753
+    },
+    {
+      "headword": "pollute",
+      "ornagai_position": 17754
+    },
+    {
+      "headword": "polluter",
+      "ornagai_position": 17755
+    },
+    {
+      "headword": "pollutions",
+      "ornagai_position": 17757
+    },
+    {
+      "headword": "polo-neck",
+      "ornagai_position": 17758
+    },
+    {
+      "headword": "polonaise",
+      "ornagai_position": 17759
+    },
+    {
+      "headword": "poltergeist",
+      "ornagai_position": 17760
+    },
+    {
+      "headword": "poly",
+      "ornagai_position": 17761
+    },
+    {
+      "headword": "polyandrous",
+      "ornagai_position": 17762
+    },
+    {
+      "headword": "polyandry",
+      "ornagai_position": 17763
+    },
+    {
+      "headword": "polyester",
+      "ornagai_position": 17764
+    },
+    {
+      "headword": "polygamist",
+      "ornagai_position": 17765
+    },
+    {
+      "headword": "polygamists",
+      "ornagai_position": 17766
+    },
+    {
+      "headword": "polygamous",
+      "ornagai_position": 17767
+    },
+    {
+      "headword": "polygamy",
+      "ornagai_position": 17768
+    },
+    {
+      "headword": "polyglot",
+      "ornagai_position": 17769
+    },
+    {
+      "headword": "polygon",
+      "ornagai_position": 17770
+    },
+    {
+      "headword": "polygonal",
+      "ornagai_position": 17771
+    },
+    {
+      "headword": "polymath",
+      "ornagai_position": 17772
+    },
+    {
+      "headword": "polymer",
+      "ornagai_position": 17773
+    },
+    {
+      "headword": "polymorphous",
+      "ornagai_position": 17774
+    },
+    {
+      "headword": "polypropylene",
+      "ornagai_position": 17775
+    },
+    {
+      "headword": "polysyllabic",
+      "ornagai_position": 17776
+    },
+    {
+      "headword": "polysyllable",
+      "ornagai_position": 17777
+    },
+    {
+      "headword": "polytechnic",
+      "ornagai_position": 17778
+    },
+    {
+      "headword": "polyunsaturated",
+      "ornagai_position": 17779
+    },
+    {
+      "headword": "polyurethane",
+      "ornagai_position": 17780
+    },
+    {
+      "headword": "pom",
+      "ornagai_position": 17781
+    },
+    {
+      "headword": "pomander",
+      "ornagai_position": 17782
+    },
+    {
+      "headword": "pomegranate",
+      "ornagai_position": 17783
+    },
+    {
+      "headword": "pomegranates",
+      "ornagai_position": 17784
+    },
+    {
+      "headword": "pomelo",
+      "ornagai_position": 17785
+    },
+    {
+      "headword": "pomelos",
+      "ornagai_position": 17786
+    },
+    {
+      "headword": "pomfret",
+      "ornagai_position": 17787
+    },
+    {
+      "headword": "pommel",
+      "ornagai_position": 17788
+    },
+    {
+      "headword": "pomp",
+      "ornagai_position": 17789
+    },
+    {
+      "headword": "pomp and circumstance",
+      "ornagai_position": 17790
+    },
+    {
+      "headword": "pompous",
+      "ornagai_position": 17791
+    },
+    {
+      "headword": "ponce",
+      "ornagai_position": 17792
+    },
+    {
+      "headword": "pond",
+      "ornagai_position": 17793
+    },
+    {
+      "headword": "ponder",
+      "ornagai_position": 17794
+    },
+    {
+      "headword": "ponds",
+      "ornagai_position": 17795
+    }
+  ],
+  "english_variety": "en-US",
+  "max_senses": 3,
+  "request_mode": "headword_array_v1",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384"
+}

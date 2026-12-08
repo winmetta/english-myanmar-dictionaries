@@ -68,7 +68,7 @@ def prepare_context(batch_path, directory, model, data, roots):
             'candidate': candidate, 'wiki_meta': wiki_meta, 'directory': directory, 'model': model}
 
 
-def get_envelope(word, request, model, paths, existed):
+def get_envelope(word, request, model, paths, existed, timeout=180):
     process_path, envelope_path = paths
     if envelope_path.exists():
         envelope_text = envelope_path.read_text(encoding='utf-8')
@@ -78,7 +78,7 @@ def get_envelope(word, request, model, paths, existed):
         if process_path.exists():
             process = json.loads(process_path.read_text(encoding='utf-8'))
         else:
-            result = subprocess.run(['agy', '--model', model, '--output-format', 'json', '--print', request], capture_output=True, text=True, encoding='utf-8', check=False, timeout=180)
+            result = subprocess.run(['agy', '--model', model, '--output-format', 'json', '--print', request], capture_output=True, text=True, encoding='utf-8', check=False, timeout=timeout)
             process = {'returncode': result.returncode, 'stdout': result.stdout}
             with process_path.open('x', encoding='utf-8') as f:
                 json.dump(process, f, ensure_ascii=False)

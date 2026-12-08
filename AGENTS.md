@@ -10,6 +10,10 @@ belong in GitHub Releases after review. Full JSON database exports are local
 previews. Run `python3 -m unittest discover -s tests -v`. Follow workspace rules
 for cloud writes, repository settings, commits and publication.
 
+The dictionary data is licensed CC BY-SA 4.0 (LICENSE-DATA.md); code is MIT.
+Do not add non-commercial or otherwise incompatible data, and keep upstream
+attribution (DATA-LICENSES.md).
+
 CI runs `checks`; Dependabot checks GitHub Actions monthly.
 
 ## Gemini dictionary generation
@@ -34,8 +38,8 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   with that generator. A requested ID does not prove which model was served.
 - Review selected input headwords first. Use everyday American English (`en-US`)
   unless the user asks otherwise. The ranked runner requests a few distinct
-  common senses per headword. Existing independently supplied single-sense
-  requests remain supported.
+  common senses per headword in one array request per new batch. Existing
+  per-headword and independently supplied single-sense requests remain supported.
   Do not send private dictionary definitions or unrelated private material.
 - Use `src.multisense` for the ranked headword prompt; `src.prompt` supports legacy single-sense prompts. Request a natural short Burmese
   translation, a separate Burmese explanation of the supplied English sense,
@@ -61,11 +65,14 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
 - Validate structure, Unicode and translation quality, and flag uncertain or
   unnatural results. Use the `burmese-pali-orthography` skill for Burmese text.
   Automated checks do not establish linguistic accuracy or complete Unicode
-  correctness. Keep generated entries unreviewed until a qualified Burmese
-  speaker reviews them, and follow the workspace rules before publication.
+  correctness. Keep generated entries unreviewed here; review takes place in a
+  separate web app. Follow workspace rules before publication.
 
 ## Tracking headword and sense progress
 
+- Selection uses NGSL rank first, then Ornagai headwords with an exact Wiktionary
+  match in alphabetical order (tier 2), one tier per batch. There is no tier 3:
+  do not add the full Wiktionary list without the user's decision. See README.
 - The source pool is `data/candidates/`: the dated compressed Wiktionary
   English headword list, Ornagai candidates and ranked NGSL 1.2 headwords.
   NGSL is CC BY-SA 4.0; retain its attribution and terms. Preserve source and
@@ -94,6 +101,10 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
   the generator to reuse completed results. Import and verify the results,
   archive them as JSONL, then rebuild the registry. Retain the originals and
   distinguish an archived result from a native-speaker-reviewed result.
+- `data/excluded-headwords.json` lists headwords deliberately left out (batch ID
+  and reason). Add one only after inspecting a saved response in which a single
+  headword is unusable and the rest is valid; never use it to hide a bad batch.
+  Selection, coverage checks and the registry honour it.
 - Before selecting a new batch, check existing archived senses and pending
   batch/run files to avoid duplicate requests. Preparation and generation check
   archived records, other batch files and `dist/` run requests; pass

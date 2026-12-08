@@ -1,0 +1,4009 @@
+{
+  "batch_id": "2026-12-06-009",
+  "source": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "blenders",
+      "ornagai_position": 3275
+    },
+    {
+      "headword": "blew",
+      "ornagai_position": 3277
+    },
+    {
+      "headword": "blimp",
+      "ornagai_position": 3278
+    },
+    {
+      "headword": "blimps",
+      "ornagai_position": 3279
+    },
+    {
+      "headword": "blinded",
+      "ornagai_position": 3281
+    },
+    {
+      "headword": "blinder",
+      "ornagai_position": 3282
+    },
+    {
+      "headword": "blindest",
+      "ornagai_position": 3283
+    },
+    {
+      "headword": "blindfold",
+      "ornagai_position": 3284
+    },
+    {
+      "headword": "blinding",
+      "ornagai_position": 3285
+    },
+    {
+      "headword": "blindly",
+      "ornagai_position": 3286
+    },
+    {
+      "headword": "blindness",
+      "ornagai_position": 3287
+    },
+    {
+      "headword": "blinds",
+      "ornagai_position": 3288
+    },
+    {
+      "headword": "blinkers",
+      "ornagai_position": 3289
+    },
+    {
+      "headword": "blip",
+      "ornagai_position": 3290
+    },
+    {
+      "headword": "bliss",
+      "ornagai_position": 3291
+    },
+    {
+      "headword": "blister",
+      "ornagai_position": 3292
+    },
+    {
+      "headword": "blithe",
+      "ornagai_position": 3293
+    },
+    {
+      "headword": "blitz",
+      "ornagai_position": 3294
+    },
+    {
+      "headword": "blob",
+      "ornagai_position": 3295
+    },
+    {
+      "headword": "blockade",
+      "ornagai_position": 3297
+    },
+    {
+      "headword": "blockaded",
+      "ornagai_position": 3298
+    },
+    {
+      "headword": "blockades",
+      "ornagai_position": 3299
+    },
+    {
+      "headword": "blockading",
+      "ornagai_position": 3300
+    },
+    {
+      "headword": "blocked",
+      "ornagai_position": 3301
+    },
+    {
+      "headword": "blocking",
+      "ornagai_position": 3302
+    },
+    {
+      "headword": "blocks",
+      "ornagai_position": 3303
+    },
+    {
+      "headword": "blonde",
+      "ornagai_position": 3304
+    },
+    {
+      "headword": "blooded",
+      "ornagai_position": 3306
+    },
+    {
+      "headword": "blooding",
+      "ornagai_position": 3307
+    },
+    {
+      "headword": "bloods",
+      "ornagai_position": 3308
+    },
+    {
+      "headword": "bloom",
+      "ornagai_position": 3309
+    },
+    {
+      "headword": "blot",
+      "ornagai_position": 3310
+    },
+    {
+      "headword": "blotch",
+      "ornagai_position": 3311
+    },
+    {
+      "headword": "blotto",
+      "ornagai_position": 3312
+    },
+    {
+      "headword": "blowing",
+      "ornagai_position": 3314
+    },
+    {
+      "headword": "blown",
+      "ornagai_position": 3315
+    },
+    {
+      "headword": "blows",
+      "ornagai_position": 3316
+    },
+    {
+      "headword": "blueberry",
+      "ornagai_position": 3318
+    },
+    {
+      "headword": "blueprint",
+      "ornagai_position": 3319
+    },
+    {
+      "headword": "bluer",
+      "ornagai_position": 3320
+    },
+    {
+      "headword": "blues",
+      "ornagai_position": 3321
+    },
+    {
+      "headword": "bluest",
+      "ornagai_position": 3322
+    },
+    {
+      "headword": "bluestocking",
+      "ornagai_position": 3323
+    },
+    {
+      "headword": "bluish",
+      "ornagai_position": 3324
+    },
+    {
+      "headword": "blur",
+      "ornagai_position": 3325
+    },
+    {
+      "headword": "boa",
+      "ornagai_position": 3326
+    },
+    {
+      "headword": "boarded",
+      "ornagai_position": 3328
+    },
+    {
+      "headword": "boarding",
+      "ornagai_position": 3329
+    },
+    {
+      "headword": "boards",
+      "ornagai_position": 3330
+    },
+    {
+      "headword": "bobbypins",
+      "ornagai_position": 3332
+    },
+    {
+      "headword": "Boche",
+      "ornagai_position": 3333
+    },
+    {
+      "headword": "bodice",
+      "ornagai_position": 3334
+    },
+    {
+      "headword": "bodices",
+      "ornagai_position": 3335
+    },
+    {
+      "headword": "bodies",
+      "ornagai_position": 3336
+    },
+    {
+      "headword": "bogus",
+      "ornagai_position": 3338
+    },
+    {
+      "headword": "bohemian",
+      "ornagai_position": 3339
+    },
+    {
+      "headword": "boil",
+      "ornagai_position": 3340
+    },
+    {
+      "headword": "boiled",
+      "ornagai_position": 3341
+    },
+    {
+      "headword": "boiling",
+      "ornagai_position": 3342
+    },
+    {
+      "headword": "boils",
+      "ornagai_position": 3343
+    },
+    {
+      "headword": "bold",
+      "ornagai_position": 3344
+    },
+    {
+      "headword": "bole",
+      "ornagai_position": 3345
+    },
+    {
+      "headword": "bolster",
+      "ornagai_position": 3346
+    },
+    {
+      "headword": "bolt",
+      "ornagai_position": 3347
+    },
+    {
+      "headword": "bombard",
+      "ornagai_position": 3349
+    },
+    {
+      "headword": "bombarded",
+      "ornagai_position": 3350
+    },
+    {
+      "headword": "bombardier",
+      "ornagai_position": 3351
+    },
+    {
+      "headword": "bombardiers",
+      "ornagai_position": 3352
+    },
+    {
+      "headword": "bombarding",
+      "ornagai_position": 3353
+    },
+    {
+      "headword": "bombed",
+      "ornagai_position": 3354
+    },
+    {
+      "headword": "bomber",
+      "ornagai_position": 3355
+    },
+    {
+      "headword": "bombers",
+      "ornagai_position": 3356
+    },
+    {
+      "headword": "bombs",
+      "ornagai_position": 3357
+    },
+    {
+      "headword": "bonded",
+      "ornagai_position": 3359
+    },
+    {
+      "headword": "bonding",
+      "ornagai_position": 3360
+    },
+    {
+      "headword": "bonds",
+      "ornagai_position": 3361
+    },
+    {
+      "headword": "bones",
+      "ornagai_position": 3363
+    },
+    {
+      "headword": "bongo drums",
+      "ornagai_position": 3364
+    },
+    {
+      "headword": "bonus",
+      "ornagai_position": 3365
+    },
+    {
+      "headword": "bonuses",
+      "ornagai_position": 3366
+    },
+    {
+      "headword": "bony",
+      "ornagai_position": 3367
+    },
+    {
+      "headword": "boo",
+      "ornagai_position": 3368
+    },
+    {
+      "headword": "booked",
+      "ornagai_position": 3370
+    },
+    {
+      "headword": "booking",
+      "ornagai_position": 3371
+    },
+    {
+      "headword": "bookings",
+      "ornagai_position": 3372
+    },
+    {
+      "headword": "booklet",
+      "ornagai_position": 3373
+    },
+    {
+      "headword": "books",
+      "ornagai_position": 3374
+    },
+    {
+      "headword": "bookshop",
+      "ornagai_position": 3375
+    },
+    {
+      "headword": "bookshops",
+      "ornagai_position": 3376
+    },
+    {
+      "headword": "bookworm",
+      "ornagai_position": 3377
+    },
+    {
+      "headword": "boomed",
+      "ornagai_position": 3379
+    },
+    {
+      "headword": "booming",
+      "ornagai_position": 3380
+    },
+    {
+      "headword": "booms",
+      "ornagai_position": 3381
+    },
+    {
+      "headword": "boon",
+      "ornagai_position": 3382
+    },
+    {
+      "headword": "boor",
+      "ornagai_position": 3383
+    },
+    {
+      "headword": "boosted",
+      "ornagai_position": 3385
+    },
+    {
+      "headword": "boosting",
+      "ornagai_position": 3386
+    },
+    {
+      "headword": "boosts",
+      "ornagai_position": 3387
+    },
+    {
+      "headword": "booth",
+      "ornagai_position": 3389
+    },
+    {
+      "headword": "booths",
+      "ornagai_position": 3390
+    },
+    {
+      "headword": "boots",
+      "ornagai_position": 3391
+    },
+    {
+      "headword": "borders",
+      "ornagai_position": 3393
+    },
+    {
+      "headword": "bored",
+      "ornagai_position": 3395
+    },
+    {
+      "headword": "bores",
+      "ornagai_position": 3396
+    },
+    {
+      "headword": "boring",
+      "ornagai_position": 3397
+    },
+    {
+      "headword": "born",
+      "ornagai_position": 3398
+    },
+    {
+      "headword": "borne",
+      "ornagai_position": 3399
+    },
+    {
+      "headword": "borrowed",
+      "ornagai_position": 3401
+    },
+    {
+      "headword": "borrower",
+      "ornagai_position": 3402
+    },
+    {
+      "headword": "borrowers",
+      "ornagai_position": 3403
+    },
+    {
+      "headword": "borrowing",
+      "ornagai_position": 3404
+    },
+    {
+      "headword": "bosom",
+      "ornagai_position": 3405
+    },
+    {
+      "headword": "bossed",
+      "ornagai_position": 3407
+    },
+    {
+      "headword": "bosses",
+      "ornagai_position": 3408
+    },
+    {
+      "headword": "bossier",
+      "ornagai_position": 3409
+    },
+    {
+      "headword": "bossiest",
+      "ornagai_position": 3410
+    },
+    {
+      "headword": "bossing",
+      "ornagai_position": 3411
+    },
+    {
+      "headword": "bossy",
+      "ornagai_position": 3412
+    },
+    {
+      "headword": "botany",
+      "ornagai_position": 3413
+    },
+    {
+      "headword": "botch",
+      "ornagai_position": 3414
+    },
+    {
+      "headword": "bothered",
+      "ornagai_position": 3417
+    },
+    {
+      "headword": "bothering",
+      "ornagai_position": 3418
+    },
+    {
+      "headword": "bothers",
+      "ornagai_position": 3419
+    },
+    {
+      "headword": "bottles",
+      "ornagai_position": 3421
+    },
+    {
+      "headword": "bottoms",
+      "ornagai_position": 3423
+    },
+    {
+      "headword": "bought",
+      "ornagai_position": 3424
+    },
+    {
+      "headword": "bound",
+      "ornagai_position": 3425
+    },
+    {
+      "headword": "boundaries",
+      "ornagai_position": 3426
+    },
+    {
+      "headword": "bounded",
+      "ornagai_position": 3428
+    },
+    {
+      "headword": "bounder",
+      "ornagai_position": 3429
+    },
+    {
+      "headword": "bounding",
+      "ornagai_position": 3430
+    },
+    {
+      "headword": "bounds",
+      "ornagai_position": 3431
+    },
+    {
+      "headword": "bounty",
+      "ornagai_position": 3432
+    },
+    {
+      "headword": "bouquet",
+      "ornagai_position": 3433
+    },
+    {
+      "headword": "bourbon",
+      "ornagai_position": 3434
+    },
+    {
+      "headword": "bourgeois",
+      "ornagai_position": 3435
+    },
+    {
+      "headword": "bout",
+      "ornagai_position": 3436
+    },
+    {
+      "headword": "bouts",
+      "ornagai_position": 3437
+    },
+    {
+      "headword": "bow",
+      "ornagai_position": 3438
+    },
+    {
+      "headword": "bowed",
+      "ornagai_position": 3439
+    },
+    {
+      "headword": "bowing",
+      "ornagai_position": 3440
+    },
+    {
+      "headword": "bowled",
+      "ornagai_position": 3442
+    },
+    {
+      "headword": "bowling",
+      "ornagai_position": 3443
+    },
+    {
+      "headword": "bowls",
+      "ornagai_position": 3444
+    },
+    {
+      "headword": "bows",
+      "ornagai_position": 3445
+    },
+    {
+      "headword": "boxed",
+      "ornagai_position": 3447
+    },
+    {
+      "headword": "boxer",
+      "ornagai_position": 3448
+    },
+    {
+      "headword": "boxes",
+      "ornagai_position": 3449
+    },
+    {
+      "headword": "boxing",
+      "ornagai_position": 3450
+    },
+    {
+      "headword": "boxing ring",
+      "ornagai_position": 3451
+    },
+    {
+      "headword": "boyfriend",
+      "ornagai_position": 3453
+    },
+    {
+      "headword": "boys",
+      "ornagai_position": 3454
+    },
+    {
+      "headword": "bra",
+      "ornagai_position": 3455
+    },
+    {
+      "headword": "bracelets",
+      "ornagai_position": 3456
+    },
+    {
+      "headword": "bracket",
+      "ornagai_position": 3457
+    },
+    {
+      "headword": "bracketed",
+      "ornagai_position": 3458
+    },
+    {
+      "headword": "bracketing",
+      "ornagai_position": 3459
+    },
+    {
+      "headword": "brackets",
+      "ornagai_position": 3460
+    },
+    {
+      "headword": "brain dead",
+      "ornagai_position": 3462
+    },
+    {
+      "headword": "brain drain",
+      "ornagai_position": 3463
+    },
+    {
+      "headword": "brain trust",
+      "ornagai_position": 3464
+    },
+    {
+      "headword": "brain-teaser",
+      "ornagai_position": 3465
+    },
+    {
+      "headword": "brainchild",
+      "ornagai_position": 3466
+    },
+    {
+      "headword": "brainless",
+      "ornagai_position": 3467
+    },
+    {
+      "headword": "brainpower",
+      "ornagai_position": 3468
+    },
+    {
+      "headword": "brains",
+      "ornagai_position": 3469
+    },
+    {
+      "headword": "brains trust",
+      "ornagai_position": 3470
+    },
+    {
+      "headword": "brainstorm",
+      "ornagai_position": 3471
+    },
+    {
+      "headword": "brainstorming",
+      "ornagai_position": 3472
+    },
+    {
+      "headword": "brainwash",
+      "ornagai_position": 3473
+    },
+    {
+      "headword": "brainwashing",
+      "ornagai_position": 3474
+    },
+    {
+      "headword": "brainwave",
+      "ornagai_position": 3475
+    },
+    {
+      "headword": "brainy",
+      "ornagai_position": 3476
+    },
+    {
+      "headword": "braise",
+      "ornagai_position": 3477
+    },
+    {
+      "headword": "brake",
+      "ornagai_position": 3478
+    },
+    {
+      "headword": "brake light",
+      "ornagai_position": 3479
+    },
+    {
+      "headword": "bramble",
+      "ornagai_position": 3480
+    },
+    {
+      "headword": "bran",
+      "ornagai_position": 3481
+    },
+    {
+      "headword": "branch off",
+      "ornagai_position": 3483
+    },
+    {
+      "headword": "branch out",
+      "ornagai_position": 3484
+    },
+    {
+      "headword": "branches",
+      "ornagai_position": 3485
+    },
+    {
+      "headword": "brand name",
+      "ornagai_position": 3487
+    },
+    {
+      "headword": "brand-new",
+      "ornagai_position": 3488
+    },
+    {
+      "headword": "branded",
+      "ornagai_position": 3489
+    },
+    {
+      "headword": "branding",
+      "ornagai_position": 3490
+    },
+    {
+      "headword": "brands",
+      "ornagai_position": 3491
+    },
+    {
+      "headword": "brass",
+      "ornagai_position": 3492
+    },
+    {
+      "headword": "brasses",
+      "ornagai_position": 3493
+    },
+    {
+      "headword": "brassiere",
+      "ornagai_position": 3494
+    },
+    {
+      "headword": "brassieres",
+      "ornagai_position": 3495
+    },
+    {
+      "headword": "brat",
+      "ornagai_position": 3496
+    },
+    {
+      "headword": "brave",
+      "ornagai_position": 3497
+    },
+    {
+      "headword": "braver",
+      "ornagai_position": 3498
+    },
+    {
+      "headword": "bravest",
+      "ornagai_position": 3499
+    },
+    {
+      "headword": "braze",
+      "ornagai_position": 3500
+    },
+    {
+      "headword": "breach",
+      "ornagai_position": 3501
+    },
+    {
+      "headword": "breached",
+      "ornagai_position": 3502
+    },
+    {
+      "headword": "breaches",
+      "ornagai_position": 3503
+    },
+    {
+      "headword": "breaching",
+      "ornagai_position": 3504
+    },
+    {
+      "headword": "breads",
+      "ornagai_position": 3506
+    },
+    {
+      "headword": "break loose",
+      "ornagai_position": 3508
+    },
+    {
+      "headword": "break the bank",
+      "ornagai_position": 3509
+    },
+    {
+      "headword": "break the ice",
+      "ornagai_position": 3510
+    },
+    {
+      "headword": "break the news",
+      "ornagai_position": 3511
+    },
+    {
+      "headword": "breaking",
+      "ornagai_position": 3513
+    },
+    {
+      "headword": "breaks",
+      "ornagai_position": 3514
+    },
+    {
+      "headword": "breast-feed",
+      "ornagai_position": 3516
+    },
+    {
+      "headword": "breasts",
+      "ornagai_position": 3517
+    },
+    {
+      "headword": "breathed",
+      "ornagai_position": 3520
+    },
+    {
+      "headword": "breathing",
+      "ornagai_position": 3521
+    },
+    {
+      "headword": "breaths",
+      "ornagai_position": 3522
+    },
+    {
+      "headword": "bred",
+      "ornagai_position": 3523
+    },
+    {
+      "headword": "breeding",
+      "ornagai_position": 3525
+    },
+    {
+      "headword": "breeds",
+      "ornagai_position": 3526
+    },
+    {
+      "headword": "breeze",
+      "ornagai_position": 3527
+    },
+    {
+      "headword": "breezes",
+      "ornagai_position": 3528
+    },
+    {
+      "headword": "Bren",
+      "ornagai_position": 3529
+    },
+    {
+      "headword": "breweries",
+      "ornagai_position": 3530
+    },
+    {
+      "headword": "brewery",
+      "ornagai_position": 3531
+    },
+    {
+      "headword": "briberies",
+      "ornagai_position": 3532
+    },
+    {
+      "headword": "bribery",
+      "ornagai_position": 3533
+    },
+    {
+      "headword": "brick",
+      "ornagai_position": 3534
+    },
+    {
+      "headword": "bricklayer",
+      "ornagai_position": 3535
+    },
+    {
+      "headword": "bricks",
+      "ornagai_position": 3536
+    },
+    {
+      "headword": "bridal",
+      "ornagai_position": 3537
+    },
+    {
+      "headword": "bride",
+      "ornagai_position": 3538
+    },
+    {
+      "headword": "bridegroom",
+      "ornagai_position": 3539
+    },
+    {
+      "headword": "bridegrooms",
+      "ornagai_position": 3540
+    },
+    {
+      "headword": "brides",
+      "ornagai_position": 3541
+    },
+    {
+      "headword": "bridesmaid",
+      "ornagai_position": 3542
+    },
+    {
+      "headword": "bridesmaids",
+      "ornagai_position": 3543
+    },
+    {
+      "headword": "bridges",
+      "ornagai_position": 3545
+    },
+    {
+      "headword": "briefer",
+      "ornagai_position": 3547
+    },
+    {
+      "headword": "briefest",
+      "ornagai_position": 3548
+    },
+    {
+      "headword": "brier",
+      "ornagai_position": 3550
+    },
+    {
+      "headword": "brig",
+      "ornagai_position": 3551
+    },
+    {
+      "headword": "brighter",
+      "ornagai_position": 3553
+    },
+    {
+      "headword": "brightest",
+      "ornagai_position": 3554
+    },
+    {
+      "headword": "brightly",
+      "ornagai_position": 3555
+    },
+    {
+      "headword": "brim",
+      "ornagai_position": 3557
+    },
+    {
+      "headword": "bring the house down",
+      "ornagai_position": 3559
+    },
+    {
+      "headword": "bringing",
+      "ornagai_position": 3560
+    },
+    {
+      "headword": "brinjal",
+      "ornagai_position": 3561
+    },
+    {
+      "headword": "brinjals",
+      "ornagai_position": 3562
+    },
+    {
+      "headword": "broadband",
+      "ornagai_position": 3564
+    },
+    {
+      "headword": "broadcasting",
+      "ornagai_position": 3566
+    },
+    {
+      "headword": "broadcasts",
+      "ornagai_position": 3567
+    },
+    {
+      "headword": "broader",
+      "ornagai_position": 3568
+    },
+    {
+      "headword": "broadest",
+      "ornagai_position": 3569
+    },
+    {
+      "headword": "broadly",
+      "ornagai_position": 3570
+    },
+    {
+      "headword": "broccoli",
+      "ornagai_position": 3571
+    },
+    {
+      "headword": "brochure",
+      "ornagai_position": 3572
+    },
+    {
+      "headword": "brochures",
+      "ornagai_position": 3573
+    },
+    {
+      "headword": "broke",
+      "ornagai_position": 3574
+    },
+    {
+      "headword": "broken",
+      "ornagai_position": 3575
+    },
+    {
+      "headword": "broker",
+      "ornagai_position": 3576
+    },
+    {
+      "headword": "brokers",
+      "ornagai_position": 3577
+    },
+    {
+      "headword": "bronchitides",
+      "ornagai_position": 3578
+    },
+    {
+      "headword": "bronchitis",
+      "ornagai_position": 3579
+    },
+    {
+      "headword": "bronze",
+      "ornagai_position": 3580
+    },
+    {
+      "headword": "brooch",
+      "ornagai_position": 3581
+    },
+    {
+      "headword": "brooches",
+      "ornagai_position": 3582
+    },
+    {
+      "headword": "brook",
+      "ornagai_position": 3583
+    },
+    {
+      "headword": "brooks",
+      "ornagai_position": 3584
+    },
+    {
+      "headword": "broom",
+      "ornagai_position": 3585
+    },
+    {
+      "headword": "brooms",
+      "ornagai_position": 3586
+    },
+    {
+      "headword": "broth",
+      "ornagai_position": 3587
+    },
+    {
+      "headword": "brother-in-law",
+      "ornagai_position": 3589
+    },
+    {
+      "headword": "brothers",
+      "ornagai_position": 3590
+    },
+    {
+      "headword": "brought",
+      "ornagai_position": 3591
+    },
+    {
+      "headword": "brow",
+      "ornagai_position": 3592
+    },
+    {
+      "headword": "browned",
+      "ornagai_position": 3594
+    },
+    {
+      "headword": "browner",
+      "ornagai_position": 3595
+    },
+    {
+      "headword": "brownest",
+      "ornagai_position": 3596
+    },
+    {
+      "headword": "browning",
+      "ornagai_position": 3597
+    },
+    {
+      "headword": "browns",
+      "ornagai_position": 3598
+    },
+    {
+      "headword": "bruise",
+      "ornagai_position": 3599
+    },
+    {
+      "headword": "bruises",
+      "ornagai_position": 3600
+    },
+    {
+      "headword": "bruit",
+      "ornagai_position": 3601
+    },
+    {
+      "headword": "brushed",
+      "ornagai_position": 3603
+    },
+    {
+      "headword": "brushes",
+      "ornagai_position": 3604
+    },
+    {
+      "headword": "brushing",
+      "ornagai_position": 3605
+    },
+    {
+      "headword": "brutal",
+      "ornagai_position": 3606
+    },
+    {
+      "headword": "brutalise",
+      "ornagai_position": 3607
+    },
+    {
+      "headword": "brutality",
+      "ornagai_position": 3608
+    },
+    {
+      "headword": "brutalize",
+      "ornagai_position": 3609
+    },
+    {
+      "headword": "brute",
+      "ornagai_position": 3610
+    },
+    {
+      "headword": "bubble",
+      "ornagai_position": 3611
+    },
+    {
+      "headword": "bubbled",
+      "ornagai_position": 3612
+    },
+    {
+      "headword": "bubbles",
+      "ornagai_position": 3613
+    },
+    {
+      "headword": "bubbling",
+      "ornagai_position": 3614
+    },
+    {
+      "headword": "buckle",
+      "ornagai_position": 3615
+    },
+    {
+      "headword": "buckled",
+      "ornagai_position": 3616
+    },
+    {
+      "headword": "buckles",
+      "ornagai_position": 3617
+    },
+    {
+      "headword": "buckling",
+      "ornagai_position": 3618
+    },
+    {
+      "headword": "Buddha",
+      "ornagai_position": 3619
+    },
+    {
+      "headword": "Buddhism",
+      "ornagai_position": 3620
+    },
+    {
+      "headword": "Buddhist",
+      "ornagai_position": 3621
+    },
+    {
+      "headword": "Buddhists",
+      "ornagai_position": 3622
+    },
+    {
+      "headword": "buddy",
+      "ornagai_position": 3623
+    },
+    {
+      "headword": "budgets",
+      "ornagai_position": 3625
+    },
+    {
+      "headword": "buffalo",
+      "ornagai_position": 3626
+    },
+    {
+      "headword": "buffaloes",
+      "ornagai_position": 3627
+    },
+    {
+      "headword": "bug",
+      "ornagai_position": 3628
+    },
+    {
+      "headword": "bugle",
+      "ornagai_position": 3629
+    },
+    {
+      "headword": "bugles",
+      "ornagai_position": 3630
+    },
+    {
+      "headword": "bugs",
+      "ornagai_position": 3631
+    },
+    {
+      "headword": "building",
+      "ornagai_position": 3633
+    },
+    {
+      "headword": "buildings",
+      "ornagai_position": 3634
+    },
+    {
+      "headword": "built",
+      "ornagai_position": 3635
+    },
+    {
+      "headword": "bulb",
+      "ornagai_position": 3636
+    },
+    {
+      "headword": "bulk",
+      "ornagai_position": 3637
+    },
+    {
+      "headword": "bulkhead",
+      "ornagai_position": 3638
+    },
+    {
+      "headword": "bull",
+      "ornagai_position": 3639
+    },
+    {
+      "headword": "bullet",
+      "ornagai_position": 3640
+    },
+    {
+      "headword": "bulletin",
+      "ornagai_position": 3641
+    },
+    {
+      "headword": "bullets",
+      "ornagai_position": 3642
+    },
+    {
+      "headword": "bullion",
+      "ornagai_position": 3643
+    },
+    {
+      "headword": "bullock",
+      "ornagai_position": 3644
+    },
+    {
+      "headword": "bullock cart",
+      "ornagai_position": 3645
+    },
+    {
+      "headword": "bulls",
+      "ornagai_position": 3646
+    },
+    {
+      "headword": "bum",
+      "ornagai_position": 3647
+    },
+    {
+      "headword": "bump",
+      "ornagai_position": 3648
+    },
+    {
+      "headword": "bumper",
+      "ornagai_position": 3649
+    },
+    {
+      "headword": "bumpkin",
+      "ornagai_position": 3650
+    },
+    {
+      "headword": "bun",
+      "ornagai_position": 3651
+    },
+    {
+      "headword": "bunched",
+      "ornagai_position": 3653
+    },
+    {
+      "headword": "bunches",
+      "ornagai_position": 3654
+    },
+    {
+      "headword": "bunching",
+      "ornagai_position": 3655
+    },
+    {
+      "headword": "bundle",
+      "ornagai_position": 3656
+    },
+    {
+      "headword": "bung",
+      "ornagai_position": 3657
+    },
+    {
+      "headword": "bungalow",
+      "ornagai_position": 3658
+    },
+    {
+      "headword": "bungle",
+      "ornagai_position": 3659
+    },
+    {
+      "headword": "bunk",
+      "ornagai_position": 3660
+    },
+    {
+      "headword": "bunny",
+      "ornagai_position": 3661
+    },
+    {
+      "headword": "burdened",
+      "ornagai_position": 3663
+    },
+    {
+      "headword": "burdening",
+      "ornagai_position": 3664
+    },
+    {
+      "headword": "burdens",
+      "ornagai_position": 3665
+    },
+    {
+      "headword": "bureau",
+      "ornagai_position": 3666
+    },
+    {
+      "headword": "bureaucrats",
+      "ornagai_position": 3667
+    },
+    {
+      "headword": "burg",
+      "ornagai_position": 3668
+    },
+    {
+      "headword": "burglary",
+      "ornagai_position": 3669
+    },
+    {
+      "headword": "buried",
+      "ornagai_position": 3670
+    },
+    {
+      "headword": "burly",
+      "ornagai_position": 3671
+    },
+    {
+      "headword": "Burma",
+      "ornagai_position": 3672
+    },
+    {
+      "headword": "burner",
+      "ornagai_position": 3674
+    },
+    {
+      "headword": "burning",
+      "ornagai_position": 3675
+    },
+    {
+      "headword": "burnish",
+      "ornagai_position": 3676
+    },
+    {
+      "headword": "burnt",
+      "ornagai_position": 3677
+    },
+    {
+      "headword": "burrow",
+      "ornagai_position": 3678
+    },
+    {
+      "headword": "burrows",
+      "ornagai_position": 3679
+    },
+    {
+      "headword": "bursar",
+      "ornagai_position": 3680
+    },
+    {
+      "headword": "bursting",
+      "ornagai_position": 3682
+    },
+    {
+      "headword": "Burton",
+      "ornagai_position": 3683
+    },
+    {
+      "headword": "burying",
+      "ornagai_position": 3685
+    },
+    {
+      "headword": "burying-ground",
+      "ornagai_position": 3686
+    },
+    {
+      "headword": "bused",
+      "ornagai_position": 3688
+    },
+    {
+      "headword": "buses",
+      "ornagai_position": 3689
+    },
+    {
+      "headword": "bush",
+      "ornagai_position": 3690
+    },
+    {
+      "headword": "bushes",
+      "ornagai_position": 3691
+    },
+    {
+      "headword": "busier",
+      "ornagai_position": 3692
+    },
+    {
+      "headword": "busiest",
+      "ornagai_position": 3693
+    },
+    {
+      "headword": "businesses",
+      "ornagai_position": 3695
+    },
+    {
+      "headword": "businessmen",
+      "ornagai_position": 3696
+    },
+    {
+      "headword": "busing",
+      "ornagai_position": 3697
+    },
+    {
+      "headword": "butane",
+      "ornagai_position": 3700
+    },
+    {
+      "headword": "butt",
+      "ornagai_position": 3701
+    },
+    {
+      "headword": "butted",
+      "ornagai_position": 3702
+    },
+    {
+      "headword": "butter",
+      "ornagai_position": 3703
+    },
+    {
+      "headword": "buttered",
+      "ornagai_position": 3704
+    },
+    {
+      "headword": "butterflies",
+      "ornagai_position": 3705
+    },
+    {
+      "headword": "butterfly",
+      "ornagai_position": 3706
+    },
+    {
+      "headword": "buttering",
+      "ornagai_position": 3707
+    },
+    {
+      "headword": "butters",
+      "ornagai_position": 3708
+    },
+    {
+      "headword": "butting",
+      "ornagai_position": 3709
+    },
+    {
+      "headword": "buttocks",
+      "ornagai_position": 3710
+    },
+    {
+      "headword": "buttons",
+      "ornagai_position": 3712
+    },
+    {
+      "headword": "butts",
+      "ornagai_position": 3713
+    },
+    {
+      "headword": "buyers",
+      "ornagai_position": 3716
+    },
+    {
+      "headword": "buying",
+      "ornagai_position": 3717
+    },
+    {
+      "headword": "buys",
+      "ornagai_position": 3718
+    },
+    {
+      "headword": "by a long way",
+      "ornagai_position": 3720
+    },
+    {
+      "headword": "by accident",
+      "ornagai_position": 3721
+    },
+    {
+      "headword": "by all means",
+      "ornagai_position": 3722
+    },
+    {
+      "headword": "by degrees",
+      "ornagai_position": 3723
+    },
+    {
+      "headword": "by heart",
+      "ornagai_position": 3724
+    },
+    {
+      "headword": "by inches",
+      "ornagai_position": 3725
+    },
+    {
+      "headword": "by itself",
+      "ornagai_position": 3726
+    },
+    {
+      "headword": "by mistake",
+      "ornagai_position": 3727
+    },
+    {
+      "headword": "by name",
+      "ornagai_position": 3728
+    },
+    {
+      "headword": "by numbers",
+      "ornagai_position": 3729
+    },
+    {
+      "headword": "by the way",
+      "ornagai_position": 3730
+    },
+    {
+      "headword": "C",
+      "ornagai_position": 3731
+    },
+    {
+      "headword": "cab",
+      "ornagai_position": 3732
+    },
+    {
+      "headword": "cab-driver",
+      "ornagai_position": 3733
+    },
+    {
+      "headword": "cabal",
+      "ornagai_position": 3734
+    },
+    {
+      "headword": "cabaret",
+      "ornagai_position": 3735
+    },
+    {
+      "headword": "cabbage",
+      "ornagai_position": 3736
+    },
+    {
+      "headword": "cabby",
+      "ornagai_position": 3737
+    },
+    {
+      "headword": "caber",
+      "ornagai_position": 3738
+    },
+    {
+      "headword": "cabin",
+      "ornagai_position": 3739
+    },
+    {
+      "headword": "cabin class",
+      "ornagai_position": 3740
+    },
+    {
+      "headword": "cabin crew",
+      "ornagai_position": 3741
+    },
+    {
+      "headword": "cabin-boy",
+      "ornagai_position": 3742
+    },
+    {
+      "headword": "cabinet",
+      "ornagai_position": 3743
+    },
+    {
+      "headword": "cable television",
+      "ornagai_position": 3745
+    },
+    {
+      "headword": "cable-car",
+      "ornagai_position": 3746
+    },
+    {
+      "headword": "cablegram",
+      "ornagai_position": 3747
+    },
+    {
+      "headword": "caboodle",
+      "ornagai_position": 3748
+    },
+    {
+      "headword": "caboose",
+      "ornagai_position": 3749
+    },
+    {
+      "headword": "cacao",
+      "ornagai_position": 3750
+    },
+    {
+      "headword": "cache",
+      "ornagai_position": 3751
+    },
+    {
+      "headword": "cachet",
+      "ornagai_position": 3752
+    },
+    {
+      "headword": "cackle",
+      "ornagai_position": 3753
+    },
+    {
+      "headword": "cacophony",
+      "ornagai_position": 3754
+    },
+    {
+      "headword": "cactus",
+      "ornagai_position": 3755
+    },
+    {
+      "headword": "CAD",
+      "ornagai_position": 3756
+    },
+    {
+      "headword": "cadaverous",
+      "ornagai_position": 3757
+    },
+    {
+      "headword": "caddie",
+      "ornagai_position": 3758
+    },
+    {
+      "headword": "caddy",
+      "ornagai_position": 3759
+    },
+    {
+      "headword": "cadence",
+      "ornagai_position": 3760
+    },
+    {
+      "headword": "cadenza",
+      "ornagai_position": 3761
+    },
+    {
+      "headword": "cadet",
+      "ornagai_position": 3762
+    },
+    {
+      "headword": "cadge",
+      "ornagai_position": 3763
+    },
+    {
+      "headword": "cadmium",
+      "ornagai_position": 3764
+    },
+    {
+      "headword": "cadre",
+      "ornagai_position": 3765
+    },
+    {
+      "headword": "Caesarean",
+      "ornagai_position": 3766
+    },
+    {
+      "headword": "caesium",
+      "ornagai_position": 3767
+    },
+    {
+      "headword": "caesura",
+      "ornagai_position": 3768
+    },
+    {
+      "headword": "cafeteria",
+      "ornagai_position": 3769
+    },
+    {
+      "headword": "caff",
+      "ornagai_position": 3770
+    },
+    {
+      "headword": "caffeine",
+      "ornagai_position": 3771
+    },
+    {
+      "headword": "caftan",
+      "ornagai_position": 3772
+    },
+    {
+      "headword": "café",
+      "ornagai_position": 3773
+    },
+    {
+      "headword": "cage",
+      "ornagai_position": 3774
+    },
+    {
+      "headword": "cagey",
+      "ornagai_position": 3775
+    },
+    {
+      "headword": "cagoule",
+      "ornagai_position": 3776
+    },
+    {
+      "headword": "cahoots",
+      "ornagai_position": 3777
+    },
+    {
+      "headword": "cairn",
+      "ornagai_position": 3778
+    },
+    {
+      "headword": "caisson",
+      "ornagai_position": 3779
+    },
+    {
+      "headword": "cajole",
+      "ornagai_position": 3780
+    },
+    {
+      "headword": "calabash",
+      "ornagai_position": 3782
+    },
+    {
+      "headword": "calamine",
+      "ornagai_position": 3783
+    },
+    {
+      "headword": "calamitous",
+      "ornagai_position": 3784
+    },
+    {
+      "headword": "calamity",
+      "ornagai_position": 3785
+    },
+    {
+      "headword": "calcify",
+      "ornagai_position": 3786
+    },
+    {
+      "headword": "calcium",
+      "ornagai_position": 3787
+    },
+    {
+      "headword": "calculable",
+      "ornagai_position": 3788
+    },
+    {
+      "headword": "calculated",
+      "ornagai_position": 3790
+    },
+    {
+      "headword": "calculating",
+      "ornagai_position": 3791
+    },
+    {
+      "headword": "calculation",
+      "ornagai_position": 3792
+    },
+    {
+      "headword": "calculator",
+      "ornagai_position": 3793
+    },
+    {
+      "headword": "calculus",
+      "ornagai_position": 3794
+    },
+    {
+      "headword": "calendar",
+      "ornagai_position": 3795
+    },
+    {
+      "headword": "calendar year",
+      "ornagai_position": 3796
+    },
+    {
+      "headword": "calender",
+      "ornagai_position": 3797
+    },
+    {
+      "headword": "calf",
+      "ornagai_position": 3798
+    },
+    {
+      "headword": "calibrate",
+      "ornagai_position": 3799
+    },
+    {
+      "headword": "calibre",
+      "ornagai_position": 3800
+    },
+    {
+      "headword": "calico",
+      "ornagai_position": 3801
+    },
+    {
+      "headword": "calicoes",
+      "ornagai_position": 3802
+    },
+    {
+      "headword": "calipers",
+      "ornagai_position": 3803
+    },
+    {
+      "headword": "called",
+      "ornagai_position": 3805
+    },
+    {
+      "headword": "caller",
+      "ornagai_position": 3806
+    },
+    {
+      "headword": "calligraphy",
+      "ornagai_position": 3807
+    },
+    {
+      "headword": "calling",
+      "ornagai_position": 3808
+    },
+    {
+      "headword": "callisthenics",
+      "ornagai_position": 3809
+    },
+    {
+      "headword": "callosity",
+      "ornagai_position": 3810
+    },
+    {
+      "headword": "callous",
+      "ornagai_position": 3811
+    },
+    {
+      "headword": "calloused",
+      "ornagai_position": 3812
+    },
+    {
+      "headword": "callow",
+      "ornagai_position": 3813
+    },
+    {
+      "headword": "calls",
+      "ornagai_position": 3814
+    },
+    {
+      "headword": "callus",
+      "ornagai_position": 3815
+    },
+    {
+      "headword": "calmed",
+      "ornagai_position": 3817
+    },
+    {
+      "headword": "calmer",
+      "ornagai_position": 3818
+    },
+    {
+      "headword": "calmest",
+      "ornagai_position": 3819
+    },
+    {
+      "headword": "calming",
+      "ornagai_position": 3820
+    },
+    {
+      "headword": "calmly",
+      "ornagai_position": 3821
+    },
+    {
+      "headword": "calmness",
+      "ornagai_position": 3822
+    },
+    {
+      "headword": "calms",
+      "ornagai_position": 3823
+    },
+    {
+      "headword": "calomel",
+      "ornagai_position": 3824
+    },
+    {
+      "headword": "Calor gas",
+      "ornagai_position": 3825
+    },
+    {
+      "headword": "calorie",
+      "ornagai_position": 3826
+    },
+    {
+      "headword": "calorific",
+      "ornagai_position": 3827
+    },
+    {
+      "headword": "calumny",
+      "ornagai_position": 3828
+    },
+    {
+      "headword": "calvados",
+      "ornagai_position": 3829
+    },
+    {
+      "headword": "calve",
+      "ornagai_position": 3830
+    },
+    {
+      "headword": "calves",
+      "ornagai_position": 3831
+    },
+    {
+      "headword": "Calvinism",
+      "ornagai_position": 3832
+    },
+    {
+      "headword": "Calvinist",
+      "ornagai_position": 3833
+    },
+    {
+      "headword": "calypso",
+      "ornagai_position": 3834
+    },
+    {
+      "headword": "calyx",
+      "ornagai_position": 3835
+    },
+    {
+      "headword": "cam",
+      "ornagai_position": 3836
+    },
+    {
+      "headword": "camaraderie",
+      "ornagai_position": 3837
+    },
+    {
+      "headword": "camber",
+      "ornagai_position": 3838
+    },
+    {
+      "headword": "cambric",
+      "ornagai_position": 3839
+    },
+    {
+      "headword": "camcorder",
+      "ornagai_position": 3840
+    },
+    {
+      "headword": "came",
+      "ornagai_position": 3841
+    },
+    {
+      "headword": "camel",
+      "ornagai_position": 3842
+    },
+    {
+      "headword": "camellia",
+      "ornagai_position": 3843
+    },
+    {
+      "headword": "camels",
+      "ornagai_position": 3844
+    },
+    {
+      "headword": "cameo",
+      "ornagai_position": 3845
+    },
+    {
+      "headword": "camerawork",
+      "ornagai_position": 3847
+    },
+    {
+      "headword": "camion",
+      "ornagai_position": 3848
+    },
+    {
+      "headword": "camisole",
+      "ornagai_position": 3849
+    },
+    {
+      "headword": "camomile",
+      "ornagai_position": 3850
+    },
+    {
+      "headword": "camouflage",
+      "ornagai_position": 3851
+    },
+    {
+      "headword": "campaigned",
+      "ornagai_position": 3854
+    },
+    {
+      "headword": "campaigner",
+      "ornagai_position": 3855
+    },
+    {
+      "headword": "campaigning",
+      "ornagai_position": 3856
+    },
+    {
+      "headword": "campaigns",
+      "ornagai_position": 3857
+    },
+    {
+      "headword": "campanile",
+      "ornagai_position": 3858
+    },
+    {
+      "headword": "campanula",
+      "ornagai_position": 3859
+    },
+    {
+      "headword": "camped",
+      "ornagai_position": 3860
+    },
+    {
+      "headword": "camper",
+      "ornagai_position": 3861
+    },
+    {
+      "headword": "camphor",
+      "ornagai_position": 3862
+    },
+    {
+      "headword": "camping",
+      "ornagai_position": 3863
+    },
+    {
+      "headword": "camps",
+      "ornagai_position": 3864
+    },
+    {
+      "headword": "campus",
+      "ornagai_position": 3865
+    },
+    {
+      "headword": "campuses",
+      "ornagai_position": 3866
+    },
+    {
+      "headword": "CAMRA",
+      "ornagai_position": 3867
+    },
+    {
+      "headword": "can-opener",
+      "ornagai_position": 3869
+    },
+    {
+      "headword": "Canadian",
+      "ornagai_position": 3870
+    },
+    {
+      "headword": "canaille",
+      "ornagai_position": 3871
+    },
+    {
+      "headword": "canal",
+      "ornagai_position": 3872
+    },
+    {
+      "headword": "canal boat",
+      "ornagai_position": 3873
+    },
+    {
+      "headword": "canalization",
+      "ornagai_position": 3874
+    },
+    {
+      "headword": "canalize",
+      "ornagai_position": 3875
+    },
+    {
+      "headword": "canals",
+      "ornagai_position": 3876
+    },
+    {
+      "headword": "canapé",
+      "ornagai_position": 3877
+    },
+    {
+      "headword": "canard",
+      "ornagai_position": 3878
+    },
+    {
+      "headword": "canary",
+      "ornagai_position": 3879
+    },
+    {
+      "headword": "canasta",
+      "ornagai_position": 3880
+    },
+    {
+      "headword": "cancan",
+      "ornagai_position": 3881
+    },
+    {
+      "headword": "cancel out",
+      "ornagai_position": 3883
+    },
+    {
+      "headword": "cancelation",
+      "ornagai_position": 3884
+    },
+    {
+      "headword": "cancerous",
+      "ornagai_position": 3886
+    },
+    {
+      "headword": "cancers",
+      "ornagai_position": 3887
+    },
+    {
+      "headword": "candelabrum",
+      "ornagai_position": 3888
+    },
+    {
+      "headword": "candid",
+      "ornagai_position": 3889
+    },
+    {
+      "headword": "candidly",
+      "ornagai_position": 3891
+    },
+    {
+      "headword": "candied",
+      "ornagai_position": 3892
+    },
+    {
+      "headword": "candies",
+      "ornagai_position": 3893
+    },
+    {
+      "headword": "candle",
+      "ornagai_position": 3894
+    },
+    {
+      "headword": "candlelit",
+      "ornagai_position": 3895
+    },
+    {
+      "headword": "candlestick",
+      "ornagai_position": 3896
+    },
+    {
+      "headword": "candy",
+      "ornagai_position": 3897
+    },
+    {
+      "headword": "cane",
+      "ornagai_position": 3898
+    },
+    {
+      "headword": "caned",
+      "ornagai_position": 3899
+    },
+    {
+      "headword": "canes",
+      "ornagai_position": 3900
+    },
+    {
+      "headword": "canine",
+      "ornagai_position": 3901
+    },
+    {
+      "headword": "caning",
+      "ornagai_position": 3902
+    },
+    {
+      "headword": "canister",
+      "ornagai_position": 3903
+    },
+    {
+      "headword": "canker",
+      "ornagai_position": 3904
+    },
+    {
+      "headword": "canna",
+      "ornagai_position": 3905
+    },
+    {
+      "headword": "cannas",
+      "ornagai_position": 3906
+    },
+    {
+      "headword": "canned",
+      "ornagai_position": 3907
+    },
+    {
+      "headword": "cannibal",
+      "ornagai_position": 3908
+    },
+    {
+      "headword": "cannon",
+      "ornagai_position": 3909
+    },
+    {
+      "headword": "cannon-ball",
+      "ornagai_position": 3910
+    },
+    {
+      "headword": "cannonade",
+      "ornagai_position": 3911
+    },
+    {
+      "headword": "cannot",
+      "ornagai_position": 3912
+    },
+    {
+      "headword": "canny",
+      "ornagai_position": 3913
+    },
+    {
+      "headword": "canoe",
+      "ornagai_position": 3914
+    },
+    {
+      "headword": "canoed",
+      "ornagai_position": 3915
+    },
+    {
+      "headword": "canoeing",
+      "ornagai_position": 3916
+    },
+    {
+      "headword": "canoeist",
+      "ornagai_position": 3917
+    },
+    {
+      "headword": "canoes",
+      "ornagai_position": 3918
+    },
+    {
+      "headword": "canon",
+      "ornagai_position": 3919
+    },
+    {
+      "headword": "canon law",
+      "ornagai_position": 3920
+    },
+    {
+      "headword": "canonical",
+      "ornagai_position": 3921
+    },
+    {
+      "headword": "canonize",
+      "ornagai_position": 3922
+    },
+    {
+      "headword": "canoodle",
+      "ornagai_position": 3923
+    },
+    {
+      "headword": "canopy",
+      "ornagai_position": 3924
+    },
+    {
+      "headword": "cant",
+      "ornagai_position": 3925
+    },
+    {
+      "headword": "Cantab",
+      "ornagai_position": 3926
+    },
+    {
+      "headword": "cantankerous",
+      "ornagai_position": 3927
+    },
+    {
+      "headword": "cantata",
+      "ornagai_position": 3928
+    },
+    {
+      "headword": "canteen",
+      "ornagai_position": 3929
+    },
+    {
+      "headword": "canter",
+      "ornagai_position": 3930
+    },
+    {
+      "headword": "canticle",
+      "ornagai_position": 3931
+    },
+    {
+      "headword": "cantilever",
+      "ornagai_position": 3932
+    },
+    {
+      "headword": "canto",
+      "ornagai_position": 3933
+    },
+    {
+      "headword": "canton",
+      "ornagai_position": 3934
+    },
+    {
+      "headword": "cantonment",
+      "ornagai_position": 3935
+    },
+    {
+      "headword": "cantor",
+      "ornagai_position": 3936
+    },
+    {
+      "headword": "canvas",
+      "ornagai_position": 3937
+    },
+    {
+      "headword": "canvases",
+      "ornagai_position": 3938
+    },
+    {
+      "headword": "canvass",
+      "ornagai_position": 3939
+    },
+    {
+      "headword": "canvasser",
+      "ornagai_position": 3940
+    },
+    {
+      "headword": "canyon",
+      "ornagai_position": 3941
+    },
+    {
+      "headword": "cap in hand",
+      "ornagai_position": 3943
+    },
+    {
+      "headword": "cap-a-pie",
+      "ornagai_position": 3944
+    },
+    {
+      "headword": "capabilities",
+      "ornagai_position": 3945
+    },
+    {
+      "headword": "capably",
+      "ornagai_position": 3948
+    },
+    {
+      "headword": "capacious",
+      "ornagai_position": 3949
+    },
+    {
+      "headword": "capaciousness",
+      "ornagai_position": 3950
+    },
+    {
+      "headword": "capacities",
+      "ornagai_position": 3951
+    },
+    {
+      "headword": "caparison",
+      "ornagai_position": 3953
+    },
+    {
+      "headword": "caparisoned",
+      "ornagai_position": 3954
+    },
+    {
+      "headword": "cape",
+      "ornagai_position": 3955
+    },
+    {
+      "headword": "caped",
+      "ornagai_position": 3956
+    },
+    {
+      "headword": "caper",
+      "ornagai_position": 3957
+    },
+    {
+      "headword": "capes",
+      "ornagai_position": 3958
+    },
+    {
+      "headword": "capillaries",
+      "ornagai_position": 3959
+    },
+    {
+      "headword": "capillary",
+      "ornagai_position": 3960
+    },
+    {
+      "headword": "capital gains",
+      "ornagai_position": 3962
+    },
+    {
+      "headword": "capital gains tax",
+      "ornagai_position": 3963
+    },
+    {
+      "headword": "capital goods",
+      "ornagai_position": 3964
+    },
+    {
+      "headword": "capital letter",
+      "ornagai_position": 3965
+    },
+    {
+      "headword": "capital-intensive",
+      "ornagai_position": 3966
+    },
+    {
+      "headword": "capitalism",
+      "ornagai_position": 3967
+    },
+    {
+      "headword": "capitalist",
+      "ornagai_position": 3968
+    },
+    {
+      "headword": "capitals",
+      "ornagai_position": 3969
+    },
+    {
+      "headword": "capitation",
+      "ornagai_position": 3970
+    },
+    {
+      "headword": "capitulate",
+      "ornagai_position": 3971
+    },
+    {
+      "headword": "capon",
+      "ornagai_position": 3972
+    },
+    {
+      "headword": "cappuccino",
+      "ornagai_position": 3973
+    },
+    {
+      "headword": "caprice",
+      "ornagai_position": 3974
+    },
+    {
+      "headword": "capricious",
+      "ornagai_position": 3975
+    },
+    {
+      "headword": "Capricorn",
+      "ornagai_position": 3976
+    },
+    {
+      "headword": "caps",
+      "ornagai_position": 3977
+    },
+    {
+      "headword": "capsicum",
+      "ornagai_position": 3978
+    },
+    {
+      "headword": "capsize",
+      "ornagai_position": 3979
+    },
+    {
+      "headword": "capstan",
+      "ornagai_position": 3980
+    },
+    {
+      "headword": "capsule",
+      "ornagai_position": 3981
+    },
+    {
+      "headword": "captain",
+      "ornagai_position": 3982
+    },
+    {
+      "headword": "captain of industry",
+      "ornagai_position": 3983
+    },
+    {
+      "headword": "captaincy",
+      "ornagai_position": 3984
+    },
+    {
+      "headword": "captains",
+      "ornagai_position": 3985
+    },
+    {
+      "headword": "caption",
+      "ornagai_position": 3986
+    },
+    {
+      "headword": "captivate",
+      "ornagai_position": 3987
+    },
+    {
+      "headword": "captivating",
+      "ornagai_position": 3988
+    },
+    {
+      "headword": "captive",
+      "ornagai_position": 3989
+    },
+    {
+      "headword": "captivity",
+      "ornagai_position": 3990
+    },
+    {
+      "headword": "captor",
+      "ornagai_position": 3991
+    },
+    {
+      "headword": "captured",
+      "ornagai_position": 3993
+    },
+    {
+      "headword": "captures",
+      "ornagai_position": 3994
+    },
+    {
+      "headword": "capturing",
+      "ornagai_position": 3995
+    },
+    {
+      "headword": "car bomb",
+      "ornagai_position": 3997
+    },
+    {
+      "headword": "car park",
+      "ornagai_position": 3998
+    },
+    {
+      "headword": "car phone",
+      "ornagai_position": 3999
+    },
+    {
+      "headword": "carbine",
+      "ornagai_position": 4000
+    },
+    {
+      "headword": "carbines",
+      "ornagai_position": 4001
+    },
+    {
+      "headword": "carbon copy",
+      "ornagai_position": 4003
+    },
+    {
+      "headword": "carbons",
+      "ornagai_position": 4004
+    },
+    {
+      "headword": "carburettor",
+      "ornagai_position": 4005
+    },
+    {
+      "headword": "carcass",
+      "ornagai_position": 4006
+    },
+    {
+      "headword": "carcinogenic",
+      "ornagai_position": 4007
+    },
+    {
+      "headword": "card-carrying",
+      "ornagai_position": 4009
+    },
+    {
+      "headword": "card-game",
+      "ornagai_position": 4010
+    },
+    {
+      "headword": "card-sharp",
+      "ornagai_position": 4011
+    },
+    {
+      "headword": "cardamom",
+      "ornagai_position": 4012
+    },
+    {
+      "headword": "cardamon",
+      "ornagai_position": 4013
+    },
+    {
+      "headword": "cardamons",
+      "ornagai_position": 4014
+    },
+    {
+      "headword": "cardboard",
+      "ornagai_position": 4015
+    },
+    {
+      "headword": "cardi-",
+      "ornagai_position": 4016
+    },
+    {
+      "headword": "cardiac",
+      "ornagai_position": 4017
+    },
+    {
+      "headword": "cardigan",
+      "ornagai_position": 4018
+    },
+    {
+      "headword": "cardinal",
+      "ornagai_position": 4019
+    },
+    {
+      "headword": "cardinal points",
+      "ornagai_position": 4020
+    },
+    {
+      "headword": "cardinals",
+      "ornagai_position": 4021
+    },
+    {
+      "headword": "cardiology",
+      "ornagai_position": 4022
+    },
+    {
+      "headword": "cards",
+      "ornagai_position": 4023
+    },
+    {
+      "headword": "cared",
+      "ornagai_position": 4025
+    },
+    {
+      "headword": "careen",
+      "ornagai_position": 4026
+    },
+    {
+      "headword": "career girl",
+      "ornagai_position": 4028
+    },
+    {
+      "headword": "careerist",
+      "ornagai_position": 4029
+    },
+    {
+      "headword": "careers",
+      "ornagai_position": 4030
+    },
+    {
+      "headword": "carefree",
+      "ornagai_position": 4031
+    },
+    {
+      "headword": "careless",
+      "ornagai_position": 4034
+    },
+    {
+      "headword": "carelessly",
+      "ornagai_position": 4035
+    },
+    {
+      "headword": "carer",
+      "ornagai_position": 4036
+    },
+    {
+      "headword": "cares",
+      "ornagai_position": 4037
+    },
+    {
+      "headword": "caress",
+      "ornagai_position": 4038
+    },
+    {
+      "headword": "caretaker",
+      "ornagai_position": 4039
+    },
+    {
+      "headword": "careworn",
+      "ornagai_position": 4040
+    },
+    {
+      "headword": "carfare",
+      "ornagai_position": 4041
+    },
+    {
+      "headword": "cargo",
+      "ornagai_position": 4042
+    },
+    {
+      "headword": "caricature",
+      "ornagai_position": 4043
+    },
+    {
+      "headword": "caries",
+      "ornagai_position": 4044
+    },
+    {
+      "headword": "carillon",
+      "ornagai_position": 4045
+    },
+    {
+      "headword": "caring",
+      "ornagai_position": 4046
+    },
+    {
+      "headword": "carious",
+      "ornagai_position": 4047
+    },
+    {
+      "headword": "carload",
+      "ornagai_position": 4048
+    },
+    {
+      "headword": "carmine",
+      "ornagai_position": 4049
+    },
+    {
+      "headword": "carnage",
+      "ornagai_position": 4050
+    },
+    {
+      "headword": "carnal",
+      "ornagai_position": 4051
+    },
+    {
+      "headword": "carnation",
+      "ornagai_position": 4052
+    },
+    {
+      "headword": "carnival",
+      "ornagai_position": 4053
+    },
+    {
+      "headword": "carnivore",
+      "ornagai_position": 4054
+    },
+    {
+      "headword": "carnivorous",
+      "ornagai_position": 4055
+    },
+    {
+      "headword": "carob",
+      "ornagai_position": 4056
+    },
+    {
+      "headword": "carol",
+      "ornagai_position": 4057
+    },
+    {
+      "headword": "carotid",
+      "ornagai_position": 4058
+    },
+    {
+      "headword": "carouse",
+      "ornagai_position": 4059
+    },
+    {
+      "headword": "carousel",
+      "ornagai_position": 4060
+    },
+    {
+      "headword": "carp",
+      "ornagai_position": 4061
+    },
+    {
+      "headword": "carpal",
+      "ornagai_position": 4062
+    },
+    {
+      "headword": "carpenter",
+      "ornagai_position": 4063
+    },
+    {
+      "headword": "carpentry",
+      "ornagai_position": 4064
+    },
+    {
+      "headword": "carpet-bag",
+      "ornagai_position": 4066
+    },
+    {
+      "headword": "carpeted",
+      "ornagai_position": 4067
+    },
+    {
+      "headword": "carpeting",
+      "ornagai_position": 4068
+    },
+    {
+      "headword": "carpets",
+      "ornagai_position": 4069
+    },
+    {
+      "headword": "carport",
+      "ornagai_position": 4070
+    },
+    {
+      "headword": "carriage",
+      "ornagai_position": 4071
+    },
+    {
+      "headword": "carriages",
+      "ornagai_position": 4072
+    },
+    {
+      "headword": "carried",
+      "ornagai_position": 4073
+    },
+    {
+      "headword": "carrier",
+      "ornagai_position": 4074
+    },
+    {
+      "headword": "carrier bag",
+      "ornagai_position": 4075
+    },
+    {
+      "headword": "carrier pigeon",
+      "ornagai_position": 4076
+    },
+    {
+      "headword": "carriers",
+      "ornagai_position": 4077
+    },
+    {
+      "headword": "carrion",
+      "ornagai_position": 4078
+    },
+    {
+      "headword": "carrot",
+      "ornagai_position": 4079
+    },
+    {
+      "headword": "carrots",
+      "ornagai_position": 4080
+    },
+    {
+      "headword": "carroty",
+      "ornagai_position": 4081
+    },
+    {
+      "headword": "carry on",
+      "ornagai_position": 4083
+    },
+    {
+      "headword": "carry the can",
+      "ornagai_position": 4084
+    },
+    {
+      "headword": "carry-on",
+      "ornagai_position": 4085
+    },
+    {
+      "headword": "carryings-on",
+      "ornagai_position": 4086
+    },
+    {
+      "headword": "cars",
+      "ornagai_position": 4087
+    },
+    {
+      "headword": "carsick",
+      "ornagai_position": 4088
+    },
+    {
+      "headword": "cart",
+      "ornagai_position": 4089
+    },
+    {
+      "headword": "cartographies",
+      "ornagai_position": 4090
+    },
+    {
+      "headword": "cartography",
+      "ornagai_position": 4091
+    },
+    {
+      "headword": "cartridge",
+      "ornagai_position": 4092
+    },
+    {
+      "headword": "cartridges",
+      "ornagai_position": 4093
+    },
+    {
+      "headword": "carts",
+      "ornagai_position": 4094
+    },
+    {
+      "headword": "cases",
+      "ornagai_position": 4096
+    },
+    {
+      "headword": "casework",
+      "ornagai_position": 4097
+    },
+    {
+      "headword": "cash and carry",
+      "ornagai_position": 4099
+    },
+    {
+      "headword": "cash crop",
+      "ornagai_position": 4100
+    },
+    {
+      "headword": "cash desk",
+      "ornagai_position": 4101
+    },
+    {
+      "headword": "cash dispenser",
+      "ornagai_position": 4102
+    },
+    {
+      "headword": "cash flow",
+      "ornagai_position": 4103
+    },
+    {
+      "headword": "cash in",
+      "ornagai_position": 4104
+    },
+    {
+      "headword": "cash in hand",
+      "ornagai_position": 4105
+    },
+    {
+      "headword": "cash on delivery",
+      "ornagai_position": 4106
+    },
+    {
+      "headword": "cash register",
+      "ornagai_position": 4107
+    },
+    {
+      "headword": "cashcard",
+      "ornagai_position": 4108
+    },
+    {
+      "headword": "cashes",
+      "ornagai_position": 4109
+    },
+    {
+      "headword": "cashew",
+      "ornagai_position": 4110
+    },
+    {
+      "headword": "cashier",
+      "ornagai_position": 4111
+    },
+    {
+      "headword": "cashiers",
+      "ornagai_position": 4112
+    },
+    {
+      "headword": "cashmere",
+      "ornagai_position": 4113
+    },
+    {
+      "headword": "casino",
+      "ornagai_position": 4114
+    },
+    {
+      "headword": "casinos",
+      "ornagai_position": 4115
+    },
+    {
+      "headword": "cask",
+      "ornagai_position": 4116
+    },
+    {
+      "headword": "casket",
+      "ornagai_position": 4117
+    },
+    {
+      "headword": "caskets",
+      "ornagai_position": 4118
+    },
+    {
+      "headword": "cassava",
+      "ornagai_position": 4119
+    },
+    {
+      "headword": "casserole",
+      "ornagai_position": 4120
+    },
+    {
+      "headword": "cassette",
+      "ornagai_position": 4121
+    },
+    {
+      "headword": "cassock",
+      "ornagai_position": 4122
+    },
+    {
+      "headword": "cast iron",
+      "ornagai_position": 4124
+    },
+    {
+      "headword": "cast off",
+      "ornagai_position": 4125
+    },
+    {
+      "headword": "cast on",
+      "ornagai_position": 4126
+    },
+    {
+      "headword": "cast one's net wide",
+      "ornagai_position": 4127
+    },
+    {
+      "headword": "cast-iron",
+      "ornagai_position": 4128
+    },
+    {
+      "headword": "cast-off",
+      "ornagai_position": 4129
+    },
+    {
+      "headword": "castanets",
+      "ornagai_position": 4130
+    },
+    {
+      "headword": "castaway",
+      "ornagai_position": 4131
+    },
+    {
+      "headword": "caste",
+      "ornagai_position": 4132
+    },
+    {
+      "headword": "castellated",
+      "ornagai_position": 4133
+    },
+    {
+      "headword": "castigate",
+      "ornagai_position": 4134
+    },
+    {
+      "headword": "casting",
+      "ornagai_position": 4135
+    },
+    {
+      "headword": "casting vote",
+      "ornagai_position": 4136
+    },
+    {
+      "headword": "castor",
+      "ornagai_position": 4138
+    },
+    {
+      "headword": "castrate",
+      "ornagai_position": 4139
+    },
+    {
+      "headword": "casts",
+      "ornagai_position": 4140
+    },
+    {
+      "headword": "casual",
+      "ornagai_position": 4141
+    },
+    {
+      "headword": "casually",
+      "ornagai_position": 4142
+    },
+    {
+      "headword": "casualty",
+      "ornagai_position": 4143
+    },
+    {
+      "headword": "cat burglar",
+      "ornagai_position": 4145
+    },
+    {
+      "headword": "cat's cradle",
+      "ornagai_position": 4146
+    },
+    {
+      "headword": "cat-o'-nine-tails",
+      "ornagai_position": 4147
+    },
+    {
+      "headword": "cataclysm",
+      "ornagai_position": 4148
+    },
+    {
+      "headword": "cataclysmic",
+      "ornagai_position": 4149
+    },
+    {
+      "headword": "catafalque",
+      "ornagai_position": 4150
+    },
+    {
+      "headword": "catalogue",
+      "ornagai_position": 4151
+    },
+    {
+      "headword": "catalogued",
+      "ornagai_position": 4152
+    },
+    {
+      "headword": "catalogues",
+      "ornagai_position": 4153
+    },
+    {
+      "headword": "cataloguing",
+      "ornagai_position": 4154
+    },
+    {
+      "headword": "catalyst",
+      "ornagai_position": 4155
+    },
+    {
+      "headword": "catamaran",
+      "ornagai_position": 4156
+    },
+    {
+      "headword": "catapult",
+      "ornagai_position": 4157
+    },
+    {
+      "headword": "cataract",
+      "ornagai_position": 4158
+    },
+    {
+      "headword": "cataracts",
+      "ornagai_position": 4159
+    },
+    {
+      "headword": "catarrh",
+      "ornagai_position": 4160
+    },
+    {
+      "headword": "catastrophe",
+      "ornagai_position": 4161
+    },
+    {
+      "headword": "catastrophic",
+      "ornagai_position": 4162
+    },
+    {
+      "headword": "catcall",
+      "ornagai_position": 4163
+    },
+    {
+      "headword": "catch fire",
+      "ornagai_position": 4165
+    },
+    {
+      "headword": "catch it",
+      "ornagai_position": 4166
+    },
+    {
+      "headword": "catch on",
+      "ornagai_position": 4167
+    },
+    {
+      "headword": "catch one's breath",
+      "ornagai_position": 4168
+    },
+    {
+      "headword": "catch one's death",
+      "ornagai_position": 4169
+    },
+    {
+      "headword": "catch the light",
+      "ornagai_position": 4170
+    },
+    {
+      "headword": "catch the sun",
+      "ornagai_position": 4171
+    },
+    {
+      "headword": "catch-all",
+      "ornagai_position": 4172
+    },
+    {
+      "headword": "catcher",
+      "ornagai_position": 4173
+    },
+    {
+      "headword": "catches",
+      "ornagai_position": 4174
+    },
+    {
+      "headword": "catching",
+      "ornagai_position": 4175
+    },
+    {
+      "headword": "catchment area",
+      "ornagai_position": 4176
+    },
+    {
+      "headword": "catchphrase",
+      "ornagai_position": 4177
+    },
+    {
+      "headword": "catchy",
+      "ornagai_position": 4178
+    },
+    {
+      "headword": "catechism",
+      "ornagai_position": 4179
+    },
+    {
+      "headword": "categories",
+      "ornagai_position": 4180
+    },
+    {
+      "headword": "cater",
+      "ornagai_position": 4182
+    },
+    {
+      "headword": "catered",
+      "ornagai_position": 4183
+    },
+    {
+      "headword": "caterer",
+      "ornagai_position": 4184
+    },
+    {
+      "headword": "catering",
+      "ornagai_position": 4185
+    },
+    {
+      "headword": "caterpillar",
+      "ornagai_position": 4186
+    },
+    {
+      "headword": "caterpillars",
+      "ornagai_position": 4187
+    },
+    {
+      "headword": "caterwaul",
+      "ornagai_position": 4188
+    },
+    {
+      "headword": "catfish",
+      "ornagai_position": 4189
+    },
+    {
+      "headword": "catfishes",
+      "ornagai_position": 4190
+    },
+    {
+      "headword": "catgut",
+      "ornagai_position": 4191
+    },
+    {
+      "headword": "cathartic",
+      "ornagai_position": 4192
+    },
+    {
+      "headword": "cathedral",
+      "ornagai_position": 4193
+    },
+    {
+      "headword": "cathedrals",
+      "ornagai_position": 4194
+    },
+    {
+      "headword": "Catherine wheel",
+      "ornagai_position": 4195
+    },
+    {
+      "headword": "catheter",
+      "ornagai_position": 4196
+    },
+    {
+      "headword": "cats",
+      "ornagai_position": 4197
+    },
+    {
+      "headword": "cattle",
+      "ornagai_position": 4198
+    },
+    {
+      "headword": "caught",
+      "ornagai_position": 4199
+    },
+    {
+      "headword": "cauldron",
+      "ornagai_position": 4200
+    },
+    {
+      "headword": "cauliflower",
+      "ornagai_position": 4201
+    },
+    {
+      "headword": "cauliflower cheese",
+      "ornagai_position": 4202
+    },
+    {
+      "headword": "cauliflowers",
+      "ornagai_position": 4203
+    },
+    {
+      "headword": "causal",
+      "ornagai_position": 4204
+    },
+    {
+      "headword": "causality",
+      "ornagai_position": 4205
+    },
+    {
+      "headword": "causation",
+      "ornagai_position": 4206
+    },
+    {
+      "headword": "causative",
+      "ornagai_position": 4207
+    },
+    {
+      "headword": "caused",
+      "ornagai_position": 4209
+    },
+    {
+      "headword": "causes",
+      "ornagai_position": 4210
+    },
+    {
+      "headword": "causeway",
+      "ornagai_position": 4211
+    },
+    {
+      "headword": "causing",
+      "ornagai_position": 4212
+    },
+    {
+      "headword": "caustic",
+      "ornagai_position": 4213
+    },
+    {
+      "headword": "caustically",
+      "ornagai_position": 4214
+    },
+    {
+      "headword": "caution",
+      "ornagai_position": 4215
+    },
+    {
+      "headword": "cautionary",
+      "ornagai_position": 4216
+    },
+    {
+      "headword": "cautious",
+      "ornagai_position": 4217
+    },
+    {
+      "headword": "cavalcade",
+      "ornagai_position": 4218
+    },
+    {
+      "headword": "cavalier",
+      "ornagai_position": 4219
+    },
+    {
+      "headword": "cavalries",
+      "ornagai_position": 4220
+    },
+    {
+      "headword": "cavalry",
+      "ornagai_position": 4221
+    },
+    {
+      "headword": "cave",
+      "ornagai_position": 4222
+    },
+    {
+      "headword": "cave in",
+      "ornagai_position": 4223
+    },
+    {
+      "headword": "cave-in",
+      "ornagai_position": 4224
+    },
+    {
+      "headword": "caveat",
+      "ornagai_position": 4225
+    },
+    {
+      "headword": "caveat emptor",
+      "ornagai_position": 4226
+    },
+    {
+      "headword": "caved",
+      "ornagai_position": 4227
+    },
+    {
+      "headword": "caveman",
+      "ornagai_position": 4228
+    },
+    {
+      "headword": "caver",
+      "ornagai_position": 4229
+    },
+    {
+      "headword": "cavern",
+      "ornagai_position": 4230
+    },
+    {
+      "headword": "cavernous",
+      "ornagai_position": 4231
+    },
+    {
+      "headword": "caves",
+      "ornagai_position": 4232
+    },
+    {
+      "headword": "caviar",
+      "ornagai_position": 4233
+    },
+    {
+      "headword": "cavil",
+      "ornagai_position": 4234
+    },
+    {
+      "headword": "caving",
+      "ornagai_position": 4235
+    },
+    {
+      "headword": "cavity",
+      "ornagai_position": 4236
+    },
+    {
+      "headword": "cavity wall",
+      "ornagai_position": 4237
+    },
+    {
+      "headword": "cavort",
+      "ornagai_position": 4238
+    },
+    {
+      "headword": "caw",
+      "ornagai_position": 4239
+    },
+    {
+      "headword": "cayenne",
+      "ornagai_position": 4240
+    },
+    {
+      "headword": "CB",
+      "ornagai_position": 4241
+    },
+    {
+      "headword": "CBE",
+      "ornagai_position": 4242
+    },
+    {
+      "headword": "CBI",
+      "ornagai_position": 4243
+    },
+    {
+      "headword": "CBS",
+      "ornagai_position": 4244
+    },
+    {
+      "headword": "cc",
+      "ornagai_position": 4245
+    },
+    {
+      "headword": "CD",
+      "ornagai_position": 4246
+    },
+    {
+      "headword": "CD-ROM",
+      "ornagai_position": 4247
+    },
+    {
+      "headword": "cease",
+      "ornagai_position": 4248
+    },
+    {
+      "headword": "ceased",
+      "ornagai_position": 4249
+    },
+    {
+      "headword": "ceaseless",
+      "ornagai_position": 4250
+    },
+    {
+      "headword": "ceasing",
+      "ornagai_position": 4251
+    },
+    {
+      "headword": "cedar",
+      "ornagai_position": 4252
+    },
+    {
+      "headword": "cede",
+      "ornagai_position": 4253
+    },
+    {
+      "headword": "ceilidh",
+      "ornagai_position": 4254
+    },
+    {
+      "headword": "ceiling",
+      "ornagai_position": 4255
+    },
+    {
+      "headword": "ceilings",
+      "ornagai_position": 4256
+    },
+    {
+      "headword": "celebrant",
+      "ornagai_position": 4257
+    },
+    {
+      "headword": "celebrated",
+      "ornagai_position": 4259
+    },
+    {
+      "headword": "celebrating",
+      "ornagai_position": 4260
+    },
+    {
+      "headword": "celebrations",
+      "ornagai_position": 4262
+    },
+    {
+      "headword": "celebratory",
+      "ornagai_position": 4263
+    },
+    {
+      "headword": "celebrity",
+      "ornagai_position": 4264
+    },
+    {
+      "headword": "celeries",
+      "ornagai_position": 4265
+    },
+    {
+      "headword": "celerity",
+      "ornagai_position": 4266
+    },
+    {
+      "headword": "celery",
+      "ornagai_position": 4267
+    },
+    {
+      "headword": "celestial",
+      "ornagai_position": 4268
+    },
+    {
+      "headword": "celestial body",
+      "ornagai_position": 4269
+    },
+    {
+      "headword": "celibacy",
+      "ornagai_position": 4270
+    },
+    {
+      "headword": "celibate",
+      "ornagai_position": 4271
+    },
+    {
+      "headword": "celibates",
+      "ornagai_position": 4272
+    },
+    {
+      "headword": "cellar",
+      "ornagai_position": 4274
+    },
+    {
+      "headword": "cellars",
+      "ornagai_position": 4275
+    },
+    {
+      "headword": "cellist",
+      "ornagai_position": 4276
+    },
+    {
+      "headword": "cello",
+      "ornagai_position": 4277
+    },
+    {
+      "headword": "cellos",
+      "ornagai_position": 4278
+    },
+    {
+      "headword": "cellphone",
+      "ornagai_position": 4279
+    },
+    {
+      "headword": "cellphones",
+      "ornagai_position": 4280
+    },
+    {
+      "headword": "cells",
+      "ornagai_position": 4281
+    },
+    {
+      "headword": "cellular",
+      "ornagai_position": 4282
+    },
+    {
+      "headword": "celluloid",
+      "ornagai_position": 4283
+    },
+    {
+      "headword": "cellulose",
+      "ornagai_position": 4284
+    },
+    {
+      "headword": "Celsius",
+      "ornagai_position": 4285
+    },
+    {
+      "headword": "Celt",
+      "ornagai_position": 4286
+    },
+    {
+      "headword": "Celtic",
+      "ornagai_position": 4287
+    },
+    {
+      "headword": "cement",
+      "ornagai_position": 4288
+    },
+    {
+      "headword": "centered",
+      "ornagai_position": 4291
+    },
+    {
+      "headword": "centering",
+      "ornagai_position": 4292
+    },
+    {
+      "headword": "centigrade",
+      "ornagai_position": 4293
+    },
+    {
+      "headword": "centigram",
+      "ornagai_position": 4294
+    },
+    {
+      "headword": "centilitre",
+      "ornagai_position": 4295
+    },
+    {
+      "headword": "centimeters",
+      "ornagai_position": 4296
+    },
+    {
+      "headword": "centimetre",
+      "ornagai_position": 4297
+    },
+    {
+      "headword": "centipede",
+      "ornagai_position": 4298
+    },
+    {
+      "headword": "centipedes",
+      "ornagai_position": 4299
+    },
+    {
+      "headword": "central bank",
+      "ornagai_position": 4301
+    },
+    {
+      "headword": "central heating",
+      "ornagai_position": 4302
+    },
+    {
+      "headword": "centralism",
+      "ornagai_position": 4303
+    },
+    {
+      "headword": "centrality",
+      "ornagai_position": 4304
+    },
+    {
+      "headword": "centre",
+      "ornagai_position": 4305
+    },
+    {
+      "headword": "centre forward",
+      "ornagai_position": 4306
+    },
+    {
+      "headword": "centre half",
+      "ornagai_position": 4307
+    },
+    {
+      "headword": "centre of gravity",
+      "ornagai_position": 4308
+    },
+    {
+      "headword": "centre spread",
+      "ornagai_position": 4309
+    },
+    {
+      "headword": "centrefold",
+      "ornagai_position": 4310
+    },
+    {
+      "headword": "centrifugal",
+      "ornagai_position": 4311
+    },
+    {
+      "headword": "centrifuge",
+      "ornagai_position": 4312
+    },
+    {
+      "headword": "centripetal",
+      "ornagai_position": 4313
+    },
+    {
+      "headword": "centrist",
+      "ornagai_position": 4314
+    },
+    {
+      "headword": "cents",
+      "ornagai_position": 4315
+    },
+    {
+      "headword": "centuries",
+      "ornagai_position": 4316
+    },
+    {
+      "headword": "centurion",
+      "ornagai_position": 4317
+    },
+    {
+      "headword": "ceramic",
+      "ornagai_position": 4319
+    },
+    {
+      "headword": "ceramics",
+      "ornagai_position": 4320
+    },
+    {
+      "headword": "cereal",
+      "ornagai_position": 4321
+    },
+    {
+      "headword": "cereals",
+      "ornagai_position": 4322
+    },
+    {
+      "headword": "cerebral",
+      "ornagai_position": 4323
+    },
+    {
+      "headword": "cerebrum",
+      "ornagai_position": 4324
+    },
+    {
+      "headword": "ceremonial",
+      "ornagai_position": 4325
+    },
+    {
+      "headword": "ceremonies",
+      "ornagai_position": 4326
+    },
+    {
+      "headword": "ceremonious",
+      "ornagai_position": 4327
+    },
+    {
+      "headword": "cerise",
+      "ornagai_position": 4329
+    },
+    {
+      "headword": "CERN",
+      "ornagai_position": 4330
+    },
+    {
+      "headword": "cert",
+      "ornagai_position": 4331
+    },
+    {
+      "headword": "certainty",
+      "ornagai_position": 4334
+    },
+    {
+      "headword": "certifiable",
+      "ornagai_position": 4335
+    },
+    {
+      "headword": "certificate",
+      "ornagai_position": 4336
+    },
+    {
+      "headword": "certificated",
+      "ornagai_position": 4337
+    },
+    {
+      "headword": "certificates",
+      "ornagai_position": 4338
+    },
+    {
+      "headword": "certification",
+      "ornagai_position": 4339
+    },
+    {
+      "headword": "certified",
+      "ornagai_position": 4340
+    },
+    {
+      "headword": "certify",
+      "ornagai_position": 4341
+    },
+    {
+      "headword": "certitude",
+      "ornagai_position": 4342
+    },
+    {
+      "headword": "cervical",
+      "ornagai_position": 4343
+    },
+    {
+      "headword": "cervix",
+      "ornagai_position": 4344
+    },
+    {
+      "headword": "cessation",
+      "ornagai_position": 4345
+    },
+    {
+      "headword": "cesspit",
+      "ornagai_position": 4346
+    },
+    {
+      "headword": "CFC",
+      "ornagai_position": 4347
+    },
+    {
+      "headword": "CFE",
+      "ornagai_position": 4348
+    },
+    {
+      "headword": "cha",
+      "ornagai_position": 4349
+    },
+    {
+      "headword": "Chablis",
+      "ornagai_position": 4350
+    },
+    {
+      "headword": "chafe",
+      "ornagai_position": 4351
+    },
+    {
+      "headword": "chaff",
+      "ornagai_position": 4352
+    },
+    {
+      "headword": "chaffinch",
+      "ornagai_position": 4353
+    },
+    {
+      "headword": "chagrin",
+      "ornagai_position": 4354
+    },
+    {
+      "headword": "chain reaction",
+      "ornagai_position": 4356
+    },
+    {
+      "headword": "chain-mail",
+      "ornagai_position": 4357
+    },
+    {
+      "headword": "chain-smoke",
+      "ornagai_position": 4358
+    },
+    {
+      "headword": "chained",
+      "ornagai_position": 4359
+    },
+    {
+      "headword": "chaining",
+      "ornagai_position": 4360
+    },
+    {
+      "headword": "chains",
+      "ornagai_position": 4361
+    },
+    {
+      "headword": "chair-lift",
+      "ornagai_position": 4363
+    },
+    {
+      "headword": "chairmanship",
+      "ornagai_position": 4365
+    },
+    {
+      "headword": "chairmen",
+      "ornagai_position": 4366
+    },
+    {
+      "headword": "chairperson",
+      "ornagai_position": 4367
+    },
+    {
+      "headword": "chairs",
+      "ornagai_position": 4368
+    },
+    {
+      "headword": "chairwomen",
+      "ornagai_position": 4369
+    },
+    {
+      "headword": "chaise longue",
+      "ornagai_position": 4370
+    },
+    {
+      "headword": "chalet",
+      "ornagai_position": 4371
+    },
+    {
+      "headword": "chalets",
+      "ornagai_position": 4372
+    },
+    {
+      "headword": "chalice",
+      "ornagai_position": 4373
+    },
+    {
+      "headword": "chalk",
+      "ornagai_position": 4374
+    },
+    {
+      "headword": "chalky",
+      "ornagai_position": 4375
+    },
+    {
+      "headword": "challenged",
+      "ornagai_position": 4377
+    },
+    {
+      "headword": "challenger",
+      "ornagai_position": 4378
+    },
+    {
+      "headword": "challenges",
+      "ornagai_position": 4379
+    },
+    {
+      "headword": "challenging",
+      "ornagai_position": 4380
+    },
+    {
+      "headword": "chamber music",
+      "ornagai_position": 4382
+    },
+    {
+      "headword": "chamber orchestra",
+      "ornagai_position": 4383
+    },
+    {
+      "headword": "chamberlain",
+      "ornagai_position": 4384
+    },
+    {
+      "headword": "chambermaid",
+      "ornagai_position": 4385
+    },
+    {
+      "headword": "chambers",
+      "ornagai_position": 4386
+    },
+    {
+      "headword": "chameleon",
+      "ornagai_position": 4387
+    },
+    {
+      "headword": "chameleons",
+      "ornagai_position": 4388
+    }
+  ]
+}

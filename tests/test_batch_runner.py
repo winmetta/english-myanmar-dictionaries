@@ -4,7 +4,7 @@ import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
-from shutil import copytree
+from baseline import copy_baseline
 from types import SimpleNamespace
 from unittest.mock import patch
 
@@ -28,6 +28,9 @@ class BatchRunnerTests(unittest.TestCase):
         self.patch = patch('src.batch_runner.source_words', return_value=(self.records, {r['headword'] for r in self.records}))
         self.patch.start()
         self.addCleanup(self.patch.stop)
+        self.ornagai = patch('src.batch_runner.ornagai_words', return_value=([], 'fixture'))
+        self.ornagai.start()
+        self.addCleanup(self.ornagai.stop)
 
     def test_selection_excludes_archived_pending_requests_and_reservations(self):
         (self.data/'entries'/'old.jsonl').write_text(json.dumps({'request':{'prompt':make_prompt('one','noun','number')}})+'\n')
@@ -39,6 +42,27 @@ class BatchRunnerTests(unittest.TestCase):
         self.assertEqual(batch_runner.progress(self.data,self.roots)['eligible_headwords'], 0)
         with self.assertRaises(ValueError):
             batch_runner.select(self.data,self.roots,'other',1)
+
+    def test_tier_two_draws_alphabetically_after_ngsl_and_skips_processed(self):
+        pool = [{'headword': w, 'ornagai_position': i} for i, w in enumerate(('apple', 'Banana', 'cherry', 'date'), 1)]
+        (self.data/'entries'/'old.jsonl').write_text(json.dumps({'request': {'prompt': make_prompt('Banana', 'noun', 'fruit')}}) + '\n')
+        with patch('src.batch_runner.ornagai_words', return_value=(pool, 'hash2')):
+            # NGSL still has words: tier 2 is not used yet.
+            first = batch_runner.select(self.data, self.roots, 'first', 4)
+            self.assertEqual(json.loads(first.read_text())['source'], 'NGSL 1.2 SFI rank')
+            self.assertEqual(batch_runner.progress(self.data, self.roots)['eligible_by_tier']['ornagai'], 3)
+            self.records.clear()
+            second = batch_runner.select(self.data, self.roots, 'second', 2)
+            content = json.loads(second.read_text())
+            self.assertEqual(content['tier'], 'ornagai')
+            self.assertEqual([r['headword'] for r in content['headwords']], ['apple', 'cherry'])
+            with patch('src.batch_runner.resolve', return_value=({}, {}, {'apple', 'Banana', 'cherry', 'date'}, set())):
+                batch = json.loads(batch_runner.make_batch(self.data, self.roots, 'second').read_text())
+            self.assertEqual((batch['tier'], batch['request_mode']), ('ornagai', 'headword_array_v1'))
+            third = batch_runner.select(self.data, self.roots, 'third', 1)
+            self.assertEqual([r['headword'] for r in json.loads(third.read_text())['headwords']], ['date'])
+            with self.assertRaisesRegex(ValueError, 'current tier'):
+                batch_runner.select(self.data, self.roots, 'fourth', 1)
 
     def test_reviewed_senses_must_match_and_block_new_conflicts(self):
         batch_runner.select(self.data,self.roots,'next',2)
@@ -88,12 +112,16 @@ class BatchRunnerTests(unittest.TestCase):
     def create_multisense_fixture(self):
         self.patch.stop()
         data = self.root/'full-data'
-        copytree('data', data)
+        copy_baseline(data)
         selection = batch_runner.select(data, self.roots, None, 1)
         batch_id = selection.stem
         word = json.loads(selection.read_text())['headwords'][0]['headword']
         batch = batch_runner.make_batch(data, self.roots, batch_id)
-        self.assertNotIn('senses', json.loads(batch.read_text()))
+        # Simulate a batch prepared by the earlier per-headword workflow.
+        content = json.loads(batch.read_text())
+        content.pop('request_mode')
+        batch.write_text(json.dumps(content))
+        self.assertNotIn('senses', content)
         calls = []
         def fake(command, **kwargs):
             calls.append(command)
@@ -169,10 +197,13 @@ class BatchRunnerTests(unittest.TestCase):
     def test_multisense_uncertain_request_is_not_retried(self):
         self.patch.stop()
         data = self.root/'full-data'
-        copytree('data', data)
+        copy_baseline(data)
         selection = batch_runner.select(data, self.roots, None, 1)
         batch_id = selection.stem
-        batch_runner.make_batch(data, self.roots, batch_id)
+        batch = batch_runner.make_batch(data, self.roots, batch_id)
+        content = json.loads(batch.read_text())
+        content.pop('request_mode')
+        batch.write_text(json.dumps(content))
         with patch('src.multisense_run.subprocess.run', side_effect=TimeoutError('interrupted')) as fake:
             with self.assertRaises(TimeoutError):
                 batch_runner.run_batch(data, self.roots, batch_id, 'test-model')
@@ -205,7 +236,7 @@ class BatchRunnerTests(unittest.TestCase):
     def test_end_to_end_archives_without_real_gemini(self):
         self.patch.stop()
         data = self.root/'full-data'
-        copytree('data', data)
+        copy_baseline(data)
         selection_path = batch_runner.select(data, self.roots, 'runner-test', 1)
         selected = json.loads(selection_path.read_text())['headwords'][0]['headword']
         senses = self.root/'full-senses.json'

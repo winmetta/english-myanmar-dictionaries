@@ -3,11 +3,14 @@
 The [`english-myanmar-dictionary-data`](https://github.com/winmetta/english-myanmar-dictionary-data)
 repository builds a source-attributed English-to-Burmese dictionary drafted with
 Gemini for human review. The first pilot has 30 English headwords and 53 senses. It is unreviewed
-and is not ready for learners or publication. The requested English variety is
+and is not ready for learners; review is a separate process from publishing. The requested English variety is
 American English (`en-US`); neither that label nor the Burmese text has been
 independently verified.
 
 ## Data and distribution
+
+The dictionary data is licensed under [CC BY-SA 4.0](LICENSE-DATA.md); the code is
+MIT. See [DATA-LICENSES.md](DATA-LICENSES.md) for upstream sources and open points.
 
 The Git repository contains the source input list, JSONL dictionary records,
 prompts, scripts and tests.
@@ -43,6 +46,12 @@ python3 -m src.build_dictionary --data data --output dist/dictionary.db
 python3 -m src.package_release --database dist/dictionary.db \
   --output dist/release-review
 ```
+
+The database keeps each batch's full response once in `response_envelopes`;
+`source_provenance_records` points to it by checksum, and the `source_provenance`
+view joins them, so a query still returns the request and the envelope text for
+every sense. (Storing the envelope on every sense row made the database about
+15 GB.)
 
 The builder reads every `.jsonl` file in `data/entries/`, checks identifiers,
 response checksums and matching sense inputs, and refuses to overwrite an output.
@@ -193,6 +202,18 @@ printf "%s\n" "$batch_id"
 ```
 
 `data/selections/<batch-id>.json` records the reserved headwords and ranks.
+
+Selection has two tiers. Tier 1 is NGSL rank order. When no NGSL headword is
+left, tier 2 takes Ornagai V2 headwords that exactly match an English
+Wiktionary headword, in alphabetical order (casefold, then exact spelling).
+Only headwords are used, never Ornagai definitions. A batch draws from one tier
+only and never mixes them; `select` stops with an error if the current tier has
+fewer headwords than `--count`. A tier-2 selection records `tier: ornagai`, the
+Ornagai file checksum and each word's alphabetical position. The pool includes
+rare words, inflections and some phrases: source membership says nothing about
+how common or useful a word is. There is no tier 3: the remaining English
+Wiktionary headwords are deliberately not selectable. `status` shows the
+eligible count for each tier and `generated_all_tiers`.
 IDs are assigned automatically from the local date and a sequence number.
 Prepare the headword-only batch, then run it only after checking the account,
 service, model, quota, cost and required approvals:
@@ -203,18 +224,29 @@ python3 -m src.batch_runner run --batch "$batch_id" --model MODEL_ID
 ```
 
 The batch records the selection and source metadata, without supplied meanings.
-Each request asks Gemini for up to three distinct everyday American English
-senses and their Burmese translations and explanations. Results are unreviewed.
-The runner preserves the exact request, original complete response and envelope,
-including checksums, in one JSONL record per sense at
-`data/entries/<batch-id>.jsonl`. Each record points to its sense in the complete
-response and can be reviewed independently. It rebuilds a local registry at
+Each new batch makes one Gemini request containing all selected headwords and
+asks for a JSON array with up to three distinct everyday American English senses
+and Burmese translations and explanations for each word. Results are unreviewed;
+review happens in a separate web app. The runner stores the exact request and
+one JSONL record per sense at `data/entries/<batch-id>.jsonl`. The original
+complete response envelope is saved once in `data/runs/<batch-id>-batch-envelope.json`,
+with a checksum and headword/sense indexes in each record. It validates the
+entire array before archiving. Existing batches prepared without `request_mode`
+continue to use one request per headword. It rebuilds a local registry at
 `dist/batch-runner/<batch-id>/registry.db`. Build the release database from
 these source records using `src.build_dictionary`; nothing is published.
 
 Resume with the same batch, model and response directory. A saved request with
 no process output is an uncertain attempt and stops without another request.
-Invalid output is preserved for investigation, not retried automatically. If the
+Invalid, truncated or incomplete output is preserved for investigation, not retried automatically.
+If every other headword in a saved response is valid and a single headword is
+unusable (for example a typo entry with no sense), record it in
+`data/excluded-headwords.json` with its batch ID and a reason, then run the same
+command again: it archives the rest from the saved response with no new request,
+skips only headwords excluded for that batch, and the registry marks them
+`excluded`. Excluded headwords are never selected again.
+A single large response may reach model output limits even when its input fits
+the context window; a failed request is not automatically split or resubmitted. If the
 archive exists but registry building failed, preserve it and build a new registry
 with `src.headword_registry`. Keep all run directories and pass `--run-root PATH`
 before the subcommand for every additional run location: missing locations
@@ -361,9 +393,11 @@ python3 -m src.package_release --database dist/dictionary.db \
   --output dist/release-pilot-review
 ```
 
-The package includes a manifest with counts and checksums. The current candidate
-is unreviewed and its data license has not been determined; it must not be
-published as a verified dictionary. Publishing a GitHub Release is a production
+The package includes a manifest with counts and checksums, the data license
+([CC BY-SA 4.0](LICENSE-DATA.md)) and its attribution notice. The current candidate
+is unreviewed; a release must label it as unreviewed machine output, not a
+verified dictionary. Human review is a separate process and is not a condition
+of publishing. Publishing a GitHub Release is a production
 change and requires explicit approval for the concrete release.
 
 ## Verify

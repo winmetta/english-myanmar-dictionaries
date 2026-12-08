@@ -1,0 +1,4009 @@
+{
+  "batch_id": "2026-12-06-024",
+  "source": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "schoolteacher",
+      "ornagai_position": 20119
+    },
+    {
+      "headword": "schooner",
+      "ornagai_position": 20120
+    },
+    {
+      "headword": "schwa",
+      "ornagai_position": 20121
+    },
+    {
+      "headword": "sciatic",
+      "ornagai_position": 20122
+    },
+    {
+      "headword": "sciences",
+      "ornagai_position": 20124
+    },
+    {
+      "headword": "scientists",
+      "ornagai_position": 20127
+    },
+    {
+      "headword": "scimitar",
+      "ornagai_position": 20128
+    },
+    {
+      "headword": "scintilla",
+      "ornagai_position": 20129
+    },
+    {
+      "headword": "scintillating",
+      "ornagai_position": 20130
+    },
+    {
+      "headword": "scion",
+      "ornagai_position": 20131
+    },
+    {
+      "headword": "scissors",
+      "ornagai_position": 20132
+    },
+    {
+      "headword": "sclerosis",
+      "ornagai_position": 20133
+    },
+    {
+      "headword": "scoff",
+      "ornagai_position": 20134
+    },
+    {
+      "headword": "scold",
+      "ornagai_position": 20135
+    },
+    {
+      "headword": "scopes",
+      "ornagai_position": 20137
+    },
+    {
+      "headword": "scored",
+      "ornagai_position": 20139
+    },
+    {
+      "headword": "scores",
+      "ornagai_position": 20140
+    },
+    {
+      "headword": "scoring",
+      "ornagai_position": 20141
+    },
+    {
+      "headword": "Scorpio",
+      "ornagai_position": 20142
+    },
+    {
+      "headword": "scorpion",
+      "ornagai_position": 20143
+    },
+    {
+      "headword": "scorpions",
+      "ornagai_position": 20144
+    },
+    {
+      "headword": "scout",
+      "ornagai_position": 20145
+    },
+    {
+      "headword": "scouts",
+      "ornagai_position": 20146
+    },
+    {
+      "headword": "scratch",
+      "ornagai_position": 20147
+    },
+    {
+      "headword": "scratched",
+      "ornagai_position": 20148
+    },
+    {
+      "headword": "scratches",
+      "ornagai_position": 20149
+    },
+    {
+      "headword": "scratching",
+      "ornagai_position": 20150
+    },
+    {
+      "headword": "screamed",
+      "ornagai_position": 20152
+    },
+    {
+      "headword": "screaming",
+      "ornagai_position": 20153
+    },
+    {
+      "headword": "screams",
+      "ornagai_position": 20154
+    },
+    {
+      "headword": "screech owl",
+      "ornagai_position": 20155
+    },
+    {
+      "headword": "screens",
+      "ornagai_position": 20157
+    },
+    {
+      "headword": "screw",
+      "ornagai_position": 20158
+    },
+    {
+      "headword": "screwed",
+      "ornagai_position": 20159
+    },
+    {
+      "headword": "screwing",
+      "ornagai_position": 20160
+    },
+    {
+      "headword": "screws",
+      "ornagai_position": 20161
+    },
+    {
+      "headword": "script",
+      "ornagai_position": 20162
+    },
+    {
+      "headword": "scripts",
+      "ornagai_position": 20163
+    },
+    {
+      "headword": "scripture",
+      "ornagai_position": 20164
+    },
+    {
+      "headword": "scroll",
+      "ornagai_position": 20165
+    },
+    {
+      "headword": "scrub",
+      "ornagai_position": 20166
+    },
+    {
+      "headword": "scruff",
+      "ornagai_position": 20167
+    },
+    {
+      "headword": "scruffy",
+      "ornagai_position": 20168
+    },
+    {
+      "headword": "scrum",
+      "ornagai_position": 20169
+    },
+    {
+      "headword": "scrumptious",
+      "ornagai_position": 20170
+    },
+    {
+      "headword": "scrunch",
+      "ornagai_position": 20171
+    },
+    {
+      "headword": "scruple",
+      "ornagai_position": 20172
+    },
+    {
+      "headword": "scrupulous",
+      "ornagai_position": 20173
+    },
+    {
+      "headword": "scrutineer",
+      "ornagai_position": 20174
+    },
+    {
+      "headword": "scrutiny",
+      "ornagai_position": 20175
+    },
+    {
+      "headword": "scud",
+      "ornagai_position": 20176
+    },
+    {
+      "headword": "scuff",
+      "ornagai_position": 20177
+    },
+    {
+      "headword": "scuffle",
+      "ornagai_position": 20178
+    },
+    {
+      "headword": "scull",
+      "ornagai_position": 20179
+    },
+    {
+      "headword": "sculleries",
+      "ornagai_position": 20180
+    },
+    {
+      "headword": "scullery",
+      "ornagai_position": 20181
+    },
+    {
+      "headword": "sculptor",
+      "ornagai_position": 20182
+    },
+    {
+      "headword": "sculptors",
+      "ornagai_position": 20183
+    },
+    {
+      "headword": "sculpture",
+      "ornagai_position": 20184
+    },
+    {
+      "headword": "sculptures",
+      "ornagai_position": 20185
+    },
+    {
+      "headword": "scum",
+      "ornagai_position": 20186
+    },
+    {
+      "headword": "scupper",
+      "ornagai_position": 20187
+    },
+    {
+      "headword": "scurrilous",
+      "ornagai_position": 20188
+    },
+    {
+      "headword": "scurry",
+      "ornagai_position": 20189
+    },
+    {
+      "headword": "scurvy",
+      "ornagai_position": 20190
+    },
+    {
+      "headword": "scuttle",
+      "ornagai_position": 20191
+    },
+    {
+      "headword": "scythe",
+      "ornagai_position": 20192
+    },
+    {
+      "headword": "SDLP",
+      "ornagai_position": 20193
+    },
+    {
+      "headword": "sea gull",
+      "ornagai_position": 20195
+    },
+    {
+      "headword": "sea smoke",
+      "ornagai_position": 20196
+    },
+    {
+      "headword": "sea water",
+      "ornagai_position": 20197
+    },
+    {
+      "headword": "sea-lion",
+      "ornagai_position": 20198
+    },
+    {
+      "headword": "seaboard",
+      "ornagai_position": 20199
+    },
+    {
+      "headword": "seaborne",
+      "ornagai_position": 20200
+    },
+    {
+      "headword": "seafarer",
+      "ornagai_position": 20201
+    },
+    {
+      "headword": "seafaring",
+      "ornagai_position": 20202
+    },
+    {
+      "headword": "seafood",
+      "ornagai_position": 20203
+    },
+    {
+      "headword": "seagoing",
+      "ornagai_position": 20204
+    },
+    {
+      "headword": "seagull",
+      "ornagai_position": 20205
+    },
+    {
+      "headword": "sealed",
+      "ornagai_position": 20207
+    },
+    {
+      "headword": "sealing",
+      "ornagai_position": 20208
+    },
+    {
+      "headword": "seals",
+      "ornagai_position": 20209
+    },
+    {
+      "headword": "seam",
+      "ornagai_position": 20210
+    },
+    {
+      "headword": "seaman",
+      "ornagai_position": 20211
+    },
+    {
+      "headword": "seamless",
+      "ornagai_position": 20212
+    },
+    {
+      "headword": "seamstress",
+      "ornagai_position": 20213
+    },
+    {
+      "headword": "seamy",
+      "ornagai_position": 20214
+    },
+    {
+      "headword": "seance",
+      "ornagai_position": 20215
+    },
+    {
+      "headword": "seaplane",
+      "ornagai_position": 20216
+    },
+    {
+      "headword": "seaport",
+      "ornagai_position": 20217
+    },
+    {
+      "headword": "sear",
+      "ornagai_position": 20218
+    },
+    {
+      "headword": "search warrant",
+      "ornagai_position": 20220
+    },
+    {
+      "headword": "searched",
+      "ornagai_position": 20221
+    },
+    {
+      "headword": "searches",
+      "ornagai_position": 20222
+    },
+    {
+      "headword": "searching",
+      "ornagai_position": 20223
+    },
+    {
+      "headword": "searchlight",
+      "ornagai_position": 20224
+    },
+    {
+      "headword": "seas",
+      "ornagai_position": 20225
+    },
+    {
+      "headword": "seascape",
+      "ornagai_position": 20226
+    },
+    {
+      "headword": "seashore",
+      "ornagai_position": 20227
+    },
+    {
+      "headword": "seasick",
+      "ornagai_position": 20228
+    },
+    {
+      "headword": "seaside",
+      "ornagai_position": 20229
+    },
+    {
+      "headword": "seasoned",
+      "ornagai_position": 20231
+    },
+    {
+      "headword": "seasons",
+      "ornagai_position": 20232
+    },
+    {
+      "headword": "seats",
+      "ornagai_position": 20234
+    },
+    {
+      "headword": "seconds",
+      "ornagai_position": 20237
+    },
+    {
+      "headword": "secretaries",
+      "ornagai_position": 20239
+    },
+    {
+      "headword": "secreter",
+      "ornagai_position": 20241
+    },
+    {
+      "headword": "secretest",
+      "ornagai_position": 20242
+    },
+    {
+      "headword": "secretly",
+      "ornagai_position": 20243
+    },
+    {
+      "headword": "secrets",
+      "ornagai_position": 20244
+    },
+    {
+      "headword": "sections",
+      "ornagai_position": 20246
+    },
+    {
+      "headword": "sectors",
+      "ornagai_position": 20248
+    },
+    {
+      "headword": "securer",
+      "ornagai_position": 20250
+    },
+    {
+      "headword": "securest",
+      "ornagai_position": 20251
+    },
+    {
+      "headword": "securities",
+      "ornagai_position": 20252
+    },
+    {
+      "headword": "security guard",
+      "ornagai_position": 20254
+    },
+    {
+      "headword": "sedate",
+      "ornagai_position": 20255
+    },
+    {
+      "headword": "sediment",
+      "ornagai_position": 20256
+    },
+    {
+      "headword": "sediments",
+      "ornagai_position": 20257
+    },
+    {
+      "headword": "seduce",
+      "ornagai_position": 20258
+    },
+    {
+      "headword": "seduced",
+      "ornagai_position": 20259
+    },
+    {
+      "headword": "seduces",
+      "ornagai_position": 20260
+    },
+    {
+      "headword": "seducing",
+      "ornagai_position": 20261
+    },
+    {
+      "headword": "see the last of",
+      "ornagai_position": 20263
+    },
+    {
+      "headword": "seeds",
+      "ornagai_position": 20265
+    },
+    {
+      "headword": "seeing",
+      "ornagai_position": 20266
+    },
+    {
+      "headword": "seeing is believing",
+      "ornagai_position": 20267
+    },
+    {
+      "headword": "seeking",
+      "ornagai_position": 20269
+    },
+    {
+      "headword": "seeks",
+      "ornagai_position": 20270
+    },
+    {
+      "headword": "seen",
+      "ornagai_position": 20271
+    },
+    {
+      "headword": "sees",
+      "ornagai_position": 20272
+    },
+    {
+      "headword": "segmented",
+      "ornagai_position": 20274
+    },
+    {
+      "headword": "segmenting",
+      "ornagai_position": 20275
+    },
+    {
+      "headword": "segments",
+      "ornagai_position": 20276
+    },
+    {
+      "headword": "segregate",
+      "ornagai_position": 20277
+    },
+    {
+      "headword": "seismograph",
+      "ornagai_position": 20278
+    },
+    {
+      "headword": "seismographs",
+      "ornagai_position": 20279
+    },
+    {
+      "headword": "seldom",
+      "ornagai_position": 20280
+    },
+    {
+      "headword": "selected",
+      "ornagai_position": 20282
+    },
+    {
+      "headword": "selecting",
+      "ornagai_position": 20283
+    },
+    {
+      "headword": "selections",
+      "ornagai_position": 20285
+    },
+    {
+      "headword": "selects",
+      "ornagai_position": 20286
+    },
+    {
+      "headword": "self-access",
+      "ornagai_position": 20288
+    },
+    {
+      "headword": "self-addressed",
+      "ornagai_position": 20289
+    },
+    {
+      "headword": "self-adhesive",
+      "ornagai_position": 20290
+    },
+    {
+      "headword": "self-advertisement",
+      "ornagai_position": 20291
+    },
+    {
+      "headword": "self-appointed",
+      "ornagai_position": 20292
+    },
+    {
+      "headword": "self-assembly",
+      "ornagai_position": 20293
+    },
+    {
+      "headword": "self-assertive",
+      "ornagai_position": 20294
+    },
+    {
+      "headword": "self-assurance",
+      "ornagai_position": 20295
+    },
+    {
+      "headword": "self-assured",
+      "ornagai_position": 20296
+    },
+    {
+      "headword": "self-awareness",
+      "ornagai_position": 20297
+    },
+    {
+      "headword": "self-catering",
+      "ornagai_position": 20298
+    },
+    {
+      "headword": "self-centred",
+      "ornagai_position": 20299
+    },
+    {
+      "headword": "self-confessed",
+      "ornagai_position": 20300
+    },
+    {
+      "headword": "self-confident",
+      "ornagai_position": 20301
+    },
+    {
+      "headword": "self-congratulation",
+      "ornagai_position": 20302
+    },
+    {
+      "headword": "self-conscious",
+      "ornagai_position": 20303
+    },
+    {
+      "headword": "self-contained",
+      "ornagai_position": 20304
+    },
+    {
+      "headword": "self-contradictory",
+      "ornagai_position": 20305
+    },
+    {
+      "headword": "self-control",
+      "ornagai_position": 20306
+    },
+    {
+      "headword": "self-defeating",
+      "ornagai_position": 20307
+    },
+    {
+      "headword": "self-defence",
+      "ornagai_position": 20308
+    },
+    {
+      "headword": "self-denial",
+      "ornagai_position": 20309
+    },
+    {
+      "headword": "self-determination",
+      "ornagai_position": 20310
+    },
+    {
+      "headword": "self-discipline",
+      "ornagai_position": 20311
+    },
+    {
+      "headword": "self-drive",
+      "ornagai_position": 20312
+    },
+    {
+      "headword": "self-educated",
+      "ornagai_position": 20313
+    },
+    {
+      "headword": "self-effacing",
+      "ornagai_position": 20314
+    },
+    {
+      "headword": "self-employed",
+      "ornagai_position": 20315
+    },
+    {
+      "headword": "self-esteem",
+      "ornagai_position": 20316
+    },
+    {
+      "headword": "self-evident",
+      "ornagai_position": 20317
+    },
+    {
+      "headword": "self-examination",
+      "ornagai_position": 20318
+    },
+    {
+      "headword": "self-explanatory",
+      "ornagai_position": 20319
+    },
+    {
+      "headword": "self-expression",
+      "ornagai_position": 20320
+    },
+    {
+      "headword": "self-fulfilling",
+      "ornagai_position": 20321
+    },
+    {
+      "headword": "self-government",
+      "ornagai_position": 20322
+    },
+    {
+      "headword": "self-help",
+      "ornagai_position": 20323
+    },
+    {
+      "headword": "self-important",
+      "ornagai_position": 20324
+    },
+    {
+      "headword": "self-imposed",
+      "ornagai_position": 20325
+    },
+    {
+      "headword": "self-indulgent",
+      "ornagai_position": 20326
+    },
+    {
+      "headword": "self-inflicted",
+      "ornagai_position": 20327
+    },
+    {
+      "headword": "self-interest",
+      "ornagai_position": 20328
+    },
+    {
+      "headword": "self-locking",
+      "ornagai_position": 20329
+    },
+    {
+      "headword": "self-made",
+      "ornagai_position": 20330
+    },
+    {
+      "headword": "self-opinionated",
+      "ornagai_position": 20331
+    },
+    {
+      "headword": "self-pity",
+      "ornagai_position": 20332
+    },
+    {
+      "headword": "self-portrait",
+      "ornagai_position": 20333
+    },
+    {
+      "headword": "self-possessed",
+      "ornagai_position": 20334
+    },
+    {
+      "headword": "self-preservation",
+      "ornagai_position": 20335
+    },
+    {
+      "headword": "self-raising flour",
+      "ornagai_position": 20336
+    },
+    {
+      "headword": "self-reliant",
+      "ornagai_position": 20337
+    },
+    {
+      "headword": "self-respect",
+      "ornagai_position": 20338
+    },
+    {
+      "headword": "self-righteous",
+      "ornagai_position": 20339
+    },
+    {
+      "headword": "self-rule",
+      "ornagai_position": 20340
+    },
+    {
+      "headword": "self-satisfied",
+      "ornagai_position": 20341
+    },
+    {
+      "headword": "self-seeking",
+      "ornagai_position": 20342
+    },
+    {
+      "headword": "selfish",
+      "ornagai_position": 20343
+    },
+    {
+      "headword": "selfless",
+      "ornagai_position": 20344
+    },
+    {
+      "headword": "selfsame",
+      "ornagai_position": 20345
+    },
+    {
+      "headword": "seller",
+      "ornagai_position": 20347
+    },
+    {
+      "headword": "sellers",
+      "ornagai_position": 20348
+    },
+    {
+      "headword": "selling",
+      "ornagai_position": 20349
+    },
+    {
+      "headword": "sells",
+      "ornagai_position": 20350
+    },
+    {
+      "headword": "selves",
+      "ornagai_position": 20351
+    },
+    {
+      "headword": "semicolon",
+      "ornagai_position": 20352
+    },
+    {
+      "headword": "semicolons",
+      "ornagai_position": 20353
+    },
+    {
+      "headword": "senate",
+      "ornagai_position": 20354
+    },
+    {
+      "headword": "senates",
+      "ornagai_position": 20355
+    },
+    {
+      "headword": "senator",
+      "ornagai_position": 20356
+    },
+    {
+      "headword": "senators",
+      "ornagai_position": 20357
+    },
+    {
+      "headword": "sencha",
+      "ornagai_position": 20358
+    },
+    {
+      "headword": "sending",
+      "ornagai_position": 20360
+    },
+    {
+      "headword": "sends",
+      "ornagai_position": 20361
+    },
+    {
+      "headword": "seniors",
+      "ornagai_position": 20363
+    },
+    {
+      "headword": "sensation",
+      "ornagai_position": 20364
+    },
+    {
+      "headword": "senses",
+      "ornagai_position": 20366
+    },
+    {
+      "headword": "sensible",
+      "ornagai_position": 20367
+    },
+    {
+      "headword": "sensiblest",
+      "ornagai_position": 20368
+    },
+    {
+      "headword": "sensitivity",
+      "ornagai_position": 20370
+    },
+    {
+      "headword": "sent",
+      "ornagai_position": 20371
+    },
+    {
+      "headword": "sentenced",
+      "ornagai_position": 20373
+    },
+    {
+      "headword": "sentences",
+      "ornagai_position": 20374
+    },
+    {
+      "headword": "sentencing",
+      "ornagai_position": 20375
+    },
+    {
+      "headword": "sentries",
+      "ornagai_position": 20376
+    },
+    {
+      "headword": "sentry",
+      "ornagai_position": 20377
+    },
+    {
+      "headword": "separated",
+      "ornagai_position": 20379
+    },
+    {
+      "headword": "separately",
+      "ornagai_position": 20380
+    },
+    {
+      "headword": "separates",
+      "ornagai_position": 20381
+    },
+    {
+      "headword": "separating",
+      "ornagai_position": 20382
+    },
+    {
+      "headword": "separation",
+      "ornagai_position": 20383
+    },
+    {
+      "headword": "separations",
+      "ornagai_position": 20384
+    },
+    {
+      "headword": "sepia",
+      "ornagai_position": 20385
+    },
+    {
+      "headword": "September",
+      "ornagai_position": 20386
+    },
+    {
+      "headword": "septet",
+      "ornagai_position": 20387
+    },
+    {
+      "headword": "septic",
+      "ornagai_position": 20388
+    },
+    {
+      "headword": "septuagenarian",
+      "ornagai_position": 20389
+    },
+    {
+      "headword": "sepulchre",
+      "ornagai_position": 20390
+    },
+    {
+      "headword": "sequel",
+      "ornagai_position": 20391
+    },
+    {
+      "headword": "sequential",
+      "ornagai_position": 20393
+    },
+    {
+      "headword": "sequester",
+      "ornagai_position": 20394
+    },
+    {
+      "headword": "sequestrate",
+      "ornagai_position": 20395
+    },
+    {
+      "headword": "sequin",
+      "ornagai_position": 20396
+    },
+    {
+      "headword": "sequoia",
+      "ornagai_position": 20397
+    },
+    {
+      "headword": "seraph",
+      "ornagai_position": 20398
+    },
+    {
+      "headword": "serenade",
+      "ornagai_position": 20399
+    },
+    {
+      "headword": "serene",
+      "ornagai_position": 20400
+    },
+    {
+      "headword": "serf",
+      "ornagai_position": 20401
+    },
+    {
+      "headword": "serge",
+      "ornagai_position": 20402
+    },
+    {
+      "headword": "sergeant",
+      "ornagai_position": 20403
+    },
+    {
+      "headword": "serial",
+      "ornagai_position": 20404
+    },
+    {
+      "headword": "serif",
+      "ornagai_position": 20406
+    },
+    {
+      "headword": "sermon",
+      "ornagai_position": 20409
+    },
+    {
+      "headword": "serpent",
+      "ornagai_position": 20410
+    },
+    {
+      "headword": "serrated",
+      "ornagai_position": 20411
+    },
+    {
+      "headword": "serried",
+      "ornagai_position": 20412
+    },
+    {
+      "headword": "serum",
+      "ornagai_position": 20413
+    },
+    {
+      "headword": "serums",
+      "ornagai_position": 20414
+    },
+    {
+      "headword": "servants",
+      "ornagai_position": 20416
+    },
+    {
+      "headword": "served",
+      "ornagai_position": 20418
+    },
+    {
+      "headword": "serves",
+      "ornagai_position": 20419
+    },
+    {
+      "headword": "services",
+      "ornagai_position": 20421
+    },
+    {
+      "headword": "serviette",
+      "ornagai_position": 20422
+    },
+    {
+      "headword": "servile",
+      "ornagai_position": 20423
+    },
+    {
+      "headword": "servility",
+      "ornagai_position": 20424
+    },
+    {
+      "headword": "serving",
+      "ornagai_position": 20425
+    },
+    {
+      "headword": "servitude",
+      "ornagai_position": 20426
+    },
+    {
+      "headword": "servo",
+      "ornagai_position": 20427
+    },
+    {
+      "headword": "sesame",
+      "ornagai_position": 20428
+    },
+    {
+      "headword": "sesames",
+      "ornagai_position": 20429
+    },
+    {
+      "headword": "sessions",
+      "ornagai_position": 20431
+    },
+    {
+      "headword": "set square",
+      "ornagai_position": 20433
+    },
+    {
+      "headword": "set the pace",
+      "ornagai_position": 20434
+    },
+    {
+      "headword": "sets",
+      "ornagai_position": 20435
+    },
+    {
+      "headword": "settee",
+      "ornagai_position": 20436
+    },
+    {
+      "headword": "setter",
+      "ornagai_position": 20437
+    },
+    {
+      "headword": "setting",
+      "ornagai_position": 20438
+    },
+    {
+      "headword": "settled",
+      "ornagai_position": 20440
+    },
+    {
+      "headword": "settlements",
+      "ornagai_position": 20442
+    },
+    {
+      "headword": "settler",
+      "ornagai_position": 20443
+    },
+    {
+      "headword": "settles",
+      "ornagai_position": 20444
+    },
+    {
+      "headword": "settling",
+      "ornagai_position": 20445
+    },
+    {
+      "headword": "seven",
+      "ornagai_position": 20446
+    },
+    {
+      "headword": "sevens",
+      "ornagai_position": 20447
+    },
+    {
+      "headword": "seventeen",
+      "ornagai_position": 20448
+    },
+    {
+      "headword": "seventeens",
+      "ornagai_position": 20449
+    },
+    {
+      "headword": "seventeenth",
+      "ornagai_position": 20450
+    },
+    {
+      "headword": "seventeenths",
+      "ornagai_position": 20451
+    },
+    {
+      "headword": "seventh",
+      "ornagai_position": 20452
+    },
+    {
+      "headword": "sevenths",
+      "ornagai_position": 20453
+    },
+    {
+      "headword": "seventies",
+      "ornagai_position": 20454
+    },
+    {
+      "headword": "seventieth",
+      "ornagai_position": 20455
+    },
+    {
+      "headword": "seventieths",
+      "ornagai_position": 20456
+    },
+    {
+      "headword": "seventy",
+      "ornagai_position": 20457
+    },
+    {
+      "headword": "sever",
+      "ornagai_position": 20458
+    },
+    {
+      "headword": "severely",
+      "ornagai_position": 20461
+    },
+    {
+      "headword": "severer",
+      "ornagai_position": 20462
+    },
+    {
+      "headword": "severest",
+      "ornagai_position": 20463
+    },
+    {
+      "headword": "sew",
+      "ornagai_position": 20464
+    },
+    {
+      "headword": "sewed",
+      "ornagai_position": 20465
+    },
+    {
+      "headword": "sewing",
+      "ornagai_position": 20466
+    },
+    {
+      "headword": "sewn",
+      "ornagai_position": 20467
+    },
+    {
+      "headword": "sews",
+      "ornagai_position": 20468
+    },
+    {
+      "headword": "sexes",
+      "ornagai_position": 20470
+    },
+    {
+      "headword": "sexuality",
+      "ornagai_position": 20472
+    },
+    {
+      "headword": "sexually",
+      "ornagai_position": 20473
+    },
+    {
+      "headword": "shaddock",
+      "ornagai_position": 20474
+    },
+    {
+      "headword": "shades",
+      "ornagai_position": 20476
+    },
+    {
+      "headword": "shadows",
+      "ornagai_position": 20478
+    },
+    {
+      "headword": "shaken",
+      "ornagai_position": 20480
+    },
+    {
+      "headword": "shakes",
+      "ornagai_position": 20481
+    },
+    {
+      "headword": "shaking",
+      "ornagai_position": 20482
+    },
+    {
+      "headword": "shallow",
+      "ornagai_position": 20484
+    },
+    {
+      "headword": "shallower",
+      "ornagai_position": 20485
+    },
+    {
+      "headword": "shallowest",
+      "ornagai_position": 20486
+    },
+    {
+      "headword": "shame",
+      "ornagai_position": 20487
+    },
+    {
+      "headword": "shames",
+      "ornagai_position": 20488
+    },
+    {
+      "headword": "shampoo",
+      "ornagai_position": 20489
+    },
+    {
+      "headword": "shampoos",
+      "ornagai_position": 20490
+    },
+    {
+      "headword": "shaped",
+      "ornagai_position": 20492
+    },
+    {
+      "headword": "shapes",
+      "ornagai_position": 20493
+    },
+    {
+      "headword": "shaping",
+      "ornagai_position": 20494
+    },
+    {
+      "headword": "shared",
+      "ornagai_position": 20496
+    },
+    {
+      "headword": "shareholders",
+      "ornagai_position": 20498
+    },
+    {
+      "headword": "shares",
+      "ornagai_position": 20499
+    },
+    {
+      "headword": "sharing",
+      "ornagai_position": 20500
+    },
+    {
+      "headword": "shark",
+      "ornagai_position": 20501
+    },
+    {
+      "headword": "sharks",
+      "ornagai_position": 20502
+    },
+    {
+      "headword": "sharpener",
+      "ornagai_position": 20504
+    },
+    {
+      "headword": "sharpeners",
+      "ornagai_position": 20505
+    },
+    {
+      "headword": "sharper",
+      "ornagai_position": 20506
+    },
+    {
+      "headword": "sharpest",
+      "ornagai_position": 20507
+    },
+    {
+      "headword": "sharply",
+      "ornagai_position": 20508
+    },
+    {
+      "headword": "shave",
+      "ornagai_position": 20509
+    },
+    {
+      "headword": "shaved",
+      "ornagai_position": 20510
+    },
+    {
+      "headword": "shaves",
+      "ornagai_position": 20511
+    },
+    {
+      "headword": "shaving",
+      "ornagai_position": 20512
+    },
+    {
+      "headword": "shaving cream",
+      "ornagai_position": 20513
+    },
+    {
+      "headword": "sheath",
+      "ornagai_position": 20515
+    },
+    {
+      "headword": "sheaths",
+      "ornagai_position": 20516
+    },
+    {
+      "headword": "shebeen",
+      "ornagai_position": 20517
+    },
+    {
+      "headword": "shed",
+      "ornagai_position": 20518
+    },
+    {
+      "headword": "sheds",
+      "ornagai_position": 20519
+    },
+    {
+      "headword": "sheen",
+      "ornagai_position": 20520
+    },
+    {
+      "headword": "sheepdog",
+      "ornagai_position": 20522
+    },
+    {
+      "headword": "sheepfold",
+      "ornagai_position": 20523
+    },
+    {
+      "headword": "sheepish",
+      "ornagai_position": 20524
+    },
+    {
+      "headword": "sheepskin",
+      "ornagai_position": 20525
+    },
+    {
+      "headword": "sheer",
+      "ornagai_position": 20526
+    },
+    {
+      "headword": "sheets",
+      "ornagai_position": 20528
+    },
+    {
+      "headword": "sheikh",
+      "ornagai_position": 20529
+    },
+    {
+      "headword": "sheila",
+      "ornagai_position": 20530
+    },
+    {
+      "headword": "shekel",
+      "ornagai_position": 20531
+    },
+    {
+      "headword": "shelduck",
+      "ornagai_position": 20532
+    },
+    {
+      "headword": "shellac",
+      "ornagai_position": 20535
+    },
+    {
+      "headword": "shellfire",
+      "ornagai_position": 20536
+    },
+    {
+      "headword": "shellfish",
+      "ornagai_position": 20537
+    },
+    {
+      "headword": "shells",
+      "ornagai_position": 20538
+    },
+    {
+      "headword": "sheltered",
+      "ornagai_position": 20540
+    },
+    {
+      "headword": "sheltering",
+      "ornagai_position": 20541
+    },
+    {
+      "headword": "shelters",
+      "ornagai_position": 20542
+    },
+    {
+      "headword": "shelve",
+      "ornagai_position": 20543
+    },
+    {
+      "headword": "shelves",
+      "ornagai_position": 20544
+    },
+    {
+      "headword": "shenanigans",
+      "ornagai_position": 20545
+    },
+    {
+      "headword": "shepherd",
+      "ornagai_position": 20546
+    },
+    {
+      "headword": "sherbet",
+      "ornagai_position": 20547
+    },
+    {
+      "headword": "sherbets",
+      "ornagai_position": 20548
+    },
+    {
+      "headword": "sheriff",
+      "ornagai_position": 20549
+    },
+    {
+      "headword": "sherry",
+      "ornagai_position": 20550
+    },
+    {
+      "headword": "Shetland",
+      "ornagai_position": 20551
+    },
+    {
+      "headword": "shibboleth",
+      "ornagai_position": 20552
+    },
+    {
+      "headword": "shield",
+      "ornagai_position": 20553
+    },
+    {
+      "headword": "shielded",
+      "ornagai_position": 20554
+    },
+    {
+      "headword": "shielding",
+      "ornagai_position": 20555
+    },
+    {
+      "headword": "shields",
+      "ornagai_position": 20556
+    },
+    {
+      "headword": "shifted",
+      "ornagai_position": 20558
+    },
+    {
+      "headword": "shifting",
+      "ornagai_position": 20559
+    },
+    {
+      "headword": "shiftless",
+      "ornagai_position": 20560
+    },
+    {
+      "headword": "shifts",
+      "ornagai_position": 20561
+    },
+    {
+      "headword": "shifty",
+      "ornagai_position": 20562
+    },
+    {
+      "headword": "shikra",
+      "ornagai_position": 20563
+    },
+    {
+      "headword": "shilling",
+      "ornagai_position": 20564
+    },
+    {
+      "headword": "shilly-shally",
+      "ornagai_position": 20565
+    },
+    {
+      "headword": "shim",
+      "ornagai_position": 20566
+    },
+    {
+      "headword": "shimmer",
+      "ornagai_position": 20567
+    },
+    {
+      "headword": "shin",
+      "ornagai_position": 20568
+    },
+    {
+      "headword": "shindig",
+      "ornagai_position": 20569
+    },
+    {
+      "headword": "shindy",
+      "ornagai_position": 20570
+    },
+    {
+      "headword": "shingle",
+      "ornagai_position": 20572
+    },
+    {
+      "headword": "shingles",
+      "ornagai_position": 20573
+    },
+    {
+      "headword": "shiny",
+      "ornagai_position": 20574
+    },
+    {
+      "headword": "shipboard",
+      "ornagai_position": 20576
+    },
+    {
+      "headword": "shipment",
+      "ornagai_position": 20577
+    },
+    {
+      "headword": "ships",
+      "ornagai_position": 20578
+    },
+    {
+      "headword": "shipwright",
+      "ornagai_position": 20579
+    },
+    {
+      "headword": "shipwrights",
+      "ornagai_position": 20580
+    },
+    {
+      "headword": "shirts",
+      "ornagai_position": 20582
+    },
+    {
+      "headword": "shit",
+      "ornagai_position": 20583
+    },
+    {
+      "headword": "shoal",
+      "ornagai_position": 20584
+    },
+    {
+      "headword": "shoals",
+      "ornagai_position": 20585
+    },
+    {
+      "headword": "shocked",
+      "ornagai_position": 20587
+    },
+    {
+      "headword": "shocking",
+      "ornagai_position": 20588
+    },
+    {
+      "headword": "shocks",
+      "ornagai_position": 20589
+    },
+    {
+      "headword": "shoe store",
+      "ornagai_position": 20591
+    },
+    {
+      "headword": "shoes",
+      "ornagai_position": 20592
+    },
+    {
+      "headword": "shook",
+      "ornagai_position": 20593
+    },
+    {
+      "headword": "shooting",
+      "ornagai_position": 20595
+    },
+    {
+      "headword": "shooting star",
+      "ornagai_position": 20596
+    },
+    {
+      "headword": "shootings",
+      "ornagai_position": 20597
+    },
+    {
+      "headword": "shoots",
+      "ornagai_position": 20598
+    },
+    {
+      "headword": "shop owner",
+      "ornagai_position": 20600
+    },
+    {
+      "headword": "shopped",
+      "ornagai_position": 20601
+    },
+    {
+      "headword": "shopping",
+      "ornagai_position": 20602
+    },
+    {
+      "headword": "shops",
+      "ornagai_position": 20603
+    },
+    {
+      "headword": "shores",
+      "ornagai_position": 20605
+    },
+    {
+      "headword": "short story",
+      "ornagai_position": 20607
+    },
+    {
+      "headword": "shorter",
+      "ornagai_position": 20608
+    },
+    {
+      "headword": "shortest",
+      "ornagai_position": 20609
+    },
+    {
+      "headword": "shortly",
+      "ornagai_position": 20610
+    },
+    {
+      "headword": "shot put",
+      "ornagai_position": 20612
+    },
+    {
+      "headword": "shots",
+      "ornagai_position": 20613
+    },
+    {
+      "headword": "shoulder blade",
+      "ornagai_position": 20616
+    },
+    {
+      "headword": "shouted",
+      "ornagai_position": 20618
+    },
+    {
+      "headword": "shouting",
+      "ornagai_position": 20619
+    },
+    {
+      "headword": "shouts",
+      "ornagai_position": 20620
+    },
+    {
+      "headword": "showcase",
+      "ornagai_position": 20622
+    },
+    {
+      "headword": "showdown",
+      "ornagai_position": 20623
+    },
+    {
+      "headword": "showed",
+      "ornagai_position": 20624
+    },
+    {
+      "headword": "showerproof",
+      "ornagai_position": 20626
+    },
+    {
+      "headword": "showers",
+      "ornagai_position": 20627
+    },
+    {
+      "headword": "showing",
+      "ornagai_position": 20628
+    },
+    {
+      "headword": "showjumping",
+      "ornagai_position": 20629
+    },
+    {
+      "headword": "showman",
+      "ornagai_position": 20630
+    },
+    {
+      "headword": "shown",
+      "ornagai_position": 20631
+    },
+    {
+      "headword": "showroom",
+      "ornagai_position": 20632
+    },
+    {
+      "headword": "shows",
+      "ornagai_position": 20633
+    },
+    {
+      "headword": "shrapnel",
+      "ornagai_position": 20634
+    },
+    {
+      "headword": "shred",
+      "ornagai_position": 20635
+    },
+    {
+      "headword": "shrew",
+      "ornagai_position": 20636
+    },
+    {
+      "headword": "shrewd",
+      "ornagai_position": 20637
+    },
+    {
+      "headword": "shrews",
+      "ornagai_position": 20638
+    },
+    {
+      "headword": "shriek",
+      "ornagai_position": 20639
+    },
+    {
+      "headword": "shrill",
+      "ornagai_position": 20640
+    },
+    {
+      "headword": "shrimp",
+      "ornagai_position": 20641
+    },
+    {
+      "headword": "shrimps",
+      "ornagai_position": 20642
+    },
+    {
+      "headword": "shrine",
+      "ornagai_position": 20643
+    },
+    {
+      "headword": "shrink",
+      "ornagai_position": 20644
+    },
+    {
+      "headword": "shrivel",
+      "ornagai_position": 20645
+    },
+    {
+      "headword": "shroud",
+      "ornagai_position": 20646
+    },
+    {
+      "headword": "Shrove Tuesday",
+      "ornagai_position": 20647
+    },
+    {
+      "headword": "shrub",
+      "ornagai_position": 20648
+    },
+    {
+      "headword": "shrug",
+      "ornagai_position": 20649
+    },
+    {
+      "headword": "shuck",
+      "ornagai_position": 20650
+    },
+    {
+      "headword": "shudder",
+      "ornagai_position": 20651
+    },
+    {
+      "headword": "shuffle",
+      "ornagai_position": 20652
+    },
+    {
+      "headword": "shun",
+      "ornagai_position": 20653
+    },
+    {
+      "headword": "shunt",
+      "ornagai_position": 20654
+    },
+    {
+      "headword": "shush",
+      "ornagai_position": 20655
+    },
+    {
+      "headword": "shuts",
+      "ornagai_position": 20657
+    },
+    {
+      "headword": "shutter",
+      "ornagai_position": 20658
+    },
+    {
+      "headword": "shutting",
+      "ornagai_position": 20659
+    },
+    {
+      "headword": "shuttle",
+      "ornagai_position": 20660
+    },
+    {
+      "headword": "shuttlecock",
+      "ornagai_position": 20661
+    },
+    {
+      "headword": "shuttles",
+      "ornagai_position": 20662
+    },
+    {
+      "headword": "shy",
+      "ornagai_position": 20663
+    },
+    {
+      "headword": "shyer",
+      "ornagai_position": 20664
+    },
+    {
+      "headword": "shyest",
+      "ornagai_position": 20665
+    },
+    {
+      "headword": "shyster",
+      "ornagai_position": 20666
+    },
+    {
+      "headword": "SI",
+      "ornagai_position": 20667
+    },
+    {
+      "headword": "Siamese",
+      "ornagai_position": 20668
+    },
+    {
+      "headword": "sibilant",
+      "ornagai_position": 20669
+    },
+    {
+      "headword": "sibling",
+      "ornagai_position": 20670
+    },
+    {
+      "headword": "sic",
+      "ornagai_position": 20671
+    },
+    {
+      "headword": "sickbay",
+      "ornagai_position": 20673
+    },
+    {
+      "headword": "sickbed",
+      "ornagai_position": 20674
+    },
+    {
+      "headword": "sicken",
+      "ornagai_position": 20675
+    },
+    {
+      "headword": "sicker",
+      "ornagai_position": 20676
+    },
+    {
+      "headword": "sickest",
+      "ornagai_position": 20677
+    },
+    {
+      "headword": "sickle",
+      "ornagai_position": 20678
+    },
+    {
+      "headword": "sickly",
+      "ornagai_position": 20679
+    },
+    {
+      "headword": "sickness",
+      "ornagai_position": 20680
+    },
+    {
+      "headword": "sickroom",
+      "ornagai_position": 20681
+    },
+    {
+      "headword": "side dishes",
+      "ornagai_position": 20683
+    },
+    {
+      "headword": "sideboard",
+      "ornagai_position": 20684
+    },
+    {
+      "headword": "sidekick",
+      "ornagai_position": 20685
+    },
+    {
+      "headword": "sidelight",
+      "ornagai_position": 20686
+    },
+    {
+      "headword": "sideline",
+      "ornagai_position": 20687
+    },
+    {
+      "headword": "sides",
+      "ornagai_position": 20688
+    },
+    {
+      "headword": "sideways",
+      "ornagai_position": 20689
+    },
+    {
+      "headword": "siege",
+      "ornagai_position": 20690
+    },
+    {
+      "headword": "sieges",
+      "ornagai_position": 20691
+    },
+    {
+      "headword": "sights",
+      "ornagai_position": 20693
+    },
+    {
+      "headword": "signaled",
+      "ornagai_position": 20696
+    },
+    {
+      "headword": "signals",
+      "ornagai_position": 20697
+    },
+    {
+      "headword": "signature",
+      "ornagai_position": 20698
+    },
+    {
+      "headword": "signatures",
+      "ornagai_position": 20699
+    },
+    {
+      "headword": "signed",
+      "ornagai_position": 20700
+    },
+    {
+      "headword": "signing",
+      "ornagai_position": 20704
+    },
+    {
+      "headword": "signs",
+      "ornagai_position": 20705
+    },
+    {
+      "headword": "silences",
+      "ornagai_position": 20707
+    },
+    {
+      "headword": "silenter",
+      "ornagai_position": 20709
+    },
+    {
+      "headword": "silentest",
+      "ornagai_position": 20710
+    },
+    {
+      "headword": "silk",
+      "ornagai_position": 20711
+    },
+    {
+      "headword": "silks",
+      "ornagai_position": 20712
+    },
+    {
+      "headword": "sillier",
+      "ornagai_position": 20713
+    },
+    {
+      "headword": "silliest",
+      "ornagai_position": 20714
+    },
+    {
+      "headword": "silo",
+      "ornagai_position": 20716
+    },
+    {
+      "headword": "silos",
+      "ornagai_position": 20717
+    },
+    {
+      "headword": "silt",
+      "ornagai_position": 20718
+    },
+    {
+      "headword": "silts",
+      "ornagai_position": 20719
+    },
+    {
+      "headword": "silvers",
+      "ornagai_position": 20721
+    },
+    {
+      "headword": "simpler",
+      "ornagai_position": 20725
+    },
+    {
+      "headword": "simplest",
+      "ornagai_position": 20726
+    },
+    {
+      "headword": "sincere",
+      "ornagai_position": 20729
+    },
+    {
+      "headword": "sincerely",
+      "ornagai_position": 20730
+    },
+    {
+      "headword": "sincerer",
+      "ornagai_position": 20731
+    },
+    {
+      "headword": "sincerest",
+      "ornagai_position": 20732
+    },
+    {
+      "headword": "sine",
+      "ornagai_position": 20733
+    },
+    {
+      "headword": "sine die",
+      "ornagai_position": 20734
+    },
+    {
+      "headword": "sinecure",
+      "ornagai_position": 20735
+    },
+    {
+      "headword": "sinew",
+      "ornagai_position": 20736
+    },
+    {
+      "headword": "singe",
+      "ornagai_position": 20738
+    },
+    {
+      "headword": "singers",
+      "ornagai_position": 20740
+    },
+    {
+      "headword": "singing",
+      "ornagai_position": 20741
+    },
+    {
+      "headword": "single room",
+      "ornagai_position": 20743
+    },
+    {
+      "headword": "singlet",
+      "ornagai_position": 20744
+    },
+    {
+      "headword": "sings",
+      "ornagai_position": 20745
+    },
+    {
+      "headword": "singsong",
+      "ornagai_position": 20746
+    },
+    {
+      "headword": "singular",
+      "ornagai_position": 20747
+    },
+    {
+      "headword": "sinister",
+      "ornagai_position": 20748
+    },
+    {
+      "headword": "sinker",
+      "ornagai_position": 20750
+    },
+    {
+      "headword": "sinking",
+      "ornagai_position": 20751
+    },
+    {
+      "headword": "sinks",
+      "ornagai_position": 20752
+    },
+    {
+      "headword": "sinner",
+      "ornagai_position": 20753
+    },
+    {
+      "headword": "Sino-",
+      "ornagai_position": 20754
+    },
+    {
+      "headword": "sinuous",
+      "ornagai_position": 20755
+    },
+    {
+      "headword": "sinus",
+      "ornagai_position": 20756
+    },
+    {
+      "headword": "sip",
+      "ornagai_position": 20757
+    },
+    {
+      "headword": "siphon",
+      "ornagai_position": 20758
+    },
+    {
+      "headword": "sire",
+      "ornagai_position": 20760
+    },
+    {
+      "headword": "siren",
+      "ornagai_position": 20761
+    },
+    {
+      "headword": "sirloin",
+      "ornagai_position": 20762
+    },
+    {
+      "headword": "sirocco",
+      "ornagai_position": 20763
+    },
+    {
+      "headword": "sisal",
+      "ornagai_position": 20764
+    },
+    {
+      "headword": "sissy",
+      "ornagai_position": 20765
+    },
+    {
+      "headword": "sister-in-law",
+      "ornagai_position": 20767
+    },
+    {
+      "headword": "sisters",
+      "ornagai_position": 20768
+    },
+    {
+      "headword": "sitar",
+      "ornagai_position": 20770
+    },
+    {
+      "headword": "sites",
+      "ornagai_position": 20772
+    },
+    {
+      "headword": "sits",
+      "ornagai_position": 20773
+    },
+    {
+      "headword": "sitting",
+      "ornagai_position": 20774
+    },
+    {
+      "headword": "situations",
+      "ornagai_position": 20777
+    },
+    {
+      "headword": "six",
+      "ornagai_position": 20778
+    },
+    {
+      "headword": "sixes",
+      "ornagai_position": 20779
+    },
+    {
+      "headword": "sixpence",
+      "ornagai_position": 20780
+    },
+    {
+      "headword": "sixteen",
+      "ornagai_position": 20781
+    },
+    {
+      "headword": "sixteens",
+      "ornagai_position": 20782
+    },
+    {
+      "headword": "sixteenth",
+      "ornagai_position": 20783
+    },
+    {
+      "headword": "sixteenths",
+      "ornagai_position": 20784
+    },
+    {
+      "headword": "sixth",
+      "ornagai_position": 20785
+    },
+    {
+      "headword": "sixths",
+      "ornagai_position": 20786
+    },
+    {
+      "headword": "sixties",
+      "ornagai_position": 20787
+    },
+    {
+      "headword": "sixtieth",
+      "ornagai_position": 20788
+    },
+    {
+      "headword": "sixtieths",
+      "ornagai_position": 20789
+    },
+    {
+      "headword": "sixty",
+      "ornagai_position": 20790
+    },
+    {
+      "headword": "sizzle",
+      "ornagai_position": 20792
+    },
+    {
+      "headword": "skate",
+      "ornagai_position": 20793
+    },
+    {
+      "headword": "skateboard",
+      "ornagai_position": 20794
+    },
+    {
+      "headword": "skedaddle",
+      "ornagai_position": 20795
+    },
+    {
+      "headword": "skein",
+      "ornagai_position": 20796
+    },
+    {
+      "headword": "skeletal",
+      "ornagai_position": 20797
+    },
+    {
+      "headword": "skeleton",
+      "ornagai_position": 20798
+    },
+    {
+      "headword": "sketch",
+      "ornagai_position": 20799
+    },
+    {
+      "headword": "sketched",
+      "ornagai_position": 20800
+    },
+    {
+      "headword": "sketches",
+      "ornagai_position": 20801
+    },
+    {
+      "headword": "sketching",
+      "ornagai_position": 20802
+    },
+    {
+      "headword": "skew",
+      "ornagai_position": 20803
+    },
+    {
+      "headword": "skewbald",
+      "ornagai_position": 20804
+    },
+    {
+      "headword": "skewer",
+      "ornagai_position": 20805
+    },
+    {
+      "headword": "skid",
+      "ornagai_position": 20807
+    },
+    {
+      "headword": "skies",
+      "ornagai_position": 20808
+    },
+    {
+      "headword": "skilful",
+      "ornagai_position": 20809
+    },
+    {
+      "headword": "skilfully",
+      "ornagai_position": 20810
+    },
+    {
+      "headword": "skilled",
+      "ornagai_position": 20812
+    },
+    {
+      "headword": "skills",
+      "ornagai_position": 20813
+    },
+    {
+      "headword": "skins",
+      "ornagai_position": 20815
+    },
+    {
+      "headword": "skirts",
+      "ornagai_position": 20817
+    },
+    {
+      "headword": "skull",
+      "ornagai_position": 20818
+    },
+    {
+      "headword": "skulls",
+      "ornagai_position": 20819
+    },
+    {
+      "headword": "skylark",
+      "ornagai_position": 20821
+    },
+    {
+      "headword": "skylarks",
+      "ornagai_position": 20822
+    },
+    {
+      "headword": "skyline",
+      "ornagai_position": 20823
+    },
+    {
+      "headword": "skyscraper",
+      "ornagai_position": 20824
+    },
+    {
+      "headword": "skyward",
+      "ornagai_position": 20825
+    },
+    {
+      "headword": "slacks",
+      "ornagai_position": 20826
+    },
+    {
+      "headword": "slag",
+      "ornagai_position": 20827
+    },
+    {
+      "headword": "slang",
+      "ornagai_position": 20828
+    },
+    {
+      "headword": "slash",
+      "ornagai_position": 20829
+    },
+    {
+      "headword": "sled",
+      "ornagai_position": 20830
+    },
+    {
+      "headword": "sledge",
+      "ornagai_position": 20831
+    },
+    {
+      "headword": "sleds",
+      "ornagai_position": 20832
+    },
+    {
+      "headword": "sleek",
+      "ornagai_position": 20833
+    },
+    {
+      "headword": "sleeper",
+      "ornagai_position": 20835
+    },
+    {
+      "headword": "sleeping",
+      "ornagai_position": 20836
+    },
+    {
+      "headword": "sleeps",
+      "ornagai_position": 20837
+    },
+    {
+      "headword": "sleepwalk",
+      "ornagai_position": 20838
+    },
+    {
+      "headword": "sleepy",
+      "ornagai_position": 20839
+    },
+    {
+      "headword": "sleet",
+      "ornagai_position": 20840
+    },
+    {
+      "headword": "sleeve",
+      "ornagai_position": 20841
+    },
+    {
+      "headword": "sleeves",
+      "ornagai_position": 20842
+    },
+    {
+      "headword": "sleigh",
+      "ornagai_position": 20843
+    },
+    {
+      "headword": "sleight",
+      "ornagai_position": 20844
+    },
+    {
+      "headword": "slender",
+      "ornagai_position": 20845
+    },
+    {
+      "headword": "slept",
+      "ornagai_position": 20846
+    },
+    {
+      "headword": "sleuth",
+      "ornagai_position": 20847
+    },
+    {
+      "headword": "slew",
+      "ornagai_position": 20848
+    },
+    {
+      "headword": "sliced",
+      "ornagai_position": 20850
+    },
+    {
+      "headword": "slices",
+      "ornagai_position": 20851
+    },
+    {
+      "headword": "slicing",
+      "ornagai_position": 20852
+    },
+    {
+      "headword": "slick",
+      "ornagai_position": 20853
+    },
+    {
+      "headword": "slid",
+      "ornagai_position": 20854
+    },
+    {
+      "headword": "slides",
+      "ornagai_position": 20856
+    },
+    {
+      "headword": "sliding",
+      "ornagai_position": 20857
+    },
+    {
+      "headword": "slighter",
+      "ornagai_position": 20859
+    },
+    {
+      "headword": "slightest",
+      "ornagai_position": 20860
+    },
+    {
+      "headword": "slim",
+      "ornagai_position": 20862
+    },
+    {
+      "headword": "slime",
+      "ornagai_position": 20863
+    },
+    {
+      "headword": "slimline",
+      "ornagai_position": 20864
+    },
+    {
+      "headword": "sling",
+      "ornagai_position": 20865
+    },
+    {
+      "headword": "slink",
+      "ornagai_position": 20866
+    },
+    {
+      "headword": "slippage",
+      "ornagai_position": 20868
+    },
+    {
+      "headword": "slipper",
+      "ornagai_position": 20869
+    },
+    {
+      "headword": "slipper orchid",
+      "ornagai_position": 20870
+    },
+    {
+      "headword": "slippers",
+      "ornagai_position": 20871
+    },
+    {
+      "headword": "slippery",
+      "ornagai_position": 20872
+    },
+    {
+      "headword": "slips",
+      "ornagai_position": 20873
+    },
+    {
+      "headword": "slipshod",
+      "ornagai_position": 20874
+    },
+    {
+      "headword": "slipway",
+      "ornagai_position": 20875
+    },
+    {
+      "headword": "slit",
+      "ornagai_position": 20876
+    },
+    {
+      "headword": "slither",
+      "ornagai_position": 20877
+    },
+    {
+      "headword": "sliver",
+      "ornagai_position": 20878
+    },
+    {
+      "headword": "slob",
+      "ornagai_position": 20879
+    },
+    {
+      "headword": "slobber",
+      "ornagai_position": 20880
+    },
+    {
+      "headword": "sloe",
+      "ornagai_position": 20881
+    },
+    {
+      "headword": "slog",
+      "ornagai_position": 20882
+    },
+    {
+      "headword": "slogan",
+      "ornagai_position": 20883
+    },
+    {
+      "headword": "sloop",
+      "ornagai_position": 20884
+    },
+    {
+      "headword": "slop",
+      "ornagai_position": 20885
+    },
+    {
+      "headword": "sloppy",
+      "ornagai_position": 20887
+    },
+    {
+      "headword": "slosh",
+      "ornagai_position": 20888
+    },
+    {
+      "headword": "slot",
+      "ornagai_position": 20889
+    },
+    {
+      "headword": "sloth",
+      "ornagai_position": 20890
+    },
+    {
+      "headword": "slouch",
+      "ornagai_position": 20891
+    },
+    {
+      "headword": "slough",
+      "ornagai_position": 20892
+    },
+    {
+      "headword": "slovenly",
+      "ornagai_position": 20893
+    },
+    {
+      "headword": "slowcoach",
+      "ornagai_position": 20895
+    },
+    {
+      "headword": "slowpoke",
+      "ornagai_position": 20896
+    },
+    {
+      "headword": "slug",
+      "ornagai_position": 20897
+    },
+    {
+      "headword": "slugs",
+      "ornagai_position": 20898
+    },
+    {
+      "headword": "slut",
+      "ornagai_position": 20899
+    },
+    {
+      "headword": "sluttish",
+      "ornagai_position": 20900
+    },
+    {
+      "headword": "sly",
+      "ornagai_position": 20901
+    },
+    {
+      "headword": "small beer",
+      "ornagai_position": 20902
+    },
+    {
+      "headword": "smash",
+      "ornagai_position": 20904
+    },
+    {
+      "headword": "smooch",
+      "ornagai_position": 20906
+    },
+    {
+      "headword": "smuggle",
+      "ornagai_position": 20907
+    },
+    {
+      "headword": "snail",
+      "ornagai_position": 20908
+    },
+    {
+      "headword": "snails",
+      "ornagai_position": 20909
+    },
+    {
+      "headword": "snake",
+      "ornagai_position": 20910
+    },
+    {
+      "headword": "snakes",
+      "ornagai_position": 20911
+    },
+    {
+      "headword": "snapdragon",
+      "ornagai_position": 20912
+    },
+    {
+      "headword": "snare",
+      "ornagai_position": 20913
+    },
+    {
+      "headword": "snarl",
+      "ornagai_position": 20914
+    },
+    {
+      "headword": "snatch",
+      "ornagai_position": 20915
+    },
+    {
+      "headword": "snazzy",
+      "ornagai_position": 20916
+    },
+    {
+      "headword": "sneak",
+      "ornagai_position": 20917
+    },
+    {
+      "headword": "sneaker",
+      "ornagai_position": 20918
+    },
+    {
+      "headword": "sneakers",
+      "ornagai_position": 20919
+    },
+    {
+      "headword": "sneer",
+      "ornagai_position": 20920
+    },
+    {
+      "headword": "sneeze",
+      "ornagai_position": 20921
+    },
+    {
+      "headword": "snicker",
+      "ornagai_position": 20922
+    },
+    {
+      "headword": "snide",
+      "ornagai_position": 20923
+    },
+    {
+      "headword": "sniff",
+      "ornagai_position": 20924
+    },
+    {
+      "headword": "sniffle",
+      "ornagai_position": 20925
+    },
+    {
+      "headword": "sniffy",
+      "ornagai_position": 20926
+    },
+    {
+      "headword": "snifter",
+      "ornagai_position": 20927
+    },
+    {
+      "headword": "snigger",
+      "ornagai_position": 20928
+    },
+    {
+      "headword": "snip",
+      "ornagai_position": 20929
+    },
+    {
+      "headword": "snipe",
+      "ornagai_position": 20930
+    },
+    {
+      "headword": "snippet",
+      "ornagai_position": 20931
+    },
+    {
+      "headword": "snivel",
+      "ornagai_position": 20932
+    },
+    {
+      "headword": "snob",
+      "ornagai_position": 20933
+    },
+    {
+      "headword": "snog",
+      "ornagai_position": 20934
+    },
+    {
+      "headword": "snooker",
+      "ornagai_position": 20935
+    },
+    {
+      "headword": "snoop",
+      "ornagai_position": 20936
+    },
+    {
+      "headword": "snooty",
+      "ornagai_position": 20937
+    },
+    {
+      "headword": "snooze",
+      "ornagai_position": 20938
+    },
+    {
+      "headword": "snore",
+      "ornagai_position": 20939
+    },
+    {
+      "headword": "snorer",
+      "ornagai_position": 20940
+    },
+    {
+      "headword": "snoring",
+      "ornagai_position": 20941
+    },
+    {
+      "headword": "snorkel",
+      "ornagai_position": 20942
+    },
+    {
+      "headword": "snort",
+      "ornagai_position": 20943
+    },
+    {
+      "headword": "snot",
+      "ornagai_position": 20944
+    },
+    {
+      "headword": "snout",
+      "ornagai_position": 20945
+    },
+    {
+      "headword": "snowball",
+      "ornagai_position": 20947
+    },
+    {
+      "headword": "snowblower",
+      "ornagai_position": 20948
+    },
+    {
+      "headword": "snowbound",
+      "ornagai_position": 20949
+    },
+    {
+      "headword": "snowcapped",
+      "ornagai_position": 20950
+    },
+    {
+      "headword": "snowdrift",
+      "ornagai_position": 20951
+    },
+    {
+      "headword": "snowdrop",
+      "ornagai_position": 20952
+    },
+    {
+      "headword": "snowfall",
+      "ornagai_position": 20953
+    },
+    {
+      "headword": "snowfield",
+      "ornagai_position": 20954
+    },
+    {
+      "headword": "snowflake",
+      "ornagai_position": 20955
+    },
+    {
+      "headword": "snowline",
+      "ornagai_position": 20956
+    },
+    {
+      "headword": "snowplough",
+      "ornagai_position": 20957
+    },
+    {
+      "headword": "snows",
+      "ornagai_position": 20958
+    },
+    {
+      "headword": "snowshoe",
+      "ornagai_position": 20959
+    },
+    {
+      "headword": "snowstorm",
+      "ornagai_position": 20960
+    },
+    {
+      "headword": "snowstorms",
+      "ornagai_position": 20961
+    },
+    {
+      "headword": "SNP",
+      "ornagai_position": 20962
+    },
+    {
+      "headword": "snub",
+      "ornagai_position": 20963
+    },
+    {
+      "headword": "snuff",
+      "ornagai_position": 20964
+    },
+    {
+      "headword": "snuffbox",
+      "ornagai_position": 20965
+    },
+    {
+      "headword": "snuffle",
+      "ornagai_position": 20966
+    },
+    {
+      "headword": "snug",
+      "ornagai_position": 20967
+    },
+    {
+      "headword": "so long",
+      "ornagai_position": 20968
+    },
+    {
+      "headword": "soap",
+      "ornagai_position": 20969
+    },
+    {
+      "headword": "soaps",
+      "ornagai_position": 20970
+    },
+    {
+      "headword": "soccer",
+      "ornagai_position": 20971
+    },
+    {
+      "headword": "sock",
+      "ornagai_position": 20972
+    },
+    {
+      "headword": "socks",
+      "ornagai_position": 20973
+    },
+    {
+      "headword": "soda",
+      "ornagai_position": 20974
+    },
+    {
+      "headword": "soda water",
+      "ornagai_position": 20975
+    },
+    {
+      "headword": "sodas",
+      "ornagai_position": 20976
+    },
+    {
+      "headword": "sofa",
+      "ornagai_position": 20977
+    },
+    {
+      "headword": "sofas",
+      "ornagai_position": 20978
+    },
+    {
+      "headword": "solar eclipse",
+      "ornagai_position": 20979
+    },
+    {
+      "headword": "solar energy",
+      "ornagai_position": 20980
+    },
+    {
+      "headword": "solar halo",
+      "ornagai_position": 20981
+    },
+    {
+      "headword": "sold",
+      "ornagai_position": 20982
+    },
+    {
+      "headword": "soldiers",
+      "ornagai_position": 20984
+    },
+    {
+      "headword": "sole",
+      "ornagai_position": 20985
+    },
+    {
+      "headword": "soles",
+      "ornagai_position": 20986
+    },
+    {
+      "headword": "solicitor",
+      "ornagai_position": 20987
+    },
+    {
+      "headword": "solicitors",
+      "ornagai_position": 20988
+    },
+    {
+      "headword": "soliloquy",
+      "ornagai_position": 20989
+    },
+    {
+      "headword": "solipsism",
+      "ornagai_position": 20990
+    },
+    {
+      "headword": "solitaire",
+      "ornagai_position": 20991
+    },
+    {
+      "headword": "solitary",
+      "ornagai_position": 20992
+    },
+    {
+      "headword": "solitude",
+      "ornagai_position": 20993
+    },
+    {
+      "headword": "solo",
+      "ornagai_position": 20994
+    },
+    {
+      "headword": "solstice",
+      "ornagai_position": 20995
+    },
+    {
+      "headword": "soluble",
+      "ornagai_position": 20996
+    },
+    {
+      "headword": "solvent",
+      "ornagai_position": 20999
+    },
+    {
+      "headword": "sombre",
+      "ornagai_position": 21000
+    },
+    {
+      "headword": "sombrero",
+      "ornagai_position": 21001
+    },
+    {
+      "headword": "someday",
+      "ornagai_position": 21004
+    },
+    {
+      "headword": "somersault",
+      "ornagai_position": 21007
+    },
+    {
+      "headword": "sometime",
+      "ornagai_position": 21009
+    },
+    {
+      "headword": "somnambulism",
+      "ornagai_position": 21013
+    },
+    {
+      "headword": "somnolent",
+      "ornagai_position": 21014
+    },
+    {
+      "headword": "sonar",
+      "ornagai_position": 21016
+    },
+    {
+      "headword": "sonata",
+      "ornagai_position": 21017
+    },
+    {
+      "headword": "songbird",
+      "ornagai_position": 21019
+    },
+    {
+      "headword": "songbook",
+      "ornagai_position": 21020
+    },
+    {
+      "headword": "songs",
+      "ornagai_position": 21021
+    },
+    {
+      "headword": "songstress",
+      "ornagai_position": 21022
+    },
+    {
+      "headword": "songwriter",
+      "ornagai_position": 21023
+    },
+    {
+      "headword": "sonic",
+      "ornagai_position": 21024
+    },
+    {
+      "headword": "sonnet",
+      "ornagai_position": 21025
+    },
+    {
+      "headword": "sonnets",
+      "ornagai_position": 21026
+    },
+    {
+      "headword": "sonny",
+      "ornagai_position": 21027
+    },
+    {
+      "headword": "sonorous",
+      "ornagai_position": 21028
+    },
+    {
+      "headword": "sons",
+      "ornagai_position": 21029
+    },
+    {
+      "headword": "soot",
+      "ornagai_position": 21031
+    },
+    {
+      "headword": "soothe",
+      "ornagai_position": 21032
+    },
+    {
+      "headword": "soothsayer",
+      "ornagai_position": 21033
+    },
+    {
+      "headword": "sop",
+      "ornagai_position": 21034
+    },
+    {
+      "headword": "sophisticated",
+      "ornagai_position": 21035
+    },
+    {
+      "headword": "sophistry",
+      "ornagai_position": 21036
+    },
+    {
+      "headword": "sophomore",
+      "ornagai_position": 21037
+    },
+    {
+      "headword": "soporific",
+      "ornagai_position": 21038
+    },
+    {
+      "headword": "soppy",
+      "ornagai_position": 21039
+    },
+    {
+      "headword": "soprano",
+      "ornagai_position": 21040
+    },
+    {
+      "headword": "sorbet",
+      "ornagai_position": 21041
+    },
+    {
+      "headword": "sorcerer",
+      "ornagai_position": 21042
+    },
+    {
+      "headword": "sordid",
+      "ornagai_position": 21043
+    },
+    {
+      "headword": "sore",
+      "ornagai_position": 21044
+    },
+    {
+      "headword": "sore throat",
+      "ornagai_position": 21045
+    },
+    {
+      "headword": "sorer",
+      "ornagai_position": 21046
+    },
+    {
+      "headword": "sorest",
+      "ornagai_position": 21047
+    },
+    {
+      "headword": "sorghum",
+      "ornagai_position": 21048
+    },
+    {
+      "headword": "sorted",
+      "ornagai_position": 21051
+    },
+    {
+      "headword": "sorting",
+      "ornagai_position": 21052
+    },
+    {
+      "headword": "sorts",
+      "ornagai_position": 21053
+    },
+    {
+      "headword": "sought",
+      "ornagai_position": 21054
+    },
+    {
+      "headword": "souls",
+      "ornagai_position": 21056
+    },
+    {
+      "headword": "sounded",
+      "ornagai_position": 21058
+    },
+    {
+      "headword": "sounding",
+      "ornagai_position": 21059
+    },
+    {
+      "headword": "sounds",
+      "ornagai_position": 21060
+    },
+    {
+      "headword": "soup",
+      "ornagai_position": 21061
+    },
+    {
+      "headword": "soups",
+      "ornagai_position": 21062
+    },
+    {
+      "headword": "sour",
+      "ornagai_position": 21063
+    },
+    {
+      "headword": "sources",
+      "ornagai_position": 21065
+    },
+    {
+      "headword": "sourer",
+      "ornagai_position": 21066
+    },
+    {
+      "headword": "sourest",
+      "ornagai_position": 21067
+    },
+    {
+      "headword": "soya beans",
+      "ornagai_position": 21070
+    },
+    {
+      "headword": "soybeans",
+      "ornagai_position": 21071
+    },
+    {
+      "headword": "space ship",
+      "ornagai_position": 21073
+    },
+    {
+      "headword": "space station",
+      "ornagai_position": 21074
+    },
+    {
+      "headword": "spaces",
+      "ornagai_position": 21075
+    },
+    {
+      "headword": "spade",
+      "ornagai_position": 21076
+    },
+    {
+      "headword": "spades",
+      "ornagai_position": 21077
+    },
+    {
+      "headword": "sparer",
+      "ornagai_position": 21079
+    },
+    {
+      "headword": "spares",
+      "ornagai_position": 21080
+    },
+    {
+      "headword": "sparest",
+      "ornagai_position": 21081
+    },
+    {
+      "headword": "sparkling",
+      "ornagai_position": 21082
+    },
+    {
+      "headword": "sparrow",
+      "ornagai_position": 21083
+    },
+    {
+      "headword": "sparrows",
+      "ornagai_position": 21084
+    },
+    {
+      "headword": "sparse",
+      "ornagai_position": 21085
+    },
+    {
+      "headword": "spartan",
+      "ornagai_position": 21086
+    },
+    {
+      "headword": "spasm",
+      "ornagai_position": 21087
+    },
+    {
+      "headword": "spasmodic",
+      "ornagai_position": 21088
+    },
+    {
+      "headword": "spastic",
+      "ornagai_position": 21089
+    },
+    {
+      "headword": "spat",
+      "ornagai_position": 21090
+    },
+    {
+      "headword": "spate",
+      "ornagai_position": 21091
+    },
+    {
+      "headword": "spatial",
+      "ornagai_position": 21092
+    },
+    {
+      "headword": "spatter",
+      "ornagai_position": 21093
+    },
+    {
+      "headword": "spatula",
+      "ornagai_position": 21094
+    },
+    {
+      "headword": "spawn",
+      "ornagai_position": 21095
+    },
+    {
+      "headword": "spay",
+      "ornagai_position": 21096
+    },
+    {
+      "headword": "speakeasy",
+      "ornagai_position": 21098
+    },
+    {
+      "headword": "speakerphone",
+      "ornagai_position": 21100
+    },
+    {
+      "headword": "speakers",
+      "ornagai_position": 21101
+    },
+    {
+      "headword": "speaking",
+      "ornagai_position": 21102
+    },
+    {
+      "headword": "speaks",
+      "ornagai_position": 21103
+    },
+    {
+      "headword": "spear",
+      "ornagai_position": 21104
+    },
+    {
+      "headword": "spearhead",
+      "ornagai_position": 21105
+    },
+    {
+      "headword": "spearmint",
+      "ornagai_position": 21106
+    },
+    {
+      "headword": "spec",
+      "ornagai_position": 21107
+    },
+    {
+      "headword": "specialer",
+      "ornagai_position": 21109
+    },
+    {
+      "headword": "specialism",
+      "ornagai_position": 21110
+    },
+    {
+      "headword": "specialists",
+      "ornagai_position": 21112
+    },
+    {
+      "headword": "speciality",
+      "ornagai_position": 21113
+    },
+    {
+      "headword": "specialized",
+      "ornagai_position": 21115
+    },
+    {
+      "headword": "specially",
+      "ornagai_position": 21116
+    },
+    {
+      "headword": "specification",
+      "ornagai_position": 21120
+    },
+    {
+      "headword": "specifications",
+      "ornagai_position": 21121
+    },
+    {
+      "headword": "specified",
+      "ornagai_position": 21122
+    },
+    {
+      "headword": "specifies",
+      "ornagai_position": 21123
+    },
+    {
+      "headword": "specifying",
+      "ornagai_position": 21125
+    },
+    {
+      "headword": "specimen",
+      "ornagai_position": 21126
+    },
+    {
+      "headword": "specimens",
+      "ornagai_position": 21127
+    },
+    {
+      "headword": "specious",
+      "ornagai_position": 21128
+    },
+    {
+      "headword": "speck",
+      "ornagai_position": 21129
+    },
+    {
+      "headword": "speckle",
+      "ornagai_position": 21130
+    },
+    {
+      "headword": "spectacle",
+      "ornagai_position": 21131
+    },
+    {
+      "headword": "spectacles",
+      "ornagai_position": 21132
+    },
+    {
+      "headword": "spectacular",
+      "ornagai_position": 21133
+    },
+    {
+      "headword": "spectator",
+      "ornagai_position": 21134
+    },
+    {
+      "headword": "spectral",
+      "ornagai_position": 21135
+    },
+    {
+      "headword": "spectre",
+      "ornagai_position": 21136
+    },
+    {
+      "headword": "spectrometer",
+      "ornagai_position": 21137
+    },
+    {
+      "headword": "spectroscope",
+      "ornagai_position": 21138
+    },
+    {
+      "headword": "spectrum",
+      "ornagai_position": 21139
+    },
+    {
+      "headword": "spectrums",
+      "ornagai_position": 21140
+    },
+    {
+      "headword": "speculate",
+      "ornagai_position": 21141
+    },
+    {
+      "headword": "speculation",
+      "ornagai_position": 21142
+    },
+    {
+      "headword": "speculative",
+      "ornagai_position": 21143
+    },
+    {
+      "headword": "speeches",
+      "ornagai_position": 21145
+    },
+    {
+      "headword": "speechify",
+      "ornagai_position": 21146
+    },
+    {
+      "headword": "speed boat",
+      "ornagai_position": 21148
+    },
+    {
+      "headword": "speedboat",
+      "ornagai_position": 21149
+    },
+    {
+      "headword": "speedometer",
+      "ornagai_position": 21150
+    },
+    {
+      "headword": "speeds",
+      "ornagai_position": 21151
+    },
+    {
+      "headword": "speedway",
+      "ornagai_position": 21152
+    },
+    {
+      "headword": "speedwell",
+      "ornagai_position": 21153
+    },
+    {
+      "headword": "spelled",
+      "ornagai_position": 21155
+    },
+    {
+      "headword": "spelling",
+      "ornagai_position": 21156
+    },
+    {
+      "headword": "spellings",
+      "ornagai_position": 21157
+    },
+    {
+      "headword": "spells",
+      "ornagai_position": 21158
+    },
+    {
+      "headword": "spelt",
+      "ornagai_position": 21159
+    },
+    {
+      "headword": "spending",
+      "ornagai_position": 21161
+    },
+    {
+      "headword": "spent",
+      "ornagai_position": 21162
+    },
+    {
+      "headword": "sperm",
+      "ornagai_position": 21163
+    },
+    {
+      "headword": "sperms",
+      "ornagai_position": 21164
+    },
+    {
+      "headword": "spice",
+      "ornagai_position": 21165
+    },
+    {
+      "headword": "spices",
+      "ornagai_position": 21166
+    },
+    {
+      "headword": "spider",
+      "ornagai_position": 21167
+    },
+    {
+      "headword": "spiders",
+      "ornagai_position": 21168
+    },
+    {
+      "headword": "spies",
+      "ornagai_position": 21169
+    },
+    {
+      "headword": "spike",
+      "ornagai_position": 21170
+    },
+    {
+      "headword": "spinach",
+      "ornagai_position": 21172
+    },
+    {
+      "headword": "spinal cord",
+      "ornagai_position": 21173
+    },
+    {
+      "headword": "spine",
+      "ornagai_position": 21174
+    },
+    {
+      "headword": "spines",
+      "ornagai_position": 21175
+    },
+    {
+      "headword": "spinster",
+      "ornagai_position": 21176
+    },
+    {
+      "headword": "spinsters",
+      "ornagai_position": 21177
+    },
+    {
+      "headword": "spiny eel",
+      "ornagai_position": 21178
+    },
+    {
+      "headword": "spirits",
+      "ornagai_position": 21180
+    },
+    {
+      "headword": "spiritual",
+      "ornagai_position": 21181
+    },
+    {
+      "headword": "spit",
+      "ornagai_position": 21182
+    },
+    {
+      "headword": "spittle",
+      "ornagai_position": 21183
+    },
+    {
+      "headword": "spleen",
+      "ornagai_position": 21184
+    },
+    {
+      "headword": "spleens",
+      "ornagai_position": 21185
+    },
+    {
+      "headword": "splits",
+      "ornagai_position": 21187
+    },
+    {
+      "headword": "spoil",
+      "ornagai_position": 21188
+    },
+    {
+      "headword": "spoiled",
+      "ornagai_position": 21189
+    },
+    {
+      "headword": "spoiler",
+      "ornagai_position": 21190
+    },
+    {
+      "headword": "spoiling",
+      "ornagai_position": 21191
+    },
+    {
+      "headword": "spoils",
+      "ornagai_position": 21192
+    },
+    {
+      "headword": "spoilt",
+      "ornagai_position": 21193
+    },
+    {
+      "headword": "spoke",
+      "ornagai_position": 21194
+    },
+    {
+      "headword": "spoken",
+      "ornagai_position": 21195
+    },
+    {
+      "headword": "spokesman",
+      "ornagai_position": 21196
+    },
+    {
+      "headword": "sponge",
+      "ornagai_position": 21197
+    },
+    {
+      "headword": "sponges",
+      "ornagai_position": 21198
+    },
+    {
+      "headword": "sponsored",
+      "ornagai_position": 21200
+    },
+    {
+      "headword": "sponsoring",
+      "ornagai_position": 21201
+    },
+    {
+      "headword": "sponsors",
+      "ornagai_position": 21202
+    },
+    {
+      "headword": "spontaneity",
+      "ornagai_position": 21203
+    },
+    {
+      "headword": "spontaneous",
+      "ornagai_position": 21204
+    },
+    {
+      "headword": "spoof",
+      "ornagai_position": 21205
+    },
+    {
+      "headword": "spook",
+      "ornagai_position": 21206
+    },
+    {
+      "headword": "spool",
+      "ornagai_position": 21207
+    },
+    {
+      "headword": "spoon",
+      "ornagai_position": 21208
+    },
+    {
+      "headword": "spoonerism",
+      "ornagai_position": 21209
+    },
+    {
+      "headword": "spoonfeed",
+      "ornagai_position": 21210
+    },
+    {
+      "headword": "spoons",
+      "ornagai_position": 21211
+    },
+    {
+      "headword": "spoor",
+      "ornagai_position": 21212
+    },
+    {
+      "headword": "sporadic",
+      "ornagai_position": 21213
+    },
+    {
+      "headword": "spore",
+      "ornagai_position": 21214
+    },
+    {
+      "headword": "sporran",
+      "ornagai_position": 21215
+    },
+    {
+      "headword": "sporting",
+      "ornagai_position": 21217
+    },
+    {
+      "headword": "sports",
+      "ornagai_position": 21218
+    },
+    {
+      "headword": "sportscast",
+      "ornagai_position": 21219
+    },
+    {
+      "headword": "sportsman",
+      "ornagai_position": 21220
+    },
+    {
+      "headword": "sportswear",
+      "ornagai_position": 21221
+    },
+    {
+      "headword": "sporty",
+      "ornagai_position": 21222
+    },
+    {
+      "headword": "spotlight",
+      "ornagai_position": 21224
+    },
+    {
+      "headword": "spots",
+      "ornagai_position": 21225
+    },
+    {
+      "headword": "spouse",
+      "ornagai_position": 21226
+    },
+    {
+      "headword": "spouses",
+      "ornagai_position": 21227
+    },
+    {
+      "headword": "spout",
+      "ornagai_position": 21228
+    },
+    {
+      "headword": "sprain",
+      "ornagai_position": 21229
+    },
+    {
+      "headword": "sprat",
+      "ornagai_position": 21230
+    },
+    {
+      "headword": "sprawl",
+      "ornagai_position": 21231
+    },
+    {
+      "headword": "spray",
+      "ornagai_position": 21232
+    },
+    {
+      "headword": "sprayed",
+      "ornagai_position": 21233
+    },
+    {
+      "headword": "spraying",
+      "ornagai_position": 21234
+    },
+    {
+      "headword": "sprays",
+      "ornagai_position": 21235
+    },
+    {
+      "headword": "spreading",
+      "ornagai_position": 21237
+    },
+    {
+      "headword": "spreads",
+      "ornagai_position": 21238
+    },
+    {
+      "headword": "spreadsheet",
+      "ornagai_position": 21239
+    },
+    {
+      "headword": "spree",
+      "ornagai_position": 21240
+    },
+    {
+      "headword": "sprig",
+      "ornagai_position": 21241
+    },
+    {
+      "headword": "sprightly",
+      "ornagai_position": 21242
+    },
+    {
+      "headword": "spring rolls",
+      "ornagai_position": 21244
+    },
+    {
+      "headword": "springboard",
+      "ornagai_position": 21245
+    },
+    {
+      "headword": "springbok",
+      "ornagai_position": 21246
+    },
+    {
+      "headword": "springer",
+      "ornagai_position": 21247
+    },
+    {
+      "headword": "springs",
+      "ornagai_position": 21248
+    },
+    {
+      "headword": "springtime",
+      "ornagai_position": 21249
+    },
+    {
+      "headword": "sprinkle",
+      "ornagai_position": 21250
+    },
+    {
+      "headword": "sprint",
+      "ornagai_position": 21251
+    },
+    {
+      "headword": "sprints",
+      "ornagai_position": 21252
+    },
+    {
+      "headword": "sprite",
+      "ornagai_position": 21253
+    },
+    {
+      "headword": "spritzer",
+      "ornagai_position": 21254
+    },
+    {
+      "headword": "sprocket",
+      "ornagai_position": 21255
+    },
+    {
+      "headword": "sprout",
+      "ornagai_position": 21256
+    },
+    {
+      "headword": "spruce",
+      "ornagai_position": 21257
+    },
+    {
+      "headword": "sprung",
+      "ornagai_position": 21258
+    },
+    {
+      "headword": "spry",
+      "ornagai_position": 21259
+    },
+    {
+      "headword": "spud",
+      "ornagai_position": 21260
+    },
+    {
+      "headword": "spume",
+      "ornagai_position": 21261
+    },
+    {
+      "headword": "spun",
+      "ornagai_position": 21262
+    },
+    {
+      "headword": "spur",
+      "ornagai_position": 21263
+    },
+    {
+      "headword": "spy",
+      "ornagai_position": 21264
+    },
+    {
+      "headword": "squadron",
+      "ornagai_position": 21265
+    },
+    {
+      "headword": "squadrons",
+      "ornagai_position": 21266
+    },
+    {
+      "headword": "squares",
+      "ornagai_position": 21268
+    },
+    {
+      "headword": "squash",
+      "ornagai_position": 21269
+    },
+    {
+      "headword": "squashes",
+      "ornagai_position": 21270
+    },
+    {
+      "headword": "squeeze",
+      "ornagai_position": 21271
+    },
+    {
+      "headword": "squeezed",
+      "ornagai_position": 21272
+    },
+    {
+      "headword": "squeezes",
+      "ornagai_position": 21273
+    },
+    {
+      "headword": "squeezing",
+      "ornagai_position": 21274
+    },
+    {
+      "headword": "squid",
+      "ornagai_position": 21275
+    },
+    {
+      "headword": "squids",
+      "ornagai_position": 21276
+    },
+    {
+      "headword": "squirrel",
+      "ornagai_position": 21277
+    },
+    {
+      "headword": "squirrels",
+      "ornagai_position": 21278
+    },
+    {
+      "headword": "stabler",
+      "ornagai_position": 21280
+    },
+    {
+      "headword": "stables",
+      "ornagai_position": 21281
+    },
+    {
+      "headword": "stablest",
+      "ornagai_position": 21282
+    },
+    {
+      "headword": "stadium",
+      "ornagai_position": 21283
+    },
+    {
+      "headword": "stadiums",
+      "ornagai_position": 21284
+    },
+    {
+      "headword": "staffs",
+      "ornagai_position": 21286
+    },
+    {
+      "headword": "stage show",
+      "ornagai_position": 21288
+    },
+    {
+      "headword": "stages",
+      "ornagai_position": 21289
+    },
+    {
+      "headword": "staging",
+      "ornagai_position": 21290
+    }
+  ]
+}

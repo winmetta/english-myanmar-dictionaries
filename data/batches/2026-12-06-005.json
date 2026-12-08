@@ -1,0 +1,3418 @@
+{
+  "batch_id": "2026-12-06-005",
+  "selection": "NGSL 1.2 SFI rank",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "integrate",
+      "rank": 1955
+    },
+    {
+      "headword": "criticism",
+      "rank": 1956
+    },
+    {
+      "headword": "convention",
+      "rank": 1957
+    },
+    {
+      "headword": "bet",
+      "rank": 1958
+    },
+    {
+      "headword": "retain",
+      "rank": 1959
+    },
+    {
+      "headword": "sequence",
+      "rank": 1960
+    },
+    {
+      "headword": "plain",
+      "rank": 1961
+    },
+    {
+      "headword": "volunteer",
+      "rank": 1962
+    },
+    {
+      "headword": "rural",
+      "rank": 1963
+    },
+    {
+      "headword": "calm",
+      "rank": 1964
+    },
+    {
+      "headword": "abandon",
+      "rank": 1965
+    },
+    {
+      "headword": "examination",
+      "rank": 1966
+    },
+    {
+      "headword": "silence",
+      "rank": 1967
+    },
+    {
+      "headword": "rapidly",
+      "rank": 1968
+    },
+    {
+      "headword": "efficient",
+      "rank": 1969
+    },
+    {
+      "headword": "revolution",
+      "rank": 1970
+    },
+    {
+      "headword": "delight",
+      "rank": 1971
+    },
+    {
+      "headword": "spell",
+      "rank": 1972
+    },
+    {
+      "headword": "premise",
+      "rank": 1973
+    },
+    {
+      "headword": "lean",
+      "rank": 1974
+    },
+    {
+      "headword": "dramatic",
+      "rank": 1975
+    },
+    {
+      "headword": "differ",
+      "rank": 1976
+    },
+    {
+      "headword": "grateful",
+      "rank": 1977
+    },
+    {
+      "headword": "protein",
+      "rank": 1978
+    },
+    {
+      "headword": "bike",
+      "rank": 1979
+    },
+    {
+      "headword": "distribute",
+      "rank": 1980
+    },
+    {
+      "headword": "intellectual",
+      "rank": 1981
+    },
+    {
+      "headword": "derive",
+      "rank": 1982
+    },
+    {
+      "headword": "crucial",
+      "rank": 1983
+    },
+    {
+      "headword": "unemployment",
+      "rank": 1984
+    },
+    {
+      "headword": "wheel",
+      "rank": 1985
+    },
+    {
+      "headword": "crop",
+      "rank": 1986
+    },
+    {
+      "headword": "minority",
+      "rank": 1987
+    },
+    {
+      "headword": "origin",
+      "rank": 1988
+    },
+    {
+      "headword": "interpretation",
+      "rank": 1989
+    },
+    {
+      "headword": "gentleman",
+      "rank": 1990
+    },
+    {
+      "headword": "drama",
+      "rank": 1991
+    },
+    {
+      "headword": "landscape",
+      "rank": 1992
+    },
+    {
+      "headword": "educate",
+      "rank": 1993
+    },
+    {
+      "headword": "toy",
+      "rank": 1994
+    },
+    {
+      "headword": "fault",
+      "rank": 1995
+    },
+    {
+      "headword": "exhibit",
+      "rank": 1996
+    },
+    {
+      "headword": "minor",
+      "rank": 1997
+    },
+    {
+      "headword": "hunt",
+      "rank": 1998
+    },
+    {
+      "headword": "storm",
+      "rank": 1999
+    },
+    {
+      "headword": "thick",
+      "rank": 2000
+    },
+    {
+      "headword": "achievement",
+      "rank": 2001
+    },
+    {
+      "headword": "negotiate",
+      "rank": 2002
+    },
+    {
+      "headword": "dominate",
+      "rank": 2003
+    },
+    {
+      "headword": "supplier",
+      "rank": 2004
+    },
+    {
+      "headword": "prize",
+      "rank": 2005
+    },
+    {
+      "headword": "typically",
+      "rank": 2006
+    },
+    {
+      "headword": "peer",
+      "rank": 2007
+    },
+    {
+      "headword": "pension",
+      "rank": 2008
+    },
+    {
+      "headword": "wing",
+      "rank": 2009
+    },
+    {
+      "headword": "acquisition",
+      "rank": 2010
+    },
+    {
+      "headword": "laughter",
+      "rank": 2011
+    },
+    {
+      "headword": "deeply",
+      "rank": 2012
+    },
+    {
+      "headword": "recognition",
+      "rank": 2013
+    },
+    {
+      "headword": "electricity",
+      "rank": 2014
+    },
+    {
+      "headword": "assistance",
+      "rank": 2015
+    },
+    {
+      "headword": "roof",
+      "rank": 2016
+    },
+    {
+      "headword": "retirement",
+      "rank": 2017
+    },
+    {
+      "headword": "respectively",
+      "rank": 2018
+    },
+    {
+      "headword": "variation",
+      "rank": 2019
+    },
+    {
+      "headword": "ultimately",
+      "rank": 2020
+    },
+    {
+      "headword": "proof",
+      "rank": 2021
+    },
+    {
+      "headword": "soil",
+      "rank": 2022
+    },
+    {
+      "headword": "smart",
+      "rank": 2023
+    },
+    {
+      "headword": "layer",
+      "rank": 2024
+    },
+    {
+      "headword": "upset",
+      "rank": 2025
+    },
+    {
+      "headword": "tooth",
+      "rank": 2026
+    },
+    {
+      "headword": "representation",
+      "rank": 2027
+    },
+    {
+      "headword": "preparation",
+      "rank": 2028
+    },
+    {
+      "headword": "dispute",
+      "rank": 2029
+    },
+    {
+      "headword": "agenda",
+      "rank": 2030
+    },
+    {
+      "headword": "emphasis",
+      "rank": 2031
+    },
+    {
+      "headword": "edition",
+      "rank": 2032
+    },
+    {
+      "headword": "silver",
+      "rank": 2033
+    },
+    {
+      "headword": "entertainment",
+      "rank": 2034
+    },
+    {
+      "headword": "honest",
+      "rank": 2035
+    },
+    {
+      "headword": "undertake",
+      "rank": 2036
+    },
+    {
+      "headword": "retail",
+      "rank": 2037
+    },
+    {
+      "headword": "wire",
+      "rank": 2038
+    },
+    {
+      "headword": "unlikely",
+      "rank": 2039
+    },
+    {
+      "headword": "gay",
+      "rank": 2040
+    },
+    {
+      "headword": "publication",
+      "rank": 2041
+    },
+    {
+      "headword": "slight",
+      "rank": 2042
+    },
+    {
+      "headword": "unknown",
+      "rank": 2043
+    },
+    {
+      "headword": "framework",
+      "rank": 2044
+    },
+    {
+      "headword": "zone",
+      "rank": 2045
+    },
+    {
+      "headword": "restrict",
+      "rank": 2046
+    },
+    {
+      "headword": "trace",
+      "rank": 2047
+    },
+    {
+      "headword": "inch",
+      "rank": 2048
+    },
+    {
+      "headword": "equivalent",
+      "rank": 2049
+    },
+    {
+      "headword": "solid",
+      "rank": 2050
+    },
+    {
+      "headword": "enterprise",
+      "rank": 2051
+    },
+    {
+      "headword": "elderly",
+      "rank": 2052
+    },
+    {
+      "headword": "owe",
+      "rank": 2053
+    },
+    {
+      "headword": "governor",
+      "rank": 2054
+    },
+    {
+      "headword": "uniform",
+      "rank": 2055
+    },
+    {
+      "headword": "port",
+      "rank": 2056
+    },
+    {
+      "headword": "pitch",
+      "rank": 2057
+    },
+    {
+      "headword": "arrival",
+      "rank": 2058
+    },
+    {
+      "headword": "contemporary",
+      "rank": 2059
+    },
+    {
+      "headword": "gate",
+      "rank": 2060
+    },
+    {
+      "headword": "ease",
+      "rank": 2061
+    },
+    {
+      "headword": "beer",
+      "rank": 2062
+    },
+    {
+      "headword": "specialist",
+      "rank": 2063
+    },
+    {
+      "headword": "assure",
+      "rank": 2064
+    },
+    {
+      "headword": "profile",
+      "rank": 2065
+    },
+    {
+      "headword": "mood",
+      "rank": 2066
+    },
+    {
+      "headword": "episode",
+      "rank": 2067
+    },
+    {
+      "headword": "crack",
+      "rank": 2068
+    },
+    {
+      "headword": "numerous",
+      "rank": 2069
+    },
+    {
+      "headword": "submit",
+      "rank": 2070
+    },
+    {
+      "headword": "symptom",
+      "rank": 2071
+    },
+    {
+      "headword": "virtually",
+      "rank": 2072
+    },
+    {
+      "headword": "era",
+      "rank": 2073
+    },
+    {
+      "headword": "coverage",
+      "rank": 2074
+    },
+    {
+      "headword": "tension",
+      "rank": 2075
+    },
+    {
+      "headword": "cable",
+      "rank": 2076
+    },
+    {
+      "headword": "sensitive",
+      "rank": 2077
+    },
+    {
+      "headword": "nervous",
+      "rank": 2078
+    },
+    {
+      "headword": "input",
+      "rank": 2079
+    },
+    {
+      "headword": "isolate",
+      "rank": 2080
+    },
+    {
+      "headword": "prisoner",
+      "rank": 2081
+    },
+    {
+      "headword": "eliminate",
+      "rank": 2082
+    },
+    {
+      "headword": "tight",
+      "rank": 2083
+    },
+    {
+      "headword": "wet",
+      "rank": 2084
+    },
+    {
+      "headword": "secondary",
+      "rank": 2085
+    },
+    {
+      "headword": "welfare",
+      "rank": 2086
+    },
+    {
+      "headword": "recruit",
+      "rank": 2087
+    },
+    {
+      "headword": "exclude",
+      "rank": 2088
+    },
+    {
+      "headword": "string",
+      "rank": 2089
+    },
+    {
+      "headword": "cloud",
+      "rank": 2090
+    },
+    {
+      "headword": "persuade",
+      "rank": 2091
+    },
+    {
+      "headword": "inspire",
+      "rank": 2092
+    },
+    {
+      "headword": "grand",
+      "rank": 2093
+    },
+    {
+      "headword": "hence",
+      "rank": 2094
+    },
+    {
+      "headword": "crew",
+      "rank": 2095
+    },
+    {
+      "headword": "phenomenon",
+      "rank": 2096
+    },
+    {
+      "headword": "pupil",
+      "rank": 2097
+    },
+    {
+      "headword": "FALSE",
+      "rank": 2098
+    },
+    {
+      "headword": "assist",
+      "rank": 2099
+    },
+    {
+      "headword": "restore",
+      "rank": 2100
+    },
+    {
+      "headword": "formula",
+      "rank": 2101
+    },
+    {
+      "headword": "alter",
+      "rank": 2102
+    },
+    {
+      "headword": "perceive",
+      "rank": 2103
+    },
+    {
+      "headword": "routine",
+      "rank": 2104
+    },
+    {
+      "headword": "sink",
+      "rank": 2105
+    },
+    {
+      "headword": "stare",
+      "rank": 2106
+    },
+    {
+      "headword": "anymore",
+      "rank": 2107
+    },
+    {
+      "headword": "hero",
+      "rank": 2108
+    },
+    {
+      "headword": "supporter",
+      "rank": 2109
+    },
+    {
+      "headword": "convert",
+      "rank": 2110
+    },
+    {
+      "headword": "steady",
+      "rank": 2111
+    },
+    {
+      "headword": "meter",
+      "rank": 2112
+    },
+    {
+      "headword": "truck",
+      "rank": 2113
+    },
+    {
+      "headword": "nose",
+      "rank": 2114
+    },
+    {
+      "headword": "beside",
+      "rank": 2115
+    },
+    {
+      "headword": "sail",
+      "rank": 2116
+    },
+    {
+      "headword": "disaster",
+      "rank": 2117
+    },
+    {
+      "headword": "pace",
+      "rank": 2118
+    },
+    {
+      "headword": "heavily",
+      "rank": 2119
+    },
+    {
+      "headword": "devote",
+      "rank": 2120
+    },
+    {
+      "headword": "terrorist",
+      "rank": 2121
+    },
+    {
+      "headword": "justify",
+      "rank": 2122
+    },
+    {
+      "headword": "vital",
+      "rank": 2123
+    },
+    {
+      "headword": "fascinate",
+      "rank": 2124
+    },
+    {
+      "headword": "external",
+      "rank": 2125
+    },
+    {
+      "headword": "spare",
+      "rank": 2126
+    },
+    {
+      "headword": "whenever",
+      "rank": 2127
+    },
+    {
+      "headword": "depression",
+      "rank": 2128
+    },
+    {
+      "headword": "guilty",
+      "rank": 2129
+    },
+    {
+      "headword": "underlie",
+      "rank": 2130
+    },
+    {
+      "headword": "mom",
+      "rank": 2131
+    },
+    {
+      "headword": "distinction",
+      "rank": 2132
+    },
+    {
+      "headword": "satisfaction",
+      "rank": 2133
+    },
+    {
+      "headword": "incorporate",
+      "rank": 2134
+    },
+    {
+      "headword": "pour",
+      "rank": 2135
+    },
+    {
+      "headword": "sweep",
+      "rank": 2136
+    },
+    {
+      "headword": "obligation",
+      "rank": 2137
+    },
+    {
+      "headword": "sir",
+      "rank": 2138
+    },
+    {
+      "headword": "evaluate",
+      "rank": 2139
+    },
+    {
+      "headword": "anger",
+      "rank": 2140
+    },
+    {
+      "headword": "pub",
+      "rank": 2141
+    },
+    {
+      "headword": "perception",
+      "rank": 2142
+    },
+    {
+      "headword": "naturally",
+      "rank": 2143
+    },
+    {
+      "headword": "currency",
+      "rank": 2144
+    },
+    {
+      "headword": "database",
+      "rank": 2145
+    },
+    {
+      "headword": "initially",
+      "rank": 2146
+    },
+    {
+      "headword": "territory",
+      "rank": 2147
+    },
+    {
+      "headword": "stream",
+      "rank": 2148
+    },
+    {
+      "headword": "rarely",
+      "rank": 2149
+    },
+    {
+      "headword": "height",
+      "rank": 2150
+    },
+    {
+      "headword": "apparent",
+      "rank": 2151
+    },
+    {
+      "headword": "western",
+      "rank": 2152
+    },
+    {
+      "headword": "expansion",
+      "rank": 2153
+    },
+    {
+      "headword": "constantly",
+      "rank": 2154
+    },
+    {
+      "headword": "muscle",
+      "rank": 2155
+    },
+    {
+      "headword": "scare",
+      "rank": 2156
+    },
+    {
+      "headword": "badly",
+      "rank": 2157
+    },
+    {
+      "headword": "everyday",
+      "rank": 2158
+    },
+    {
+      "headword": "boundary",
+      "rank": 2159
+    },
+    {
+      "headword": "ratio",
+      "rank": 2160
+    },
+    {
+      "headword": "essay",
+      "rank": 2161
+    },
+    {
+      "headword": "scream",
+      "rank": 2162
+    },
+    {
+      "headword": "withdraw",
+      "rank": 2163
+    },
+    {
+      "headword": "pollution",
+      "rank": 2164
+    },
+    {
+      "headword": "disorder",
+      "rank": 2165
+    },
+    {
+      "headword": "furniture",
+      "rank": 2166
+    },
+    {
+      "headword": "symbol",
+      "rank": 2167
+    },
+    {
+      "headword": "apartment",
+      "rank": 2168
+    },
+    {
+      "headword": "demonstration",
+      "rank": 2169
+    },
+    {
+      "headword": "analyst",
+      "rank": 2170
+    },
+    {
+      "headword": "platform",
+      "rank": 2171
+    },
+    {
+      "headword": "steel",
+      "rank": 2172
+    },
+    {
+      "headword": "cake",
+      "rank": 2173
+    },
+    {
+      "headword": "transform",
+      "rank": 2174
+    },
+    {
+      "headword": "wound",
+      "rank": 2175
+    },
+    {
+      "headword": "restriction",
+      "rank": 2176
+    },
+    {
+      "headword": "foundation",
+      "rank": 2177
+    },
+    {
+      "headword": "designer",
+      "rank": 2178
+    },
+    {
+      "headword": "strain",
+      "rank": 2179
+    },
+    {
+      "headword": "innovation",
+      "rank": 2180
+    },
+    {
+      "headword": "album",
+      "rank": 2181
+    },
+    {
+      "headword": "singer",
+      "rank": 2182
+    },
+    {
+      "headword": "trail",
+      "rank": 2183
+    },
+    {
+      "headword": "trap",
+      "rank": 2184
+    },
+    {
+      "headword": "loose",
+      "rank": 2185
+    },
+    {
+      "headword": "extension",
+      "rank": 2186
+    },
+    {
+      "headword": "wealth",
+      "rank": 2187
+    },
+    {
+      "headword": "gradually",
+      "rank": 2188
+    },
+    {
+      "headword": "tank",
+      "rank": 2189
+    },
+    {
+      "headword": "evil",
+      "rank": 2190
+    },
+    {
+      "headword": "remarkable",
+      "rank": 2191
+    },
+    {
+      "headword": "tune",
+      "rank": 2192
+    },
+    {
+      "headword": "grass",
+      "rank": 2193
+    },
+    {
+      "headword": "invitation",
+      "rank": 2194
+    },
+    {
+      "headword": "transition",
+      "rank": 2195
+    },
+    {
+      "headword": "frighten",
+      "rank": 2196
+    },
+    {
+      "headword": "bid",
+      "rank": 2197
+    },
+    {
+      "headword": "breed",
+      "rank": 2198
+    },
+    {
+      "headword": "extraordinary",
+      "rank": 2199
+    },
+    {
+      "headword": "brilliant",
+      "rank": 2200
+    },
+    {
+      "headword": "adviser",
+      "rank": 2201
+    },
+    {
+      "headword": "stem",
+      "rank": 2202
+    },
+    {
+      "headword": "reverse",
+      "rank": 2203
+    },
+    {
+      "headword": "mode",
+      "rank": 2204
+    },
+    {
+      "headword": "mirror",
+      "rank": 2205
+    },
+    {
+      "headword": "awful",
+      "rank": 2206
+    },
+    {
+      "headword": "pose",
+      "rank": 2207
+    },
+    {
+      "headword": "adjust",
+      "rank": 2208
+    },
+    {
+      "headword": "creative",
+      "rank": 2209
+    },
+    {
+      "headword": "nowadays",
+      "rank": 2210
+    },
+    {
+      "headword": "poem",
+      "rank": 2211
+    },
+    {
+      "headword": "agricultural",
+      "rank": 2212
+    },
+    {
+      "headword": "competitor",
+      "rank": 2213
+    },
+    {
+      "headword": "alcohol",
+      "rank": 2214
+    },
+    {
+      "headword": "festival",
+      "rank": 2215
+    },
+    {
+      "headword": "vegetable",
+      "rank": 2216
+    },
+    {
+      "headword": "van",
+      "rank": 2217
+    },
+    {
+      "headword": "confident",
+      "rank": 2218
+    },
+    {
+      "headword": "planet",
+      "rank": 2219
+    },
+    {
+      "headword": "curve",
+      "rank": 2220
+    },
+    {
+      "headword": "knee",
+      "rank": 2221
+    },
+    {
+      "headword": "overcome",
+      "rank": 2222
+    },
+    {
+      "headword": "web",
+      "rank": 2223
+    },
+    {
+      "headword": "depth",
+      "rank": 2224
+    },
+    {
+      "headword": "entrance",
+      "rank": 2225
+    },
+    {
+      "headword": "log",
+      "rank": 2226
+    },
+    {
+      "headword": "giant",
+      "rank": 2227
+    },
+    {
+      "headword": "god",
+      "rank": 2228
+    },
+    {
+      "headword": "portion",
+      "rank": 2229
+    },
+    {
+      "headword": "substance",
+      "rank": 2230
+    },
+    {
+      "headword": "extensive",
+      "rank": 2231
+    },
+    {
+      "headword": "interpret",
+      "rank": 2232
+    },
+    {
+      "headword": "independence",
+      "rank": 2233
+    },
+    {
+      "headword": "sugar",
+      "rank": 2234
+    },
+    {
+      "headword": "inner",
+      "rank": 2235
+    },
+    {
+      "headword": "harm",
+      "rank": 2236
+    },
+    {
+      "headword": "consult",
+      "rank": 2237
+    },
+    {
+      "headword": "pink",
+      "rank": 2238
+    },
+    {
+      "headword": "shadow",
+      "rank": 2239
+    },
+    {
+      "headword": "strip",
+      "rank": 2240
+    },
+    {
+      "headword": "smooth",
+      "rank": 2241
+    },
+    {
+      "headword": "intervention",
+      "rank": 2242
+    },
+    {
+      "headword": "impress",
+      "rank": 2243
+    },
+    {
+      "headword": "exam",
+      "rank": 2244
+    },
+    {
+      "headword": "vice",
+      "rank": 2245
+    },
+    {
+      "headword": "radical",
+      "rank": 2246
+    },
+    {
+      "headword": "similarly",
+      "rank": 2247
+    },
+    {
+      "headword": "behave",
+      "rank": 2248
+    },
+    {
+      "headword": "loud",
+      "rank": 2249
+    },
+    {
+      "headword": "dimension",
+      "rank": 2250
+    },
+    {
+      "headword": "subsequent",
+      "rank": 2251
+    },
+    {
+      "headword": "infection",
+      "rank": 2252
+    },
+    {
+      "headword": "jacket",
+      "rank": 2253
+    },
+    {
+      "headword": "efficiency",
+      "rank": 2254
+    },
+    {
+      "headword": "dirty",
+      "rank": 2255
+    },
+    {
+      "headword": "statistic",
+      "rank": 2256
+    },
+    {
+      "headword": "regularly",
+      "rank": 2257
+    },
+    {
+      "headword": "resort",
+      "rank": 2258
+    },
+    {
+      "headword": "iron",
+      "rank": 2259
+    },
+    {
+      "headword": "broadcast",
+      "rank": 2260
+    },
+    {
+      "headword": "membership",
+      "rank": 2261
+    },
+    {
+      "headword": "blind",
+      "rank": 2263
+    },
+    {
+      "headword": "pure",
+      "rank": 2264
+    },
+    {
+      "headword": "bloody",
+      "rank": 2265
+    },
+    {
+      "headword": "ally",
+      "rank": 2266
+    },
+    {
+      "headword": "quantity",
+      "rank": 2267
+    },
+    {
+      "headword": "bend",
+      "rank": 2268
+    },
+    {
+      "headword": "mature",
+      "rank": 2269
+    },
+    {
+      "headword": "briefly",
+      "rank": 2270
+    },
+    {
+      "headword": "alarm",
+      "rank": 2271
+    },
+    {
+      "headword": "disturb",
+      "rank": 2272
+    },
+    {
+      "headword": "sustain",
+      "rank": 2273
+    },
+    {
+      "headword": "flood",
+      "rank": 2274
+    },
+    {
+      "headword": "poverty",
+      "rank": 2275
+    },
+    {
+      "headword": "crazy",
+      "rank": 2276
+    },
+    {
+      "headword": "cite",
+      "rank": 2277
+    },
+    {
+      "headword": "newly",
+      "rank": 2278
+    },
+    {
+      "headword": "parallel",
+      "rank": 2279
+    },
+    {
+      "headword": "gender",
+      "rank": 2280
+    },
+    {
+      "headword": "sponsor",
+      "rank": 2281
+    },
+    {
+      "headword": "boot",
+      "rank": 2282
+    },
+    {
+      "headword": "accurate",
+      "rank": 2283
+    },
+    {
+      "headword": "dealer",
+      "rank": 2284
+    },
+    {
+      "headword": "button",
+      "rank": 2285
+    },
+    {
+      "headword": "burden",
+      "rank": 2286
+    },
+    {
+      "headword": "desert",
+      "rank": 2287
+    },
+    {
+      "headword": "mate",
+      "rank": 2288
+    },
+    {
+      "headword": "occasionally",
+      "rank": 2289
+    },
+    {
+      "headword": "shareholder",
+      "rank": 2290
+    },
+    {
+      "headword": "bowl",
+      "rank": 2291
+    },
+    {
+      "headword": "discovery",
+      "rank": 2292
+    },
+    {
+      "headword": "resistance",
+      "rank": 2293
+    },
+    {
+      "headword": "bath",
+      "rank": 2294
+    },
+    {
+      "headword": "frequency",
+      "rank": 2295
+    },
+    {
+      "headword": "criticize",
+      "rank": 2296
+    },
+    {
+      "headword": "tap",
+      "rank": 2297
+    },
+    {
+      "headword": "philosophy",
+      "rank": 2298
+    },
+    {
+      "headword": "lip",
+      "rank": 2299
+    },
+    {
+      "headword": "attribute",
+      "rank": 2300
+    },
+    {
+      "headword": "apologize",
+      "rank": 2301
+    },
+    {
+      "headword": "approval",
+      "rank": 2302
+    },
+    {
+      "headword": "grab",
+      "rank": 2303
+    },
+    {
+      "headword": "entitle",
+      "rank": 2304
+    },
+    {
+      "headword": "lend",
+      "rank": 2305
+    },
+    {
+      "headword": "involvement",
+      "rank": 2306
+    },
+    {
+      "headword": "exposure",
+      "rank": 2307
+    },
+    {
+      "headword": "conventional",
+      "rank": 2308
+    },
+    {
+      "headword": "digital",
+      "rank": 2309
+    },
+    {
+      "headword": "translate",
+      "rank": 2310
+    },
+    {
+      "headword": "edit",
+      "rank": 2311
+    },
+    {
+      "headword": "formation",
+      "rank": 2312
+    },
+    {
+      "headword": "deposit",
+      "rank": 2313
+    },
+    {
+      "headword": "pleasant",
+      "rank": 2314
+    },
+    {
+      "headword": "overseas",
+      "rank": 2315
+    },
+    {
+      "headword": "advocate",
+      "rank": 2316
+    },
+    {
+      "headword": "establishment",
+      "rank": 2317
+    },
+    {
+      "headword": "summary",
+      "rank": 2318
+    },
+    {
+      "headword": "rough",
+      "rank": 2319
+    },
+    {
+      "headword": "pen",
+      "rank": 2320
+    },
+    {
+      "headword": "recovery",
+      "rank": 2321
+    },
+    {
+      "headword": "seal",
+      "rank": 2322
+    },
+    {
+      "headword": "tube",
+      "rank": 2323
+    },
+    {
+      "headword": "tower",
+      "rank": 2324
+    },
+    {
+      "headword": "characterize",
+      "rank": 2325
+    },
+    {
+      "headword": "specify",
+      "rank": 2326
+    },
+    {
+      "headword": "exact",
+      "rank": 2327
+    },
+    {
+      "headword": "spin",
+      "rank": 2328
+    },
+    {
+      "headword": "operator",
+      "rank": 2329
+    },
+    {
+      "headword": "infant",
+      "rank": 2330
+    },
+    {
+      "headword": "dig",
+      "rank": 2331
+    },
+    {
+      "headword": "drag",
+      "rank": 2332
+    },
+    {
+      "headword": "mount",
+      "rank": 2333
+    },
+    {
+      "headword": "wrap",
+      "rank": 2334
+    },
+    {
+      "headword": "anticipate",
+      "rank": 2335
+    },
+    {
+      "headword": "dependent",
+      "rank": 2336
+    },
+    {
+      "headword": "specialize",
+      "rank": 2337
+    },
+    {
+      "headword": "angle",
+      "rank": 2338
+    },
+    {
+      "headword": "chicken",
+      "rank": 2339
+    },
+    {
+      "headword": "anxiety",
+      "rank": 2340
+    },
+    {
+      "headword": "virus",
+      "rank": 2341
+    },
+    {
+      "headword": "precisely",
+      "rank": 2342
+    },
+    {
+      "headword": "rival",
+      "rank": 2343
+    },
+    {
+      "headword": "offense",
+      "rank": 2344
+    },
+    {
+      "headword": "detect",
+      "rank": 2345
+    },
+    {
+      "headword": "teenager",
+      "rank": 2346
+    },
+    {
+      "headword": "admire",
+      "rank": 2347
+    },
+    {
+      "headword": "moderate",
+      "rank": 2348
+    },
+    {
+      "headword": "surgery",
+      "rank": 2349
+    },
+    {
+      "headword": "musician",
+      "rank": 2350
+    },
+    {
+      "headword": "significance",
+      "rank": 2351
+    },
+    {
+      "headword": "shower",
+      "rank": 2352
+    },
+    {
+      "headword": "illegal",
+      "rank": 2353
+    },
+    {
+      "headword": "charity",
+      "rank": 2354
+    },
+    {
+      "headword": "universal",
+      "rank": 2355
+    },
+    {
+      "headword": "cigarette",
+      "rank": 2356
+    },
+    {
+      "headword": "constitute",
+      "rank": 2357
+    },
+    {
+      "headword": "adequate",
+      "rank": 2358
+    },
+    {
+      "headword": "consultant",
+      "rank": 2359
+    },
+    {
+      "headword": "historian",
+      "rank": 2360
+    },
+    {
+      "headword": "cousin",
+      "rank": 2361
+    },
+    {
+      "headword": "visual",
+      "rank": 2362
+    },
+    {
+      "headword": "stupid",
+      "rank": 2363
+    },
+    {
+      "headword": "keen",
+      "rank": 2364
+    },
+    {
+      "headword": "ethnic",
+      "rank": 2365
+    },
+    {
+      "headword": "twin",
+      "rank": 2366
+    },
+    {
+      "headword": "clinical",
+      "rank": 2367
+    },
+    {
+      "headword": "eastern",
+      "rank": 2368
+    },
+    {
+      "headword": "forecast",
+      "rank": 2369
+    },
+    {
+      "headword": "segment",
+      "rank": 2370
+    },
+    {
+      "headword": "custom",
+      "rank": 2371
+    },
+    {
+      "headword": "adapt",
+      "rank": 2372
+    },
+    {
+      "headword": "sand",
+      "rank": 2373
+    },
+    {
+      "headword": "cap",
+      "rank": 2374
+    },
+    {
+      "headword": "prompt",
+      "rank": 2375
+    },
+    {
+      "headword": "charm",
+      "rank": 2376
+    },
+    {
+      "headword": "react",
+      "rank": 2377
+    },
+    {
+      "headword": "lecture",
+      "rank": 2378
+    },
+    {
+      "headword": "venture",
+      "rank": 2379
+    },
+    {
+      "headword": "compound",
+      "rank": 2380
+    },
+    {
+      "headword": "rescue",
+      "rank": 2381
+    },
+    {
+      "headword": "mess",
+      "rank": 2382
+    },
+    {
+      "headword": "preference",
+      "rank": 2383
+    },
+    {
+      "headword": "comprehensive",
+      "rank": 2384
+    },
+    {
+      "headword": "incentive",
+      "rank": 2385
+    },
+    {
+      "headword": "league",
+      "rank": 2386
+    },
+    {
+      "headword": "dialog",
+      "rank": 2387
+    },
+    {
+      "headword": "cream",
+      "rank": 2388
+    },
+    {
+      "headword": "rapid",
+      "rank": 2389
+    },
+    {
+      "headword": "cancel",
+      "rank": 2390
+    },
+    {
+      "headword": "regret",
+      "rank": 2391
+    },
+    {
+      "headword": "dismiss",
+      "rank": 2392
+    },
+    {
+      "headword": "margin",
+      "rank": 2393
+    },
+    {
+      "headword": "beneath",
+      "rank": 2394
+    },
+    {
+      "headword": "opponent",
+      "rank": 2395
+    },
+    {
+      "headword": "resist",
+      "rank": 2396
+    },
+    {
+      "headword": "capability",
+      "rank": 2397
+    },
+    {
+      "headword": "absolute",
+      "rank": 2398
+    },
+    {
+      "headword": "correspond",
+      "rank": 2399
+    },
+    {
+      "headword": "stroke",
+      "rank": 2400
+    },
+    {
+      "headword": "dare",
+      "rank": 2401
+    },
+    {
+      "headword": "barrier",
+      "rank": 2402
+    },
+    {
+      "headword": "rid",
+      "rank": 2403
+    },
+    {
+      "headword": "divorce",
+      "rank": 2404
+    },
+    {
+      "headword": "ruin",
+      "rank": 2405
+    },
+    {
+      "headword": "bury",
+      "rank": 2406
+    },
+    {
+      "headword": "counsel",
+      "rank": 2407
+    },
+    {
+      "headword": "tendency",
+      "rank": 2408
+    },
+    {
+      "headword": "frequent",
+      "rank": 2409
+    },
+    {
+      "headword": "motor",
+      "rank": 2410
+    },
+    {
+      "headword": "survival",
+      "rank": 2411
+    },
+    {
+      "headword": "counter",
+      "rank": 2412
+    },
+    {
+      "headword": "possess",
+      "rank": 2413
+    },
+    {
+      "headword": "permission",
+      "rank": 2414
+    },
+    {
+      "headword": "valley",
+      "rank": 2415
+    },
+    {
+      "headword": "float",
+      "rank": 2416
+    },
+    {
+      "headword": "mad",
+      "rank": 2417
+    },
+    {
+      "headword": "greatly",
+      "rank": 2418
+    },
+    {
+      "headword": "visible",
+      "rank": 2419
+    },
+    {
+      "headword": "electric",
+      "rank": 2420
+    },
+    {
+      "headword": "impressive",
+      "rank": 2421
+    },
+    {
+      "headword": "evolution",
+      "rank": 2422
+    },
+    {
+      "headword": "awareness",
+      "rank": 2423
+    },
+    {
+      "headword": "violent",
+      "rank": 2424
+    },
+    {
+      "headword": "slave",
+      "rank": 2425
+    },
+    {
+      "headword": "wealthy",
+      "rank": 2426
+    },
+    {
+      "headword": "architecture",
+      "rank": 2427
+    },
+    {
+      "headword": "acceptable",
+      "rank": 2428
+    },
+    {
+      "headword": "journal",
+      "rank": 2429
+    },
+    {
+      "headword": "coal",
+      "rank": 2430
+    },
+    {
+      "headword": "measurement",
+      "rank": 2431
+    },
+    {
+      "headword": "random",
+      "rank": 2432
+    },
+    {
+      "headword": "successfully",
+      "rank": 2433
+    },
+    {
+      "headword": "depress",
+      "rank": 2434
+    },
+    {
+      "headword": "illustration",
+      "rank": 2435
+    },
+    {
+      "headword": "burst",
+      "rank": 2436
+    },
+    {
+      "headword": "privilege",
+      "rank": 2437
+    },
+    {
+      "headword": "buyer",
+      "rank": 2438
+    },
+    {
+      "headword": "mutual",
+      "rank": 2439
+    },
+    {
+      "headword": "rail",
+      "rank": 2440
+    },
+    {
+      "headword": "motivate",
+      "rank": 2441
+    },
+    {
+      "headword": "laboratory",
+      "rank": 2442
+    },
+    {
+      "headword": "mortgage",
+      "rank": 2443
+    },
+    {
+      "headword": "promotion",
+      "rank": 2444
+    },
+    {
+      "headword": "passion",
+      "rank": 2445
+    },
+    {
+      "headword": "champion",
+      "rank": 2446
+    },
+    {
+      "headword": "fulfill",
+      "rank": 2447
+    },
+    {
+      "headword": "dust",
+      "rank": 2448
+    },
+    {
+      "headword": "dedicate",
+      "rank": 2449
+    },
+    {
+      "headword": "roughly",
+      "rank": 2450
+    },
+    {
+      "headword": "skirt",
+      "rank": 2451
+    },
+    {
+      "headword": "province",
+      "rank": 2452
+    },
+    {
+      "headword": "march",
+      "rank": 2453
+    },
+    {
+      "headword": "evaluation",
+      "rank": 2454
+    },
+    {
+      "headword": "compromise",
+      "rank": 2455
+    },
+    {
+      "headword": "accomplish",
+      "rank": 2456
+    },
+    {
+      "headword": "weakness",
+      "rank": 2457
+    },
+    {
+      "headword": "announcement",
+      "rank": 2458
+    },
+    {
+      "headword": "salt",
+      "rank": 2459
+    },
+    {
+      "headword": "glance",
+      "rank": 2460
+    },
+    {
+      "headword": "opera",
+      "rank": 2461
+    },
+    {
+      "headword": "contest",
+      "rank": 2462
+    },
+    {
+      "headword": "brush",
+      "rank": 2463
+    },
+    {
+      "headword": "embarrass",
+      "rank": 2464
+    },
+    {
+      "headword": "gallery",
+      "rank": 2465
+    },
+    {
+      "headword": "genetic",
+      "rank": 2466
+    },
+    {
+      "headword": "aggressive",
+      "rank": 2467
+    },
+    {
+      "headword": "chest",
+      "rank": 2468
+    },
+    {
+      "headword": "format",
+      "rank": 2469
+    },
+    {
+      "headword": "literary",
+      "rank": 2470
+    },
+    {
+      "headword": "govern",
+      "rank": 2471
+    },
+    {
+      "headword": "embrace",
+      "rank": 2472
+    },
+    {
+      "headword": "praise",
+      "rank": 2473
+    },
+    {
+      "headword": "silent",
+      "rank": 2474
+    },
+    {
+      "headword": "pump",
+      "rank": 2475
+    },
+    {
+      "headword": "publisher",
+      "rank": 2476
+    },
+    {
+      "headword": "celebration",
+      "rank": 2477
+    },
+    {
+      "headword": "golf",
+      "rank": 2478
+    },
+    {
+      "headword": "compensation",
+      "rank": 2479
+    },
+    {
+      "headword": "classical",
+      "rank": 2480
+    },
+    {
+      "headword": "weigh",
+      "rank": 2481
+    },
+    {
+      "headword": "versus",
+      "rank": 2482
+    },
+    {
+      "headword": "deficit",
+      "rank": 2483
+    },
+    {
+      "headword": "modify",
+      "rank": 2484
+    },
+    {
+      "headword": "flash",
+      "rank": 2485
+    },
+    {
+      "headword": "friendship",
+      "rank": 2486
+    },
+    {
+      "headword": "profession",
+      "rank": 2487
+    },
+    {
+      "headword": "literally",
+      "rank": 2488
+    },
+    {
+      "headword": "equation",
+      "rank": 2489
+    },
+    {
+      "headword": "gesture",
+      "rank": 2490
+    },
+    {
+      "headword": "entertain",
+      "rank": 2491
+    },
+    {
+      "headword": "fantastic",
+      "rank": 2492
+    },
+    {
+      "headword": "assign",
+      "rank": 2493
+    },
+    {
+      "headword": "inflation",
+      "rank": 2494
+    },
+    {
+      "headword": "historic",
+      "rank": 2495
+    },
+    {
+      "headword": "injure",
+      "rank": 2496
+    },
+    {
+      "headword": "remote",
+      "rank": 2497
+    },
+    {
+      "headword": "therapy",
+      "rank": 2498
+    },
+    {
+      "headword": "orange",
+      "rank": 2499
+    },
+    {
+      "headword": "twist",
+      "rank": 2500
+    },
+    {
+      "headword": "personnel",
+      "rank": 2501
+    },
+    {
+      "headword": "imagination",
+      "rank": 2502
+    },
+    {
+      "headword": "disagree",
+      "rank": 2503
+    },
+    {
+      "headword": "throat",
+      "rank": 2504
+    },
+    {
+      "headword": "insight",
+      "rank": 2505
+    },
+    {
+      "headword": "tackle",
+      "rank": 2506
+    },
+    {
+      "headword": "forever",
+      "rank": 2507
+    },
+    {
+      "headword": "exceed",
+      "rank": 2508
+    },
+    {
+      "headword": "expenditure",
+      "rank": 2509
+    },
+    {
+      "headword": "joy",
+      "rank": 2510
+    },
+    {
+      "headword": "pregnant",
+      "rank": 2511
+    },
+    {
+      "headword": "reliable",
+      "rank": 2512
+    },
+    {
+      "headword": "gear",
+      "rank": 2513
+    },
+    {
+      "headword": "click",
+      "rank": 2514
+    },
+    {
+      "headword": "poet",
+      "rank": 2515
+    },
+    {
+      "headword": "fortune",
+      "rank": 2516
+    },
+    {
+      "headword": "ceremony",
+      "rank": 2517
+    },
+    {
+      "headword": "pile",
+      "rank": 2518
+    },
+    {
+      "headword": "pig",
+      "rank": 2519
+    },
+    {
+      "headword": "mixture",
+      "rank": 2520
+    },
+    {
+      "headword": "automatically",
+      "rank": 2521
+    },
+    {
+      "headword": "scholar",
+      "rank": 2522
+    },
+    {
+      "headword": "psychological",
+      "rank": 2523
+    },
+    {
+      "headword": "dramatically",
+      "rank": 2524
+    },
+    {
+      "headword": "stake",
+      "rank": 2525
+    },
+    {
+      "headword": "creature",
+      "rank": 2526
+    },
+    {
+      "headword": "partnership",
+      "rank": 2527
+    },
+    {
+      "headword": "participation",
+      "rank": 2528
+    },
+    {
+      "headword": "clause",
+      "rank": 2529
+    },
+    {
+      "headword": "penalty",
+      "rank": 2530
+    },
+    {
+      "headword": "chamber",
+      "rank": 2531
+    },
+    {
+      "headword": "fancy",
+      "rank": 2532
+    },
+    {
+      "headword": "poetry",
+      "rank": 2533
+    },
+    {
+      "headword": "chat",
+      "rank": 2534
+    },
+    {
+      "headword": "clothing",
+      "rank": 2535
+    },
+    {
+      "headword": "evolve",
+      "rank": 2536
+    },
+    {
+      "headword": "sake",
+      "rank": 2537
+    },
+    {
+      "headword": "shelf",
+      "rank": 2538
+    },
+    {
+      "headword": "boost",
+      "rank": 2539
+    },
+    {
+      "headword": "tail",
+      "rank": 2540
+    },
+    {
+      "headword": "possession",
+      "rank": 2541
+    },
+    {
+      "headword": "abortion",
+      "rank": 2542
+    },
+    {
+      "headword": "curious",
+      "rank": 2543
+    },
+    {
+      "headword": "wooden",
+      "rank": 2544
+    },
+    {
+      "headword": "boom",
+      "rank": 2545
+    },
+    {
+      "headword": "tale",
+      "rank": 2546
+    },
+    {
+      "headword": "democratic",
+      "rank": 2547
+    },
+    {
+      "headword": "maintenance",
+      "rank": 2548
+    },
+    {
+      "headword": "consequently",
+      "rank": 2549
+    },
+    {
+      "headword": "pot",
+      "rank": 2550
+    },
+    {
+      "headword": "cow",
+      "rank": 2551
+    },
+    {
+      "headword": "strengthen",
+      "rank": 2552
+    },
+    {
+      "headword": "whilst",
+      "rank": 2553
+    },
+    {
+      "headword": "constraint",
+      "rank": 2554
+    },
+    {
+      "headword": "fold",
+      "rank": 2555
+    },
+    {
+      "headword": "bin",
+      "rank": 2556
+    },
+    {
+      "headword": "undergo",
+      "rank": 2557
+    },
+    {
+      "headword": "potentially",
+      "rank": 2558
+    },
+    {
+      "headword": "scope",
+      "rank": 2559
+    },
+    {
+      "headword": "pretend",
+      "rank": 2560
+    },
+    {
+      "headword": "diversity",
+      "rank": 2561
+    },
+    {
+      "headword": "allege",
+      "rank": 2562
+    },
+    {
+      "headword": "pride",
+      "rank": 2563
+    },
+    {
+      "headword": "intense",
+      "rank": 2564
+    },
+    {
+      "headword": "inquiry",
+      "rank": 2565
+    },
+    {
+      "headword": "resign",
+      "rank": 2566
+    },
+    {
+      "headword": "craft",
+      "rank": 2567
+    },
+    {
+      "headword": "strict",
+      "rank": 2568
+    },
+    {
+      "headword": "concrete",
+      "rank": 2569
+    },
+    {
+      "headword": "shell",
+      "rank": 2570
+    },
+    {
+      "headword": "damn",
+      "rank": 2571
+    },
+    {
+      "headword": "distinct",
+      "rank": 2572
+    },
+    {
+      "headword": "humor",
+      "rank": 2573
+    },
+    {
+      "headword": "limitation",
+      "rank": 2574
+    },
+    {
+      "headword": "indication",
+      "rank": 2575
+    },
+    {
+      "headword": "stability",
+      "rank": 2576
+    },
+    {
+      "headword": "wise",
+      "rank": 2577
+    },
+    {
+      "headword": "neglect",
+      "rank": 2578
+    },
+    {
+      "headword": "compose",
+      "rank": 2579
+    },
+    {
+      "headword": "jail",
+      "rank": 2580
+    },
+    {
+      "headword": "shelter",
+      "rank": 2581
+    },
+    {
+      "headword": "mere",
+      "rank": 2582
+    },
+    {
+      "headword": "carbon",
+      "rank": 2583
+    },
+    {
+      "headword": "regulate",
+      "rank": 2584
+    },
+    {
+      "headword": "cheese",
+      "rank": 2585
+    },
+    {
+      "headword": "trigger",
+      "rank": 2586
+    },
+    {
+      "headword": "pipe",
+      "rank": 2587
+    },
+    {
+      "headword": "destruction",
+      "rank": 2588
+    },
+    {
+      "headword": "guitar",
+      "rank": 2589
+    },
+    {
+      "headword": "flag",
+      "rank": 2590
+    },
+    {
+      "headword": "piano",
+      "rank": 2591
+    },
+    {
+      "headword": "magic",
+      "rank": 2592
+    },
+    {
+      "headword": "mystery",
+      "rank": 2593
+    },
+    {
+      "headword": "ski",
+      "rank": 2594
+    },
+    {
+      "headword": "whisper",
+      "rank": 2595
+    },
+    {
+      "headword": "rear",
+      "rank": 2596
+    },
+    {
+      "headword": "menu",
+      "rank": 2597
+    },
+    {
+      "headword": "species",
+      "rank": 2598
+    },
+    {
+      "headword": "moon",
+      "rank": 2599
+    },
+    {
+      "headword": "presumably",
+      "rank": 2600
+    },
+    {
+      "headword": "bless",
+      "rank": 2601
+    },
+    {
+      "headword": "airline",
+      "rank": 2602
+    },
+    {
+      "headword": "amendment",
+      "rank": 2603
+    },
+    {
+      "headword": "grandmother",
+      "rank": 2604
+    },
+    {
+      "headword": "jury",
+      "rank": 2605
+    },
+    {
+      "headword": "cooperation",
+      "rank": 2606
+    },
+    {
+      "headword": "civilian",
+      "rank": 2607
+    },
+    {
+      "headword": "composition",
+      "rank": 2608
+    },
+    {
+      "headword": "coin",
+      "rank": 2609
+    },
+    {
+      "headword": "regardless",
+      "rank": 2610
+    },
+    {
+      "headword": "scan",
+      "rank": 2611
+    },
+    {
+      "headword": "bunch",
+      "rank": 2612
+    },
+    {
+      "headword": "racial",
+      "rank": 2613
+    },
+    {
+      "headword": "greet",
+      "rank": 2614
+    },
+    {
+      "headword": "hopefully",
+      "rank": 2615
+    },
+    {
+      "headword": "sanction",
+      "rank": 2616
+    },
+    {
+      "headword": "trick",
+      "rank": 2617
+    },
+    {
+      "headword": "paragraph",
+      "rank": 2618
+    },
+    {
+      "headword": "maker",
+      "rank": 2619
+    },
+    {
+      "headword": "chocolate",
+      "rank": 2620
+    },
+    {
+      "headword": "stimulate",
+      "rank": 2621
+    },
+    {
+      "headword": "belt",
+      "rank": 2622
+    },
+    {
+      "headword": "potato",
+      "rank": 2623
+    },
+    {
+      "headword": "narrative",
+      "rank": 2624
+    },
+    {
+      "headword": "tissue",
+      "rank": 2625
+    },
+    {
+      "headword": "barely",
+      "rank": 2626
+    },
+    {
+      "headword": "invent",
+      "rank": 2627
+    },
+    {
+      "headword": "tourism",
+      "rank": 2628
+    },
+    {
+      "headword": "pro",
+      "rank": 2629
+    },
+    {
+      "headword": "stair",
+      "rank": 2630
+    },
+    {
+      "headword": "hesitate",
+      "rank": 2631
+    },
+    {
+      "headword": "shine",
+      "rank": 2632
+    },
+    {
+      "headword": "motivation",
+      "rank": 2633
+    },
+    {
+      "headword": "romantic",
+      "rank": 2634
+    },
+    {
+      "headword": "firmly",
+      "rank": 2635
+    },
+    {
+      "headword": "interior",
+      "rank": 2636
+    },
+    {
+      "headword": "stomach",
+      "rank": 2637
+    },
+    {
+      "headword": "nowhere",
+      "rank": 2638
+    },
+    {
+      "headword": "pray",
+      "rank": 2639
+    },
+    {
+      "headword": "championship",
+      "rank": 2640
+    },
+    {
+      "headword": "servant",
+      "rank": 2641
+    },
+    {
+      "headword": "immigrant",
+      "rank": 2642
+    },
+    {
+      "headword": "excess",
+      "rank": 2643
+    },
+    {
+      "headword": "complexity",
+      "rank": 2644
+    },
+    {
+      "headword": "liability",
+      "rank": 2645
+    },
+    {
+      "headword": "surprisingly",
+      "rank": 2646
+    },
+    {
+      "headword": "extract",
+      "rank": 2647
+    },
+    {
+      "headword": "implementation",
+      "rank": 2648
+    },
+    {
+      "headword": "bias",
+      "rank": 2649
+    },
+    {
+      "headword": "differently",
+      "rank": 2650
+    },
+    {
+      "headword": "catalog",
+      "rank": 2651
+    },
+    {
+      "headword": "continuous",
+      "rank": 2652
+    },
+    {
+      "headword": "golden",
+      "rank": 2653
+    },
+    {
+      "headword": "stamp",
+      "rank": 2654
+    },
+    {
+      "headword": "guideline",
+      "rank": 2655
+    },
+    {
+      "headword": "envelope",
+      "rank": 2656
+    },
+    {
+      "headword": "knife",
+      "rank": 2657
+    },
+    {
+      "headword": "biological",
+      "rank": 2658
+    },
+    {
+      "headword": "consume",
+      "rank": 2659
+    },
+    {
+      "headword": "luxury",
+      "rank": 2660
+    },
+    {
+      "headword": "weekly",
+      "rank": 2661
+    },
+    {
+      "headword": "wherever",
+      "rank": 2662
+    },
+    {
+      "headword": "bite",
+      "rank": 2663
+    },
+    {
+      "headword": "printer",
+      "rank": 2664
+    },
+    {
+      "headword": "firstly",
+      "rank": 2665
+    },
+    {
+      "headword": "anxious",
+      "rank": 2666
+    },
+    {
+      "headword": "adventure",
+      "rank": 2667
+    },
+    {
+      "headword": "fence",
+      "rank": 2668
+    },
+    {
+      "headword": "exhaust",
+      "rank": 2669
+    },
+    {
+      "headword": "attraction",
+      "rank": 2670
+    },
+    {
+      "headword": "ocean",
+      "rank": 2671
+    },
+    {
+      "headword": "quietly",
+      "rank": 2672
+    },
+    {
+      "headword": "castle",
+      "rank": 2673
+    },
+    {
+      "headword": "veteran",
+      "rank": 2674
+    },
+    {
+      "headword": "reflection",
+      "rank": 2675
+    },
+    {
+      "headword": "nerve",
+      "rank": 2676
+    },
+    {
+      "headword": "determination",
+      "rank": 2677
+    },
+    {
+      "headword": "altogether",
+      "rank": 2678
+    },
+    {
+      "headword": "fiction",
+      "rank": 2679
+    },
+    {
+      "headword": "carpet",
+      "rank": 2680
+    },
+    {
+      "headword": "cluster",
+      "rank": 2681
+    },
+    {
+      "headword": "confusion",
+      "rank": 2682
+    },
+    {
+      "headword": "hurry",
+      "rank": 2683
+    },
+    {
+      "headword": "logic",
+      "rank": 2684
+    },
+    {
+      "headword": "controversial",
+      "rank": 2685
+    },
+    {
+      "headword": "raw",
+      "rank": 2686
+    },
+    {
+      "headword": "grammar",
+      "rank": 2687
+    },
+    {
+      "headword": "revise",
+      "rank": 2688
+    },
+    {
+      "headword": "hint",
+      "rank": 2689
+    },
+    {
+      "headword": "hook",
+      "rank": 2690
+    },
+    {
+      "headword": "bell",
+      "rank": 2691
+    },
+    {
+      "headword": "liquid",
+      "rank": 2692
+    },
+    {
+      "headword": "panic",
+      "rank": 2693
+    },
+    {
+      "headword": "uncle",
+      "rank": 2694
+    },
+    {
+      "headword": "slope",
+      "rank": 2696
+    },
+    {
+      "headword": "happiness",
+      "rank": 2697
+    },
+    {
+      "headword": "genuine",
+      "rank": 2698
+    },
+    {
+      "headword": "vessel",
+      "rank": 2699
+    },
+    {
+      "headword": "verb",
+      "rank": 2700
+    },
+    {
+      "headword": "reckon",
+      "rank": 2701
+    },
+    {
+      "headword": "silly",
+      "rank": 2702
+    },
+    {
+      "headword": "transportation",
+      "rank": 2703
+    },
+    {
+      "headword": "harbor",
+      "rank": 2704
+    },
+    {
+      "headword": "comedy",
+      "rank": 2705
+    },
+    {
+      "headword": "chase",
+      "rank": 2706
+    },
+    {
+      "headword": "storage",
+      "rank": 2707
+    },
+    {
+      "headword": "universe",
+      "rank": 2708
+    },
+    {
+      "headword": "horrible",
+      "rank": 2709
+    },
+    {
+      "headword": "sheep",
+      "rank": 2710
+    },
+    {
+      "headword": "lover",
+      "rank": 2711
+    },
+    {
+      "headword": "rat",
+      "rank": 2712
+    },
+    {
+      "headword": "portrait",
+      "rank": 2713
+    },
+    {
+      "headword": "innocent",
+      "rank": 2714
+    },
+    {
+      "headword": "substitute",
+      "rank": 2715
+    },
+    {
+      "headword": "supplement",
+      "rank": 2716
+    },
+    {
+      "headword": "adjustment",
+      "rank": 2717
+    },
+    {
+      "headword": "reasonably",
+      "rank": 2718
+    },
+    {
+      "headword": "filter",
+      "rank": 2719
+    },
+    {
+      "headword": "flexible",
+      "rank": 2720
+    },
+    {
+      "headword": "abstract",
+      "rank": 2721
+    },
+    {
+      "headword": "tent",
+      "rank": 2722
+    },
+    {
+      "headword": "precise",
+      "rank": 2723
+    },
+    {
+      "headword": "distant",
+      "rank": 2724
+    },
+    {
+      "headword": "stranger",
+      "rank": 2725
+    },
+    {
+      "headword": "shade",
+      "rank": 2726
+    },
+    {
+      "headword": "grain",
+      "rank": 2727
+    },
+    {
+      "headword": "situate",
+      "rank": 2728
+    },
+    {
+      "headword": "summarize",
+      "rank": 2729
+    },
+    {
+      "headword": "leap",
+      "rank": 2730
+    },
+    {
+      "headword": "snap",
+      "rank": 2731
+    },
+    {
+      "headword": "probability",
+      "rank": 2732
+    },
+    {
+      "headword": "leather",
+      "rank": 2733
+    },
+    {
+      "headword": "uncertainty",
+      "rank": 2734
+    },
+    {
+      "headword": "swear",
+      "rank": 2735
+    },
+    {
+      "headword": "refugee",
+      "rank": 2736
+    },
+    {
+      "headword": "shore",
+      "rank": 2737
+    },
+    {
+      "headword": "monthly",
+      "rank": 2738
+    },
+    {
+      "headword": "comprise",
+      "rank": 2739
+    },
+    {
+      "headword": "stir",
+      "rank": 2740
+    },
+    {
+      "headword": "excitement",
+      "rank": 2741
+    },
+    {
+      "headword": "sigh",
+      "rank": 2742
+    },
+    {
+      "headword": "pregnancy",
+      "rank": 2743
+    },
+    {
+      "headword": "experimental",
+      "rank": 2744
+    },
+    {
+      "headword": "institutional",
+      "rank": 2745
+    },
+    {
+      "headword": "slice",
+      "rank": 2746
+    },
+    {
+      "headword": "wander",
+      "rank": 2747
+    },
+    {
+      "headword": "empire",
+      "rank": 2748
+    },
+    {
+      "headword": "subsequently",
+      "rank": 2749
+    },
+    {
+      "headword": "gentle",
+      "rank": 2750
+    },
+    {
+      "headword": "attendance",
+      "rank": 2751
+    },
+    {
+      "headword": "ownership",
+      "rank": 2752
+    },
+    {
+      "headword": "qualification",
+      "rank": 2753
+    },
+    {
+      "headword": "suspend",
+      "rank": 2754
+    },
+    {
+      "headword": "functional",
+      "rank": 2755
+    },
+    {
+      "headword": "voluntary",
+      "rank": 2756
+    },
+    {
+      "headword": "pale",
+      "rank": 2757
+    },
+    {
+      "headword": "stain",
+      "rank": 2758
+    },
+    {
+      "headword": "athlete",
+      "rank": 2759
+    },
+    {
+      "headword": "organic",
+      "rank": 2760
+    },
+    {
+      "headword": "tongue",
+      "rank": 2761
+    },
+    {
+      "headword": "server",
+      "rank": 2762
+    },
+    {
+      "headword": "structural",
+      "rank": 2763
+    },
+    {
+      "headword": "website",
+      "rank": 2764
+    },
+    {
+      "headword": "fool",
+      "rank": 2765
+    },
+    {
+      "headword": "alongside",
+      "rank": 2766
+    },
+    {
+      "headword": "unite",
+      "rank": 2767
+    },
+    {
+      "headword": "gently",
+      "rank": 2768
+    },
+    {
+      "headword": "compute",
+      "rank": 2769
+    },
+    {
+      "headword": "wipe",
+      "rank": 2770
+    },
+    {
+      "headword": "weird",
+      "rank": 2771
+    },
+    {
+      "headword": "gaze",
+      "rank": 2772
+    },
+    {
+      "headword": "fade",
+      "rank": 2773
+    },
+    {
+      "headword": "cough",
+      "rank": 2774
+    },
+    {
+      "headword": "hypothesis",
+      "rank": 2775
+    },
+    {
+      "headword": "royal",
+      "rank": 2776
+    },
+    {
+      "headword": "theoretical",
+      "rank": 2777
+    },
+    {
+      "headword": "curtain",
+      "rank": 2778
+    },
+    {
+      "headword": "mayor",
+      "rank": 2779
+    },
+    {
+      "headword": "darkness",
+      "rank": 2780
+    },
+    {
+      "headword": "aunt",
+      "rank": 2781
+    },
+    {
+      "headword": "tournament",
+      "rank": 2782
+    },
+    {
+      "headword": "registration",
+      "rank": 2783
+    },
+    {
+      "headword": "fragment",
+      "rank": 2784
+    },
+    {
+      "headword": "listener",
+      "rank": 2785
+    },
+    {
+      "headword": "immigration",
+      "rank": 2786
+    },
+    {
+      "headword": "tender",
+      "rank": 2787
+    },
+    {
+      "headword": "density",
+      "rank": 2788
+    },
+    {
+      "headword": "ugly",
+      "rank": 2789
+    },
+    {
+      "headword": "module",
+      "rank": 2790
+    },
+    {
+      "headword": "faithfully",
+      "rank": 2791
+    },
+    {
+      "headword": "autumn",
+      "rank": 2792
+    },
+    {
+      "headword": "cheek",
+      "rank": 2793
+    },
+    {
+      "headword": "attachment",
+      "rank": 2794
+    },
+    {
+      "headword": "holder",
+      "rank": 2795
+    },
+    {
+      "headword": "solar",
+      "rank": 2796
+    },
+    {
+      "headword": "grin",
+      "rank": 2797
+    },
+    {
+      "headword": "rose",
+      "rank": 2798
+    },
+    {
+      "headword": "noun",
+      "rank": 2799
+    },
+    {
+      "headword": "fortunate",
+      "rank": 2800
+    },
+    {
+      "headword": "alright",
+      "rank": 2801
+    },
+    {
+      "headword": "lazy",
+      "rank": 2802
+    },
+    {
+      "headword": "hunger",
+      "rank": 2804
+    },
+    {
+      "headword": "insure",
+      "rank": 2805
+    },
+    {
+      "headword": "ashamed",
+      "rank": 2806
+    },
+    {
+      "headword": "found",
+      "rank": 2807
+    },
+    {
+      "headword": "blog",
+      "rank": 2808
+    },
+    {
+      "headword": "thirst",
+      "rank": 2809
+    }
+  ],
+  "english_variety": "en-US",
+  "max_senses": 3,
+  "request_mode": "headword_array_v1"
+}

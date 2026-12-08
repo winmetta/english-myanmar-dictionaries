@@ -1,0 +1,4012 @@
+{
+  "batch_id": "2026-12-06-019",
+  "selection": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "mangroves",
+      "ornagai_position": 14458
+    },
+    {
+      "headword": "mangy",
+      "ornagai_position": 14459
+    },
+    {
+      "headword": "manhandle",
+      "ornagai_position": 14460
+    },
+    {
+      "headword": "manhole",
+      "ornagai_position": 14461
+    },
+    {
+      "headword": "manhood",
+      "ornagai_position": 14462
+    },
+    {
+      "headword": "manhunt",
+      "ornagai_position": 14463
+    },
+    {
+      "headword": "mania",
+      "ornagai_position": 14464
+    },
+    {
+      "headword": "maniac",
+      "ornagai_position": 14465
+    },
+    {
+      "headword": "maniacal",
+      "ornagai_position": 14466
+    },
+    {
+      "headword": "manic",
+      "ornagai_position": 14467
+    },
+    {
+      "headword": "manic-depressive",
+      "ornagai_position": 14468
+    },
+    {
+      "headword": "manicure",
+      "ornagai_position": 14469
+    },
+    {
+      "headword": "manicurist",
+      "ornagai_position": 14470
+    },
+    {
+      "headword": "manifest",
+      "ornagai_position": 14471
+    },
+    {
+      "headword": "manifestation",
+      "ornagai_position": 14472
+    },
+    {
+      "headword": "manifold",
+      "ornagai_position": 14473
+    },
+    {
+      "headword": "manila",
+      "ornagai_position": 14474
+    },
+    {
+      "headword": "manilla",
+      "ornagai_position": 14475
+    },
+    {
+      "headword": "manipulate",
+      "ornagai_position": 14476
+    },
+    {
+      "headword": "manipulation",
+      "ornagai_position": 14477
+    },
+    {
+      "headword": "manipulative",
+      "ornagai_position": 14478
+    },
+    {
+      "headword": "manipulator",
+      "ornagai_position": 14479
+    },
+    {
+      "headword": "mankind",
+      "ornagai_position": 14480
+    },
+    {
+      "headword": "manliness",
+      "ornagai_position": 14481
+    },
+    {
+      "headword": "manly",
+      "ornagai_position": 14482
+    },
+    {
+      "headword": "manna",
+      "ornagai_position": 14483
+    },
+    {
+      "headword": "mannequin",
+      "ornagai_position": 14484
+    },
+    {
+      "headword": "manners",
+      "ornagai_position": 14486
+    },
+    {
+      "headword": "manometer",
+      "ornagai_position": 14487
+    },
+    {
+      "headword": "mantis",
+      "ornagai_position": 14488
+    },
+    {
+      "headword": "mantises",
+      "ornagai_position": 14489
+    },
+    {
+      "headword": "manual",
+      "ornagai_position": 14490
+    },
+    {
+      "headword": "manufacturers",
+      "ornagai_position": 14493
+    },
+    {
+      "headword": "manufacturing",
+      "ornagai_position": 14494
+    },
+    {
+      "headword": "manuscript",
+      "ornagai_position": 14495
+    },
+    {
+      "headword": "many moons ago",
+      "ornagai_position": 14497
+    },
+    {
+      "headword": "maps",
+      "ornagai_position": 14499
+    },
+    {
+      "headword": "marble",
+      "ornagai_position": 14500
+    },
+    {
+      "headword": "marbles",
+      "ornagai_position": 14501
+    },
+    {
+      "headword": "marched",
+      "ornagai_position": 14503
+    },
+    {
+      "headword": "marches",
+      "ornagai_position": 14504
+    },
+    {
+      "headword": "marching",
+      "ornagai_position": 14505
+    },
+    {
+      "headword": "mare",
+      "ornagai_position": 14506
+    },
+    {
+      "headword": "mares",
+      "ornagai_position": 14507
+    },
+    {
+      "headword": "margins",
+      "ornagai_position": 14509
+    },
+    {
+      "headword": "marine",
+      "ornagai_position": 14510
+    },
+    {
+      "headword": "marketing",
+      "ornagai_position": 14513
+    },
+    {
+      "headword": "markets",
+      "ornagai_position": 14514
+    },
+    {
+      "headword": "marks",
+      "ornagai_position": 14515
+    },
+    {
+      "headword": "maroon",
+      "ornagai_position": 14516
+    },
+    {
+      "headword": "marriages",
+      "ornagai_position": 14518
+    },
+    {
+      "headword": "married",
+      "ornagai_position": 14519
+    },
+    {
+      "headword": "marries",
+      "ornagai_position": 14520
+    },
+    {
+      "headword": "marrow",
+      "ornagai_position": 14521
+    },
+    {
+      "headword": "marry money",
+      "ornagai_position": 14523
+    },
+    {
+      "headword": "marry up",
+      "ornagai_position": 14524
+    },
+    {
+      "headword": "marrying",
+      "ornagai_position": 14525
+    },
+    {
+      "headword": "Mars",
+      "ornagai_position": 14526
+    },
+    {
+      "headword": "Marsala",
+      "ornagai_position": 14527
+    },
+    {
+      "headword": "marsh",
+      "ornagai_position": 14528
+    },
+    {
+      "headword": "marshal",
+      "ornagai_position": 14529
+    },
+    {
+      "headword": "marshalling yard",
+      "ornagai_position": 14530
+    },
+    {
+      "headword": "marshland",
+      "ornagai_position": 14531
+    },
+    {
+      "headword": "marshmallow",
+      "ornagai_position": 14532
+    },
+    {
+      "headword": "marshy",
+      "ornagai_position": 14533
+    },
+    {
+      "headword": "marsupial",
+      "ornagai_position": 14534
+    },
+    {
+      "headword": "mart",
+      "ornagai_position": 14535
+    },
+    {
+      "headword": "marten",
+      "ornagai_position": 14536
+    },
+    {
+      "headword": "martial",
+      "ornagai_position": 14537
+    },
+    {
+      "headword": "Martian",
+      "ornagai_position": 14538
+    },
+    {
+      "headword": "martin",
+      "ornagai_position": 14539
+    },
+    {
+      "headword": "martinet",
+      "ornagai_position": 14540
+    },
+    {
+      "headword": "martini",
+      "ornagai_position": 14541
+    },
+    {
+      "headword": "martyr",
+      "ornagai_position": 14542
+    },
+    {
+      "headword": "martyrdom",
+      "ornagai_position": 14543
+    },
+    {
+      "headword": "martyred",
+      "ornagai_position": 14544
+    },
+    {
+      "headword": "marvel",
+      "ornagai_position": 14545
+    },
+    {
+      "headword": "marvellous",
+      "ornagai_position": 14546
+    },
+    {
+      "headword": "Marxism",
+      "ornagai_position": 14547
+    },
+    {
+      "headword": "Marxist",
+      "ornagai_position": 14548
+    },
+    {
+      "headword": "marzipan",
+      "ornagai_position": 14549
+    },
+    {
+      "headword": "mascara",
+      "ornagai_position": 14550
+    },
+    {
+      "headword": "mascot",
+      "ornagai_position": 14551
+    },
+    {
+      "headword": "masculine",
+      "ornagai_position": 14552
+    },
+    {
+      "headword": "masculinity",
+      "ornagai_position": 14553
+    },
+    {
+      "headword": "mash",
+      "ornagai_position": 14554
+    },
+    {
+      "headword": "masher",
+      "ornagai_position": 14555
+    },
+    {
+      "headword": "mask",
+      "ornagai_position": 14556
+    },
+    {
+      "headword": "masked",
+      "ornagai_position": 14557
+    },
+    {
+      "headword": "masked ball",
+      "ornagai_position": 14558
+    },
+    {
+      "headword": "masking",
+      "ornagai_position": 14559
+    },
+    {
+      "headword": "masking tape",
+      "ornagai_position": 14560
+    },
+    {
+      "headword": "masks",
+      "ornagai_position": 14561
+    },
+    {
+      "headword": "masochism",
+      "ornagai_position": 14562
+    },
+    {
+      "headword": "masochist",
+      "ornagai_position": 14563
+    },
+    {
+      "headword": "masochistic",
+      "ornagai_position": 14564
+    },
+    {
+      "headword": "mason",
+      "ornagai_position": 14565
+    },
+    {
+      "headword": "Masonic",
+      "ornagai_position": 14566
+    },
+    {
+      "headword": "masonry",
+      "ornagai_position": 14567
+    },
+    {
+      "headword": "masons",
+      "ornagai_position": 14568
+    },
+    {
+      "headword": "masque",
+      "ornagai_position": 14569
+    },
+    {
+      "headword": "masquerade",
+      "ornagai_position": 14570
+    },
+    {
+      "headword": "mass production",
+      "ornagai_position": 14572
+    },
+    {
+      "headword": "mass-produce",
+      "ornagai_position": 14573
+    },
+    {
+      "headword": "massacre",
+      "ornagai_position": 14574
+    },
+    {
+      "headword": "massage",
+      "ornagai_position": 14575
+    },
+    {
+      "headword": "masses",
+      "ornagai_position": 14576
+    },
+    {
+      "headword": "masseur",
+      "ornagai_position": 14577
+    },
+    {
+      "headword": "masseurs",
+      "ornagai_position": 14578
+    },
+    {
+      "headword": "massif",
+      "ornagai_position": 14579
+    },
+    {
+      "headword": "massively",
+      "ornagai_position": 14581
+    },
+    {
+      "headword": "mast",
+      "ornagai_position": 14582
+    },
+    {
+      "headword": "mastectomy",
+      "ornagai_position": 14583
+    },
+    {
+      "headword": "master class",
+      "ornagai_position": 14585
+    },
+    {
+      "headword": "masterful",
+      "ornagai_position": 14586
+    },
+    {
+      "headword": "masterly",
+      "ornagai_position": 14587
+    },
+    {
+      "headword": "mastermind",
+      "ornagai_position": 14588
+    },
+    {
+      "headword": "masterpiece",
+      "ornagai_position": 14589
+    },
+    {
+      "headword": "masterpieces",
+      "ornagai_position": 14590
+    },
+    {
+      "headword": "masters",
+      "ornagai_position": 14591
+    },
+    {
+      "headword": "mastery",
+      "ornagai_position": 14592
+    },
+    {
+      "headword": "masthead",
+      "ornagai_position": 14593
+    },
+    {
+      "headword": "mastic",
+      "ornagai_position": 14594
+    },
+    {
+      "headword": "masticate",
+      "ornagai_position": 14595
+    },
+    {
+      "headword": "mastiff",
+      "ornagai_position": 14596
+    },
+    {
+      "headword": "mastitis",
+      "ornagai_position": 14597
+    },
+    {
+      "headword": "masturbate",
+      "ornagai_position": 14598
+    },
+    {
+      "headword": "mat",
+      "ornagai_position": 14599
+    },
+    {
+      "headword": "matador",
+      "ornagai_position": 14600
+    },
+    {
+      "headword": "match point",
+      "ornagai_position": 14602
+    },
+    {
+      "headword": "match up",
+      "ornagai_position": 14603
+    },
+    {
+      "headword": "matchbox",
+      "ornagai_position": 14604
+    },
+    {
+      "headword": "matched",
+      "ornagai_position": 14605
+    },
+    {
+      "headword": "matches",
+      "ornagai_position": 14606
+    },
+    {
+      "headword": "matching",
+      "ornagai_position": 14607
+    },
+    {
+      "headword": "matchless",
+      "ornagai_position": 14608
+    },
+    {
+      "headword": "matchmaker",
+      "ornagai_position": 14609
+    },
+    {
+      "headword": "mateless",
+      "ornagai_position": 14611
+    },
+    {
+      "headword": "materials",
+      "ornagai_position": 14613
+    },
+    {
+      "headword": "mates",
+      "ornagai_position": 14614
+    },
+    {
+      "headword": "matrix",
+      "ornagai_position": 14616
+    },
+    {
+      "headword": "matrixes",
+      "ornagai_position": 14617
+    },
+    {
+      "headword": "mats",
+      "ornagai_position": 14618
+    },
+    {
+      "headword": "mattered",
+      "ornagai_position": 14620
+    },
+    {
+      "headword": "mattering",
+      "ornagai_position": 14621
+    },
+    {
+      "headword": "matters",
+      "ornagai_position": 14622
+    },
+    {
+      "headword": "mattress",
+      "ornagai_position": 14623
+    },
+    {
+      "headword": "mattresses",
+      "ornagai_position": 14624
+    },
+    {
+      "headword": "maturities",
+      "ornagai_position": 14625
+    },
+    {
+      "headword": "maturity",
+      "ornagai_position": 14626
+    },
+    {
+      "headword": "maximums",
+      "ornagai_position": 14628
+    },
+    {
+      "headword": "mayors",
+      "ornagai_position": 14632
+    },
+    {
+      "headword": "me",
+      "ornagai_position": 14633
+    },
+    {
+      "headword": "meals",
+      "ornagai_position": 14635
+    },
+    {
+      "headword": "mealtime",
+      "ornagai_position": 14636
+    },
+    {
+      "headword": "mealy-mouthed",
+      "ornagai_position": 14637
+    },
+    {
+      "headword": "mean business",
+      "ornagai_position": 14639
+    },
+    {
+      "headword": "meander",
+      "ornagai_position": 14640
+    },
+    {
+      "headword": "meanderings",
+      "ornagai_position": 14641
+    },
+    {
+      "headword": "meanie",
+      "ornagai_position": 14642
+    },
+    {
+      "headword": "meaning",
+      "ornagai_position": 14643
+    },
+    {
+      "headword": "meaningful",
+      "ornagai_position": 14644
+    },
+    {
+      "headword": "meaningless",
+      "ornagai_position": 14645
+    },
+    {
+      "headword": "meanings",
+      "ornagai_position": 14646
+    },
+    {
+      "headword": "means",
+      "ornagai_position": 14647
+    },
+    {
+      "headword": "means test",
+      "ornagai_position": 14648
+    },
+    {
+      "headword": "means-tested",
+      "ornagai_position": 14649
+    },
+    {
+      "headword": "meant",
+      "ornagai_position": 14650
+    },
+    {
+      "headword": "meantime",
+      "ornagai_position": 14651
+    },
+    {
+      "headword": "measles",
+      "ornagai_position": 14653
+    },
+    {
+      "headword": "measly",
+      "ornagai_position": 14654
+    },
+    {
+      "headword": "measurable",
+      "ornagai_position": 14655
+    },
+    {
+      "headword": "measured",
+      "ornagai_position": 14657
+    },
+    {
+      "headword": "measurements",
+      "ornagai_position": 14659
+    },
+    {
+      "headword": "measures",
+      "ornagai_position": 14660
+    },
+    {
+      "headword": "measuring",
+      "ornagai_position": 14661
+    },
+    {
+      "headword": "meatball",
+      "ornagai_position": 14663
+    },
+    {
+      "headword": "meats",
+      "ornagai_position": 14664
+    },
+    {
+      "headword": "meaty",
+      "ornagai_position": 14665
+    },
+    {
+      "headword": "Mecca",
+      "ornagai_position": 14666
+    },
+    {
+      "headword": "mechanic",
+      "ornagai_position": 14667
+    },
+    {
+      "headword": "mechanical",
+      "ornagai_position": 14668
+    },
+    {
+      "headword": "mechanics",
+      "ornagai_position": 14669
+    },
+    {
+      "headword": "mechanisms",
+      "ornagai_position": 14671
+    },
+    {
+      "headword": "mechanistic",
+      "ornagai_position": 14672
+    },
+    {
+      "headword": "Med",
+      "ornagai_position": 14673
+    },
+    {
+      "headword": "medal",
+      "ornagai_position": 14674
+    },
+    {
+      "headword": "medallion",
+      "ornagai_position": 14675
+    },
+    {
+      "headword": "meddle",
+      "ornagai_position": 14676
+    },
+    {
+      "headword": "meddler",
+      "ornagai_position": 14677
+    },
+    {
+      "headword": "meddlesome",
+      "ornagai_position": 14678
+    },
+    {
+      "headword": "media",
+      "ornagai_position": 14679
+    },
+    {
+      "headword": "median",
+      "ornagai_position": 14680
+    },
+    {
+      "headword": "medias",
+      "ornagai_position": 14681
+    },
+    {
+      "headword": "mediate",
+      "ornagai_position": 14682
+    },
+    {
+      "headword": "mediator",
+      "ornagai_position": 14683
+    },
+    {
+      "headword": "medic",
+      "ornagai_position": 14684
+    },
+    {
+      "headword": "Medicaid",
+      "ornagai_position": 14685
+    },
+    {
+      "headword": "medicament",
+      "ornagai_position": 14687
+    },
+    {
+      "headword": "Medicare",
+      "ornagai_position": 14688
+    },
+    {
+      "headword": "medicated",
+      "ornagai_position": 14689
+    },
+    {
+      "headword": "medication",
+      "ornagai_position": 14690
+    },
+    {
+      "headword": "medicinal",
+      "ornagai_position": 14691
+    },
+    {
+      "headword": "medicine man",
+      "ornagai_position": 14693
+    },
+    {
+      "headword": "medicines",
+      "ornagai_position": 14694
+    },
+    {
+      "headword": "medico",
+      "ornagai_position": 14695
+    },
+    {
+      "headword": "medieval",
+      "ornagai_position": 14696
+    },
+    {
+      "headword": "mediocre",
+      "ornagai_position": 14697
+    },
+    {
+      "headword": "mediocrity",
+      "ornagai_position": 14698
+    },
+    {
+      "headword": "meditate",
+      "ornagai_position": 14699
+    },
+    {
+      "headword": "meditation",
+      "ornagai_position": 14700
+    },
+    {
+      "headword": "meditations",
+      "ornagai_position": 14701
+    },
+    {
+      "headword": "meditative",
+      "ornagai_position": 14702
+    },
+    {
+      "headword": "Mediterranean",
+      "ornagai_position": 14703
+    },
+    {
+      "headword": "mediums",
+      "ornagai_position": 14705
+    },
+    {
+      "headword": "medley",
+      "ornagai_position": 14706
+    },
+    {
+      "headword": "meek",
+      "ornagai_position": 14707
+    },
+    {
+      "headword": "meet one's Waterloo",
+      "ornagai_position": 14709
+    },
+    {
+      "headword": "meet up",
+      "ornagai_position": 14710
+    },
+    {
+      "headword": "meeting",
+      "ornagai_position": 14711
+    },
+    {
+      "headword": "meeting place",
+      "ornagai_position": 14712
+    },
+    {
+      "headword": "meeting-house",
+      "ornagai_position": 14713
+    },
+    {
+      "headword": "meetings",
+      "ornagai_position": 14714
+    },
+    {
+      "headword": "meets",
+      "ornagai_position": 14715
+    },
+    {
+      "headword": "mega",
+      "ornagai_position": 14716
+    },
+    {
+      "headword": "mega-",
+      "ornagai_position": 14717
+    },
+    {
+      "headword": "megahertz",
+      "ornagai_position": 14718
+    },
+    {
+      "headword": "megalith",
+      "ornagai_position": 14719
+    },
+    {
+      "headword": "megalithic",
+      "ornagai_position": 14720
+    },
+    {
+      "headword": "megalomania",
+      "ornagai_position": 14721
+    },
+    {
+      "headword": "megalomaniac",
+      "ornagai_position": 14722
+    },
+    {
+      "headword": "megaphone",
+      "ornagai_position": 14723
+    },
+    {
+      "headword": "megastar",
+      "ornagai_position": 14724
+    },
+    {
+      "headword": "melodies",
+      "ornagai_position": 14725
+    },
+    {
+      "headword": "melody",
+      "ornagai_position": 14726
+    },
+    {
+      "headword": "melon",
+      "ornagai_position": 14727
+    },
+    {
+      "headword": "melons",
+      "ornagai_position": 14728
+    },
+    {
+      "headword": "melt",
+      "ornagai_position": 14729
+    },
+    {
+      "headword": "melted",
+      "ornagai_position": 14730
+    },
+    {
+      "headword": "melting",
+      "ornagai_position": 14731
+    },
+    {
+      "headword": "melts",
+      "ornagai_position": 14732
+    },
+    {
+      "headword": "members",
+      "ornagai_position": 14734
+    },
+    {
+      "headword": "memberships",
+      "ornagai_position": 14736
+    },
+    {
+      "headword": "membrane",
+      "ornagai_position": 14737
+    },
+    {
+      "headword": "membranes",
+      "ornagai_position": 14738
+    },
+    {
+      "headword": "memo",
+      "ornagai_position": 14739
+    },
+    {
+      "headword": "memoir",
+      "ornagai_position": 14740
+    },
+    {
+      "headword": "memoirs",
+      "ornagai_position": 14741
+    },
+    {
+      "headword": "memories",
+      "ornagai_position": 14742
+    },
+    {
+      "headword": "memos",
+      "ornagai_position": 14744
+    },
+    {
+      "headword": "men",
+      "ornagai_position": 14745
+    },
+    {
+      "headword": "meningitis",
+      "ornagai_position": 14746
+    },
+    {
+      "headword": "mentally",
+      "ornagai_position": 14748
+    },
+    {
+      "headword": "mentioned",
+      "ornagai_position": 14750
+    },
+    {
+      "headword": "mentioning",
+      "ornagai_position": 14751
+    },
+    {
+      "headword": "mentions",
+      "ornagai_position": 14752
+    },
+    {
+      "headword": "mentor",
+      "ornagai_position": 14753
+    },
+    {
+      "headword": "menus",
+      "ornagai_position": 14755
+    },
+    {
+      "headword": "merchant",
+      "ornagai_position": 14756
+    },
+    {
+      "headword": "merchants",
+      "ornagai_position": 14757
+    },
+    {
+      "headword": "Mercury",
+      "ornagai_position": 14758
+    },
+    {
+      "headword": "merer",
+      "ornagai_position": 14761
+    },
+    {
+      "headword": "merest",
+      "ornagai_position": 14762
+    },
+    {
+      "headword": "merge",
+      "ornagai_position": 14763
+    },
+    {
+      "headword": "merged",
+      "ornagai_position": 14764
+    },
+    {
+      "headword": "merger",
+      "ornagai_position": 14765
+    },
+    {
+      "headword": "mergers",
+      "ornagai_position": 14766
+    },
+    {
+      "headword": "merges",
+      "ornagai_position": 14767
+    },
+    {
+      "headword": "merging",
+      "ornagai_position": 14768
+    },
+    {
+      "headword": "merit",
+      "ornagai_position": 14769
+    },
+    {
+      "headword": "merits",
+      "ornagai_position": 14770
+    },
+    {
+      "headword": "merrily",
+      "ornagai_position": 14771
+    },
+    {
+      "headword": "merriment",
+      "ornagai_position": 14772
+    },
+    {
+      "headword": "merry",
+      "ornagai_position": 14773
+    },
+    {
+      "headword": "merry-go-round",
+      "ornagai_position": 14774
+    },
+    {
+      "headword": "merrymaking",
+      "ornagai_position": 14775
+    },
+    {
+      "headword": "mesa",
+      "ornagai_position": 14776
+    },
+    {
+      "headword": "mescal",
+      "ornagai_position": 14777
+    },
+    {
+      "headword": "mescaline",
+      "ornagai_position": 14778
+    },
+    {
+      "headword": "mesh",
+      "ornagai_position": 14779
+    },
+    {
+      "headword": "meshed",
+      "ornagai_position": 14780
+    },
+    {
+      "headword": "mesmeric",
+      "ornagai_position": 14781
+    },
+    {
+      "headword": "messages",
+      "ornagai_position": 14784
+    },
+    {
+      "headword": "messes",
+      "ornagai_position": 14785
+    },
+    {
+      "headword": "met",
+      "ornagai_position": 14786
+    },
+    {
+      "headword": "metallurgy",
+      "ornagai_position": 14788
+    },
+    {
+      "headword": "metaphor",
+      "ornagai_position": 14789
+    },
+    {
+      "headword": "metaphors",
+      "ornagai_position": 14790
+    },
+    {
+      "headword": "meteor",
+      "ornagai_position": 14791
+    },
+    {
+      "headword": "meteorite",
+      "ornagai_position": 14792
+    },
+    {
+      "headword": "meteorites",
+      "ornagai_position": 14793
+    },
+    {
+      "headword": "meteors",
+      "ornagai_position": 14794
+    },
+    {
+      "headword": "methodical",
+      "ornagai_position": 14796
+    },
+    {
+      "headword": "methods",
+      "ornagai_position": 14797
+    },
+    {
+      "headword": "metre",
+      "ornagai_position": 14798
+    },
+    {
+      "headword": "metres",
+      "ornagai_position": 14799
+    },
+    {
+      "headword": "metrical",
+      "ornagai_position": 14800
+    },
+    {
+      "headword": "Metro",
+      "ornagai_position": 14801
+    },
+    {
+      "headword": "metronome",
+      "ornagai_position": 14802
+    },
+    {
+      "headword": "metronomes",
+      "ornagai_position": 14803
+    },
+    {
+      "headword": "metronomic",
+      "ornagai_position": 14804
+    },
+    {
+      "headword": "metropolis",
+      "ornagai_position": 14805
+    },
+    {
+      "headword": "metropolitan",
+      "ornagai_position": 14806
+    },
+    {
+      "headword": "mettle",
+      "ornagai_position": 14807
+    },
+    {
+      "headword": "mews",
+      "ornagai_position": 14808
+    },
+    {
+      "headword": "mezzo-soprano",
+      "ornagai_position": 14809
+    },
+    {
+      "headword": "mg",
+      "ornagai_position": 14810
+    },
+    {
+      "headword": "mi",
+      "ornagai_position": 14811
+    },
+    {
+      "headword": "mice",
+      "ornagai_position": 14812
+    },
+    {
+      "headword": "micrometer",
+      "ornagai_position": 14813
+    },
+    {
+      "headword": "micrometers",
+      "ornagai_position": 14814
+    },
+    {
+      "headword": "microphone",
+      "ornagai_position": 14815
+    },
+    {
+      "headword": "microphones",
+      "ornagai_position": 14816
+    },
+    {
+      "headword": "microscope",
+      "ornagai_position": 14817
+    },
+    {
+      "headword": "microscopes",
+      "ornagai_position": 14818
+    },
+    {
+      "headword": "microwave oven",
+      "ornagai_position": 14819
+    },
+    {
+      "headword": "midday",
+      "ornagai_position": 14820
+    },
+    {
+      "headword": "middle school",
+      "ornagai_position": 14822
+    },
+    {
+      "headword": "middles",
+      "ornagai_position": 14823
+    },
+    {
+      "headword": "midnight",
+      "ornagai_position": 14824
+    },
+    {
+      "headword": "midsummer",
+      "ornagai_position": 14825
+    },
+    {
+      "headword": "mild",
+      "ornagai_position": 14827
+    },
+    {
+      "headword": "milder",
+      "ornagai_position": 14828
+    },
+    {
+      "headword": "mildest",
+      "ornagai_position": 14829
+    },
+    {
+      "headword": "miles",
+      "ornagai_position": 14831
+    },
+    {
+      "headword": "militant",
+      "ornagai_position": 14832
+    },
+    {
+      "headword": "militants",
+      "ornagai_position": 14833
+    },
+    {
+      "headword": "militarily",
+      "ornagai_position": 14834
+    },
+    {
+      "headword": "militia",
+      "ornagai_position": 14836
+    },
+    {
+      "headword": "militiaman",
+      "ornagai_position": 14837
+    },
+    {
+      "headword": "milk chocolate",
+      "ornagai_position": 14839
+    },
+    {
+      "headword": "milk float",
+      "ornagai_position": 14840
+    },
+    {
+      "headword": "milk round",
+      "ornagai_position": 14841
+    },
+    {
+      "headword": "milk shake",
+      "ornagai_position": 14842
+    },
+    {
+      "headword": "milk teeth",
+      "ornagai_position": 14843
+    },
+    {
+      "headword": "milk tooth",
+      "ornagai_position": 14844
+    },
+    {
+      "headword": "milking",
+      "ornagai_position": 14845
+    },
+    {
+      "headword": "milkmaid",
+      "ornagai_position": 14846
+    },
+    {
+      "headword": "milkman",
+      "ornagai_position": 14847
+    },
+    {
+      "headword": "milks",
+      "ornagai_position": 14848
+    },
+    {
+      "headword": "milksop",
+      "ornagai_position": 14849
+    },
+    {
+      "headword": "milky",
+      "ornagai_position": 14850
+    },
+    {
+      "headword": "mill",
+      "ornagai_position": 14851
+    },
+    {
+      "headword": "millennium",
+      "ornagai_position": 14852
+    },
+    {
+      "headword": "miller",
+      "ornagai_position": 14853
+    },
+    {
+      "headword": "millet",
+      "ornagai_position": 14854
+    },
+    {
+      "headword": "millibar",
+      "ornagai_position": 14855
+    },
+    {
+      "headword": "milligram",
+      "ornagai_position": 14856
+    },
+    {
+      "headword": "milligrams",
+      "ornagai_position": 14857
+    },
+    {
+      "headword": "millilitre",
+      "ornagai_position": 14858
+    },
+    {
+      "headword": "millimetre",
+      "ornagai_position": 14859
+    },
+    {
+      "headword": "millimetres",
+      "ornagai_position": 14860
+    },
+    {
+      "headword": "milliner",
+      "ornagai_position": 14861
+    },
+    {
+      "headword": "millinery",
+      "ornagai_position": 14862
+    },
+    {
+      "headword": "million",
+      "ornagai_position": 14863
+    },
+    {
+      "headword": "millionaire",
+      "ornagai_position": 14864
+    },
+    {
+      "headword": "millions",
+      "ornagai_position": 14865
+    },
+    {
+      "headword": "millipede",
+      "ornagai_position": 14866
+    },
+    {
+      "headword": "millisecond",
+      "ornagai_position": 14867
+    },
+    {
+      "headword": "millpond",
+      "ornagai_position": 14868
+    },
+    {
+      "headword": "millstone",
+      "ornagai_position": 14869
+    },
+    {
+      "headword": "mime",
+      "ornagai_position": 14870
+    },
+    {
+      "headword": "mimetic",
+      "ornagai_position": 14871
+    },
+    {
+      "headword": "mimic",
+      "ornagai_position": 14872
+    },
+    {
+      "headword": "mimicry",
+      "ornagai_position": 14873
+    },
+    {
+      "headword": "mimosa",
+      "ornagai_position": 14874
+    },
+    {
+      "headword": "minaret",
+      "ornagai_position": 14875
+    },
+    {
+      "headword": "minatory",
+      "ornagai_position": 14876
+    },
+    {
+      "headword": "mince",
+      "ornagai_position": 14877
+    },
+    {
+      "headword": "mince pie",
+      "ornagai_position": 14878
+    },
+    {
+      "headword": "mincemeat",
+      "ornagai_position": 14879
+    },
+    {
+      "headword": "mincer",
+      "ornagai_position": 14880
+    },
+    {
+      "headword": "mincers",
+      "ornagai_position": 14881
+    },
+    {
+      "headword": "mincing",
+      "ornagai_position": 14882
+    },
+    {
+      "headword": "mind out",
+      "ornagai_position": 14884
+    },
+    {
+      "headword": "mind over matter",
+      "ornagai_position": 14885
+    },
+    {
+      "headword": "mind-bending",
+      "ornagai_position": 14886
+    },
+    {
+      "headword": "mind-blowing",
+      "ornagai_position": 14887
+    },
+    {
+      "headword": "mind-boggling",
+      "ornagai_position": 14888
+    },
+    {
+      "headword": "mind-reader",
+      "ornagai_position": 14889
+    },
+    {
+      "headword": "mind-set",
+      "ornagai_position": 14890
+    },
+    {
+      "headword": "minded",
+      "ornagai_position": 14891
+    },
+    {
+      "headword": "minder",
+      "ornagai_position": 14892
+    },
+    {
+      "headword": "mindful",
+      "ornagai_position": 14893
+    },
+    {
+      "headword": "minds",
+      "ornagai_position": 14894
+    },
+    {
+      "headword": "miner",
+      "ornagai_position": 14896
+    },
+    {
+      "headword": "mineral water",
+      "ornagai_position": 14897
+    },
+    {
+      "headword": "mineralogist",
+      "ornagai_position": 14898
+    },
+    {
+      "headword": "mineralogy",
+      "ornagai_position": 14899
+    },
+    {
+      "headword": "minerals",
+      "ornagai_position": 14900
+    },
+    {
+      "headword": "mines",
+      "ornagai_position": 14901
+    },
+    {
+      "headword": "minestrone",
+      "ornagai_position": 14902
+    },
+    {
+      "headword": "minesweeper",
+      "ornagai_position": 14903
+    },
+    {
+      "headword": "mineworker",
+      "ornagai_position": 14904
+    },
+    {
+      "headword": "mingle",
+      "ornagai_position": 14905
+    },
+    {
+      "headword": "mingy",
+      "ornagai_position": 14906
+    },
+    {
+      "headword": "mini",
+      "ornagai_position": 14907
+    },
+    {
+      "headword": "miniature",
+      "ornagai_position": 14908
+    },
+    {
+      "headword": "minicab",
+      "ornagai_position": 14909
+    },
+    {
+      "headword": "minicomputer",
+      "ornagai_position": 14910
+    },
+    {
+      "headword": "minimums",
+      "ornagai_position": 14912
+    },
+    {
+      "headword": "mining",
+      "ornagai_position": 14913
+    },
+    {
+      "headword": "ministries",
+      "ornagai_position": 14915
+    },
+    {
+      "headword": "ministry",
+      "ornagai_position": 14916
+    },
+    {
+      "headword": "minorities",
+      "ornagai_position": 14918
+    },
+    {
+      "headword": "mint",
+      "ornagai_position": 14920
+    },
+    {
+      "headword": "mints",
+      "ornagai_position": 14921
+    },
+    {
+      "headword": "minutes",
+      "ornagai_position": 14923
+    },
+    {
+      "headword": "minx",
+      "ornagai_position": 14924
+    },
+    {
+      "headword": "miracle",
+      "ornagai_position": 14925
+    },
+    {
+      "headword": "miracles",
+      "ornagai_position": 14926
+    },
+    {
+      "headword": "miraculous",
+      "ornagai_position": 14927
+    },
+    {
+      "headword": "mirrors",
+      "ornagai_position": 14929
+    },
+    {
+      "headword": "miscellaneous",
+      "ornagai_position": 14930
+    },
+    {
+      "headword": "mischief",
+      "ornagai_position": 14931
+    },
+    {
+      "headword": "mishandle",
+      "ornagai_position": 14932
+    },
+    {
+      "headword": "mishap",
+      "ornagai_position": 14933
+    },
+    {
+      "headword": "mishit",
+      "ornagai_position": 14934
+    },
+    {
+      "headword": "mishmash",
+      "ornagai_position": 14935
+    },
+    {
+      "headword": "misinform",
+      "ornagai_position": 14936
+    },
+    {
+      "headword": "misinterpret",
+      "ornagai_position": 14937
+    },
+    {
+      "headword": "misjudge",
+      "ornagai_position": 14938
+    },
+    {
+      "headword": "mislay",
+      "ornagai_position": 14939
+    },
+    {
+      "headword": "mislead",
+      "ornagai_position": 14940
+    },
+    {
+      "headword": "misleading",
+      "ornagai_position": 14941
+    },
+    {
+      "headword": "mismanage",
+      "ornagai_position": 14942
+    },
+    {
+      "headword": "mismatch",
+      "ornagai_position": 14943
+    },
+    {
+      "headword": "misname",
+      "ornagai_position": 14944
+    },
+    {
+      "headword": "misnomer",
+      "ornagai_position": 14945
+    },
+    {
+      "headword": "misogynist",
+      "ornagai_position": 14946
+    },
+    {
+      "headword": "misogynists",
+      "ornagai_position": 14947
+    },
+    {
+      "headword": "misplace",
+      "ornagai_position": 14948
+    },
+    {
+      "headword": "misplaced",
+      "ornagai_position": 14949
+    },
+    {
+      "headword": "misprint",
+      "ornagai_position": 14950
+    },
+    {
+      "headword": "mispronounce",
+      "ornagai_position": 14951
+    },
+    {
+      "headword": "misquote",
+      "ornagai_position": 14952
+    },
+    {
+      "headword": "misread",
+      "ornagai_position": 14953
+    },
+    {
+      "headword": "misrepresent",
+      "ornagai_position": 14954
+    },
+    {
+      "headword": "misrule",
+      "ornagai_position": 14955
+    },
+    {
+      "headword": "missal",
+      "ornagai_position": 14957
+    },
+    {
+      "headword": "missed",
+      "ornagai_position": 14958
+    },
+    {
+      "headword": "misses",
+      "ornagai_position": 14959
+    },
+    {
+      "headword": "misshapen",
+      "ornagai_position": 14960
+    },
+    {
+      "headword": "missile",
+      "ornagai_position": 14961
+    },
+    {
+      "headword": "missiles",
+      "ornagai_position": 14962
+    },
+    {
+      "headword": "missing",
+      "ornagai_position": 14963
+    },
+    {
+      "headword": "missing link",
+      "ornagai_position": 14964
+    },
+    {
+      "headword": "missionary",
+      "ornagai_position": 14966
+    },
+    {
+      "headword": "missive",
+      "ornagai_position": 14967
+    },
+    {
+      "headword": "misspell",
+      "ornagai_position": 14968
+    },
+    {
+      "headword": "misspend",
+      "ornagai_position": 14969
+    },
+    {
+      "headword": "missus",
+      "ornagai_position": 14970
+    },
+    {
+      "headword": "mist",
+      "ornagai_position": 14971
+    },
+    {
+      "headword": "mist over",
+      "ornagai_position": 14972
+    },
+    {
+      "headword": "mistaken",
+      "ornagai_position": 14974
+    },
+    {
+      "headword": "mistakenly",
+      "ornagai_position": 14975
+    },
+    {
+      "headword": "mistakes",
+      "ornagai_position": 14976
+    },
+    {
+      "headword": "mistaking",
+      "ornagai_position": 14977
+    },
+    {
+      "headword": "mister",
+      "ornagai_position": 14978
+    },
+    {
+      "headword": "mistime",
+      "ornagai_position": 14979
+    },
+    {
+      "headword": "mistletoe",
+      "ornagai_position": 14980
+    },
+    {
+      "headword": "mistook",
+      "ornagai_position": 14981
+    },
+    {
+      "headword": "mistreat",
+      "ornagai_position": 14982
+    },
+    {
+      "headword": "mistress",
+      "ornagai_position": 14983
+    },
+    {
+      "headword": "mistresses",
+      "ornagai_position": 14984
+    },
+    {
+      "headword": "mistrial",
+      "ornagai_position": 14985
+    },
+    {
+      "headword": "mistrust",
+      "ornagai_position": 14986
+    },
+    {
+      "headword": "mistrustful",
+      "ornagai_position": 14987
+    },
+    {
+      "headword": "misty",
+      "ornagai_position": 14988
+    },
+    {
+      "headword": "misunderstanding",
+      "ornagai_position": 14989
+    },
+    {
+      "headword": "misunderstood",
+      "ornagai_position": 14990
+    },
+    {
+      "headword": "misuse",
+      "ornagai_position": 14991
+    },
+    {
+      "headword": "mite",
+      "ornagai_position": 14992
+    },
+    {
+      "headword": "mites",
+      "ornagai_position": 14993
+    },
+    {
+      "headword": "mitigate",
+      "ornagai_position": 14994
+    },
+    {
+      "headword": "mitigating",
+      "ornagai_position": 14995
+    },
+    {
+      "headword": "mitigation",
+      "ornagai_position": 14996
+    },
+    {
+      "headword": "mitre",
+      "ornagai_position": 14997
+    },
+    {
+      "headword": "mitt",
+      "ornagai_position": 14998
+    },
+    {
+      "headword": "mitten",
+      "ornagai_position": 14999
+    },
+    {
+      "headword": "mittens",
+      "ornagai_position": 15000
+    },
+    {
+      "headword": "mix-up",
+      "ornagai_position": 15002
+    },
+    {
+      "headword": "mixed",
+      "ornagai_position": 15003
+    },
+    {
+      "headword": "mixed bag",
+      "ornagai_position": 15004
+    },
+    {
+      "headword": "mixed blessing",
+      "ornagai_position": 15005
+    },
+    {
+      "headword": "mixed doubles",
+      "ornagai_position": 15006
+    },
+    {
+      "headword": "mixed economy",
+      "ornagai_position": 15007
+    },
+    {
+      "headword": "mixed farming",
+      "ornagai_position": 15008
+    },
+    {
+      "headword": "mixed grill",
+      "ornagai_position": 15009
+    },
+    {
+      "headword": "mixed marriage",
+      "ornagai_position": 15010
+    },
+    {
+      "headword": "mixed metaphor",
+      "ornagai_position": 15011
+    },
+    {
+      "headword": "mixer",
+      "ornagai_position": 15012
+    },
+    {
+      "headword": "mixes",
+      "ornagai_position": 15013
+    },
+    {
+      "headword": "mixing",
+      "ornagai_position": 15014
+    },
+    {
+      "headword": "mixtures",
+      "ornagai_position": 15016
+    },
+    {
+      "headword": "moat",
+      "ornagai_position": 15017
+    },
+    {
+      "headword": "mock",
+      "ornagai_position": 15019
+    },
+    {
+      "headword": "modal",
+      "ornagai_position": 15020
+    },
+    {
+      "headword": "modals",
+      "ornagai_position": 15021
+    },
+    {
+      "headword": "models",
+      "ornagai_position": 15024
+    },
+    {
+      "headword": "moderner",
+      "ornagai_position": 15027
+    },
+    {
+      "headword": "modernest",
+      "ornagai_position": 15028
+    },
+    {
+      "headword": "modes",
+      "ornagai_position": 15029
+    },
+    {
+      "headword": "modest",
+      "ornagai_position": 15030
+    },
+    {
+      "headword": "modester",
+      "ornagai_position": 15031
+    },
+    {
+      "headword": "modestest",
+      "ornagai_position": 15032
+    },
+    {
+      "headword": "modification",
+      "ornagai_position": 15033
+    },
+    {
+      "headword": "modifications",
+      "ornagai_position": 15034
+    },
+    {
+      "headword": "modified",
+      "ornagai_position": 15035
+    },
+    {
+      "headword": "modifies",
+      "ornagai_position": 15036
+    },
+    {
+      "headword": "modifying",
+      "ornagai_position": 15038
+    },
+    {
+      "headword": "Mohamed",
+      "ornagai_position": 15040
+    },
+    {
+      "headword": "moist",
+      "ornagai_position": 15041
+    },
+    {
+      "headword": "molar",
+      "ornagai_position": 15042
+    },
+    {
+      "headword": "molars",
+      "ornagai_position": 15043
+    },
+    {
+      "headword": "mole",
+      "ornagai_position": 15044
+    },
+    {
+      "headword": "molecular",
+      "ornagai_position": 15045
+    },
+    {
+      "headword": "molecule",
+      "ornagai_position": 15046
+    },
+    {
+      "headword": "molecules",
+      "ornagai_position": 15047
+    },
+    {
+      "headword": "moles",
+      "ornagai_position": 15048
+    },
+    {
+      "headword": "molest",
+      "ornagai_position": 15049
+    },
+    {
+      "headword": "molested",
+      "ornagai_position": 15050
+    },
+    {
+      "headword": "moments",
+      "ornagai_position": 15053
+    },
+    {
+      "headword": "mon-",
+      "ornagai_position": 15054
+    },
+    {
+      "headword": "monarchist",
+      "ornagai_position": 15055
+    },
+    {
+      "headword": "monasticism",
+      "ornagai_position": 15056
+    },
+    {
+      "headword": "Monday",
+      "ornagai_position": 15057
+    },
+    {
+      "headword": "money market",
+      "ornagai_position": 15058
+    },
+    {
+      "headword": "money order",
+      "ornagai_position": 15059
+    },
+    {
+      "headword": "money talks",
+      "ornagai_position": 15060
+    },
+    {
+      "headword": "moneybags",
+      "ornagai_position": 15061
+    },
+    {
+      "headword": "moneyed",
+      "ornagai_position": 15062
+    },
+    {
+      "headword": "moneylender",
+      "ornagai_position": 15063
+    },
+    {
+      "headword": "mongol",
+      "ornagai_position": 15064
+    },
+    {
+      "headword": "mongoose",
+      "ornagai_position": 15065
+    },
+    {
+      "headword": "mongooses",
+      "ornagai_position": 15066
+    },
+    {
+      "headword": "mongrel",
+      "ornagai_position": 15067
+    },
+    {
+      "headword": "monitored",
+      "ornagai_position": 15069
+    },
+    {
+      "headword": "monitoring",
+      "ornagai_position": 15070
+    },
+    {
+      "headword": "monitors",
+      "ornagai_position": 15071
+    },
+    {
+      "headword": "monk",
+      "ornagai_position": 15072
+    },
+    {
+      "headword": "monkey",
+      "ornagai_position": 15073
+    },
+    {
+      "headword": "monkey business",
+      "ornagai_position": 15074
+    },
+    {
+      "headword": "monkey wrench",
+      "ornagai_position": 15075
+    },
+    {
+      "headword": "monkeys",
+      "ornagai_position": 15076
+    },
+    {
+      "headword": "monkish",
+      "ornagai_position": 15077
+    },
+    {
+      "headword": "Monks",
+      "ornagai_position": 15078
+    },
+    {
+      "headword": "mono",
+      "ornagai_position": 15079
+    },
+    {
+      "headword": "monochrome",
+      "ornagai_position": 15080
+    },
+    {
+      "headword": "monocle",
+      "ornagai_position": 15081
+    },
+    {
+      "headword": "monogamies",
+      "ornagai_position": 15082
+    },
+    {
+      "headword": "monogamous",
+      "ornagai_position": 15083
+    },
+    {
+      "headword": "monogamy",
+      "ornagai_position": 15084
+    },
+    {
+      "headword": "monogram",
+      "ornagai_position": 15085
+    },
+    {
+      "headword": "monograph",
+      "ornagai_position": 15086
+    },
+    {
+      "headword": "monolingual",
+      "ornagai_position": 15087
+    },
+    {
+      "headword": "monolithic",
+      "ornagai_position": 15088
+    },
+    {
+      "headword": "monologue",
+      "ornagai_position": 15089
+    },
+    {
+      "headword": "monopoly",
+      "ornagai_position": 15090
+    },
+    {
+      "headword": "monosyllable",
+      "ornagai_position": 15091
+    },
+    {
+      "headword": "monotheist",
+      "ornagai_position": 15092
+    },
+    {
+      "headword": "monotheistic",
+      "ornagai_position": 15093
+    },
+    {
+      "headword": "monotony",
+      "ornagai_position": 15094
+    },
+    {
+      "headword": "Monsieur",
+      "ornagai_position": 15095
+    },
+    {
+      "headword": "Monsignor",
+      "ornagai_position": 15096
+    },
+    {
+      "headword": "monsoon",
+      "ornagai_position": 15097
+    },
+    {
+      "headword": "monsoons",
+      "ornagai_position": 15098
+    },
+    {
+      "headword": "monstrosity",
+      "ornagai_position": 15099
+    },
+    {
+      "headword": "montage",
+      "ornagai_position": 15100
+    },
+    {
+      "headword": "monther",
+      "ornagai_position": 15101
+    },
+    {
+      "headword": "monthlies",
+      "ornagai_position": 15102
+    },
+    {
+      "headword": "months",
+      "ornagai_position": 15104
+    },
+    {
+      "headword": "monumental",
+      "ornagai_position": 15105
+    },
+    {
+      "headword": "monumentally",
+      "ornagai_position": 15106
+    },
+    {
+      "headword": "moo",
+      "ornagai_position": 15107
+    },
+    {
+      "headword": "mooch",
+      "ornagai_position": 15108
+    },
+    {
+      "headword": "mood music",
+      "ornagai_position": 15110
+    },
+    {
+      "headword": "moodily",
+      "ornagai_position": 15111
+    },
+    {
+      "headword": "moods",
+      "ornagai_position": 15112
+    },
+    {
+      "headword": "moody",
+      "ornagai_position": 15113
+    },
+    {
+      "headword": "moonbeam",
+      "ornagai_position": 15115
+    },
+    {
+      "headword": "moonless",
+      "ornagai_position": 15116
+    },
+    {
+      "headword": "moonlight",
+      "ornagai_position": 15117
+    },
+    {
+      "headword": "moonlighting",
+      "ornagai_position": 15118
+    },
+    {
+      "headword": "moonlit",
+      "ornagai_position": 15119
+    },
+    {
+      "headword": "moons",
+      "ornagai_position": 15120
+    },
+    {
+      "headword": "moonshine",
+      "ornagai_position": 15121
+    },
+    {
+      "headword": "moonstruck",
+      "ornagai_position": 15122
+    },
+    {
+      "headword": "moor",
+      "ornagai_position": 15123
+    },
+    {
+      "headword": "moorhen",
+      "ornagai_position": 15124
+    },
+    {
+      "headword": "mooring",
+      "ornagai_position": 15125
+    },
+    {
+      "headword": "moped",
+      "ornagai_position": 15126
+    },
+    {
+      "headword": "morale",
+      "ornagai_position": 15128
+    },
+    {
+      "headword": "morality",
+      "ornagai_position": 15129
+    },
+    {
+      "headword": "morally",
+      "ornagai_position": 15130
+    },
+    {
+      "headword": "mores",
+      "ornagai_position": 15133
+    },
+    {
+      "headword": "morn",
+      "ornagai_position": 15134
+    },
+    {
+      "headword": "morning sickness",
+      "ornagai_position": 15136
+    },
+    {
+      "headword": "mornings",
+      "ornagai_position": 15137
+    },
+    {
+      "headword": "mortality",
+      "ornagai_position": 15138
+    },
+    {
+      "headword": "mortgaged",
+      "ornagai_position": 15140
+    },
+    {
+      "headword": "mortgagee",
+      "ornagai_position": 15141
+    },
+    {
+      "headword": "mortgagees",
+      "ornagai_position": 15142
+    },
+    {
+      "headword": "mortgages",
+      "ornagai_position": 15143
+    },
+    {
+      "headword": "mortgaging",
+      "ornagai_position": 15144
+    },
+    {
+      "headword": "mortgagor",
+      "ornagai_position": 15145
+    },
+    {
+      "headword": "mortgagors",
+      "ornagai_position": 15146
+    },
+    {
+      "headword": "mortician",
+      "ornagai_position": 15147
+    },
+    {
+      "headword": "mosquito",
+      "ornagai_position": 15148
+    },
+    {
+      "headword": "moth",
+      "ornagai_position": 15151
+    },
+    {
+      "headword": "mother-in-law",
+      "ornagai_position": 15153
+    },
+    {
+      "headword": "mothers",
+      "ornagai_position": 15154
+    },
+    {
+      "headword": "moths",
+      "ornagai_position": 15155
+    },
+    {
+      "headword": "motioned",
+      "ornagai_position": 15157
+    },
+    {
+      "headword": "motioning",
+      "ornagai_position": 15158
+    },
+    {
+      "headword": "motions",
+      "ornagai_position": 15159
+    },
+    {
+      "headword": "motivations",
+      "ornagai_position": 15161
+    },
+    {
+      "headword": "motor boat",
+      "ornagai_position": 15162
+    },
+    {
+      "headword": "motor car",
+      "ornagai_position": 15163
+    },
+    {
+      "headword": "motorcade",
+      "ornagai_position": 15164
+    },
+    {
+      "headword": "motoring",
+      "ornagai_position": 15165
+    },
+    {
+      "headword": "motors",
+      "ornagai_position": 15166
+    },
+    {
+      "headword": "motorway",
+      "ornagai_position": 15167
+    },
+    {
+      "headword": "mottled",
+      "ornagai_position": 15168
+    },
+    {
+      "headword": "mould",
+      "ornagai_position": 15169
+    },
+    {
+      "headword": "mouldering",
+      "ornagai_position": 15170
+    },
+    {
+      "headword": "moulding",
+      "ornagai_position": 15171
+    },
+    {
+      "headword": "moult",
+      "ornagai_position": 15172
+    },
+    {
+      "headword": "mound",
+      "ornagai_position": 15173
+    },
+    {
+      "headword": "mountain bike",
+      "ornagai_position": 15175
+    },
+    {
+      "headword": "mountaineer",
+      "ornagai_position": 15176
+    },
+    {
+      "headword": "mountaineering",
+      "ornagai_position": 15177
+    },
+    {
+      "headword": "mountainous",
+      "ornagai_position": 15178
+    },
+    {
+      "headword": "mountains",
+      "ornagai_position": 15179
+    },
+    {
+      "headword": "mountainside",
+      "ornagai_position": 15180
+    },
+    {
+      "headword": "mounted",
+      "ornagai_position": 15181
+    },
+    {
+      "headword": "mounting",
+      "ornagai_position": 15182
+    },
+    {
+      "headword": "mounts",
+      "ornagai_position": 15183
+    },
+    {
+      "headword": "mourn",
+      "ornagai_position": 15184
+    },
+    {
+      "headword": "mourner",
+      "ornagai_position": 15185
+    },
+    {
+      "headword": "mournful",
+      "ornagai_position": 15186
+    },
+    {
+      "headword": "mournfully",
+      "ornagai_position": 15187
+    },
+    {
+      "headword": "mousetrap",
+      "ornagai_position": 15189
+    },
+    {
+      "headword": "moussaka",
+      "ornagai_position": 15190
+    },
+    {
+      "headword": "mousse",
+      "ornagai_position": 15191
+    },
+    {
+      "headword": "moustache",
+      "ornagai_position": 15192
+    },
+    {
+      "headword": "moustached",
+      "ornagai_position": 15193
+    },
+    {
+      "headword": "moustaches",
+      "ornagai_position": 15194
+    },
+    {
+      "headword": "mousy",
+      "ornagai_position": 15195
+    },
+    {
+      "headword": "mouth-to-mouth resuscitation",
+      "ornagai_position": 15197
+    },
+    {
+      "headword": "mouth-watering",
+      "ornagai_position": 15198
+    },
+    {
+      "headword": "mouthe",
+      "ornagai_position": 15199
+    },
+    {
+      "headword": "mouthful",
+      "ornagai_position": 15200
+    },
+    {
+      "headword": "mouthpiece",
+      "ornagai_position": 15201
+    },
+    {
+      "headword": "mouthwash",
+      "ornagai_position": 15202
+    },
+    {
+      "headword": "movable",
+      "ornagai_position": 15203
+    },
+    {
+      "headword": "movable feast",
+      "ornagai_position": 15204
+    },
+    {
+      "headword": "move along",
+      "ornagai_position": 15206
+    },
+    {
+      "headword": "move heaven and earth",
+      "ornagai_position": 15207
+    },
+    {
+      "headword": "move house",
+      "ornagai_position": 15208
+    },
+    {
+      "headword": "move off",
+      "ornagai_position": 15209
+    },
+    {
+      "headword": "move out",
+      "ornagai_position": 15210
+    },
+    {
+      "headword": "move the goalposts",
+      "ornagai_position": 15211
+    },
+    {
+      "headword": "moved",
+      "ornagai_position": 15212
+    },
+    {
+      "headword": "movements",
+      "ornagai_position": 15214
+    },
+    {
+      "headword": "mover",
+      "ornagai_position": 15215
+    },
+    {
+      "headword": "moves",
+      "ornagai_position": 15216
+    },
+    {
+      "headword": "movies",
+      "ornagai_position": 15218
+    },
+    {
+      "headword": "moving",
+      "ornagai_position": 15219
+    },
+    {
+      "headword": "movingly",
+      "ornagai_position": 15220
+    },
+    {
+      "headword": "mow",
+      "ornagai_position": 15221
+    },
+    {
+      "headword": "mower",
+      "ornagai_position": 15222
+    },
+    {
+      "headword": "MP",
+      "ornagai_position": 15223
+    },
+    {
+      "headword": "mpg",
+      "ornagai_position": 15224
+    },
+    {
+      "headword": "mph",
+      "ornagai_position": 15225
+    },
+    {
+      "headword": "Mr",
+      "ornagai_position": 15226
+    },
+    {
+      "headword": "Mrs",
+      "ornagai_position": 15227
+    },
+    {
+      "headword": "Ms",
+      "ornagai_position": 15228
+    },
+    {
+      "headword": "MSc",
+      "ornagai_position": 15229
+    },
+    {
+      "headword": "much as",
+      "ornagai_position": 15231
+    },
+    {
+      "headword": "much of a muchness",
+      "ornagai_position": 15232
+    },
+    {
+      "headword": "muck",
+      "ornagai_position": 15233
+    },
+    {
+      "headword": "muck in",
+      "ornagai_position": 15234
+    },
+    {
+      "headword": "muckraking",
+      "ornagai_position": 15235
+    },
+    {
+      "headword": "mucky",
+      "ornagai_position": 15236
+    },
+    {
+      "headword": "mucous membrane",
+      "ornagai_position": 15237
+    },
+    {
+      "headword": "mucus",
+      "ornagai_position": 15238
+    },
+    {
+      "headword": "mud",
+      "ornagai_position": 15239
+    },
+    {
+      "headword": "muddle",
+      "ornagai_position": 15240
+    },
+    {
+      "headword": "muddle along",
+      "ornagai_position": 15241
+    },
+    {
+      "headword": "muddle through",
+      "ornagai_position": 15242
+    },
+    {
+      "headword": "muddled",
+      "ornagai_position": 15243
+    },
+    {
+      "headword": "muddling",
+      "ornagai_position": 15244
+    },
+    {
+      "headword": "muddy",
+      "ornagai_position": 15245
+    },
+    {
+      "headword": "muddy the waters",
+      "ornagai_position": 15246
+    },
+    {
+      "headword": "mudguard",
+      "ornagai_position": 15247
+    },
+    {
+      "headword": "muesli",
+      "ornagai_position": 15248
+    },
+    {
+      "headword": "muezzin",
+      "ornagai_position": 15249
+    },
+    {
+      "headword": "muff",
+      "ornagai_position": 15250
+    },
+    {
+      "headword": "muffin",
+      "ornagai_position": 15251
+    },
+    {
+      "headword": "muffins",
+      "ornagai_position": 15252
+    },
+    {
+      "headword": "muffle",
+      "ornagai_position": 15253
+    },
+    {
+      "headword": "muffled",
+      "ornagai_position": 15254
+    },
+    {
+      "headword": "muffler",
+      "ornagai_position": 15255
+    },
+    {
+      "headword": "mug",
+      "ornagai_position": 15256
+    },
+    {
+      "headword": "mug shot",
+      "ornagai_position": 15257
+    },
+    {
+      "headword": "mulberries",
+      "ornagai_position": 15258
+    },
+    {
+      "headword": "mulberry",
+      "ornagai_position": 15259
+    },
+    {
+      "headword": "mullet",
+      "ornagai_position": 15260
+    },
+    {
+      "headword": "mullets",
+      "ornagai_position": 15261
+    },
+    {
+      "headword": "multinational",
+      "ornagai_position": 15262
+    },
+    {
+      "headword": "multiplied",
+      "ornagai_position": 15264
+    },
+    {
+      "headword": "multiplies",
+      "ornagai_position": 15265
+    },
+    {
+      "headword": "multiply",
+      "ornagai_position": 15266
+    },
+    {
+      "headword": "multiplying",
+      "ornagai_position": 15267
+    },
+    {
+      "headword": "mum",
+      "ornagai_position": 15268
+    },
+    {
+      "headword": "mumps",
+      "ornagai_position": 15269
+    },
+    {
+      "headword": "mundane",
+      "ornagai_position": 15270
+    },
+    {
+      "headword": "murdered",
+      "ornagai_position": 15272
+    },
+    {
+      "headword": "murdering",
+      "ornagai_position": 15273
+    },
+    {
+      "headword": "murders",
+      "ornagai_position": 15274
+    },
+    {
+      "headword": "murmur",
+      "ornagai_position": 15275
+    },
+    {
+      "headword": "muscles",
+      "ornagai_position": 15277
+    },
+    {
+      "headword": "muse",
+      "ornagai_position": 15278
+    },
+    {
+      "headword": "museums",
+      "ornagai_position": 15280
+    },
+    {
+      "headword": "mushroom",
+      "ornagai_position": 15281
+    },
+    {
+      "headword": "musicians",
+      "ornagai_position": 15285
+    },
+    {
+      "headword": "Muslim",
+      "ornagai_position": 15286
+    },
+    {
+      "headword": "muslin",
+      "ornagai_position": 15287
+    },
+    {
+      "headword": "mustache",
+      "ornagai_position": 15289
+    },
+    {
+      "headword": "mustard",
+      "ornagai_position": 15290
+    },
+    {
+      "headword": "muster",
+      "ornagai_position": 15291
+    },
+    {
+      "headword": "musty",
+      "ornagai_position": 15292
+    },
+    {
+      "headword": "mutable",
+      "ornagai_position": 15293
+    },
+    {
+      "headword": "mutant",
+      "ornagai_position": 15294
+    },
+    {
+      "headword": "mutate",
+      "ornagai_position": 15295
+    },
+    {
+      "headword": "mutation",
+      "ornagai_position": 15296
+    },
+    {
+      "headword": "mute",
+      "ornagai_position": 15297
+    },
+    {
+      "headword": "muted",
+      "ornagai_position": 15298
+    },
+    {
+      "headword": "mutely",
+      "ornagai_position": 15299
+    },
+    {
+      "headword": "mutilate",
+      "ornagai_position": 15300
+    },
+    {
+      "headword": "mutilation",
+      "ornagai_position": 15301
+    },
+    {
+      "headword": "mutineer",
+      "ornagai_position": 15302
+    },
+    {
+      "headword": "mutinous",
+      "ornagai_position": 15303
+    },
+    {
+      "headword": "mutiny",
+      "ornagai_position": 15304
+    },
+    {
+      "headword": "mutt",
+      "ornagai_position": 15305
+    },
+    {
+      "headword": "mutter",
+      "ornagai_position": 15306
+    },
+    {
+      "headword": "muttering",
+      "ornagai_position": 15307
+    },
+    {
+      "headword": "mutton",
+      "ornagai_position": 15308
+    },
+    {
+      "headword": "mutuality",
+      "ornagai_position": 15310
+    },
+    {
+      "headword": "mutually",
+      "ornagai_position": 15311
+    },
+    {
+      "headword": "Muzak",
+      "ornagai_position": 15312
+    },
+    {
+      "headword": "muzzle",
+      "ornagai_position": 15313
+    },
+    {
+      "headword": "muzzy",
+      "ornagai_position": 15314
+    },
+    {
+      "headword": "MV",
+      "ornagai_position": 15315
+    },
+    {
+      "headword": "MW",
+      "ornagai_position": 15316
+    },
+    {
+      "headword": "my",
+      "ornagai_position": 15317
+    },
+    {
+      "headword": "my eye",
+      "ornagai_position": 15318
+    },
+    {
+      "headword": "mycology",
+      "ornagai_position": 15319
+    },
+    {
+      "headword": "myna",
+      "ornagai_position": 15320
+    },
+    {
+      "headword": "mynah",
+      "ornagai_position": 15321
+    },
+    {
+      "headword": "myopia",
+      "ornagai_position": 15322
+    },
+    {
+      "headword": "myopic",
+      "ornagai_position": 15323
+    },
+    {
+      "headword": "myriad",
+      "ornagai_position": 15324
+    },
+    {
+      "headword": "myrrh",
+      "ornagai_position": 15325
+    },
+    {
+      "headword": "myrtle",
+      "ornagai_position": 15326
+    },
+    {
+      "headword": "mysterious",
+      "ornagai_position": 15328
+    },
+    {
+      "headword": "mysteriously",
+      "ornagai_position": 15329
+    },
+    {
+      "headword": "mystic",
+      "ornagai_position": 15331
+    },
+    {
+      "headword": "mysticism",
+      "ornagai_position": 15332
+    },
+    {
+      "headword": "mystification",
+      "ornagai_position": 15333
+    },
+    {
+      "headword": "mystify",
+      "ornagai_position": 15334
+    },
+    {
+      "headword": "mystique",
+      "ornagai_position": 15335
+    },
+    {
+      "headword": "myth",
+      "ornagai_position": 15336
+    },
+    {
+      "headword": "mythical",
+      "ornagai_position": 15337
+    },
+    {
+      "headword": "mythological",
+      "ornagai_position": 15338
+    },
+    {
+      "headword": "mythology",
+      "ornagai_position": 15339
+    },
+    {
+      "headword": "myxomatosis",
+      "ornagai_position": 15340
+    },
+    {
+      "headword": "MZ",
+      "ornagai_position": 15341
+    },
+    {
+      "headword": "N",
+      "ornagai_position": 15342
+    },
+    {
+      "headword": "NAAFI",
+      "ornagai_position": 15343
+    },
+    {
+      "headword": "nab",
+      "ornagai_position": 15344
+    },
+    {
+      "headword": "nadir",
+      "ornagai_position": 15345
+    },
+    {
+      "headword": "naff",
+      "ornagai_position": 15346
+    },
+    {
+      "headword": "nag",
+      "ornagai_position": 15347
+    },
+    {
+      "headword": "nail",
+      "ornagai_position": 15348
+    },
+    {
+      "headword": "nail clippers",
+      "ornagai_position": 15349
+    },
+    {
+      "headword": "nail one's colours to the mast",
+      "ornagai_position": 15350
+    },
+    {
+      "headword": "nail polish",
+      "ornagai_position": 15351
+    },
+    {
+      "headword": "nail-biting",
+      "ornagai_position": 15352
+    },
+    {
+      "headword": "nail-file",
+      "ornagai_position": 15353
+    },
+    {
+      "headword": "nailed",
+      "ornagai_position": 15354
+    },
+    {
+      "headword": "nailing",
+      "ornagai_position": 15355
+    },
+    {
+      "headword": "nails",
+      "ornagai_position": 15356
+    },
+    {
+      "headword": "naive",
+      "ornagai_position": 15357
+    },
+    {
+      "headword": "naivety",
+      "ornagai_position": 15358
+    },
+    {
+      "headword": "naked",
+      "ornagai_position": 15359
+    },
+    {
+      "headword": "nakedly",
+      "ornagai_position": 15360
+    },
+    {
+      "headword": "namby-pamby",
+      "ornagai_position": 15361
+    },
+    {
+      "headword": "name names",
+      "ornagai_position": 15363
+    },
+    {
+      "headword": "name-dropping",
+      "ornagai_position": 15364
+    },
+    {
+      "headword": "named",
+      "ornagai_position": 15365
+    },
+    {
+      "headword": "nameless",
+      "ornagai_position": 15366
+    },
+    {
+      "headword": "namely",
+      "ornagai_position": 15367
+    },
+    {
+      "headword": "names",
+      "ornagai_position": 15368
+    },
+    {
+      "headword": "namesake",
+      "ornagai_position": 15369
+    },
+    {
+      "headword": "naming",
+      "ornagai_position": 15370
+    },
+    {
+      "headword": "nanny",
+      "ornagai_position": 15371
+    },
+    {
+      "headword": "nanny-goat",
+      "ornagai_position": 15372
+    },
+    {
+      "headword": "nap",
+      "ornagai_position": 15373
+    },
+    {
+      "headword": "napalm",
+      "ornagai_position": 15374
+    },
+    {
+      "headword": "nape",
+      "ornagai_position": 15375
+    },
+    {
+      "headword": "napes",
+      "ornagai_position": 15376
+    },
+    {
+      "headword": "napkin",
+      "ornagai_position": 15377
+    },
+    {
+      "headword": "napkins",
+      "ornagai_position": 15378
+    },
+    {
+      "headword": "nappy",
+      "ornagai_position": 15379
+    },
+    {
+      "headword": "narcissism",
+      "ornagai_position": 15380
+    },
+    {
+      "headword": "narcissus",
+      "ornagai_position": 15381
+    },
+    {
+      "headword": "narcotic",
+      "ornagai_position": 15382
+    },
+    {
+      "headword": "nark",
+      "ornagai_position": 15383
+    },
+    {
+      "headword": "narked",
+      "ornagai_position": 15384
+    },
+    {
+      "headword": "narrate",
+      "ornagai_position": 15385
+    },
+    {
+      "headword": "narration",
+      "ornagai_position": 15386
+    },
+    {
+      "headword": "narratives",
+      "ornagai_position": 15388
+    },
+    {
+      "headword": "narrator",
+      "ornagai_position": 15389
+    },
+    {
+      "headword": "narrators",
+      "ornagai_position": 15390
+    },
+    {
+      "headword": "narrow-minded",
+      "ornagai_position": 15392
+    },
+    {
+      "headword": "narrowly",
+      "ornagai_position": 15393
+    },
+    {
+      "headword": "narrows",
+      "ornagai_position": 15394
+    },
+    {
+      "headword": "narwhal",
+      "ornagai_position": 15395
+    },
+    {
+      "headword": "NASA",
+      "ornagai_position": 15396
+    },
+    {
+      "headword": "nasal",
+      "ornagai_position": 15397
+    },
+    {
+      "headword": "nascent",
+      "ornagai_position": 15398
+    },
+    {
+      "headword": "nasturtium",
+      "ornagai_position": 15399
+    },
+    {
+      "headword": "nasty",
+      "ornagai_position": 15400
+    },
+    {
+      "headword": "nation-state",
+      "ornagai_position": 15402
+    },
+    {
+      "headword": "national anthem",
+      "ornagai_position": 15404
+    },
+    {
+      "headword": "national convention",
+      "ornagai_position": 15405
+    },
+    {
+      "headword": "national debt",
+      "ornagai_position": 15406
+    },
+    {
+      "headword": "national grid",
+      "ornagai_position": 15407
+    },
+    {
+      "headword": "national park",
+      "ornagai_position": 15408
+    },
+    {
+      "headword": "national service",
+      "ornagai_position": 15409
+    },
+    {
+      "headword": "nationalism",
+      "ornagai_position": 15410
+    },
+    {
+      "headword": "nationalist",
+      "ornagai_position": 15411
+    },
+    {
+      "headword": "nationalistic",
+      "ornagai_position": 15412
+    },
+    {
+      "headword": "nationality",
+      "ornagai_position": 15413
+    },
+    {
+      "headword": "nations",
+      "ornagai_position": 15414
+    },
+    {
+      "headword": "nationwide",
+      "ornagai_position": 15415
+    },
+    {
+      "headword": "Native American",
+      "ornagai_position": 15417
+    },
+    {
+      "headword": "natives",
+      "ornagai_position": 15418
+    },
+    {
+      "headword": "nativity",
+      "ornagai_position": 15419
+    },
+    {
+      "headword": "nativity play",
+      "ornagai_position": 15420
+    },
+    {
+      "headword": "NATO",
+      "ornagai_position": 15421
+    },
+    {
+      "headword": "natter",
+      "ornagai_position": 15422
+    },
+    {
+      "headword": "natty",
+      "ornagai_position": 15423
+    },
+    {
+      "headword": "natural gas",
+      "ornagai_position": 15425
+    },
+    {
+      "headword": "natural history",
+      "ornagai_position": 15426
+    },
+    {
+      "headword": "natural science",
+      "ornagai_position": 15427
+    },
+    {
+      "headword": "natural selection",
+      "ornagai_position": 15428
+    },
+    {
+      "headword": "naturalism",
+      "ornagai_position": 15429
+    },
+    {
+      "headword": "naturalist",
+      "ornagai_position": 15430
+    },
+    {
+      "headword": "naturalistic",
+      "ornagai_position": 15431
+    },
+    {
+      "headword": "naturalness",
+      "ornagai_position": 15433
+    },
+    {
+      "headword": "nature reserve",
+      "ornagai_position": 15435
+    },
+    {
+      "headword": "nature trail",
+      "ornagai_position": 15436
+    },
+    {
+      "headword": "naughty",
+      "ornagai_position": 15437
+    },
+    {
+      "headword": "nausea",
+      "ornagai_position": 15438
+    },
+    {
+      "headword": "nauseate",
+      "ornagai_position": 15439
+    },
+    {
+      "headword": "nauseous",
+      "ornagai_position": 15440
+    },
+    {
+      "headword": "nautical",
+      "ornagai_position": 15441
+    },
+    {
+      "headword": "naval",
+      "ornagai_position": 15442
+    },
+    {
+      "headword": "nave",
+      "ornagai_position": 15443
+    },
+    {
+      "headword": "navel",
+      "ornagai_position": 15444
+    },
+    {
+      "headword": "navels",
+      "ornagai_position": 15445
+    },
+    {
+      "headword": "navies",
+      "ornagai_position": 15446
+    },
+    {
+      "headword": "navigable",
+      "ornagai_position": 15447
+    },
+    {
+      "headword": "navigate",
+      "ornagai_position": 15448
+    },
+    {
+      "headword": "navigation",
+      "ornagai_position": 15449
+    },
+    {
+      "headword": "navigator",
+      "ornagai_position": 15450
+    },
+    {
+      "headword": "navvy",
+      "ornagai_position": 15451
+    },
+    {
+      "headword": "navy",
+      "ornagai_position": 15452
+    },
+    {
+      "headword": "navy blue",
+      "ornagai_position": 15453
+    },
+    {
+      "headword": "nay",
+      "ornagai_position": 15454
+    },
+    {
+      "headword": "Nazi",
+      "ornagai_position": 15455
+    },
+    {
+      "headword": "Nazism",
+      "ornagai_position": 15456
+    },
+    {
+      "headword": "NBC",
+      "ornagai_position": 15457
+    },
+    {
+      "headword": "NCO",
+      "ornagai_position": 15458
+    },
+    {
+      "headword": "NE",
+      "ornagai_position": 15459
+    },
+    {
+      "headword": "Neanderthal",
+      "ornagai_position": 15460
+    },
+    {
+      "headword": "near miss",
+      "ornagai_position": 15462
+    },
+    {
+      "headword": "nearer",
+      "ornagai_position": 15464
+    },
+    {
+      "headword": "nearest",
+      "ornagai_position": 15465
+    },
+    {
+      "headword": "nearside",
+      "ornagai_position": 15467
+    },
+    {
+      "headword": "neat",
+      "ornagai_position": 15468
+    },
+    {
+      "headword": "neatly",
+      "ornagai_position": 15469
+    },
+    {
+      "headword": "nebula",
+      "ornagai_position": 15470
+    },
+    {
+      "headword": "nebulous",
+      "ornagai_position": 15471
+    },
+    {
+      "headword": "necessaries",
+      "ornagai_position": 15472
+    },
+    {
+      "headword": "necessitate",
+      "ornagai_position": 15475
+    },
+    {
+      "headword": "necessity",
+      "ornagai_position": 15476
+    },
+    {
+      "headword": "neck of the woods",
+      "ornagai_position": 15478
+    },
+    {
+      "headword": "neckerchief",
+      "ornagai_position": 15479
+    },
+    {
+      "headword": "neckerchiefs",
+      "ornagai_position": 15480
+    },
+    {
+      "headword": "neckerchieves",
+      "ornagai_position": 15481
+    },
+    {
+      "headword": "necklace",
+      "ornagai_position": 15482
+    },
+    {
+      "headword": "necklaces",
+      "ornagai_position": 15483
+    },
+    {
+      "headword": "neckline",
+      "ornagai_position": 15484
+    },
+    {
+      "headword": "necks",
+      "ornagai_position": 15485
+    },
+    {
+      "headword": "necktie",
+      "ornagai_position": 15486
+    },
+    {
+      "headword": "neckties",
+      "ornagai_position": 15487
+    },
+    {
+      "headword": "necromancer",
+      "ornagai_position": 15488
+    },
+    {
+      "headword": "necromancy",
+      "ornagai_position": 15489
+    },
+    {
+      "headword": "necropolis",
+      "ornagai_position": 15490
+    },
+    {
+      "headword": "nectar",
+      "ornagai_position": 15491
+    },
+    {
+      "headword": "nectarine",
+      "ornagai_position": 15492
+    },
+    {
+      "headword": "nee",
+      "ornagai_position": 15493
+    },
+    {
+      "headword": "needfull",
+      "ornagai_position": 15495
+    },
+    {
+      "headword": "needle",
+      "ornagai_position": 15496
+    },
+    {
+      "headword": "needle in a haystack",
+      "ornagai_position": 15497
+    },
+    {
+      "headword": "needles",
+      "ornagai_position": 15498
+    },
+    {
+      "headword": "needless",
+      "ornagai_position": 15499
+    },
+    {
+      "headword": "needless to say",
+      "ornagai_position": 15500
+    },
+    {
+      "headword": "needlewoman",
+      "ornagai_position": 15501
+    },
+    {
+      "headword": "needlework",
+      "ornagai_position": 15502
+    },
+    {
+      "headword": "needs",
+      "ornagai_position": 15503
+    },
+    {
+      "headword": "needy",
+      "ornagai_position": 15504
+    },
+    {
+      "headword": "neg",
+      "ornagai_position": 15505
+    },
+    {
+      "headword": "negate",
+      "ornagai_position": 15506
+    },
+    {
+      "headword": "negation",
+      "ornagai_position": 15507
+    },
+    {
+      "headword": "negativity",
+      "ornagai_position": 15509
+    },
+    {
+      "headword": "neglected",
+      "ornagai_position": 15511
+    },
+    {
+      "headword": "neglecting",
+      "ornagai_position": 15512
+    },
+    {
+      "headword": "neglects",
+      "ornagai_position": 15513
+    },
+    {
+      "headword": "negligence",
+      "ornagai_position": 15514
+    },
+    {
+      "headword": "negligent",
+      "ornagai_position": 15515
+    },
+    {
+      "headword": "negligible",
+      "ornagai_position": 15516
+    },
+    {
+      "headword": "negotiable",
+      "ornagai_position": 15517
+    },
+    {
+      "headword": "negotiated",
+      "ornagai_position": 15519
+    },
+    {
+      "headword": "negotiations",
+      "ornagai_position": 15521
+    },
+    {
+      "headword": "negotiator",
+      "ornagai_position": 15522
+    },
+    {
+      "headword": "Negress",
+      "ornagai_position": 15523
+    },
+    {
+      "headword": "Negro",
+      "ornagai_position": 15524
+    },
+    {
+      "headword": "Negroid",
+      "ornagai_position": 15525
+    },
+    {
+      "headword": "neigh",
+      "ornagai_position": 15526
+    },
+    {
+      "headword": "neighbour",
+      "ornagai_position": 15527
+    },
+    {
+      "headword": "neighbourhood",
+      "ornagai_position": 15528
+    },
+    {
+      "headword": "neighbourhoods",
+      "ornagai_position": 15529
+    },
+    {
+      "headword": "neighbouring",
+      "ornagai_position": 15530
+    },
+    {
+      "headword": "neighbourly",
+      "ornagai_position": 15531
+    },
+    {
+      "headword": "neighbours",
+      "ornagai_position": 15532
+    },
+    {
+      "headword": "nemesis",
+      "ornagai_position": 15534
+    },
+    {
+      "headword": "neo-",
+      "ornagai_position": 15535
+    },
+    {
+      "headword": "neoclassical",
+      "ornagai_position": 15536
+    },
+    {
+      "headword": "neocolonialism",
+      "ornagai_position": 15537
+    },
+    {
+      "headword": "neolithic",
+      "ornagai_position": 15538
+    },
+    {
+      "headword": "neologism",
+      "ornagai_position": 15539
+    },
+    {
+      "headword": "neon",
+      "ornagai_position": 15540
+    },
+    {
+      "headword": "neonatal",
+      "ornagai_position": 15541
+    },
+    {
+      "headword": "nephew",
+      "ornagai_position": 15542
+    },
+    {
+      "headword": "nephews",
+      "ornagai_position": 15543
+    },
+    {
+      "headword": "nepotism",
+      "ornagai_position": 15544
+    },
+    {
+      "headword": "Neptune",
+      "ornagai_position": 15545
+    },
+    {
+      "headword": "nerve gas",
+      "ornagai_position": 15547
+    },
+    {
+      "headword": "nerve-racking",
+      "ornagai_position": 15548
+    },
+    {
+      "headword": "nerveless",
+      "ornagai_position": 15549
+    },
+    {
+      "headword": "nerves",
+      "ornagai_position": 15550
+    },
+    {
+      "headword": "nervous breakdown",
+      "ornagai_position": 15552
+    },
+    {
+      "headword": "nervous system",
+      "ornagai_position": 15553
+    },
+    {
+      "headword": "nervously",
+      "ornagai_position": 15554
+    },
+    {
+      "headword": "nervy",
+      "ornagai_position": 15555
+    },
+    {
+      "headword": "nescient",
+      "ornagai_position": 15556
+    },
+    {
+      "headword": "nest",
+      "ornagai_position": 15557
+    },
+    {
+      "headword": "nest egg",
+      "ornagai_position": 15558
+    },
+    {
+      "headword": "nestle",
+      "ornagai_position": 15559
+    },
+    {
+      "headword": "nestling",
+      "ornagai_position": 15560
+    },
+    {
+      "headword": "nestlings",
+      "ornagai_position": 15561
+    },
+    {
+      "headword": "nests",
+      "ornagai_position": 15562
+    },
+    {
+      "headword": "netball",
+      "ornagai_position": 15564
+    },
+    {
+      "headword": "nether",
+      "ornagai_position": 15565
+    },
+    {
+      "headword": "netted",
+      "ornagai_position": 15566
+    },
+    {
+      "headword": "netting",
+      "ornagai_position": 15567
+    },
+    {
+      "headword": "nettle",
+      "ornagai_position": 15568
+    },
+    {
+      "headword": "nettles",
+      "ornagai_position": 15569
+    },
+    {
+      "headword": "networked",
+      "ornagai_position": 15571
+    },
+    {
+      "headword": "networking",
+      "ornagai_position": 15572
+    },
+    {
+      "headword": "networks",
+      "ornagai_position": 15573
+    },
+    {
+      "headword": "neur-",
+      "ornagai_position": 15574
+    },
+    {
+      "headword": "neural",
+      "ornagai_position": 15575
+    },
+    {
+      "headword": "neuralgia",
+      "ornagai_position": 15576
+    },
+    {
+      "headword": "neuritis",
+      "ornagai_position": 15577
+    },
+    {
+      "headword": "neurologist",
+      "ornagai_position": 15578
+    },
+    {
+      "headword": "neurology",
+      "ornagai_position": 15579
+    },
+    {
+      "headword": "neurosis",
+      "ornagai_position": 15580
+    },
+    {
+      "headword": "neurotic",
+      "ornagai_position": 15581
+    },
+    {
+      "headword": "neuter",
+      "ornagai_position": 15582
+    },
+    {
+      "headword": "neutral",
+      "ornagai_position": 15583
+    },
+    {
+      "headword": "neutrality",
+      "ornagai_position": 15584
+    },
+    {
+      "headword": "neutron",
+      "ornagai_position": 15585
+    },
+    {
+      "headword": "never mind",
+      "ornagai_position": 15587
+    },
+    {
+      "headword": "never you mind",
+      "ornagai_position": 15588
+    }
+  ],
+  "english_variety": "en-US",
+  "max_senses": 3,
+  "request_mode": "headword_array_v1",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384"
+}

@@ -1,0 +1,4009 @@
+{
+  "batch_id": "2026-12-06-014",
+  "source": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "faster",
+      "ornagai_position": 8954
+    },
+    {
+      "headword": "fastest",
+      "ornagai_position": 8955
+    },
+    {
+      "headword": "fastidious",
+      "ornagai_position": 8956
+    },
+    {
+      "headword": "fastness",
+      "ornagai_position": 8957
+    },
+    {
+      "headword": "fatal",
+      "ornagai_position": 8959
+    },
+    {
+      "headword": "fatality",
+      "ornagai_position": 8960
+    },
+    {
+      "headword": "fate",
+      "ornagai_position": 8961
+    },
+    {
+      "headword": "fated",
+      "ornagai_position": 8962
+    },
+    {
+      "headword": "fateful",
+      "ornagai_position": 8963
+    },
+    {
+      "headword": "fates",
+      "ornagai_position": 8964
+    },
+    {
+      "headword": "father-figure",
+      "ornagai_position": 8966
+    },
+    {
+      "headword": "father-in-law",
+      "ornagai_position": 8967
+    },
+    {
+      "headword": "fatherhood",
+      "ornagai_position": 8968
+    },
+    {
+      "headword": "fatherland",
+      "ornagai_position": 8969
+    },
+    {
+      "headword": "fatherless",
+      "ornagai_position": 8970
+    },
+    {
+      "headword": "fatherly",
+      "ornagai_position": 8971
+    },
+    {
+      "headword": "fathers",
+      "ornagai_position": 8972
+    },
+    {
+      "headword": "fathom",
+      "ornagai_position": 8973
+    },
+    {
+      "headword": "fatigue",
+      "ornagai_position": 8974
+    },
+    {
+      "headword": "fatness",
+      "ornagai_position": 8975
+    },
+    {
+      "headword": "fats",
+      "ornagai_position": 8976
+    },
+    {
+      "headword": "fatten",
+      "ornagai_position": 8977
+    },
+    {
+      "headword": "fatter",
+      "ornagai_position": 8978
+    },
+    {
+      "headword": "fatty",
+      "ornagai_position": 8979
+    },
+    {
+      "headword": "fatuous",
+      "ornagai_position": 8980
+    },
+    {
+      "headword": "faubourg",
+      "ornagai_position": 8981
+    },
+    {
+      "headword": "faucet",
+      "ornagai_position": 8982
+    },
+    {
+      "headword": "faucets",
+      "ornagai_position": 8983
+    },
+    {
+      "headword": "faults",
+      "ornagai_position": 8985
+    },
+    {
+      "headword": "faun",
+      "ornagai_position": 8986
+    },
+    {
+      "headword": "fauna",
+      "ornagai_position": 8987
+    },
+    {
+      "headword": "favour",
+      "ornagai_position": 8988
+    },
+    {
+      "headword": "favourable",
+      "ornagai_position": 8989
+    },
+    {
+      "headword": "favourite",
+      "ornagai_position": 8990
+    },
+    {
+      "headword": "favourites",
+      "ornagai_position": 8991
+    },
+    {
+      "headword": "favouritism",
+      "ornagai_position": 8992
+    },
+    {
+      "headword": "favours",
+      "ornagai_position": 8993
+    },
+    {
+      "headword": "fawn",
+      "ornagai_position": 8994
+    },
+    {
+      "headword": "fawns",
+      "ornagai_position": 8995
+    },
+    {
+      "headword": "fay",
+      "ornagai_position": 8996
+    },
+    {
+      "headword": "façade",
+      "ornagai_position": 8997
+    },
+    {
+      "headword": "FBI",
+      "ornagai_position": 8998
+    },
+    {
+      "headword": "fealty",
+      "ornagai_position": 8999
+    },
+    {
+      "headword": "feared",
+      "ornagai_position": 9001
+    },
+    {
+      "headword": "fearfully",
+      "ornagai_position": 9002
+    },
+    {
+      "headword": "fearing",
+      "ornagai_position": 9003
+    },
+    {
+      "headword": "fearless",
+      "ornagai_position": 9004
+    },
+    {
+      "headword": "fears",
+      "ornagai_position": 9005
+    },
+    {
+      "headword": "feasible",
+      "ornagai_position": 9006
+    },
+    {
+      "headword": "feast",
+      "ornagai_position": 9007
+    },
+    {
+      "headword": "feat",
+      "ornagai_position": 9008
+    },
+    {
+      "headword": "feather",
+      "ornagai_position": 9009
+    },
+    {
+      "headword": "feathers",
+      "ornagai_position": 9010
+    },
+    {
+      "headword": "featherweight",
+      "ornagai_position": 9011
+    },
+    {
+      "headword": "features",
+      "ornagai_position": 9013
+    },
+    {
+      "headword": "February",
+      "ornagai_position": 9014
+    },
+    {
+      "headword": "feces",
+      "ornagai_position": 9015
+    },
+    {
+      "headword": "feckless",
+      "ornagai_position": 9016
+    },
+    {
+      "headword": "fecund",
+      "ornagai_position": 9017
+    },
+    {
+      "headword": "fecundity",
+      "ornagai_position": 9018
+    },
+    {
+      "headword": "fed",
+      "ornagai_position": 9019
+    },
+    {
+      "headword": "fed up",
+      "ornagai_position": 9020
+    },
+    {
+      "headword": "federalism",
+      "ornagai_position": 9022
+    },
+    {
+      "headword": "federalist",
+      "ornagai_position": 9023
+    },
+    {
+      "headword": "federally",
+      "ornagai_position": 9024
+    },
+    {
+      "headword": "federals",
+      "ornagai_position": 9025
+    },
+    {
+      "headword": "federate",
+      "ornagai_position": 9026
+    },
+    {
+      "headword": "federation",
+      "ornagai_position": 9027
+    },
+    {
+      "headword": "feeble",
+      "ornagai_position": 9029
+    },
+    {
+      "headword": "feeble-minded",
+      "ornagai_position": 9030
+    },
+    {
+      "headword": "feebleness",
+      "ornagai_position": 9031
+    },
+    {
+      "headword": "feebly",
+      "ornagai_position": 9032
+    },
+    {
+      "headword": "feedback",
+      "ornagai_position": 9034
+    },
+    {
+      "headword": "feedbag",
+      "ornagai_position": 9035
+    },
+    {
+      "headword": "feeder",
+      "ornagai_position": 9036
+    },
+    {
+      "headword": "feeding",
+      "ornagai_position": 9037
+    },
+    {
+      "headword": "feeler",
+      "ornagai_position": 9039
+    },
+    {
+      "headword": "feeling",
+      "ornagai_position": 9040
+    },
+    {
+      "headword": "feelingly",
+      "ornagai_position": 9041
+    },
+    {
+      "headword": "feelings",
+      "ornagai_position": 9042
+    },
+    {
+      "headword": "fees",
+      "ornagai_position": 9043
+    },
+    {
+      "headword": "feet",
+      "ornagai_position": 9044
+    },
+    {
+      "headword": "feign",
+      "ornagai_position": 9045
+    },
+    {
+      "headword": "feint",
+      "ornagai_position": 9046
+    },
+    {
+      "headword": "feisty",
+      "ornagai_position": 9047
+    },
+    {
+      "headword": "feldspar",
+      "ornagai_position": 9048
+    },
+    {
+      "headword": "felicitate",
+      "ornagai_position": 9049
+    },
+    {
+      "headword": "felicitations",
+      "ornagai_position": 9050
+    },
+    {
+      "headword": "felicity",
+      "ornagai_position": 9051
+    },
+    {
+      "headword": "feline",
+      "ornagai_position": 9052
+    },
+    {
+      "headword": "fell",
+      "ornagai_position": 9053
+    },
+    {
+      "headword": "fellah",
+      "ornagai_position": 9054
+    },
+    {
+      "headword": "fellows",
+      "ornagai_position": 9056
+    },
+    {
+      "headword": "fellowship",
+      "ornagai_position": 9057
+    },
+    {
+      "headword": "felonies",
+      "ornagai_position": 9058
+    },
+    {
+      "headword": "felony",
+      "ornagai_position": 9059
+    },
+    {
+      "headword": "felt",
+      "ornagai_position": 9060
+    },
+    {
+      "headword": "felucca",
+      "ornagai_position": 9061
+    },
+    {
+      "headword": "females",
+      "ornagai_position": 9063
+    },
+    {
+      "headword": "feminine",
+      "ornagai_position": 9064
+    },
+    {
+      "headword": "feminism",
+      "ornagai_position": 9065
+    },
+    {
+      "headword": "feminists",
+      "ornagai_position": 9066
+    },
+    {
+      "headword": "femur",
+      "ornagai_position": 9067
+    },
+    {
+      "headword": "fen",
+      "ornagai_position": 9068
+    },
+    {
+      "headword": "fenced",
+      "ornagai_position": 9070
+    },
+    {
+      "headword": "fences",
+      "ornagai_position": 9071
+    },
+    {
+      "headword": "fend",
+      "ornagai_position": 9072
+    },
+    {
+      "headword": "fender",
+      "ornagai_position": 9073
+    },
+    {
+      "headword": "feral",
+      "ornagai_position": 9074
+    },
+    {
+      "headword": "ferment",
+      "ornagai_position": 9075
+    },
+    {
+      "headword": "fern",
+      "ornagai_position": 9076
+    },
+    {
+      "headword": "ferocious",
+      "ornagai_position": 9077
+    },
+    {
+      "headword": "ferocity",
+      "ornagai_position": 9078
+    },
+    {
+      "headword": "ferret",
+      "ornagai_position": 9079
+    },
+    {
+      "headword": "ferries",
+      "ornagai_position": 9080
+    },
+    {
+      "headword": "ferrule",
+      "ornagai_position": 9081
+    },
+    {
+      "headword": "ferry",
+      "ornagai_position": 9082
+    },
+    {
+      "headword": "ferry-boat",
+      "ornagai_position": 9083
+    },
+    {
+      "headword": "fertile",
+      "ornagai_position": 9084
+    },
+    {
+      "headword": "fertility",
+      "ornagai_position": 9085
+    },
+    {
+      "headword": "fertilize",
+      "ornagai_position": 9086
+    },
+    {
+      "headword": "fertilizer",
+      "ornagai_position": 9087
+    },
+    {
+      "headword": "ferule",
+      "ornagai_position": 9088
+    },
+    {
+      "headword": "fervent",
+      "ornagai_position": 9089
+    },
+    {
+      "headword": "festal",
+      "ornagai_position": 9090
+    },
+    {
+      "headword": "fester",
+      "ornagai_position": 9091
+    },
+    {
+      "headword": "festivals",
+      "ornagai_position": 9093
+    },
+    {
+      "headword": "festive",
+      "ornagai_position": 9094
+    },
+    {
+      "headword": "festivity",
+      "ornagai_position": 9095
+    },
+    {
+      "headword": "festoon",
+      "ornagai_position": 9096
+    },
+    {
+      "headword": "fetch",
+      "ornagai_position": 9097
+    },
+    {
+      "headword": "fetched",
+      "ornagai_position": 9098
+    },
+    {
+      "headword": "fetches",
+      "ornagai_position": 9099
+    },
+    {
+      "headword": "fetching",
+      "ornagai_position": 9100
+    },
+    {
+      "headword": "fete",
+      "ornagai_position": 9101
+    },
+    {
+      "headword": "fetid",
+      "ornagai_position": 9102
+    },
+    {
+      "headword": "fetish",
+      "ornagai_position": 9103
+    },
+    {
+      "headword": "fetter",
+      "ornagai_position": 9104
+    },
+    {
+      "headword": "fettle",
+      "ornagai_position": 9105
+    },
+    {
+      "headword": "fetus",
+      "ornagai_position": 9106
+    },
+    {
+      "headword": "feud",
+      "ornagai_position": 9107
+    },
+    {
+      "headword": "feudal",
+      "ornagai_position": 9108
+    },
+    {
+      "headword": "feudalism",
+      "ornagai_position": 9109
+    },
+    {
+      "headword": "fever",
+      "ornagai_position": 9110
+    },
+    {
+      "headword": "feverish",
+      "ornagai_position": 9111
+    },
+    {
+      "headword": "fevers",
+      "ornagai_position": 9112
+    },
+    {
+      "headword": "fewer",
+      "ornagai_position": 9114
+    },
+    {
+      "headword": "fewest",
+      "ornagai_position": 9115
+    },
+    {
+      "headword": "fez",
+      "ornagai_position": 9116
+    },
+    {
+      "headword": "fiance",
+      "ornagai_position": 9117
+    },
+    {
+      "headword": "fiancee",
+      "ornagai_position": 9118
+    },
+    {
+      "headword": "fiancees",
+      "ornagai_position": 9119
+    },
+    {
+      "headword": "fiances",
+      "ornagai_position": 9120
+    },
+    {
+      "headword": "fiasco",
+      "ornagai_position": 9121
+    },
+    {
+      "headword": "fiat",
+      "ornagai_position": 9122
+    },
+    {
+      "headword": "fib",
+      "ornagai_position": 9123
+    },
+    {
+      "headword": "fibre",
+      "ornagai_position": 9124
+    },
+    {
+      "headword": "fibreglass",
+      "ornagai_position": 9125
+    },
+    {
+      "headword": "fibres",
+      "ornagai_position": 9126
+    },
+    {
+      "headword": "fibrous",
+      "ornagai_position": 9127
+    },
+    {
+      "headword": "fickle",
+      "ornagai_position": 9128
+    },
+    {
+      "headword": "fictional",
+      "ornagai_position": 9130
+    },
+    {
+      "headword": "fictions",
+      "ornagai_position": 9131
+    },
+    {
+      "headword": "fictitious",
+      "ornagai_position": 9132
+    },
+    {
+      "headword": "fiddle",
+      "ornagai_position": 9133
+    },
+    {
+      "headword": "fiddler",
+      "ornagai_position": 9134
+    },
+    {
+      "headword": "fiddling",
+      "ornagai_position": 9135
+    },
+    {
+      "headword": "fiddly",
+      "ornagai_position": 9136
+    },
+    {
+      "headword": "fidelity",
+      "ornagai_position": 9137
+    },
+    {
+      "headword": "fidget",
+      "ornagai_position": 9138
+    },
+    {
+      "headword": "fie",
+      "ornagai_position": 9139
+    },
+    {
+      "headword": "fief",
+      "ornagai_position": 9140
+    },
+    {
+      "headword": "field events",
+      "ornagai_position": 9142
+    },
+    {
+      "headword": "field hockey",
+      "ornagai_position": 9143
+    },
+    {
+      "headword": "field of vision",
+      "ornagai_position": 9144
+    },
+    {
+      "headword": "field sports",
+      "ornagai_position": 9145
+    },
+    {
+      "headword": "field trip",
+      "ornagai_position": 9146
+    },
+    {
+      "headword": "field-test",
+      "ornagai_position": 9147
+    },
+    {
+      "headword": "fielder",
+      "ornagai_position": 9148
+    },
+    {
+      "headword": "fields",
+      "ornagai_position": 9149
+    },
+    {
+      "headword": "fieldsman",
+      "ornagai_position": 9150
+    },
+    {
+      "headword": "fieldwork",
+      "ornagai_position": 9151
+    },
+    {
+      "headword": "fieldworker",
+      "ornagai_position": 9152
+    },
+    {
+      "headword": "fiend",
+      "ornagai_position": 9153
+    },
+    {
+      "headword": "fiendish",
+      "ornagai_position": 9154
+    },
+    {
+      "headword": "fiendishly",
+      "ornagai_position": 9155
+    },
+    {
+      "headword": "fierce",
+      "ornagai_position": 9156
+    },
+    {
+      "headword": "fiercely",
+      "ornagai_position": 9157
+    },
+    {
+      "headword": "fierceness",
+      "ornagai_position": 9158
+    },
+    {
+      "headword": "fiery",
+      "ornagai_position": 9159
+    },
+    {
+      "headword": "fiesta",
+      "ornagai_position": 9160
+    },
+    {
+      "headword": "fife",
+      "ornagai_position": 9161
+    },
+    {
+      "headword": "fifteen",
+      "ornagai_position": 9162
+    },
+    {
+      "headword": "fifteens",
+      "ornagai_position": 9163
+    },
+    {
+      "headword": "fifteenth",
+      "ornagai_position": 9164
+    },
+    {
+      "headword": "fifth",
+      "ornagai_position": 9165
+    },
+    {
+      "headword": "fifth column",
+      "ornagai_position": 9166
+    },
+    {
+      "headword": "fifthly",
+      "ornagai_position": 9167
+    },
+    {
+      "headword": "fiftieth",
+      "ornagai_position": 9168
+    },
+    {
+      "headword": "fiftieths",
+      "ornagai_position": 9169
+    },
+    {
+      "headword": "fifty",
+      "ornagai_position": 9170
+    },
+    {
+      "headword": "fig",
+      "ornagai_position": 9171
+    },
+    {
+      "headword": "fig-leaf",
+      "ornagai_position": 9172
+    },
+    {
+      "headword": "fighter",
+      "ornagai_position": 9174
+    },
+    {
+      "headword": "fighting",
+      "ornagai_position": 9175
+    },
+    {
+      "headword": "fights",
+      "ornagai_position": 9176
+    },
+    {
+      "headword": "figment",
+      "ornagai_position": 9177
+    },
+    {
+      "headword": "figs",
+      "ornagai_position": 9178
+    },
+    {
+      "headword": "figurative",
+      "ornagai_position": 9179
+    },
+    {
+      "headword": "figuratively",
+      "ornagai_position": 9180
+    },
+    {
+      "headword": "figured",
+      "ornagai_position": 9182
+    },
+    {
+      "headword": "figurehead",
+      "ornagai_position": 9183
+    },
+    {
+      "headword": "figures",
+      "ornagai_position": 9184
+    },
+    {
+      "headword": "figurine",
+      "ornagai_position": 9185
+    },
+    {
+      "headword": "figuring",
+      "ornagai_position": 9186
+    },
+    {
+      "headword": "filament",
+      "ornagai_position": 9187
+    },
+    {
+      "headword": "filature",
+      "ornagai_position": 9188
+    },
+    {
+      "headword": "filch",
+      "ornagai_position": 9189
+    },
+    {
+      "headword": "files",
+      "ornagai_position": 9191
+    },
+    {
+      "headword": "filial",
+      "ornagai_position": 9192
+    },
+    {
+      "headword": "filibuster",
+      "ornagai_position": 9193
+    },
+    {
+      "headword": "filigree",
+      "ornagai_position": 9194
+    },
+    {
+      "headword": "filing clerk",
+      "ornagai_position": 9195
+    },
+    {
+      "headword": "fill the bill",
+      "ornagai_position": 9197
+    },
+    {
+      "headword": "filled",
+      "ornagai_position": 9198
+    },
+    {
+      "headword": "filler",
+      "ornagai_position": 9199
+    },
+    {
+      "headword": "filler cap",
+      "ornagai_position": 9200
+    },
+    {
+      "headword": "fillet",
+      "ornagai_position": 9201
+    },
+    {
+      "headword": "filling",
+      "ornagai_position": 9202
+    },
+    {
+      "headword": "fillip",
+      "ornagai_position": 9203
+    },
+    {
+      "headword": "fills",
+      "ornagai_position": 9204
+    },
+    {
+      "headword": "filly",
+      "ornagai_position": 9205
+    },
+    {
+      "headword": "film star",
+      "ornagai_position": 9207
+    },
+    {
+      "headword": "film-maker",
+      "ornagai_position": 9208
+    },
+    {
+      "headword": "filmed",
+      "ornagai_position": 9209
+    },
+    {
+      "headword": "filming",
+      "ornagai_position": 9210
+    },
+    {
+      "headword": "films",
+      "ornagai_position": 9211
+    },
+    {
+      "headword": "filmy",
+      "ornagai_position": 9212
+    },
+    {
+      "headword": "Filofax",
+      "ornagai_position": 9213
+    },
+    {
+      "headword": "filtered",
+      "ornagai_position": 9215
+    },
+    {
+      "headword": "filtering",
+      "ornagai_position": 9216
+    },
+    {
+      "headword": "filters",
+      "ornagai_position": 9217
+    },
+    {
+      "headword": "filth",
+      "ornagai_position": 9218
+    },
+    {
+      "headword": "filthy",
+      "ornagai_position": 9219
+    },
+    {
+      "headword": "filtration",
+      "ornagai_position": 9220
+    },
+    {
+      "headword": "fin",
+      "ornagai_position": 9221
+    },
+    {
+      "headword": "finale",
+      "ornagai_position": 9223
+    },
+    {
+      "headword": "finalist",
+      "ornagai_position": 9224
+    },
+    {
+      "headword": "finality",
+      "ornagai_position": 9225
+    },
+    {
+      "headword": "finals",
+      "ornagai_position": 9227
+    },
+    {
+      "headword": "financed",
+      "ornagai_position": 9229
+    },
+    {
+      "headword": "finances",
+      "ornagai_position": 9230
+    },
+    {
+      "headword": "financially",
+      "ornagai_position": 9232
+    },
+    {
+      "headword": "financier",
+      "ornagai_position": 9233
+    },
+    {
+      "headword": "financing",
+      "ornagai_position": 9234
+    },
+    {
+      "headword": "finch",
+      "ornagai_position": 9235
+    },
+    {
+      "headword": "finding",
+      "ornagai_position": 9237
+    },
+    {
+      "headword": "finds",
+      "ornagai_position": 9238
+    },
+    {
+      "headword": "finely",
+      "ornagai_position": 9240
+    },
+    {
+      "headword": "fineness",
+      "ornagai_position": 9241
+    },
+    {
+      "headword": "finer",
+      "ornagai_position": 9242
+    },
+    {
+      "headword": "finery",
+      "ornagai_position": 9243
+    },
+    {
+      "headword": "finesse",
+      "ornagai_position": 9244
+    },
+    {
+      "headword": "finest",
+      "ornagai_position": 9245
+    },
+    {
+      "headword": "fingerbowl",
+      "ornagai_position": 9247
+    },
+    {
+      "headword": "fingernail",
+      "ornagai_position": 9248
+    },
+    {
+      "headword": "fingerprint",
+      "ornagai_position": 9249
+    },
+    {
+      "headword": "fingers",
+      "ornagai_position": 9250
+    },
+    {
+      "headword": "finical",
+      "ornagai_position": 9251
+    },
+    {
+      "headword": "finished",
+      "ornagai_position": 9253
+    },
+    {
+      "headword": "finishes",
+      "ornagai_position": 9254
+    },
+    {
+      "headword": "finishing",
+      "ornagai_position": 9255
+    },
+    {
+      "headword": "finite",
+      "ornagai_position": 9256
+    },
+    {
+      "headword": "Finn",
+      "ornagai_position": 9257
+    },
+    {
+      "headword": "fir",
+      "ornagai_position": 9258
+    },
+    {
+      "headword": "firearm",
+      "ornagai_position": 9260
+    },
+    {
+      "headword": "firebrand",
+      "ornagai_position": 9261
+    },
+    {
+      "headword": "fired",
+      "ornagai_position": 9262
+    },
+    {
+      "headword": "fireflies",
+      "ornagai_position": 9263
+    },
+    {
+      "headword": "firefly",
+      "ornagai_position": 9264
+    },
+    {
+      "headword": "fires",
+      "ornagai_position": 9265
+    },
+    {
+      "headword": "firing",
+      "ornagai_position": 9266
+    },
+    {
+      "headword": "firmed",
+      "ornagai_position": 9268
+    },
+    {
+      "headword": "firmer",
+      "ornagai_position": 9269
+    },
+    {
+      "headword": "firmest",
+      "ornagai_position": 9270
+    },
+    {
+      "headword": "firming",
+      "ornagai_position": 9271
+    },
+    {
+      "headword": "firms",
+      "ornagai_position": 9273
+    },
+    {
+      "headword": "firs",
+      "ornagai_position": 9274
+    },
+    {
+      "headword": "First Lady",
+      "ornagai_position": 9276
+    },
+    {
+      "headword": "first past the post",
+      "ornagai_position": 9277
+    },
+    {
+      "headword": "first-class",
+      "ornagai_position": 9278
+    },
+    {
+      "headword": "firsts",
+      "ornagai_position": 9280
+    },
+    {
+      "headword": "fiscal",
+      "ornagai_position": 9281
+    },
+    {
+      "headword": "fish sauce",
+      "ornagai_position": 9283
+    },
+    {
+      "headword": "fish tank",
+      "ornagai_position": 9284
+    },
+    {
+      "headword": "fished",
+      "ornagai_position": 9285
+    },
+    {
+      "headword": "fisheries",
+      "ornagai_position": 9286
+    },
+    {
+      "headword": "fisherman",
+      "ornagai_position": 9287
+    },
+    {
+      "headword": "fishery",
+      "ornagai_position": 9288
+    },
+    {
+      "headword": "fishes",
+      "ornagai_position": 9289
+    },
+    {
+      "headword": "fishing",
+      "ornagai_position": 9290
+    },
+    {
+      "headword": "fishy",
+      "ornagai_position": 9291
+    },
+    {
+      "headword": "fissure",
+      "ornagai_position": 9292
+    },
+    {
+      "headword": "fist",
+      "ornagai_position": 9293
+    },
+    {
+      "headword": "fit the bill",
+      "ornagai_position": 9295
+    },
+    {
+      "headword": "fitted",
+      "ornagai_position": 9296
+    },
+    {
+      "headword": "fitter",
+      "ornagai_position": 9297
+    },
+    {
+      "headword": "fitting",
+      "ornagai_position": 9298
+    },
+    {
+      "headword": "five",
+      "ornagai_position": 9299
+    },
+    {
+      "headword": "fives",
+      "ornagai_position": 9300
+    },
+    {
+      "headword": "fixation",
+      "ornagai_position": 9302
+    },
+    {
+      "headword": "fixed",
+      "ornagai_position": 9303
+    },
+    {
+      "headword": "fixes",
+      "ornagai_position": 9304
+    },
+    {
+      "headword": "fixing",
+      "ornagai_position": 9305
+    },
+    {
+      "headword": "fixture",
+      "ornagai_position": 9306
+    },
+    {
+      "headword": "fizz",
+      "ornagai_position": 9307
+    },
+    {
+      "headword": "flabbergast",
+      "ornagai_position": 9308
+    },
+    {
+      "headword": "flabby",
+      "ornagai_position": 9309
+    },
+    {
+      "headword": "flagellate",
+      "ornagai_position": 9311
+    },
+    {
+      "headword": "flagellation",
+      "ornagai_position": 9312
+    },
+    {
+      "headword": "flagon",
+      "ornagai_position": 9313
+    },
+    {
+      "headword": "flagrant",
+      "ornagai_position": 9314
+    },
+    {
+      "headword": "flagrantly",
+      "ornagai_position": 9315
+    },
+    {
+      "headword": "flags",
+      "ornagai_position": 9316
+    },
+    {
+      "headword": "flagship",
+      "ornagai_position": 9317
+    },
+    {
+      "headword": "flagstaff",
+      "ornagai_position": 9318
+    },
+    {
+      "headword": "flagstone",
+      "ornagai_position": 9319
+    },
+    {
+      "headword": "flail",
+      "ornagai_position": 9320
+    },
+    {
+      "headword": "flair",
+      "ornagai_position": 9321
+    },
+    {
+      "headword": "flak",
+      "ornagai_position": 9322
+    },
+    {
+      "headword": "flake",
+      "ornagai_position": 9323
+    },
+    {
+      "headword": "flaked",
+      "ornagai_position": 9324
+    },
+    {
+      "headword": "flakes",
+      "ornagai_position": 9325
+    },
+    {
+      "headword": "flaky",
+      "ornagai_position": 9326
+    },
+    {
+      "headword": "flambeau",
+      "ornagai_position": 9327
+    },
+    {
+      "headword": "flamboyance",
+      "ornagai_position": 9328
+    },
+    {
+      "headword": "flamboyant",
+      "ornagai_position": 9329
+    },
+    {
+      "headword": "flamboyantly",
+      "ornagai_position": 9330
+    },
+    {
+      "headword": "flambé",
+      "ornagai_position": 9331
+    },
+    {
+      "headword": "flame",
+      "ornagai_position": 9332
+    },
+    {
+      "headword": "flamenco",
+      "ornagai_position": 9333
+    },
+    {
+      "headword": "flames",
+      "ornagai_position": 9334
+    },
+    {
+      "headword": "flaming",
+      "ornagai_position": 9335
+    },
+    {
+      "headword": "flamingo",
+      "ornagai_position": 9336
+    },
+    {
+      "headword": "flamingos",
+      "ornagai_position": 9337
+    },
+    {
+      "headword": "flammable",
+      "ornagai_position": 9338
+    },
+    {
+      "headword": "flan",
+      "ornagai_position": 9339
+    },
+    {
+      "headword": "flange",
+      "ornagai_position": 9340
+    },
+    {
+      "headword": "flank",
+      "ornagai_position": 9341
+    },
+    {
+      "headword": "flannel",
+      "ornagai_position": 9342
+    },
+    {
+      "headword": "flannelette",
+      "ornagai_position": 9343
+    },
+    {
+      "headword": "flap",
+      "ornagai_position": 9344
+    },
+    {
+      "headword": "flapjack",
+      "ornagai_position": 9345
+    },
+    {
+      "headword": "flapper",
+      "ornagai_position": 9346
+    },
+    {
+      "headword": "flare",
+      "ornagai_position": 9347
+    },
+    {
+      "headword": "flashback",
+      "ornagai_position": 9349
+    },
+    {
+      "headword": "flashed",
+      "ornagai_position": 9350
+    },
+    {
+      "headword": "flasher",
+      "ornagai_position": 9351
+    },
+    {
+      "headword": "flashily",
+      "ornagai_position": 9352
+    },
+    {
+      "headword": "flashing",
+      "ornagai_position": 9353
+    },
+    {
+      "headword": "flashlight",
+      "ornagai_position": 9354
+    },
+    {
+      "headword": "flashpoint",
+      "ornagai_position": 9355
+    },
+    {
+      "headword": "flashy",
+      "ornagai_position": 9356
+    },
+    {
+      "headword": "flask",
+      "ornagai_position": 9357
+    },
+    {
+      "headword": "flat-bottomed",
+      "ornagai_position": 9359
+    },
+    {
+      "headword": "flatcar",
+      "ornagai_position": 9360
+    },
+    {
+      "headword": "flatlet",
+      "ornagai_position": 9361
+    },
+    {
+      "headword": "flatly",
+      "ornagai_position": 9362
+    },
+    {
+      "headword": "flatmate",
+      "ornagai_position": 9363
+    },
+    {
+      "headword": "flats",
+      "ornagai_position": 9364
+    },
+    {
+      "headword": "flatten",
+      "ornagai_position": 9365
+    },
+    {
+      "headword": "flatter",
+      "ornagai_position": 9366
+    },
+    {
+      "headword": "flattest",
+      "ornagai_position": 9367
+    },
+    {
+      "headword": "flatulence",
+      "ornagai_position": 9368
+    },
+    {
+      "headword": "flatulent",
+      "ornagai_position": 9369
+    },
+    {
+      "headword": "flaunt",
+      "ornagai_position": 9370
+    },
+    {
+      "headword": "flautist",
+      "ornagai_position": 9371
+    },
+    {
+      "headword": "flavour",
+      "ornagai_position": 9372
+    },
+    {
+      "headword": "flavoured",
+      "ornagai_position": 9373
+    },
+    {
+      "headword": "flavouring",
+      "ornagai_position": 9374
+    },
+    {
+      "headword": "flavours",
+      "ornagai_position": 9375
+    },
+    {
+      "headword": "flaw",
+      "ornagai_position": 9376
+    },
+    {
+      "headword": "flawless",
+      "ornagai_position": 9377
+    },
+    {
+      "headword": "flax",
+      "ornagai_position": 9378
+    },
+    {
+      "headword": "flay",
+      "ornagai_position": 9379
+    },
+    {
+      "headword": "flea",
+      "ornagai_position": 9380
+    },
+    {
+      "headword": "flea market",
+      "ornagai_position": 9381
+    },
+    {
+      "headword": "fleas",
+      "ornagai_position": 9382
+    },
+    {
+      "headword": "fleck",
+      "ornagai_position": 9383
+    },
+    {
+      "headword": "fledged",
+      "ornagai_position": 9384
+    },
+    {
+      "headword": "fledgling",
+      "ornagai_position": 9385
+    },
+    {
+      "headword": "flee",
+      "ornagai_position": 9386
+    },
+    {
+      "headword": "fleece",
+      "ornagai_position": 9387
+    },
+    {
+      "headword": "fleecy",
+      "ornagai_position": 9388
+    },
+    {
+      "headword": "fleet",
+      "ornagai_position": 9389
+    },
+    {
+      "headword": "fleet admiral",
+      "ornagai_position": 9390
+    },
+    {
+      "headword": "Fleet Street",
+      "ornagai_position": 9391
+    },
+    {
+      "headword": "fleeting",
+      "ornagai_position": 9392
+    },
+    {
+      "headword": "fleetingly",
+      "ornagai_position": 9393
+    },
+    {
+      "headword": "flesh",
+      "ornagai_position": 9394
+    },
+    {
+      "headword": "fleshly",
+      "ornagai_position": 9395
+    },
+    {
+      "headword": "fleshpots",
+      "ornagai_position": 9396
+    },
+    {
+      "headword": "flew",
+      "ornagai_position": 9397
+    },
+    {
+      "headword": "flexibility",
+      "ornagai_position": 9398
+    },
+    {
+      "headword": "flibbertigibbet",
+      "ornagai_position": 9400
+    },
+    {
+      "headword": "flick",
+      "ornagai_position": 9401
+    },
+    {
+      "headword": "flicker",
+      "ornagai_position": 9402
+    },
+    {
+      "headword": "flies",
+      "ornagai_position": 9403
+    },
+    {
+      "headword": "flighty",
+      "ornagai_position": 9405
+    },
+    {
+      "headword": "flimsy",
+      "ornagai_position": 9406
+    },
+    {
+      "headword": "flinch",
+      "ornagai_position": 9407
+    },
+    {
+      "headword": "fling",
+      "ornagai_position": 9408
+    },
+    {
+      "headword": "flint",
+      "ornagai_position": 9409
+    },
+    {
+      "headword": "flinty",
+      "ornagai_position": 9410
+    },
+    {
+      "headword": "flip",
+      "ornagai_position": 9411
+    },
+    {
+      "headword": "flippant",
+      "ornagai_position": 9412
+    },
+    {
+      "headword": "flipper",
+      "ornagai_position": 9413
+    },
+    {
+      "headword": "flirt",
+      "ornagai_position": 9414
+    },
+    {
+      "headword": "flirtation",
+      "ornagai_position": 9415
+    },
+    {
+      "headword": "flirtatious",
+      "ornagai_position": 9416
+    },
+    {
+      "headword": "flit",
+      "ornagai_position": 9417
+    },
+    {
+      "headword": "flitch",
+      "ornagai_position": 9418
+    },
+    {
+      "headword": "flivver",
+      "ornagai_position": 9419
+    },
+    {
+      "headword": "float on air",
+      "ornagai_position": 9421
+    },
+    {
+      "headword": "floats",
+      "ornagai_position": 9422
+    },
+    {
+      "headword": "flock",
+      "ornagai_position": 9423
+    },
+    {
+      "headword": "floe",
+      "ornagai_position": 9424
+    },
+    {
+      "headword": "flog",
+      "ornagai_position": 9425
+    },
+    {
+      "headword": "flooded",
+      "ornagai_position": 9427
+    },
+    {
+      "headword": "flooding",
+      "ornagai_position": 9428
+    },
+    {
+      "headword": "floods",
+      "ornagai_position": 9429
+    },
+    {
+      "headword": "floors",
+      "ornagai_position": 9431
+    },
+    {
+      "headword": "floozy",
+      "ornagai_position": 9432
+    },
+    {
+      "headword": "flop",
+      "ornagai_position": 9433
+    },
+    {
+      "headword": "flora",
+      "ornagai_position": 9434
+    },
+    {
+      "headword": "floral",
+      "ornagai_position": 9435
+    },
+    {
+      "headword": "floriculture",
+      "ornagai_position": 9436
+    },
+    {
+      "headword": "florid",
+      "ornagai_position": 9437
+    },
+    {
+      "headword": "florist",
+      "ornagai_position": 9438
+    },
+    {
+      "headword": "flotilla",
+      "ornagai_position": 9439
+    },
+    {
+      "headword": "flotsam",
+      "ornagai_position": 9440
+    },
+    {
+      "headword": "flounce",
+      "ornagai_position": 9441
+    },
+    {
+      "headword": "flounder",
+      "ornagai_position": 9442
+    },
+    {
+      "headword": "flour",
+      "ornagai_position": 9443
+    },
+    {
+      "headword": "flourish",
+      "ornagai_position": 9444
+    },
+    {
+      "headword": "flours",
+      "ornagai_position": 9445
+    },
+    {
+      "headword": "flout",
+      "ornagai_position": 9446
+    },
+    {
+      "headword": "flowed",
+      "ornagai_position": 9448
+    },
+    {
+      "headword": "flowered",
+      "ornagai_position": 9450
+    },
+    {
+      "headword": "flowering",
+      "ornagai_position": 9451
+    },
+    {
+      "headword": "flowerless",
+      "ornagai_position": 9452
+    },
+    {
+      "headword": "flowery",
+      "ornagai_position": 9453
+    },
+    {
+      "headword": "flowing",
+      "ornagai_position": 9454
+    },
+    {
+      "headword": "flown",
+      "ornagai_position": 9455
+    },
+    {
+      "headword": "flows",
+      "ornagai_position": 9456
+    },
+    {
+      "headword": "flu",
+      "ornagai_position": 9457
+    },
+    {
+      "headword": "fluctuate",
+      "ornagai_position": 9458
+    },
+    {
+      "headword": "flue",
+      "ornagai_position": 9459
+    },
+    {
+      "headword": "fluent",
+      "ornagai_position": 9460
+    },
+    {
+      "headword": "fluff",
+      "ornagai_position": 9461
+    },
+    {
+      "headword": "fluid",
+      "ornagai_position": 9462
+    },
+    {
+      "headword": "fluids",
+      "ornagai_position": 9463
+    },
+    {
+      "headword": "fluke",
+      "ornagai_position": 9464
+    },
+    {
+      "headword": "flume",
+      "ornagai_position": 9465
+    },
+    {
+      "headword": "flummox",
+      "ornagai_position": 9466
+    },
+    {
+      "headword": "flunk",
+      "ornagai_position": 9467
+    },
+    {
+      "headword": "fluorescence",
+      "ornagai_position": 9468
+    },
+    {
+      "headword": "fluorescent",
+      "ornagai_position": 9469
+    },
+    {
+      "headword": "fluoridation",
+      "ornagai_position": 9470
+    },
+    {
+      "headword": "fluoride",
+      "ornagai_position": 9471
+    },
+    {
+      "headword": "fluorine",
+      "ornagai_position": 9472
+    },
+    {
+      "headword": "flurry",
+      "ornagai_position": 9473
+    },
+    {
+      "headword": "flush",
+      "ornagai_position": 9474
+    },
+    {
+      "headword": "fluster",
+      "ornagai_position": 9475
+    },
+    {
+      "headword": "flute",
+      "ornagai_position": 9476
+    },
+    {
+      "headword": "fluted",
+      "ornagai_position": 9477
+    },
+    {
+      "headword": "flutes",
+      "ornagai_position": 9478
+    },
+    {
+      "headword": "fluting",
+      "ornagai_position": 9479
+    },
+    {
+      "headword": "flutter",
+      "ornagai_position": 9480
+    },
+    {
+      "headword": "fluvial",
+      "ornagai_position": 9481
+    },
+    {
+      "headword": "flux",
+      "ornagai_position": 9482
+    },
+    {
+      "headword": "fly a kite",
+      "ornagai_position": 9484
+    },
+    {
+      "headword": "flyer",
+      "ornagai_position": 9485
+    },
+    {
+      "headword": "flying",
+      "ornagai_position": 9486
+    },
+    {
+      "headword": "flyleaf",
+      "ornagai_position": 9487
+    },
+    {
+      "headword": "flyover",
+      "ornagai_position": 9488
+    },
+    {
+      "headword": "flysheet",
+      "ornagai_position": 9489
+    },
+    {
+      "headword": "flyweight",
+      "ornagai_position": 9490
+    },
+    {
+      "headword": "flywheel",
+      "ornagai_position": 9491
+    },
+    {
+      "headword": "FM",
+      "ornagai_position": 9492
+    },
+    {
+      "headword": "FO",
+      "ornagai_position": 9493
+    },
+    {
+      "headword": "foal",
+      "ornagai_position": 9494
+    },
+    {
+      "headword": "foals",
+      "ornagai_position": 9495
+    },
+    {
+      "headword": "foam",
+      "ornagai_position": 9496
+    },
+    {
+      "headword": "foamy",
+      "ornagai_position": 9497
+    },
+    {
+      "headword": "fob",
+      "ornagai_position": 9498
+    },
+    {
+      "headword": "focal",
+      "ornagai_position": 9499
+    },
+    {
+      "headword": "focused",
+      "ornagai_position": 9501
+    },
+    {
+      "headword": "focuses",
+      "ornagai_position": 9502
+    },
+    {
+      "headword": "focusing",
+      "ornagai_position": 9503
+    },
+    {
+      "headword": "fodder",
+      "ornagai_position": 9504
+    },
+    {
+      "headword": "foe",
+      "ornagai_position": 9505
+    },
+    {
+      "headword": "foetal",
+      "ornagai_position": 9506
+    },
+    {
+      "headword": "foetus",
+      "ornagai_position": 9507
+    },
+    {
+      "headword": "fog",
+      "ornagai_position": 9508
+    },
+    {
+      "headword": "foggy",
+      "ornagai_position": 9509
+    },
+    {
+      "headword": "foghorn",
+      "ornagai_position": 9510
+    },
+    {
+      "headword": "fogs",
+      "ornagai_position": 9511
+    },
+    {
+      "headword": "fogy",
+      "ornagai_position": 9512
+    },
+    {
+      "headword": "foible",
+      "ornagai_position": 9513
+    },
+    {
+      "headword": "foil",
+      "ornagai_position": 9514
+    },
+    {
+      "headword": "foist",
+      "ornagai_position": 9515
+    },
+    {
+      "headword": "foldaway",
+      "ornagai_position": 9517
+    },
+    {
+      "headword": "folded",
+      "ornagai_position": 9518
+    },
+    {
+      "headword": "folder",
+      "ornagai_position": 9519
+    },
+    {
+      "headword": "folding",
+      "ornagai_position": 9520
+    },
+    {
+      "headword": "folds",
+      "ornagai_position": 9521
+    },
+    {
+      "headword": "foliage",
+      "ornagai_position": 9522
+    },
+    {
+      "headword": "folio",
+      "ornagai_position": 9523
+    },
+    {
+      "headword": "folklore",
+      "ornagai_position": 9525
+    },
+    {
+      "headword": "folklorist",
+      "ornagai_position": 9526
+    },
+    {
+      "headword": "folks",
+      "ornagai_position": 9527
+    },
+    {
+      "headword": "folksy",
+      "ornagai_position": 9528
+    },
+    {
+      "headword": "follicle",
+      "ornagai_position": 9529
+    },
+    {
+      "headword": "followed",
+      "ornagai_position": 9531
+    },
+    {
+      "headword": "following",
+      "ornagai_position": 9532
+    },
+    {
+      "headword": "followings",
+      "ornagai_position": 9533
+    },
+    {
+      "headword": "follows",
+      "ornagai_position": 9534
+    },
+    {
+      "headword": "folly",
+      "ornagai_position": 9535
+    },
+    {
+      "headword": "foment",
+      "ornagai_position": 9536
+    },
+    {
+      "headword": "fond",
+      "ornagai_position": 9537
+    },
+    {
+      "headword": "fondle",
+      "ornagai_position": 9538
+    },
+    {
+      "headword": "fondly",
+      "ornagai_position": 9539
+    },
+    {
+      "headword": "font",
+      "ornagai_position": 9540
+    },
+    {
+      "headword": "foods",
+      "ornagai_position": 9542
+    },
+    {
+      "headword": "fooled",
+      "ornagai_position": 9544
+    },
+    {
+      "headword": "foolery",
+      "ornagai_position": 9545
+    },
+    {
+      "headword": "foolhardy",
+      "ornagai_position": 9546
+    },
+    {
+      "headword": "fooling",
+      "ornagai_position": 9547
+    },
+    {
+      "headword": "foolish",
+      "ornagai_position": 9548
+    },
+    {
+      "headword": "fools",
+      "ornagai_position": 9549
+    },
+    {
+      "headword": "foolscap",
+      "ornagai_position": 9550
+    },
+    {
+      "headword": "footage",
+      "ornagai_position": 9552
+    },
+    {
+      "headword": "footballs",
+      "ornagai_position": 9554
+    },
+    {
+      "headword": "footlights",
+      "ornagai_position": 9555
+    },
+    {
+      "headword": "footnote",
+      "ornagai_position": 9556
+    },
+    {
+      "headword": "footpath",
+      "ornagai_position": 9557
+    },
+    {
+      "headword": "footprint",
+      "ornagai_position": 9558
+    },
+    {
+      "headword": "footstep",
+      "ornagai_position": 9559
+    },
+    {
+      "headword": "fop",
+      "ornagai_position": 9560
+    },
+    {
+      "headword": "for a change",
+      "ornagai_position": 9562
+    },
+    {
+      "headword": "for good measure",
+      "ornagai_position": 9563
+    },
+    {
+      "headword": "for my money",
+      "ornagai_position": 9564
+    },
+    {
+      "headword": "for nothing",
+      "ornagai_position": 9565
+    },
+    {
+      "headword": "for the asking",
+      "ornagai_position": 9566
+    },
+    {
+      "headword": "foray",
+      "ornagai_position": 9567
+    },
+    {
+      "headword": "forbear",
+      "ornagai_position": 9568
+    },
+    {
+      "headword": "forbid",
+      "ornagai_position": 9569
+    },
+    {
+      "headword": "forbidden",
+      "ornagai_position": 9570
+    },
+    {
+      "headword": "forbidding",
+      "ornagai_position": 9571
+    },
+    {
+      "headword": "force majeure",
+      "ornagai_position": 9573
+    },
+    {
+      "headword": "forced",
+      "ornagai_position": 9574
+    },
+    {
+      "headword": "forceful",
+      "ornagai_position": 9575
+    },
+    {
+      "headword": "forcemeat",
+      "ornagai_position": 9576
+    },
+    {
+      "headword": "forceps",
+      "ornagai_position": 9577
+    },
+    {
+      "headword": "forces",
+      "ornagai_position": 9578
+    },
+    {
+      "headword": "forcible",
+      "ornagai_position": 9579
+    },
+    {
+      "headword": "forcing",
+      "ornagai_position": 9580
+    },
+    {
+      "headword": "ford",
+      "ornagai_position": 9581
+    },
+    {
+      "headword": "fordable",
+      "ornagai_position": 9582
+    },
+    {
+      "headword": "fore",
+      "ornagai_position": 9583
+    },
+    {
+      "headword": "forearm",
+      "ornagai_position": 9584
+    },
+    {
+      "headword": "forearms",
+      "ornagai_position": 9585
+    },
+    {
+      "headword": "forebode",
+      "ornagai_position": 9586
+    },
+    {
+      "headword": "forecasted",
+      "ornagai_position": 9588
+    },
+    {
+      "headword": "forecasting",
+      "ornagai_position": 9589
+    },
+    {
+      "headword": "forecastle",
+      "ornagai_position": 9590
+    },
+    {
+      "headword": "forecasts",
+      "ornagai_position": 9591
+    },
+    {
+      "headword": "foreclose",
+      "ornagai_position": 9592
+    },
+    {
+      "headword": "forefather",
+      "ornagai_position": 9593
+    },
+    {
+      "headword": "forefathers",
+      "ornagai_position": 9594
+    },
+    {
+      "headword": "forefinger",
+      "ornagai_position": 9595
+    },
+    {
+      "headword": "forefront",
+      "ornagai_position": 9596
+    },
+    {
+      "headword": "foregather",
+      "ornagai_position": 9597
+    },
+    {
+      "headword": "forego",
+      "ornagai_position": 9598
+    },
+    {
+      "headword": "foregone",
+      "ornagai_position": 9599
+    },
+    {
+      "headword": "foreground",
+      "ornagai_position": 9600
+    },
+    {
+      "headword": "forehand",
+      "ornagai_position": 9601
+    },
+    {
+      "headword": "forehead",
+      "ornagai_position": 9602
+    },
+    {
+      "headword": "foreheads",
+      "ornagai_position": 9603
+    },
+    {
+      "headword": "foreigner",
+      "ornagai_position": 9605
+    },
+    {
+      "headword": "foreknowledge",
+      "ornagai_position": 9606
+    },
+    {
+      "headword": "foreleg",
+      "ornagai_position": 9607
+    },
+    {
+      "headword": "forelock",
+      "ornagai_position": 9608
+    },
+    {
+      "headword": "foreman",
+      "ornagai_position": 9609
+    },
+    {
+      "headword": "foremost",
+      "ornagai_position": 9610
+    },
+    {
+      "headword": "forename",
+      "ornagai_position": 9611
+    },
+    {
+      "headword": "forensic",
+      "ornagai_position": 9612
+    },
+    {
+      "headword": "foreordain",
+      "ornagai_position": 9613
+    },
+    {
+      "headword": "foreplay",
+      "ornagai_position": 9614
+    },
+    {
+      "headword": "forerunner",
+      "ornagai_position": 9615
+    },
+    {
+      "headword": "foresee",
+      "ornagai_position": 9616
+    },
+    {
+      "headword": "foreseeable",
+      "ornagai_position": 9617
+    },
+    {
+      "headword": "foreshadow",
+      "ornagai_position": 9618
+    },
+    {
+      "headword": "foreshore",
+      "ornagai_position": 9619
+    },
+    {
+      "headword": "foreshorten",
+      "ornagai_position": 9620
+    },
+    {
+      "headword": "foreskin",
+      "ornagai_position": 9621
+    },
+    {
+      "headword": "forestall",
+      "ornagai_position": 9623
+    },
+    {
+      "headword": "forester",
+      "ornagai_position": 9624
+    },
+    {
+      "headword": "forestry",
+      "ornagai_position": 9625
+    },
+    {
+      "headword": "forests",
+      "ornagai_position": 9626
+    },
+    {
+      "headword": "foretaste",
+      "ornagai_position": 9627
+    },
+    {
+      "headword": "foretell",
+      "ornagai_position": 9628
+    },
+    {
+      "headword": "forethought",
+      "ornagai_position": 9629
+    },
+    {
+      "headword": "forewarn",
+      "ornagai_position": 9631
+    },
+    {
+      "headword": "foreword",
+      "ornagai_position": 9632
+    },
+    {
+      "headword": "forfeit",
+      "ornagai_position": 9633
+    },
+    {
+      "headword": "forgave",
+      "ornagai_position": 9634
+    },
+    {
+      "headword": "forge",
+      "ornagai_position": 9635
+    },
+    {
+      "headword": "forgeries",
+      "ornagai_position": 9636
+    },
+    {
+      "headword": "forgery",
+      "ornagai_position": 9637
+    },
+    {
+      "headword": "forgets",
+      "ornagai_position": 9639
+    },
+    {
+      "headword": "forgetting",
+      "ornagai_position": 9640
+    },
+    {
+      "headword": "forgive",
+      "ornagai_position": 9641
+    },
+    {
+      "headword": "forgiven",
+      "ornagai_position": 9642
+    },
+    {
+      "headword": "forgives",
+      "ornagai_position": 9643
+    },
+    {
+      "headword": "forgiving",
+      "ornagai_position": 9644
+    },
+    {
+      "headword": "forgo",
+      "ornagai_position": 9645
+    },
+    {
+      "headword": "forgot",
+      "ornagai_position": 9646
+    },
+    {
+      "headword": "forgotten",
+      "ornagai_position": 9647
+    },
+    {
+      "headword": "fork",
+      "ornagai_position": 9648
+    },
+    {
+      "headword": "forks",
+      "ornagai_position": 9649
+    },
+    {
+      "headword": "forlorn",
+      "ornagai_position": 9650
+    },
+    {
+      "headword": "formaldehyde",
+      "ornagai_position": 9653
+    },
+    {
+      "headword": "formalin",
+      "ornagai_position": 9654
+    },
+    {
+      "headword": "formality",
+      "ornagai_position": 9655
+    },
+    {
+      "headword": "formally",
+      "ornagai_position": 9656
+    },
+    {
+      "headword": "formations",
+      "ornagai_position": 9659
+    },
+    {
+      "headword": "formative",
+      "ornagai_position": 9660
+    },
+    {
+      "headword": "formats",
+      "ornagai_position": 9661
+    },
+    {
+      "headword": "formed",
+      "ornagai_position": 9662
+    },
+    {
+      "headword": "formerly",
+      "ornagai_position": 9664
+    },
+    {
+      "headword": "Formica",
+      "ornagai_position": 9665
+    },
+    {
+      "headword": "formidable",
+      "ornagai_position": 9666
+    },
+    {
+      "headword": "formidably",
+      "ornagai_position": 9667
+    },
+    {
+      "headword": "forming",
+      "ornagai_position": 9668
+    },
+    {
+      "headword": "forms",
+      "ornagai_position": 9669
+    },
+    {
+      "headword": "formulas",
+      "ornagai_position": 9671
+    },
+    {
+      "headword": "formulate",
+      "ornagai_position": 9672
+    },
+    {
+      "headword": "fornicate",
+      "ornagai_position": 9673
+    },
+    {
+      "headword": "fornication",
+      "ornagai_position": 9674
+    },
+    {
+      "headword": "forsake",
+      "ornagai_position": 9675
+    },
+    {
+      "headword": "forsooth",
+      "ornagai_position": 9676
+    },
+    {
+      "headword": "forswear",
+      "ornagai_position": 9677
+    },
+    {
+      "headword": "fort",
+      "ornagai_position": 9678
+    },
+    {
+      "headword": "forte",
+      "ornagai_position": 9679
+    },
+    {
+      "headword": "forthright",
+      "ornagai_position": 9681
+    },
+    {
+      "headword": "forthwith",
+      "ornagai_position": 9682
+    },
+    {
+      "headword": "forties",
+      "ornagai_position": 9683
+    },
+    {
+      "headword": "fortification",
+      "ornagai_position": 9684
+    },
+    {
+      "headword": "fortify",
+      "ornagai_position": 9685
+    },
+    {
+      "headword": "fortissimo",
+      "ornagai_position": 9686
+    },
+    {
+      "headword": "fortitude",
+      "ornagai_position": 9687
+    },
+    {
+      "headword": "fortnight",
+      "ornagai_position": 9688
+    },
+    {
+      "headword": "fortnights",
+      "ornagai_position": 9689
+    },
+    {
+      "headword": "fortress",
+      "ornagai_position": 9690
+    },
+    {
+      "headword": "fortuitous",
+      "ornagai_position": 9691
+    },
+    {
+      "headword": "fortune-teller",
+      "ornagai_position": 9694
+    },
+    {
+      "headword": "fortunes",
+      "ornagai_position": 9695
+    },
+    {
+      "headword": "forty",
+      "ornagai_position": 9696
+    },
+    {
+      "headword": "forum",
+      "ornagai_position": 9697
+    },
+    {
+      "headword": "forwarder",
+      "ornagai_position": 9699
+    },
+    {
+      "headword": "forwardest",
+      "ornagai_position": 9700
+    },
+    {
+      "headword": "fosse",
+      "ornagai_position": 9701
+    },
+    {
+      "headword": "fossil",
+      "ornagai_position": 9702
+    },
+    {
+      "headword": "fossils",
+      "ornagai_position": 9703
+    },
+    {
+      "headword": "foster",
+      "ornagai_position": 9704
+    },
+    {
+      "headword": "fought",
+      "ornagai_position": 9705
+    },
+    {
+      "headword": "foul",
+      "ornagai_position": 9706
+    },
+    {
+      "headword": "foundations",
+      "ornagai_position": 9709
+    },
+    {
+      "headword": "founded",
+      "ornagai_position": 9710
+    },
+    {
+      "headword": "founder",
+      "ornagai_position": 9711
+    },
+    {
+      "headword": "founding",
+      "ornagai_position": 9712
+    },
+    {
+      "headword": "foundling",
+      "ornagai_position": 9713
+    },
+    {
+      "headword": "founds",
+      "ornagai_position": 9714
+    },
+    {
+      "headword": "fount",
+      "ornagai_position": 9715
+    },
+    {
+      "headword": "fountain",
+      "ornagai_position": 9716
+    },
+    {
+      "headword": "fountainpen",
+      "ornagai_position": 9717
+    },
+    {
+      "headword": "four",
+      "ornagai_position": 9718
+    },
+    {
+      "headword": "fours",
+      "ornagai_position": 9719
+    },
+    {
+      "headword": "fourteen",
+      "ornagai_position": 9720
+    },
+    {
+      "headword": "fourteens",
+      "ornagai_position": 9721
+    },
+    {
+      "headword": "fourteenth",
+      "ornagai_position": 9722
+    },
+    {
+      "headword": "fourteenths",
+      "ornagai_position": 9723
+    },
+    {
+      "headword": "fourth",
+      "ornagai_position": 9724
+    },
+    {
+      "headword": "fourths",
+      "ornagai_position": 9725
+    },
+    {
+      "headword": "fourtieth",
+      "ornagai_position": 9726
+    },
+    {
+      "headword": "fowl",
+      "ornagai_position": 9727
+    },
+    {
+      "headword": "fowler",
+      "ornagai_position": 9728
+    },
+    {
+      "headword": "fox",
+      "ornagai_position": 9729
+    },
+    {
+      "headword": "foxy",
+      "ornagai_position": 9730
+    },
+    {
+      "headword": "foyer",
+      "ornagai_position": 9731
+    },
+    {
+      "headword": "foyers",
+      "ornagai_position": 9732
+    },
+    {
+      "headword": "fracas",
+      "ornagai_position": 9733
+    },
+    {
+      "headword": "fraction",
+      "ornagai_position": 9734
+    },
+    {
+      "headword": "fractional",
+      "ornagai_position": 9735
+    },
+    {
+      "headword": "fractions",
+      "ornagai_position": 9736
+    },
+    {
+      "headword": "fractious",
+      "ornagai_position": 9737
+    },
+    {
+      "headword": "fracture",
+      "ornagai_position": 9738
+    },
+    {
+      "headword": "fragile",
+      "ornagai_position": 9739
+    },
+    {
+      "headword": "fragmentary",
+      "ornagai_position": 9741
+    },
+    {
+      "headword": "fragments",
+      "ornagai_position": 9742
+    },
+    {
+      "headword": "fragrant",
+      "ornagai_position": 9743
+    },
+    {
+      "headword": "frail",
+      "ornagai_position": 9744
+    },
+    {
+      "headword": "framed",
+      "ornagai_position": 9746
+    },
+    {
+      "headword": "frames",
+      "ornagai_position": 9747
+    },
+    {
+      "headword": "frameworks",
+      "ornagai_position": 9749
+    },
+    {
+      "headword": "framing",
+      "ornagai_position": 9750
+    },
+    {
+      "headword": "franc",
+      "ornagai_position": 9751
+    },
+    {
+      "headword": "franchise",
+      "ornagai_position": 9752
+    },
+    {
+      "headword": "franchised",
+      "ornagai_position": 9753
+    },
+    {
+      "headword": "franchises",
+      "ornagai_position": 9754
+    },
+    {
+      "headword": "franchising",
+      "ornagai_position": 9755
+    },
+    {
+      "headword": "Franco",
+      "ornagai_position": 9756
+    },
+    {
+      "headword": "frank",
+      "ornagai_position": 9757
+    },
+    {
+      "headword": "frankfurter",
+      "ornagai_position": 9758
+    },
+    {
+      "headword": "frankincense",
+      "ornagai_position": 9759
+    },
+    {
+      "headword": "frantic",
+      "ornagai_position": 9760
+    },
+    {
+      "headword": "frantically",
+      "ornagai_position": 9761
+    },
+    {
+      "headword": "fraternal",
+      "ornagai_position": 9762
+    },
+    {
+      "headword": "fraternity",
+      "ornagai_position": 9763
+    },
+    {
+      "headword": "fratricidal",
+      "ornagai_position": 9764
+    },
+    {
+      "headword": "fratricide",
+      "ornagai_position": 9765
+    },
+    {
+      "headword": "fraud",
+      "ornagai_position": 9766
+    },
+    {
+      "headword": "fraudster",
+      "ornagai_position": 9767
+    },
+    {
+      "headword": "fraudulence",
+      "ornagai_position": 9768
+    },
+    {
+      "headword": "fraudulent",
+      "ornagai_position": 9769
+    },
+    {
+      "headword": "fraudulently",
+      "ornagai_position": 9770
+    },
+    {
+      "headword": "fraught",
+      "ornagai_position": 9771
+    },
+    {
+      "headword": "fray",
+      "ornagai_position": 9772
+    },
+    {
+      "headword": "frazzle",
+      "ornagai_position": 9773
+    },
+    {
+      "headword": "frazzled",
+      "ornagai_position": 9774
+    },
+    {
+      "headword": "FRCP",
+      "ornagai_position": 9775
+    },
+    {
+      "headword": "freak",
+      "ornagai_position": 9776
+    },
+    {
+      "headword": "freakish",
+      "ornagai_position": 9777
+    },
+    {
+      "headword": "freakishly",
+      "ornagai_position": 9778
+    },
+    {
+      "headword": "freaky",
+      "ornagai_position": 9779
+    },
+    {
+      "headword": "freckle",
+      "ornagai_position": 9780
+    },
+    {
+      "headword": "freckled",
+      "ornagai_position": 9781
+    },
+    {
+      "headword": "freebie",
+      "ornagai_position": 9783
+    },
+    {
+      "headword": "freed",
+      "ornagai_position": 9784
+    },
+    {
+      "headword": "freedoms",
+      "ornagai_position": 9786
+    },
+    {
+      "headword": "freehand",
+      "ornagai_position": 9787
+    },
+    {
+      "headword": "freehold",
+      "ornagai_position": 9788
+    },
+    {
+      "headword": "freeholder",
+      "ornagai_position": 9789
+    },
+    {
+      "headword": "freeing",
+      "ornagai_position": 9790
+    },
+    {
+      "headword": "freelance",
+      "ornagai_position": 9791
+    },
+    {
+      "headword": "freeloader",
+      "ornagai_position": 9792
+    },
+    {
+      "headword": "freely",
+      "ornagai_position": 9793
+    },
+    {
+      "headword": "freeman",
+      "ornagai_position": 9794
+    },
+    {
+      "headword": "Freemason",
+      "ornagai_position": 9795
+    },
+    {
+      "headword": "Freemasonry",
+      "ornagai_position": 9796
+    },
+    {
+      "headword": "freer",
+      "ornagai_position": 9797
+    },
+    {
+      "headword": "frees",
+      "ornagai_position": 9798
+    },
+    {
+      "headword": "freesia",
+      "ornagai_position": 9799
+    },
+    {
+      "headword": "freest",
+      "ornagai_position": 9800
+    },
+    {
+      "headword": "freestyle",
+      "ornagai_position": 9801
+    },
+    {
+      "headword": "freethinker",
+      "ornagai_position": 9802
+    },
+    {
+      "headword": "freethinking",
+      "ornagai_position": 9803
+    },
+    {
+      "headword": "freeway",
+      "ornagai_position": 9804
+    },
+    {
+      "headword": "freezed",
+      "ornagai_position": 9806
+    },
+    {
+      "headword": "freezer",
+      "ornagai_position": 9807
+    },
+    {
+      "headword": "freezes",
+      "ornagai_position": 9808
+    },
+    {
+      "headword": "freezing",
+      "ornagai_position": 9809
+    },
+    {
+      "headword": "freight",
+      "ornagai_position": 9810
+    },
+    {
+      "headword": "French",
+      "ornagai_position": 9811
+    },
+    {
+      "headword": "French kiss",
+      "ornagai_position": 9812
+    },
+    {
+      "headword": "Frenchman",
+      "ornagai_position": 9813
+    },
+    {
+      "headword": "Frenchwoman",
+      "ornagai_position": 9814
+    },
+    {
+      "headword": "frenetic",
+      "ornagai_position": 9815
+    },
+    {
+      "headword": "frenetically",
+      "ornagai_position": 9816
+    },
+    {
+      "headword": "frenzied",
+      "ornagai_position": 9817
+    },
+    {
+      "headword": "frenziedly",
+      "ornagai_position": 9818
+    },
+    {
+      "headword": "frenzy",
+      "ornagai_position": 9819
+    },
+    {
+      "headword": "frequencies",
+      "ornagai_position": 9820
+    },
+    {
+      "headword": "frequenter",
+      "ornagai_position": 9823
+    },
+    {
+      "headword": "frequentest",
+      "ornagai_position": 9824
+    },
+    {
+      "headword": "fresco",
+      "ornagai_position": 9826
+    },
+    {
+      "headword": "freshen",
+      "ornagai_position": 9828
+    },
+    {
+      "headword": "fresher",
+      "ornagai_position": 9829
+    },
+    {
+      "headword": "freshest",
+      "ornagai_position": 9830
+    },
+    {
+      "headword": "freshly",
+      "ornagai_position": 9831
+    },
+    {
+      "headword": "freshman",
+      "ornagai_position": 9832
+    },
+    {
+      "headword": "freshness",
+      "ornagai_position": 9833
+    },
+    {
+      "headword": "freshwater",
+      "ornagai_position": 9834
+    },
+    {
+      "headword": "fret",
+      "ornagai_position": 9835
+    },
+    {
+      "headword": "fretful",
+      "ornagai_position": 9836
+    },
+    {
+      "headword": "fretfully",
+      "ornagai_position": 9837
+    },
+    {
+      "headword": "fretsaw",
+      "ornagai_position": 9838
+    },
+    {
+      "headword": "fretted",
+      "ornagai_position": 9839
+    },
+    {
+      "headword": "fretwork",
+      "ornagai_position": 9840
+    },
+    {
+      "headword": "Freudian",
+      "ornagai_position": 9841
+    },
+    {
+      "headword": "Freudian slip",
+      "ornagai_position": 9842
+    },
+    {
+      "headword": "Fri",
+      "ornagai_position": 9843
+    },
+    {
+      "headword": "friable",
+      "ornagai_position": 9844
+    },
+    {
+      "headword": "friar",
+      "ornagai_position": 9845
+    },
+    {
+      "headword": "friary",
+      "ornagai_position": 9846
+    },
+    {
+      "headword": "fricassee",
+      "ornagai_position": 9847
+    },
+    {
+      "headword": "fricative",
+      "ornagai_position": 9848
+    },
+    {
+      "headword": "friction",
+      "ornagai_position": 9849
+    },
+    {
+      "headword": "Friday",
+      "ornagai_position": 9850
+    },
+    {
+      "headword": "fridge",
+      "ornagai_position": 9851
+    },
+    {
+      "headword": "fridges",
+      "ornagai_position": 9852
+    },
+    {
+      "headword": "fried",
+      "ornagai_position": 9853
+    },
+    {
+      "headword": "friendless",
+      "ornagai_position": 9855
+    },
+    {
+      "headword": "friendlier",
+      "ornagai_position": 9856
+    },
+    {
+      "headword": "friendliest",
+      "ornagai_position": 9857
+    },
+    {
+      "headword": "friends",
+      "ornagai_position": 9859
+    },
+    {
+      "headword": "friendships",
+      "ornagai_position": 9861
+    },
+    {
+      "headword": "frieze",
+      "ornagai_position": 9862
+    },
+    {
+      "headword": "frigate",
+      "ornagai_position": 9863
+    },
+    {
+      "headword": "friggin",
+      "ornagai_position": 9864
+    },
+    {
+      "headword": "fright",
+      "ornagai_position": 9865
+    },
+    {
+      "headword": "frightened",
+      "ornagai_position": 9867
+    },
+    {
+      "headword": "frightening",
+      "ornagai_position": 9868
+    },
+    {
+      "headword": "frightens",
+      "ornagai_position": 9869
+    },
+    {
+      "headword": "frightful",
+      "ornagai_position": 9870
+    },
+    {
+      "headword": "frightfully",
+      "ornagai_position": 9871
+    },
+    {
+      "headword": "frigid",
+      "ornagai_position": 9872
+    },
+    {
+      "headword": "frill",
+      "ornagai_position": 9873
+    },
+    {
+      "headword": "fringe",
+      "ornagai_position": 9874
+    },
+    {
+      "headword": "frippery",
+      "ornagai_position": 9875
+    },
+    {
+      "headword": "frisk",
+      "ornagai_position": 9876
+    },
+    {
+      "headword": "fritter",
+      "ornagai_position": 9877
+    },
+    {
+      "headword": "frivol",
+      "ornagai_position": 9878
+    },
+    {
+      "headword": "frivolous",
+      "ornagai_position": 9879
+    },
+    {
+      "headword": "frizzle",
+      "ornagai_position": 9880
+    },
+    {
+      "headword": "fro",
+      "ornagai_position": 9881
+    },
+    {
+      "headword": "frock",
+      "ornagai_position": 9882
+    },
+    {
+      "headword": "frog",
+      "ornagai_position": 9883
+    },
+    {
+      "headword": "frogman",
+      "ornagai_position": 9884
+    },
+    {
+      "headword": "frogs",
+      "ornagai_position": 9885
+    },
+    {
+      "headword": "frolic",
+      "ornagai_position": 9886
+    },
+    {
+      "headword": "from all accounts",
+      "ornagai_position": 9888
+    },
+    {
+      "headword": "frontage",
+      "ornagai_position": 9890
+    },
+    {
+      "headword": "frontal",
+      "ornagai_position": 9891
+    },
+    {
+      "headword": "frontier",
+      "ornagai_position": 9892
+    },
+    {
+      "headword": "frontiers",
+      "ornagai_position": 9893
+    },
+    {
+      "headword": "frontispiece",
+      "ornagai_position": 9894
+    },
+    {
+      "headword": "fronts",
+      "ornagai_position": 9895
+    },
+    {
+      "headword": "frost",
+      "ornagai_position": 9896
+    },
+    {
+      "headword": "frostily",
+      "ornagai_position": 9897
+    },
+    {
+      "headword": "frosty",
+      "ornagai_position": 9898
+    },
+    {
+      "headword": "froth",
+      "ornagai_position": 9899
+    },
+    {
+      "headword": "froward",
+      "ornagai_position": 9900
+    },
+    {
+      "headword": "frown",
+      "ornagai_position": 9901
+    },
+    {
+      "headword": "frowzy",
+      "ornagai_position": 9902
+    },
+    {
+      "headword": "frozen",
+      "ornagai_position": 9903
+    },
+    {
+      "headword": "fructify",
+      "ornagai_position": 9904
+    },
+    {
+      "headword": "frugal",
+      "ornagai_position": 9905
+    },
+    {
+      "headword": "fruit-cake",
+      "ornagai_position": 9907
+    },
+    {
+      "headword": "fruiterer",
+      "ornagai_position": 9908
+    },
+    {
+      "headword": "fruitful",
+      "ornagai_position": 9909
+    },
+    {
+      "headword": "fruition",
+      "ornagai_position": 9910
+    },
+    {
+      "headword": "fruits",
+      "ornagai_position": 9911
+    },
+    {
+      "headword": "frump",
+      "ornagai_position": 9912
+    },
+    {
+      "headword": "frustrate",
+      "ornagai_position": 9913
+    },
+    {
+      "headword": "frustrated",
+      "ornagai_position": 9914
+    },
+    {
+      "headword": "frustration",
+      "ornagai_position": 9915
+    },
+    {
+      "headword": "fry",
+      "ornagai_position": 9916
+    },
+    {
+      "headword": "fry-pan",
+      "ornagai_position": 9917
+    },
+    {
+      "headword": "frying",
+      "ornagai_position": 9918
+    },
+    {
+      "headword": "frying-pan",
+      "ornagai_position": 9919
+    },
+    {
+      "headword": "fuck",
+      "ornagai_position": 9920
+    },
+    {
+      "headword": "fuddle",
+      "ornagai_position": 9921
+    },
+    {
+      "headword": "fuddy-duddy",
+      "ornagai_position": 9922
+    },
+    {
+      "headword": "fudge",
+      "ornagai_position": 9923
+    },
+    {
+      "headword": "Fuehrer",
+      "ornagai_position": 9924
+    },
+    {
+      "headword": "fuels",
+      "ornagai_position": 9926
+    },
+    {
+      "headword": "fugitive",
+      "ornagai_position": 9927
+    },
+    {
+      "headword": "fulcrum",
+      "ornagai_position": 9928
+    },
+    {
+      "headword": "fulfil",
+      "ornagai_position": 9929
+    },
+    {
+      "headword": "fulfilled",
+      "ornagai_position": 9930
+    },
+    {
+      "headword": "fulfilling",
+      "ornagai_position": 9931
+    },
+    {
+      "headword": "fulfilment",
+      "ornagai_position": 9932
+    },
+    {
+      "headword": "full stop",
+      "ornagai_position": 9934
+    },
+    {
+      "headword": "fuller",
+      "ornagai_position": 9935
+    },
+    {
+      "headword": "fuller's earth",
+      "ornagai_position": 9936
+    },
+    {
+      "headword": "fullest",
+      "ornagai_position": 9937
+    },
+    {
+      "headword": "fulminate",
+      "ornagai_position": 9939
+    },
+    {
+      "headword": "fulmination",
+      "ornagai_position": 9940
+    },
+    {
+      "headword": "fulsome",
+      "ornagai_position": 9941
+    },
+    {
+      "headword": "fumble",
+      "ornagai_position": 9942
+    },
+    {
+      "headword": "fumbling",
+      "ornagai_position": 9943
+    },
+    {
+      "headword": "fume",
+      "ornagai_position": 9944
+    },
+    {
+      "headword": "fumigate",
+      "ornagai_position": 9945
+    },
+    {
+      "headword": "fumigation",
+      "ornagai_position": 9946
+    },
+    {
+      "headword": "functionalism",
+      "ornagai_position": 9950
+    },
+    {
+      "headword": "functionary",
+      "ornagai_position": 9951
+    },
+    {
+      "headword": "functioned",
+      "ornagai_position": 9952
+    },
+    {
+      "headword": "functioning",
+      "ornagai_position": 9953
+    },
+    {
+      "headword": "functions",
+      "ornagai_position": 9954
+    },
+    {
+      "headword": "fundamentalism",
+      "ornagai_position": 9957
+    },
+    {
+      "headword": "fundamentalist",
+      "ornagai_position": 9958
+    },
+    {
+      "headword": "fundamentally",
+      "ornagai_position": 9959
+    },
+    {
+      "headword": "funded",
+      "ornagai_position": 9960
+    },
+    {
+      "headword": "funding",
+      "ornagai_position": 9961
+    },
+    {
+      "headword": "funds",
+      "ornagai_position": 9962
+    },
+    {
+      "headword": "funeral",
+      "ornagai_position": 9963
+    },
+    {
+      "headword": "funeral parlour",
+      "ornagai_position": 9964
+    },
+    {
+      "headword": "funerals",
+      "ornagai_position": 9965
+    },
+    {
+      "headword": "funerary",
+      "ornagai_position": 9966
+    },
+    {
+      "headword": "funereal",
+      "ornagai_position": 9967
+    },
+    {
+      "headword": "funfair",
+      "ornagai_position": 9968
+    },
+    {
+      "headword": "fungal",
+      "ornagai_position": 9969
+    },
+    {
+      "headword": "fungicide",
+      "ornagai_position": 9970
+    },
+    {
+      "headword": "fungoid",
+      "ornagai_position": 9971
+    },
+    {
+      "headword": "fungus",
+      "ornagai_position": 9972
+    },
+    {
+      "headword": "funicular",
+      "ornagai_position": 9973
+    },
+    {
+      "headword": "funk",
+      "ornagai_position": 9974
+    },
+    {
+      "headword": "funky",
+      "ornagai_position": 9975
+    },
+    {
+      "headword": "funnel",
+      "ornagai_position": 9976
+    },
+    {
+      "headword": "funnier",
+      "ornagai_position": 9977
+    },
+    {
+      "headword": "funniest",
+      "ornagai_position": 9978
+    },
+    {
+      "headword": "funnily",
+      "ornagai_position": 9979
+    },
+    {
+      "headword": "funny business",
+      "ornagai_position": 9981
+    },
+    {
+      "headword": "fur",
+      "ornagai_position": 9982
+    },
+    {
+      "headword": "furbish",
+      "ornagai_position": 9983
+    },
+    {
+      "headword": "furious",
+      "ornagai_position": 9984
+    },
+    {
+      "headword": "furiously",
+      "ornagai_position": 9985
+    },
+    {
+      "headword": "furl",
+      "ornagai_position": 9986
+    },
+    {
+      "headword": "furlong",
+      "ornagai_position": 9987
+    },
+    {
+      "headword": "furlough",
+      "ornagai_position": 9988
+    },
+    {
+      "headword": "furnace",
+      "ornagai_position": 9989
+    },
+    {
+      "headword": "furnish",
+      "ornagai_position": 9990
+    },
+    {
+      "headword": "furnishings",
+      "ornagai_position": 9991
+    },
+    {
+      "headword": "furore",
+      "ornagai_position": 9993
+    },
+    {
+      "headword": "furrier",
+      "ornagai_position": 9994
+    },
+    {
+      "headword": "furriers",
+      "ornagai_position": 9995
+    },
+    {
+      "headword": "furrow",
+      "ornagai_position": 9996
+    },
+    {
+      "headword": "furry",
+      "ornagai_position": 9997
+    },
+    {
+      "headword": "furs",
+      "ornagai_position": 9998
+    },
+    {
+      "headword": "further education",
+      "ornagai_position": 10000
+    },
+    {
+      "headword": "furtherance",
+      "ornagai_position": 10001
+    },
+    {
+      "headword": "furthest",
+      "ornagai_position": 10003
+    },
+    {
+      "headword": "furtive",
+      "ornagai_position": 10004
+    },
+    {
+      "headword": "furtively",
+      "ornagai_position": 10005
+    },
+    {
+      "headword": "fury",
+      "ornagai_position": 10006
+    },
+    {
+      "headword": "furze",
+      "ornagai_position": 10007
+    },
+    {
+      "headword": "fuse",
+      "ornagai_position": 10008
+    },
+    {
+      "headword": "fuselage",
+      "ornagai_position": 10009
+    },
+    {
+      "headword": "fusillade",
+      "ornagai_position": 10010
+    },
+    {
+      "headword": "fusion",
+      "ornagai_position": 10011
+    },
+    {
+      "headword": "fuss",
+      "ornagai_position": 10012
+    },
+    {
+      "headword": "fusspot",
+      "ornagai_position": 10013
+    },
+    {
+      "headword": "fussy",
+      "ornagai_position": 10014
+    },
+    {
+      "headword": "fustian",
+      "ornagai_position": 10015
+    },
+    {
+      "headword": "fusty",
+      "ornagai_position": 10016
+    },
+    {
+      "headword": "futile",
+      "ornagai_position": 10017
+    },
+    {
+      "headword": "futility",
+      "ornagai_position": 10018
+    },
+    {
+      "headword": "futon",
+      "ornagai_position": 10019
+    },
+    {
+      "headword": "futures",
+      "ornagai_position": 10021
+    },
+    {
+      "headword": "futurism",
+      "ornagai_position": 10022
+    },
+    {
+      "headword": "futurist",
+      "ornagai_position": 10023
+    },
+    {
+      "headword": "futuristic",
+      "ornagai_position": 10024
+    },
+    {
+      "headword": "futurity",
+      "ornagai_position": 10025
+    },
+    {
+      "headword": "fuzz",
+      "ornagai_position": 10026
+    },
+    {
+      "headword": "fuzzy",
+      "ornagai_position": 10027
+    },
+    {
+      "headword": "G",
+      "ornagai_position": 10028
+    },
+    {
+      "headword": "G-man",
+      "ornagai_position": 10029
+    },
+    {
+      "headword": "G-string",
+      "ornagai_position": 10030
+    },
+    {
+      "headword": "gab",
+      "ornagai_position": 10031
+    },
+    {
+      "headword": "gabardine",
+      "ornagai_position": 10032
+    },
+    {
+      "headword": "gabble",
+      "ornagai_position": 10033
+    },
+    {
+      "headword": "gable",
+      "ornagai_position": 10034
+    },
+    {
+      "headword": "gabled",
+      "ornagai_position": 10035
+    },
+    {
+      "headword": "gadfly",
+      "ornagai_position": 10036
+    },
+    {
+      "headword": "gadget",
+      "ornagai_position": 10037
+    },
+    {
+      "headword": "gadgetry",
+      "ornagai_position": 10038
+    },
+    {
+      "headword": "Gaelic",
+      "ornagai_position": 10039
+    },
+    {
+      "headword": "gaff",
+      "ornagai_position": 10040
+    },
+    {
+      "headword": "gaffe",
+      "ornagai_position": 10041
+    },
+    {
+      "headword": "gaffer",
+      "ornagai_position": 10042
+    },
+    {
+      "headword": "gag",
+      "ornagai_position": 10043
+    },
+    {
+      "headword": "gaga",
+      "ornagai_position": 10044
+    },
+    {
+      "headword": "gage",
+      "ornagai_position": 10045
+    },
+    {
+      "headword": "gaggle",
+      "ornagai_position": 10046
+    },
+    {
+      "headword": "gaiety",
+      "ornagai_position": 10047
+    },
+    {
+      "headword": "gaily",
+      "ornagai_position": 10048
+    },
+    {
+      "headword": "gain time",
+      "ornagai_position": 10050
+    },
+    {
+      "headword": "gained",
+      "ornagai_position": 10051
+    },
+    {
+      "headword": "gainful",
+      "ornagai_position": 10052
+    },
+    {
+      "headword": "gainfully",
+      "ornagai_position": 10053
+    },
+    {
+      "headword": "gaining",
+      "ornagai_position": 10054
+    },
+    {
+      "headword": "gains",
+      "ornagai_position": 10055
+    },
+    {
+      "headword": "gainsay",
+      "ornagai_position": 10056
+    },
+    {
+      "headword": "gait",
+      "ornagai_position": 10057
+    },
+    {
+      "headword": "gaiter",
+      "ornagai_position": 10058
+    },
+    {
+      "headword": "gal",
+      "ornagai_position": 10059
+    },
+    {
+      "headword": "gala",
+      "ornagai_position": 10060
+    }
+  ]
+}

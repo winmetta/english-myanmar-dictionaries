@@ -1,0 +1,4012 @@
+{
+  "batch_id": "2026-12-06-020",
+  "selection": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "nevermore",
+      "ornagai_position": 15589
+    },
+    {
+      "headword": "New Age",
+      "ornagai_position": 15592
+    },
+    {
+      "headword": "new broom",
+      "ornagai_position": 15593
+    },
+    {
+      "headword": "new moon",
+      "ornagai_position": 15594
+    },
+    {
+      "headword": "new town",
+      "ornagai_position": 15595
+    },
+    {
+      "headword": "new wave",
+      "ornagai_position": 15596
+    },
+    {
+      "headword": "new year",
+      "ornagai_position": 15597
+    },
+    {
+      "headword": "New Year's Day",
+      "ornagai_position": 15598
+    },
+    {
+      "headword": "New Year's Eve",
+      "ornagai_position": 15599
+    },
+    {
+      "headword": "new-",
+      "ornagai_position": 15600
+    },
+    {
+      "headword": "newborn",
+      "ornagai_position": 15601
+    },
+    {
+      "headword": "newcomer",
+      "ornagai_position": 15602
+    },
+    {
+      "headword": "newel",
+      "ornagai_position": 15603
+    },
+    {
+      "headword": "newer",
+      "ornagai_position": 15604
+    },
+    {
+      "headword": "newest",
+      "ornagai_position": 15605
+    },
+    {
+      "headword": "newfangled",
+      "ornagai_position": 15606
+    },
+    {
+      "headword": "newly weds",
+      "ornagai_position": 15608
+    },
+    {
+      "headword": "newly-wed",
+      "ornagai_position": 15609
+    },
+    {
+      "headword": "news agency",
+      "ornagai_position": 15611
+    },
+    {
+      "headword": "newsagent",
+      "ornagai_position": 15612
+    },
+    {
+      "headword": "newscast",
+      "ornagai_position": 15613
+    },
+    {
+      "headword": "newscaster",
+      "ornagai_position": 15614
+    },
+    {
+      "headword": "newsflash",
+      "ornagai_position": 15615
+    },
+    {
+      "headword": "newsletter",
+      "ornagai_position": 15616
+    },
+    {
+      "headword": "newspaperman",
+      "ornagai_position": 15618
+    },
+    {
+      "headword": "newspapers",
+      "ornagai_position": 15619
+    },
+    {
+      "headword": "newsprint",
+      "ornagai_position": 15620
+    },
+    {
+      "headword": "newsreel",
+      "ornagai_position": 15621
+    },
+    {
+      "headword": "newsworthy",
+      "ornagai_position": 15622
+    },
+    {
+      "headword": "newsy",
+      "ornagai_position": 15623
+    },
+    {
+      "headword": "newt",
+      "ornagai_position": 15624
+    },
+    {
+      "headword": "next door",
+      "ornagai_position": 15626
+    },
+    {
+      "headword": "next of kin",
+      "ornagai_position": 15627
+    },
+    {
+      "headword": "next to",
+      "ornagai_position": 15628
+    },
+    {
+      "headword": "next week",
+      "ornagai_position": 15629
+    },
+    {
+      "headword": "next year",
+      "ornagai_position": 15630
+    },
+    {
+      "headword": "nexus",
+      "ornagai_position": 15631
+    },
+    {
+      "headword": "NFL",
+      "ornagai_position": 15632
+    },
+    {
+      "headword": "NHS",
+      "ornagai_position": 15633
+    },
+    {
+      "headword": "NI",
+      "ornagai_position": 15634
+    },
+    {
+      "headword": "nib",
+      "ornagai_position": 15635
+    },
+    {
+      "headword": "nibble",
+      "ornagai_position": 15636
+    },
+    {
+      "headword": "nibs",
+      "ornagai_position": 15637
+    },
+    {
+      "headword": "nice and",
+      "ornagai_position": 15639
+    },
+    {
+      "headword": "nice work if you can get it",
+      "ornagai_position": 15640
+    },
+    {
+      "headword": "nicely",
+      "ornagai_position": 15641
+    },
+    {
+      "headword": "nicety",
+      "ornagai_position": 15642
+    },
+    {
+      "headword": "niche",
+      "ornagai_position": 15643
+    },
+    {
+      "headword": "nick",
+      "ornagai_position": 15644
+    },
+    {
+      "headword": "nickle",
+      "ornagai_position": 15645
+    },
+    {
+      "headword": "nickname",
+      "ornagai_position": 15646
+    },
+    {
+      "headword": "nicotine",
+      "ornagai_position": 15647
+    },
+    {
+      "headword": "niece",
+      "ornagai_position": 15648
+    },
+    {
+      "headword": "nieces",
+      "ornagai_position": 15649
+    },
+    {
+      "headword": "nifty",
+      "ornagai_position": 15650
+    },
+    {
+      "headword": "niggardly",
+      "ornagai_position": 15651
+    },
+    {
+      "headword": "nigger",
+      "ornagai_position": 15652
+    },
+    {
+      "headword": "niggle",
+      "ornagai_position": 15653
+    },
+    {
+      "headword": "niggling",
+      "ornagai_position": 15654
+    },
+    {
+      "headword": "nigh",
+      "ornagai_position": 15655
+    },
+    {
+      "headword": "night night",
+      "ornagai_position": 15657
+    },
+    {
+      "headword": "night safe",
+      "ornagai_position": 15658
+    },
+    {
+      "headword": "night-time",
+      "ornagai_position": 15659
+    },
+    {
+      "headword": "night-watchman",
+      "ornagai_position": 15660
+    },
+    {
+      "headword": "nightcap",
+      "ornagai_position": 15661
+    },
+    {
+      "headword": "nightclothes",
+      "ornagai_position": 15662
+    },
+    {
+      "headword": "nightclub",
+      "ornagai_position": 15663
+    },
+    {
+      "headword": "nightdress",
+      "ornagai_position": 15664
+    },
+    {
+      "headword": "nightfall",
+      "ornagai_position": 15665
+    },
+    {
+      "headword": "nightgown",
+      "ornagai_position": 15666
+    },
+    {
+      "headword": "nightgowns",
+      "ornagai_position": 15667
+    },
+    {
+      "headword": "nightie",
+      "ornagai_position": 15668
+    },
+    {
+      "headword": "nightingale",
+      "ornagai_position": 15669
+    },
+    {
+      "headword": "nightingales",
+      "ornagai_position": 15670
+    },
+    {
+      "headword": "nightjar",
+      "ornagai_position": 15671
+    },
+    {
+      "headword": "nightly",
+      "ornagai_position": 15672
+    },
+    {
+      "headword": "nightmare",
+      "ornagai_position": 15673
+    },
+    {
+      "headword": "nightmares",
+      "ornagai_position": 15674
+    },
+    {
+      "headword": "nights",
+      "ornagai_position": 15675
+    },
+    {
+      "headword": "nightshirt",
+      "ornagai_position": 15676
+    },
+    {
+      "headword": "nihilism",
+      "ornagai_position": 15677
+    },
+    {
+      "headword": "nihilist",
+      "ornagai_position": 15678
+    },
+    {
+      "headword": "nil",
+      "ornagai_position": 15679
+    },
+    {
+      "headword": "nimble",
+      "ornagai_position": 15680
+    },
+    {
+      "headword": "nimbus",
+      "ornagai_position": 15681
+    },
+    {
+      "headword": "nimby",
+      "ornagai_position": 15682
+    },
+    {
+      "headword": "nincompoop",
+      "ornagai_position": 15683
+    },
+    {
+      "headword": "nine",
+      "ornagai_position": 15684
+    },
+    {
+      "headword": "nine to five",
+      "ornagai_position": 15685
+    },
+    {
+      "headword": "ninepin",
+      "ornagai_position": 15686
+    },
+    {
+      "headword": "nineteen",
+      "ornagai_position": 15687
+    },
+    {
+      "headword": "nineteenth",
+      "ornagai_position": 15688
+    },
+    {
+      "headword": "ninetieth",
+      "ornagai_position": 15689
+    },
+    {
+      "headword": "ninety",
+      "ornagai_position": 15690
+    },
+    {
+      "headword": "ninny",
+      "ornagai_position": 15691
+    },
+    {
+      "headword": "ninth",
+      "ornagai_position": 15692
+    },
+    {
+      "headword": "nip",
+      "ornagai_position": 15693
+    },
+    {
+      "headword": "nipa palm",
+      "ornagai_position": 15694
+    },
+    {
+      "headword": "nipper",
+      "ornagai_position": 15695
+    },
+    {
+      "headword": "nipple",
+      "ornagai_position": 15696
+    },
+    {
+      "headword": "nipples",
+      "ornagai_position": 15697
+    },
+    {
+      "headword": "nippy",
+      "ornagai_position": 15698
+    },
+    {
+      "headword": "nirvana",
+      "ornagai_position": 15699
+    },
+    {
+      "headword": "nit",
+      "ornagai_position": 15700
+    },
+    {
+      "headword": "nitrate",
+      "ornagai_position": 15701
+    },
+    {
+      "headword": "nitric acid",
+      "ornagai_position": 15702
+    },
+    {
+      "headword": "nitrogen",
+      "ornagai_position": 15703
+    },
+    {
+      "headword": "nitroglycerine",
+      "ornagai_position": 15704
+    },
+    {
+      "headword": "no comment",
+      "ornagai_position": 15706
+    },
+    {
+      "headword": "no dice",
+      "ornagai_position": 15707
+    },
+    {
+      "headword": "no end",
+      "ornagai_position": 15708
+    },
+    {
+      "headword": "no hard feelings",
+      "ornagai_position": 15709
+    },
+    {
+      "headword": "no harm done",
+      "ornagai_position": 15710
+    },
+    {
+      "headword": "no less",
+      "ornagai_position": 15711
+    },
+    {
+      "headword": "no man's land",
+      "ornagai_position": 15712
+    },
+    {
+      "headword": "no news is good news",
+      "ornagai_position": 15713
+    },
+    {
+      "headword": "no such luck",
+      "ornagai_position": 15714
+    },
+    {
+      "headword": "no-fault",
+      "ornagai_position": 15715
+    },
+    {
+      "headword": "no-hoper",
+      "ornagai_position": 15716
+    },
+    {
+      "headword": "no-show",
+      "ornagai_position": 15717
+    },
+    {
+      "headword": "Noah's ark",
+      "ornagai_position": 15718
+    },
+    {
+      "headword": "nob",
+      "ornagai_position": 15719
+    },
+    {
+      "headword": "nobble",
+      "ornagai_position": 15720
+    },
+    {
+      "headword": "nobility",
+      "ornagai_position": 15721
+    },
+    {
+      "headword": "noble",
+      "ornagai_position": 15722
+    },
+    {
+      "headword": "nobleman",
+      "ornagai_position": 15723
+    },
+    {
+      "headword": "noblesse oblige",
+      "ornagai_position": 15724
+    },
+    {
+      "headword": "nocturnal",
+      "ornagai_position": 15726
+    },
+    {
+      "headword": "nocturne",
+      "ornagai_position": 15727
+    },
+    {
+      "headword": "nod",
+      "ornagai_position": 15728
+    },
+    {
+      "headword": "nod off",
+      "ornagai_position": 15729
+    },
+    {
+      "headword": "noddle",
+      "ornagai_position": 15730
+    },
+    {
+      "headword": "node",
+      "ornagai_position": 15731
+    },
+    {
+      "headword": "nodes",
+      "ornagai_position": 15732
+    },
+    {
+      "headword": "nodule",
+      "ornagai_position": 15733
+    },
+    {
+      "headword": "Noel",
+      "ornagai_position": 15734
+    },
+    {
+      "headword": "noes",
+      "ornagai_position": 15735
+    },
+    {
+      "headword": "noggin",
+      "ornagai_position": 15736
+    },
+    {
+      "headword": "noiseless",
+      "ornagai_position": 15738
+    },
+    {
+      "headword": "noises",
+      "ornagai_position": 15739
+    },
+    {
+      "headword": "noisier",
+      "ornagai_position": 15740
+    },
+    {
+      "headword": "noisiest",
+      "ornagai_position": 15741
+    },
+    {
+      "headword": "noisome",
+      "ornagai_position": 15742
+    },
+    {
+      "headword": "noisy",
+      "ornagai_position": 15743
+    },
+    {
+      "headword": "nom de plume",
+      "ornagai_position": 15744
+    },
+    {
+      "headword": "nomad",
+      "ornagai_position": 15745
+    },
+    {
+      "headword": "nomenclature",
+      "ornagai_position": 15746
+    },
+    {
+      "headword": "nominal",
+      "ornagai_position": 15747
+    },
+    {
+      "headword": "nominate",
+      "ornagai_position": 15748
+    },
+    {
+      "headword": "nomination",
+      "ornagai_position": 15749
+    },
+    {
+      "headword": "nominative",
+      "ornagai_position": 15750
+    },
+    {
+      "headword": "nominee",
+      "ornagai_position": 15751
+    },
+    {
+      "headword": "non compos mentis",
+      "ornagai_position": 15752
+    },
+    {
+      "headword": "non sequitur",
+      "ornagai_position": 15753
+    },
+    {
+      "headword": "non-",
+      "ornagai_position": 15754
+    },
+    {
+      "headword": "non-alcoholic",
+      "ornagai_position": 15755
+    },
+    {
+      "headword": "non-aligned",
+      "ornagai_position": 15756
+    },
+    {
+      "headword": "non-alignment",
+      "ornagai_position": 15757
+    },
+    {
+      "headword": "non-appearance",
+      "ornagai_position": 15758
+    },
+    {
+      "headword": "non-attendance",
+      "ornagai_position": 15759
+    },
+    {
+      "headword": "non-combatant",
+      "ornagai_position": 15760
+    },
+    {
+      "headword": "non-commissioned",
+      "ornagai_position": 15761
+    },
+    {
+      "headword": "non-compliance",
+      "ornagai_position": 15762
+    },
+    {
+      "headword": "non-cooperation",
+      "ornagai_position": 15763
+    },
+    {
+      "headword": "non-event",
+      "ornagai_position": 15764
+    },
+    {
+      "headword": "non-existent",
+      "ornagai_position": 15765
+    },
+    {
+      "headword": "non-fiction",
+      "ornagai_position": 15766
+    },
+    {
+      "headword": "non-flammable",
+      "ornagai_position": 15767
+    },
+    {
+      "headword": "non-intervention",
+      "ornagai_position": 15768
+    },
+    {
+      "headword": "non-payment",
+      "ornagai_position": 15769
+    },
+    {
+      "headword": "non-prescription",
+      "ornagai_position": 15770
+    },
+    {
+      "headword": "non-profit-making",
+      "ornagai_position": 15771
+    },
+    {
+      "headword": "non-proliferation",
+      "ornagai_position": 15772
+    },
+    {
+      "headword": "non-refundable",
+      "ornagai_position": 15773
+    },
+    {
+      "headword": "non-renewable",
+      "ornagai_position": 15774
+    },
+    {
+      "headword": "non-resident",
+      "ornagai_position": 15775
+    },
+    {
+      "headword": "non-slip",
+      "ornagai_position": 15776
+    },
+    {
+      "headword": "non-smoker",
+      "ornagai_position": 15777
+    },
+    {
+      "headword": "non-standard",
+      "ornagai_position": 15778
+    },
+    {
+      "headword": "non-starter",
+      "ornagai_position": 15779
+    },
+    {
+      "headword": "non-stick",
+      "ornagai_position": 15780
+    },
+    {
+      "headword": "non-stop",
+      "ornagai_position": 15781
+    },
+    {
+      "headword": "non-U",
+      "ornagai_position": 15782
+    },
+    {
+      "headword": "non-union",
+      "ornagai_position": 15783
+    },
+    {
+      "headword": "non-violence",
+      "ornagai_position": 15784
+    },
+    {
+      "headword": "non-violent",
+      "ornagai_position": 15785
+    },
+    {
+      "headword": "non-White",
+      "ornagai_position": 15786
+    },
+    {
+      "headword": "nonagenarian",
+      "ornagai_position": 15787
+    },
+    {
+      "headword": "nonchalance",
+      "ornagai_position": 15788
+    },
+    {
+      "headword": "nonchalant",
+      "ornagai_position": 15789
+    },
+    {
+      "headword": "noncommittal",
+      "ornagai_position": 15790
+    },
+    {
+      "headword": "nonconformist",
+      "ornagai_position": 15791
+    },
+    {
+      "headword": "nonconformity",
+      "ornagai_position": 15792
+    },
+    {
+      "headword": "nondescript",
+      "ornagai_position": 15793
+    },
+    {
+      "headword": "none other than",
+      "ornagai_position": 15795
+    },
+    {
+      "headword": "none the less",
+      "ornagai_position": 15796
+    },
+    {
+      "headword": "nonentity",
+      "ornagai_position": 15797
+    },
+    {
+      "headword": "nonpareil",
+      "ornagai_position": 15798
+    },
+    {
+      "headword": "nonplus",
+      "ornagai_position": 15799
+    },
+    {
+      "headword": "nonsense",
+      "ornagai_position": 15800
+    },
+    {
+      "headword": "nonsensical",
+      "ornagai_position": 15801
+    },
+    {
+      "headword": "nook",
+      "ornagai_position": 15802
+    },
+    {
+      "headword": "noon",
+      "ornagai_position": 15803
+    },
+    {
+      "headword": "noonday",
+      "ornagai_position": 15804
+    },
+    {
+      "headword": "noose",
+      "ornagai_position": 15805
+    },
+    {
+      "headword": "nope",
+      "ornagai_position": 15806
+    },
+    {
+      "headword": "Nordic",
+      "ornagai_position": 15808
+    },
+    {
+      "headword": "norm",
+      "ornagai_position": 15809
+    },
+    {
+      "headword": "normality",
+      "ornagai_position": 15811
+    },
+    {
+      "headword": "Norman",
+      "ornagai_position": 15813
+    },
+    {
+      "headword": "normative",
+      "ornagai_position": 15814
+    },
+    {
+      "headword": "North Pole",
+      "ornagai_position": 15816
+    },
+    {
+      "headword": "north star",
+      "ornagai_position": 15817
+    },
+    {
+      "headword": "north wind",
+      "ornagai_position": 15818
+    },
+    {
+      "headword": "north-east",
+      "ornagai_position": 15819
+    },
+    {
+      "headword": "north-easterly",
+      "ornagai_position": 15820
+    },
+    {
+      "headword": "north-eastern",
+      "ornagai_position": 15821
+    },
+    {
+      "headword": "north-west",
+      "ornagai_position": 15822
+    },
+    {
+      "headword": "north-westerly",
+      "ornagai_position": 15823
+    },
+    {
+      "headword": "north-western",
+      "ornagai_position": 15824
+    },
+    {
+      "headword": "northbound",
+      "ornagai_position": 15825
+    },
+    {
+      "headword": "northerly",
+      "ornagai_position": 15826
+    },
+    {
+      "headword": "northerner",
+      "ornagai_position": 15828
+    },
+    {
+      "headword": "northward",
+      "ornagai_position": 15829
+    },
+    {
+      "headword": "northwards",
+      "ornagai_position": 15830
+    },
+    {
+      "headword": "nose to tail",
+      "ornagai_position": 15832
+    },
+    {
+      "headword": "nosebag",
+      "ornagai_position": 15833
+    },
+    {
+      "headword": "nosebleed",
+      "ornagai_position": 15834
+    },
+    {
+      "headword": "nosedive",
+      "ornagai_position": 15835
+    },
+    {
+      "headword": "nosegay",
+      "ornagai_position": 15836
+    },
+    {
+      "headword": "nosering",
+      "ornagai_position": 15837
+    },
+    {
+      "headword": "noses",
+      "ornagai_position": 15838
+    },
+    {
+      "headword": "nosh",
+      "ornagai_position": 15839
+    },
+    {
+      "headword": "nosh-up",
+      "ornagai_position": 15840
+    },
+    {
+      "headword": "nostalgia",
+      "ornagai_position": 15841
+    },
+    {
+      "headword": "nostalgic",
+      "ornagai_position": 15842
+    },
+    {
+      "headword": "nostrum",
+      "ornagai_position": 15843
+    },
+    {
+      "headword": "not at all",
+      "ornagai_position": 15845
+    },
+    {
+      "headword": "not bad",
+      "ornagai_position": 15846
+    },
+    {
+      "headword": "not for nothing",
+      "ornagai_position": 15847
+    },
+    {
+      "headword": "not half",
+      "ornagai_position": 15848
+    },
+    {
+      "headword": "not have a bean",
+      "ornagai_position": 15849
+    },
+    {
+      "headword": "not have the first idea",
+      "ornagai_position": 15850
+    },
+    {
+      "headword": "not just a pretty face",
+      "ornagai_position": 15851
+    },
+    {
+      "headword": "not on any account",
+      "ornagai_position": 15852
+    },
+    {
+      "headword": "not proven",
+      "ornagai_position": 15853
+    },
+    {
+      "headword": "not that",
+      "ornagai_position": 15854
+    },
+    {
+      "headword": "not the end of the world",
+      "ornagai_position": 15855
+    },
+    {
+      "headword": "notable",
+      "ornagai_position": 15856
+    },
+    {
+      "headword": "notably",
+      "ornagai_position": 15857
+    },
+    {
+      "headword": "notation",
+      "ornagai_position": 15858
+    },
+    {
+      "headword": "notch",
+      "ornagai_position": 15859
+    },
+    {
+      "headword": "notebook",
+      "ornagai_position": 15861
+    },
+    {
+      "headword": "notebook computer",
+      "ornagai_position": 15862
+    },
+    {
+      "headword": "noted",
+      "ornagai_position": 15863
+    },
+    {
+      "headword": "notelet",
+      "ornagai_position": 15864
+    },
+    {
+      "headword": "notepad",
+      "ornagai_position": 15865
+    },
+    {
+      "headword": "notepaper",
+      "ornagai_position": 15866
+    },
+    {
+      "headword": "notes",
+      "ornagai_position": 15867
+    },
+    {
+      "headword": "noteworthy",
+      "ornagai_position": 15868
+    },
+    {
+      "headword": "nothing but",
+      "ornagai_position": 15870
+    },
+    {
+      "headword": "nothing if not",
+      "ornagai_position": 15871
+    },
+    {
+      "headword": "nothing less than",
+      "ornagai_position": 15872
+    },
+    {
+      "headword": "nothing like",
+      "ornagai_position": 15873
+    },
+    {
+      "headword": "nothing to it",
+      "ornagai_position": 15874
+    },
+    {
+      "headword": "nothingness",
+      "ornagai_position": 15875
+    },
+    {
+      "headword": "noticeable",
+      "ornagai_position": 15877
+    },
+    {
+      "headword": "noticed",
+      "ornagai_position": 15878
+    },
+    {
+      "headword": "notices",
+      "ornagai_position": 15879
+    },
+    {
+      "headword": "noticing",
+      "ornagai_position": 15880
+    },
+    {
+      "headword": "notifiable",
+      "ornagai_position": 15881
+    },
+    {
+      "headword": "notification",
+      "ornagai_position": 15882
+    },
+    {
+      "headword": "notify",
+      "ornagai_position": 15883
+    },
+    {
+      "headword": "noting",
+      "ornagai_position": 15884
+    },
+    {
+      "headword": "notional",
+      "ornagai_position": 15886
+    },
+    {
+      "headword": "notionally",
+      "ornagai_position": 15887
+    },
+    {
+      "headword": "notions",
+      "ornagai_position": 15888
+    },
+    {
+      "headword": "notorious",
+      "ornagai_position": 15889
+    },
+    {
+      "headword": "notwithstanding",
+      "ornagai_position": 15890
+    },
+    {
+      "headword": "nougat",
+      "ornagai_position": 15891
+    },
+    {
+      "headword": "nought",
+      "ornagai_position": 15892
+    },
+    {
+      "headword": "nouns",
+      "ornagai_position": 15894
+    },
+    {
+      "headword": "novelist",
+      "ornagai_position": 15896
+    },
+    {
+      "headword": "novelists",
+      "ornagai_position": 15897
+    },
+    {
+      "headword": "novels",
+      "ornagai_position": 15898
+    },
+    {
+      "headword": "November",
+      "ornagai_position": 15899
+    },
+    {
+      "headword": "nuclei",
+      "ornagai_position": 15903
+    },
+    {
+      "headword": "nucleus",
+      "ornagai_position": 15904
+    },
+    {
+      "headword": "nucleuses",
+      "ornagai_position": 15905
+    },
+    {
+      "headword": "nugatory",
+      "ornagai_position": 15906
+    },
+    {
+      "headword": "nugget",
+      "ornagai_position": 15907
+    },
+    {
+      "headword": "nuisance",
+      "ornagai_position": 15908
+    },
+    {
+      "headword": "null",
+      "ornagai_position": 15909
+    },
+    {
+      "headword": "nullify",
+      "ornagai_position": 15910
+    },
+    {
+      "headword": "nullity",
+      "ornagai_position": 15911
+    },
+    {
+      "headword": "NUM",
+      "ornagai_position": 15912
+    },
+    {
+      "headword": "numb",
+      "ornagai_position": 15913
+    },
+    {
+      "headword": "number crunching",
+      "ornagai_position": 15915
+    },
+    {
+      "headword": "number one",
+      "ornagai_position": 15916
+    },
+    {
+      "headword": "numberless",
+      "ornagai_position": 15917
+    },
+    {
+      "headword": "numbers",
+      "ornagai_position": 15918
+    },
+    {
+      "headword": "numbing",
+      "ornagai_position": 15919
+    },
+    {
+      "headword": "numeral",
+      "ornagai_position": 15920
+    },
+    {
+      "headword": "numerate",
+      "ornagai_position": 15921
+    },
+    {
+      "headword": "numerator",
+      "ornagai_position": 15922
+    },
+    {
+      "headword": "numerically",
+      "ornagai_position": 15923
+    },
+    {
+      "headword": "numinous",
+      "ornagai_position": 15925
+    },
+    {
+      "headword": "numismatics",
+      "ornagai_position": 15926
+    },
+    {
+      "headword": "numismatist",
+      "ornagai_position": 15927
+    },
+    {
+      "headword": "nun",
+      "ornagai_position": 15928
+    },
+    {
+      "headword": "nuncio",
+      "ornagai_position": 15929
+    },
+    {
+      "headword": "nuptial",
+      "ornagai_position": 15930
+    },
+    {
+      "headword": "nursed",
+      "ornagai_position": 15932
+    },
+    {
+      "headword": "nursemaid",
+      "ornagai_position": 15933
+    },
+    {
+      "headword": "nurseries",
+      "ornagai_position": 15934
+    },
+    {
+      "headword": "nursery",
+      "ornagai_position": 15935
+    },
+    {
+      "headword": "nursery nurse",
+      "ornagai_position": 15936
+    },
+    {
+      "headword": "nursery rhyme",
+      "ornagai_position": 15937
+    },
+    {
+      "headword": "nursery school",
+      "ornagai_position": 15938
+    },
+    {
+      "headword": "nurseryman",
+      "ornagai_position": 15939
+    },
+    {
+      "headword": "nurses",
+      "ornagai_position": 15940
+    },
+    {
+      "headword": "nursing",
+      "ornagai_position": 15941
+    },
+    {
+      "headword": "nursing home",
+      "ornagai_position": 15942
+    },
+    {
+      "headword": "nurture",
+      "ornagai_position": 15943
+    },
+    {
+      "headword": "nut",
+      "ornagai_position": 15944
+    },
+    {
+      "headword": "nut-brown",
+      "ornagai_position": 15945
+    },
+    {
+      "headword": "nutcase",
+      "ornagai_position": 15946
+    },
+    {
+      "headword": "nutcrackers",
+      "ornagai_position": 15947
+    },
+    {
+      "headword": "nutmeg",
+      "ornagai_position": 15948
+    },
+    {
+      "headword": "nutrient",
+      "ornagai_position": 15949
+    },
+    {
+      "headword": "nutrition",
+      "ornagai_position": 15950
+    },
+    {
+      "headword": "nutritional",
+      "ornagai_position": 15951
+    },
+    {
+      "headword": "nutritionist",
+      "ornagai_position": 15952
+    },
+    {
+      "headword": "nutritious",
+      "ornagai_position": 15953
+    },
+    {
+      "headword": "nutritive",
+      "ornagai_position": 15954
+    },
+    {
+      "headword": "nuts",
+      "ornagai_position": 15955
+    },
+    {
+      "headword": "nutshell",
+      "ornagai_position": 15956
+    },
+    {
+      "headword": "nutty",
+      "ornagai_position": 15957
+    },
+    {
+      "headword": "nuzzle",
+      "ornagai_position": 15958
+    },
+    {
+      "headword": "NW",
+      "ornagai_position": 15959
+    },
+    {
+      "headword": "NY",
+      "ornagai_position": 15960
+    },
+    {
+      "headword": "NYC",
+      "ornagai_position": 15961
+    },
+    {
+      "headword": "nylon",
+      "ornagai_position": 15962
+    },
+    {
+      "headword": "nymph",
+      "ornagai_position": 15963
+    },
+    {
+      "headword": "nymphet",
+      "ornagai_position": 15964
+    },
+    {
+      "headword": "nympho",
+      "ornagai_position": 15965
+    },
+    {
+      "headword": "nymphomaniac",
+      "ornagai_position": 15966
+    },
+    {
+      "headword": "NZ",
+      "ornagai_position": 15967
+    },
+    {
+      "headword": "O",
+      "ornagai_position": 15968
+    },
+    {
+      "headword": "oak",
+      "ornagai_position": 15969
+    },
+    {
+      "headword": "oaken",
+      "ornagai_position": 15970
+    },
+    {
+      "headword": "oaks",
+      "ornagai_position": 15971
+    },
+    {
+      "headword": "oar",
+      "ornagai_position": 15972
+    },
+    {
+      "headword": "oarsman",
+      "ornagai_position": 15973
+    },
+    {
+      "headword": "oast",
+      "ornagai_position": 15974
+    },
+    {
+      "headword": "oat",
+      "ornagai_position": 15975
+    },
+    {
+      "headword": "oath",
+      "ornagai_position": 15976
+    },
+    {
+      "headword": "oaths",
+      "ornagai_position": 15977
+    },
+    {
+      "headword": "oats",
+      "ornagai_position": 15978
+    },
+    {
+      "headword": "obdurate",
+      "ornagai_position": 15979
+    },
+    {
+      "headword": "obedience",
+      "ornagai_position": 15980
+    },
+    {
+      "headword": "obedient",
+      "ornagai_position": 15981
+    },
+    {
+      "headword": "obeisance",
+      "ornagai_position": 15982
+    },
+    {
+      "headword": "obelisk",
+      "ornagai_position": 15983
+    },
+    {
+      "headword": "obese",
+      "ornagai_position": 15984
+    },
+    {
+      "headword": "obesity",
+      "ornagai_position": 15985
+    },
+    {
+      "headword": "obey",
+      "ornagai_position": 15986
+    },
+    {
+      "headword": "obeyed",
+      "ornagai_position": 15987
+    },
+    {
+      "headword": "obeying",
+      "ornagai_position": 15988
+    },
+    {
+      "headword": "obfuscate",
+      "ornagai_position": 15989
+    },
+    {
+      "headword": "obiter dictum",
+      "ornagai_position": 15990
+    },
+    {
+      "headword": "obituary",
+      "ornagai_position": 15991
+    },
+    {
+      "headword": "objected",
+      "ornagai_position": 15993
+    },
+    {
+      "headword": "objecting",
+      "ornagai_position": 15994
+    },
+    {
+      "headword": "objection",
+      "ornagai_position": 15995
+    },
+    {
+      "headword": "objectionable",
+      "ornagai_position": 15996
+    },
+    {
+      "headword": "objections",
+      "ornagai_position": 15997
+    },
+    {
+      "headword": "objectives",
+      "ornagai_position": 15999
+    },
+    {
+      "headword": "objectivity",
+      "ornagai_position": 16000
+    },
+    {
+      "headword": "objector",
+      "ornagai_position": 16001
+    },
+    {
+      "headword": "objects",
+      "ornagai_position": 16002
+    },
+    {
+      "headword": "objurgate",
+      "ornagai_position": 16003
+    },
+    {
+      "headword": "oblate",
+      "ornagai_position": 16004
+    },
+    {
+      "headword": "oblation",
+      "ornagai_position": 16005
+    },
+    {
+      "headword": "obligate",
+      "ornagai_position": 16006
+    },
+    {
+      "headword": "obligations",
+      "ornagai_position": 16008
+    },
+    {
+      "headword": "obligatory",
+      "ornagai_position": 16009
+    },
+    {
+      "headword": "oblige",
+      "ornagai_position": 16010
+    },
+    {
+      "headword": "oblique",
+      "ornagai_position": 16011
+    },
+    {
+      "headword": "obliterate",
+      "ornagai_position": 16012
+    },
+    {
+      "headword": "oblivion",
+      "ornagai_position": 16013
+    },
+    {
+      "headword": "oblivious",
+      "ornagai_position": 16014
+    },
+    {
+      "headword": "oblong",
+      "ornagai_position": 16015
+    },
+    {
+      "headword": "obloquy",
+      "ornagai_position": 16016
+    },
+    {
+      "headword": "obnoxious",
+      "ornagai_position": 16017
+    },
+    {
+      "headword": "oboe",
+      "ornagai_position": 16018
+    },
+    {
+      "headword": "oboes",
+      "ornagai_position": 16019
+    },
+    {
+      "headword": "obscene",
+      "ornagai_position": 16020
+    },
+    {
+      "headword": "obscenely",
+      "ornagai_position": 16021
+    },
+    {
+      "headword": "obscenity",
+      "ornagai_position": 16022
+    },
+    {
+      "headword": "obscure",
+      "ornagai_position": 16023
+    },
+    {
+      "headword": "obscured",
+      "ornagai_position": 16024
+    },
+    {
+      "headword": "obscurer",
+      "ornagai_position": 16025
+    },
+    {
+      "headword": "obscurest",
+      "ornagai_position": 16026
+    },
+    {
+      "headword": "obsequies",
+      "ornagai_position": 16027
+    },
+    {
+      "headword": "observable",
+      "ornagai_position": 16028
+    },
+    {
+      "headword": "observance",
+      "ornagai_position": 16029
+    },
+    {
+      "headword": "observant",
+      "ornagai_position": 16030
+    },
+    {
+      "headword": "observatory",
+      "ornagai_position": 16032
+    },
+    {
+      "headword": "observed",
+      "ornagai_position": 16034
+    },
+    {
+      "headword": "observer",
+      "ornagai_position": 16035
+    },
+    {
+      "headword": "observers",
+      "ornagai_position": 16036
+    },
+    {
+      "headword": "observing",
+      "ornagai_position": 16037
+    },
+    {
+      "headword": "obsess",
+      "ornagai_position": 16038
+    },
+    {
+      "headword": "obsession",
+      "ornagai_position": 16039
+    },
+    {
+      "headword": "obsolete",
+      "ornagai_position": 16040
+    },
+    {
+      "headword": "obstacle",
+      "ornagai_position": 16041
+    },
+    {
+      "headword": "obstetrician",
+      "ornagai_position": 16042
+    },
+    {
+      "headword": "obstetricians",
+      "ornagai_position": 16043
+    },
+    {
+      "headword": "obstinate",
+      "ornagai_position": 16044
+    },
+    {
+      "headword": "obstinately",
+      "ornagai_position": 16045
+    },
+    {
+      "headword": "obstreperous",
+      "ornagai_position": 16046
+    },
+    {
+      "headword": "obstruct",
+      "ornagai_position": 16047
+    },
+    {
+      "headword": "obstruction",
+      "ornagai_position": 16048
+    },
+    {
+      "headword": "obstructionism",
+      "ornagai_position": 16049
+    },
+    {
+      "headword": "obstructions",
+      "ornagai_position": 16050
+    },
+    {
+      "headword": "obstructive",
+      "ornagai_position": 16051
+    },
+    {
+      "headword": "obtain",
+      "ornagai_position": 16052
+    },
+    {
+      "headword": "obtainable",
+      "ornagai_position": 16053
+    },
+    {
+      "headword": "obtained",
+      "ornagai_position": 16054
+    },
+    {
+      "headword": "obtaining",
+      "ornagai_position": 16055
+    },
+    {
+      "headword": "obtrude",
+      "ornagai_position": 16056
+    },
+    {
+      "headword": "obtuse",
+      "ornagai_position": 16057
+    },
+    {
+      "headword": "obverse",
+      "ornagai_position": 16058
+    },
+    {
+      "headword": "obviate",
+      "ornagai_position": 16059
+    },
+    {
+      "headword": "OC",
+      "ornagai_position": 16062
+    },
+    {
+      "headword": "ocarina",
+      "ornagai_position": 16063
+    },
+    {
+      "headword": "occasional",
+      "ornagai_position": 16065
+    },
+    {
+      "headword": "occasioned",
+      "ornagai_position": 16067
+    },
+    {
+      "headword": "occasioning",
+      "ornagai_position": 16068
+    },
+    {
+      "headword": "occasions",
+      "ornagai_position": 16069
+    },
+    {
+      "headword": "Occident",
+      "ornagai_position": 16070
+    },
+    {
+      "headword": "occult",
+      "ornagai_position": 16071
+    },
+    {
+      "headword": "occupant",
+      "ornagai_position": 16072
+    },
+    {
+      "headword": "occupation",
+      "ornagai_position": 16073
+    },
+    {
+      "headword": "occupational",
+      "ornagai_position": 16074
+    },
+    {
+      "headword": "occupied",
+      "ornagai_position": 16075
+    },
+    {
+      "headword": "occupier",
+      "ornagai_position": 16076
+    },
+    {
+      "headword": "occupying",
+      "ornagai_position": 16078
+    },
+    {
+      "headword": "occurred",
+      "ornagai_position": 16080
+    },
+    {
+      "headword": "occurrence",
+      "ornagai_position": 16081
+    },
+    {
+      "headword": "occurring",
+      "ornagai_position": 16082
+    },
+    {
+      "headword": "ocean liner",
+      "ornagai_position": 16084
+    },
+    {
+      "headword": "oceanic",
+      "ornagai_position": 16085
+    },
+    {
+      "headword": "ochre",
+      "ornagai_position": 16086
+    },
+    {
+      "headword": "octagon",
+      "ornagai_position": 16087
+    },
+    {
+      "headword": "octane",
+      "ornagai_position": 16088
+    },
+    {
+      "headword": "octave",
+      "ornagai_position": 16089
+    },
+    {
+      "headword": "October",
+      "ornagai_position": 16090
+    },
+    {
+      "headword": "octogenarian",
+      "ornagai_position": 16091
+    },
+    {
+      "headword": "octopi",
+      "ornagai_position": 16092
+    },
+    {
+      "headword": "octopus",
+      "ornagai_position": 16093
+    },
+    {
+      "headword": "octopuses",
+      "ornagai_position": 16094
+    },
+    {
+      "headword": "oculist",
+      "ornagai_position": 16095
+    },
+    {
+      "headword": "oculists",
+      "ornagai_position": 16096
+    },
+    {
+      "headword": "odalisque",
+      "ornagai_position": 16097
+    },
+    {
+      "headword": "odder",
+      "ornagai_position": 16099
+    },
+    {
+      "headword": "oddest",
+      "ornagai_position": 16100
+    },
+    {
+      "headword": "oddity",
+      "ornagai_position": 16101
+    },
+    {
+      "headword": "oddly",
+      "ornagai_position": 16102
+    },
+    {
+      "headword": "oddment",
+      "ornagai_position": 16103
+    },
+    {
+      "headword": "odds",
+      "ornagai_position": 16104
+    },
+    {
+      "headword": "ode",
+      "ornagai_position": 16105
+    },
+    {
+      "headword": "odes",
+      "ornagai_position": 16106
+    },
+    {
+      "headword": "odious",
+      "ornagai_position": 16107
+    },
+    {
+      "headword": "odour",
+      "ornagai_position": 16108
+    },
+    {
+      "headword": "of late",
+      "ornagai_position": 16110
+    },
+    {
+      "headword": "of note",
+      "ornagai_position": 16111
+    },
+    {
+      "headword": "of one's choice",
+      "ornagai_position": 16112
+    },
+    {
+      "headword": "of one's own accord",
+      "ornagai_position": 16113
+    },
+    {
+      "headword": "of the essence",
+      "ornagai_position": 16114
+    },
+    {
+      "headword": "off balance",
+      "ornagai_position": 16116
+    },
+    {
+      "headword": "off licence",
+      "ornagai_position": 16117
+    },
+    {
+      "headword": "off one's nut",
+      "ornagai_position": 16118
+    },
+    {
+      "headword": "off one's own bat",
+      "ornagai_position": 16119
+    },
+    {
+      "headword": "off the air",
+      "ornagai_position": 16120
+    },
+    {
+      "headword": "off-beat",
+      "ornagai_position": 16121
+    },
+    {
+      "headword": "off-day",
+      "ornagai_position": 16122
+    },
+    {
+      "headword": "off-putting",
+      "ornagai_position": 16123
+    },
+    {
+      "headword": "off-shore",
+      "ornagai_position": 16124
+    },
+    {
+      "headword": "off-white",
+      "ornagai_position": 16125
+    },
+    {
+      "headword": "offence",
+      "ornagai_position": 16126
+    },
+    {
+      "headword": "offences",
+      "ornagai_position": 16127
+    },
+    {
+      "headword": "offend",
+      "ornagai_position": 16128
+    },
+    {
+      "headword": "offended",
+      "ornagai_position": 16129
+    },
+    {
+      "headword": "offender",
+      "ornagai_position": 16130
+    },
+    {
+      "headword": "offending",
+      "ornagai_position": 16131
+    },
+    {
+      "headword": "offensive",
+      "ornagai_position": 16133
+    },
+    {
+      "headword": "offered",
+      "ornagai_position": 16135
+    },
+    {
+      "headword": "offering",
+      "ornagai_position": 16136
+    },
+    {
+      "headword": "offers",
+      "ornagai_position": 16137
+    },
+    {
+      "headword": "offertory",
+      "ornagai_position": 16138
+    },
+    {
+      "headword": "offhand",
+      "ornagai_position": 16139
+    },
+    {
+      "headword": "offical",
+      "ornagai_position": 16140
+    },
+    {
+      "headword": "officers",
+      "ornagai_position": 16143
+    },
+    {
+      "headword": "offices",
+      "ornagai_position": 16144
+    },
+    {
+      "headword": "officially",
+      "ornagai_position": 16146
+    },
+    {
+      "headword": "officiate",
+      "ornagai_position": 16147
+    },
+    {
+      "headword": "officious",
+      "ornagai_position": 16148
+    },
+    {
+      "headword": "offing",
+      "ornagai_position": 16149
+    },
+    {
+      "headword": "offish",
+      "ornagai_position": 16150
+    },
+    {
+      "headword": "offset",
+      "ornagai_position": 16151
+    },
+    {
+      "headword": "ogle",
+      "ornagai_position": 16153
+    },
+    {
+      "headword": "ogre",
+      "ornagai_position": 16154
+    },
+    {
+      "headword": "ohm",
+      "ornagai_position": 16155
+    },
+    {
+      "headword": "oiled",
+      "ornagai_position": 16157
+    },
+    {
+      "headword": "oiler",
+      "ornagai_position": 16158
+    },
+    {
+      "headword": "oiling",
+      "ornagai_position": 16159
+    },
+    {
+      "headword": "oils",
+      "ornagai_position": 16160
+    },
+    {
+      "headword": "oily",
+      "ornagai_position": 16161
+    },
+    {
+      "headword": "ointment",
+      "ornagai_position": 16162
+    },
+    {
+      "headword": "OK",
+      "ornagai_position": 16163
+    },
+    {
+      "headword": "okapi",
+      "ornagai_position": 16164
+    },
+    {
+      "headword": "okra",
+      "ornagai_position": 16165
+    },
+    {
+      "headword": "okras",
+      "ornagai_position": 16166
+    },
+    {
+      "headword": "old man",
+      "ornagai_position": 16168
+    },
+    {
+      "headword": "olden",
+      "ornagai_position": 16169
+    },
+    {
+      "headword": "older",
+      "ornagai_position": 16170
+    },
+    {
+      "headword": "oldest",
+      "ornagai_position": 16171
+    },
+    {
+      "headword": "oleander",
+      "ornagai_position": 16172
+    },
+    {
+      "headword": "oleanders",
+      "ornagai_position": 16173
+    },
+    {
+      "headword": "oleomargarine",
+      "ornagai_position": 16174
+    },
+    {
+      "headword": "olfactory",
+      "ornagai_position": 16175
+    },
+    {
+      "headword": "oligarchy",
+      "ornagai_position": 16176
+    },
+    {
+      "headword": "olive",
+      "ornagai_position": 16177
+    },
+    {
+      "headword": "olives",
+      "ornagai_position": 16178
+    },
+    {
+      "headword": "olympiad",
+      "ornagai_position": 16179
+    },
+    {
+      "headword": "omega",
+      "ornagai_position": 16180
+    },
+    {
+      "headword": "omelette",
+      "ornagai_position": 16181
+    },
+    {
+      "headword": "omelettes",
+      "ornagai_position": 16182
+    },
+    {
+      "headword": "ominous",
+      "ornagai_position": 16183
+    },
+    {
+      "headword": "omission",
+      "ornagai_position": 16184
+    },
+    {
+      "headword": "omissions",
+      "ornagai_position": 16185
+    },
+    {
+      "headword": "omit",
+      "ornagai_position": 16186
+    },
+    {
+      "headword": "omnibus",
+      "ornagai_position": 16187
+    },
+    {
+      "headword": "omnipotence",
+      "ornagai_position": 16188
+    },
+    {
+      "headword": "omniscience",
+      "ornagai_position": 16189
+    },
+    {
+      "headword": "omnivorous",
+      "ornagai_position": 16190
+    },
+    {
+      "headword": "on account",
+      "ornagai_position": 16192
+    },
+    {
+      "headword": "on balance",
+      "ornagai_position": 16193
+    },
+    {
+      "headword": "on end",
+      "ornagai_position": 16194
+    },
+    {
+      "headword": "on horseback",
+      "ornagai_position": 16195
+    },
+    {
+      "headword": "on ice",
+      "ornagai_position": 16196
+    },
+    {
+      "headword": "on one's mind",
+      "ornagai_position": 16197
+    },
+    {
+      "headword": "on parade",
+      "ornagai_position": 16198
+    },
+    {
+      "headword": "on principle",
+      "ornagai_position": 16199
+    },
+    {
+      "headword": "on the air",
+      "ornagai_position": 16200
+    },
+    {
+      "headword": "on the back burner",
+      "ornagai_position": 16201
+    },
+    {
+      "headword": "on the ball",
+      "ornagai_position": 16202
+    },
+    {
+      "headword": "on the cards",
+      "ornagai_position": 16203
+    },
+    {
+      "headword": "on the carpet",
+      "ornagai_position": 16204
+    },
+    {
+      "headword": "on the ground",
+      "ornagai_position": 16205
+    },
+    {
+      "headword": "on the hour",
+      "ornagai_position": 16206
+    },
+    {
+      "headword": "on the house",
+      "ornagai_position": 16207
+    },
+    {
+      "headword": "on the latch",
+      "ornagai_position": 16208
+    },
+    {
+      "headword": "on the level",
+      "ornagai_position": 16209
+    },
+    {
+      "headword": "on the line",
+      "ornagai_position": 16210
+    },
+    {
+      "headword": "on the loose",
+      "ornagai_position": 16211
+    },
+    {
+      "headword": "on the move",
+      "ornagai_position": 16212
+    },
+    {
+      "headword": "on the nail",
+      "ornagai_position": 16213
+    },
+    {
+      "headword": "on the nose",
+      "ornagai_position": 16214
+    },
+    {
+      "headword": "on the prowl",
+      "ornagai_position": 16215
+    },
+    {
+      "headword": "on the take",
+      "ornagai_position": 16216
+    },
+    {
+      "headword": "on the trot",
+      "ornagai_position": 16217
+    },
+    {
+      "headword": "on the wagon",
+      "ornagai_position": 16218
+    },
+    {
+      "headword": "on time",
+      "ornagai_position": 16219
+    },
+    {
+      "headword": "on tiptoe",
+      "ornagai_position": 16220
+    },
+    {
+      "headword": "on top",
+      "ornagai_position": 16221
+    },
+    {
+      "headword": "on top of the world",
+      "ornagai_position": 16222
+    },
+    {
+      "headword": "on your bike",
+      "ornagai_position": 16223
+    },
+    {
+      "headword": "once upon a time",
+      "ornagai_position": 16225
+    },
+    {
+      "headword": "oncoming",
+      "ornagai_position": 16226
+    },
+    {
+      "headword": "one's name is mud",
+      "ornagai_position": 16228
+    },
+    {
+      "headword": "one-time",
+      "ornagai_position": 16229
+    },
+    {
+      "headword": "onerous",
+      "ornagai_position": 16230
+    },
+    {
+      "headword": "ones",
+      "ornagai_position": 16231
+    },
+    {
+      "headword": "oneself",
+      "ornagai_position": 16232
+    },
+    {
+      "headword": "onion",
+      "ornagai_position": 16233
+    },
+    {
+      "headword": "onions",
+      "ornagai_position": 16234
+    },
+    {
+      "headword": "onlooker",
+      "ornagai_position": 16236
+    },
+    {
+      "headword": "only if",
+      "ornagai_position": 16238
+    },
+    {
+      "headword": "onrush",
+      "ornagai_position": 16239
+    },
+    {
+      "headword": "onset",
+      "ornagai_position": 16240
+    },
+    {
+      "headword": "ontology",
+      "ornagai_position": 16242
+    },
+    {
+      "headword": "onward",
+      "ornagai_position": 16243
+    },
+    {
+      "headword": "onwards",
+      "ornagai_position": 16244
+    },
+    {
+      "headword": "onyx",
+      "ornagai_position": 16245
+    },
+    {
+      "headword": "oodles",
+      "ornagai_position": 16246
+    },
+    {
+      "headword": "oof",
+      "ornagai_position": 16247
+    },
+    {
+      "headword": "oomph",
+      "ornagai_position": 16248
+    },
+    {
+      "headword": "ooze",
+      "ornagai_position": 16249
+    },
+    {
+      "headword": "opal",
+      "ornagai_position": 16250
+    },
+    {
+      "headword": "opaque",
+      "ornagai_position": 16251
+    },
+    {
+      "headword": "opened",
+      "ornagai_position": 16253
+    },
+    {
+      "headword": "opening",
+      "ornagai_position": 16254
+    },
+    {
+      "headword": "openly",
+      "ornagai_position": 16255
+    },
+    {
+      "headword": "openness",
+      "ornagai_position": 16256
+    },
+    {
+      "headword": "operable",
+      "ornagai_position": 16258
+    },
+    {
+      "headword": "operas",
+      "ornagai_position": 16259
+    },
+    {
+      "headword": "operated",
+      "ornagai_position": 16261
+    },
+    {
+      "headword": "operating",
+      "ornagai_position": 16262
+    },
+    {
+      "headword": "operating room",
+      "ornagai_position": 16263
+    },
+    {
+      "headword": "operational",
+      "ornagai_position": 16265
+    },
+    {
+      "headword": "operations",
+      "ornagai_position": 16266
+    },
+    {
+      "headword": "operative",
+      "ornagai_position": 16267
+    },
+    {
+      "headword": "operators",
+      "ornagai_position": 16269
+    },
+    {
+      "headword": "ophidian",
+      "ornagai_position": 16270
+    },
+    {
+      "headword": "ophidians",
+      "ornagai_position": 16271
+    },
+    {
+      "headword": "ophthalmia",
+      "ornagai_position": 16272
+    },
+    {
+      "headword": "opiate",
+      "ornagai_position": 16273
+    },
+    {
+      "headword": "opine",
+      "ornagai_position": 16274
+    },
+    {
+      "headword": "opinions",
+      "ornagai_position": 16276
+    },
+    {
+      "headword": "opium",
+      "ornagai_position": 16277
+    },
+    {
+      "headword": "opossum",
+      "ornagai_position": 16278
+    },
+    {
+      "headword": "opponents",
+      "ornagai_position": 16280
+    },
+    {
+      "headword": "opportune",
+      "ornagai_position": 16281
+    },
+    {
+      "headword": "opportunism",
+      "ornagai_position": 16282
+    },
+    {
+      "headword": "opportunist",
+      "ornagai_position": 16283
+    },
+    {
+      "headword": "opportunities",
+      "ornagai_position": 16284
+    },
+    {
+      "headword": "opposing",
+      "ornagai_position": 16287
+    },
+    {
+      "headword": "oppositions",
+      "ornagai_position": 16290
+    },
+    {
+      "headword": "oppress",
+      "ornagai_position": 16291
+    },
+    {
+      "headword": "oppressor",
+      "ornagai_position": 16292
+    },
+    {
+      "headword": "opprobrious",
+      "ornagai_position": 16293
+    },
+    {
+      "headword": "optative",
+      "ornagai_position": 16294
+    },
+    {
+      "headword": "optic",
+      "ornagai_position": 16295
+    },
+    {
+      "headword": "optical",
+      "ornagai_position": 16296
+    },
+    {
+      "headword": "optician",
+      "ornagai_position": 16297
+    },
+    {
+      "headword": "opticians",
+      "ornagai_position": 16298
+    },
+    {
+      "headword": "optics",
+      "ornagai_position": 16299
+    },
+    {
+      "headword": "optimism",
+      "ornagai_position": 16300
+    },
+    {
+      "headword": "optimist",
+      "ornagai_position": 16301
+    },
+    {
+      "headword": "optimistic",
+      "ornagai_position": 16302
+    },
+    {
+      "headword": "optimum",
+      "ornagai_position": 16303
+    },
+    {
+      "headword": "optional",
+      "ornagai_position": 16305
+    },
+    {
+      "headword": "options",
+      "ornagai_position": 16306
+    },
+    {
+      "headword": "opulent",
+      "ornagai_position": 16307
+    },
+    {
+      "headword": "opus",
+      "ornagai_position": 16308
+    },
+    {
+      "headword": "or anything",
+      "ornagai_position": 16310
+    },
+    {
+      "headword": "oracle",
+      "ornagai_position": 16311
+    },
+    {
+      "headword": "oral",
+      "ornagai_position": 16312
+    },
+    {
+      "headword": "orang-outan",
+      "ornagai_position": 16313
+    },
+    {
+      "headword": "orange juice",
+      "ornagai_position": 16315
+    },
+    {
+      "headword": "oranges",
+      "ornagai_position": 16316
+    },
+    {
+      "headword": "orate",
+      "ornagai_position": 16317
+    },
+    {
+      "headword": "orator",
+      "ornagai_position": 16318
+    },
+    {
+      "headword": "oratorical",
+      "ornagai_position": 16319
+    },
+    {
+      "headword": "oratorio",
+      "ornagai_position": 16320
+    },
+    {
+      "headword": "oratory",
+      "ornagai_position": 16321
+    },
+    {
+      "headword": "orb",
+      "ornagai_position": 16322
+    },
+    {
+      "headword": "orbit",
+      "ornagai_position": 16323
+    },
+    {
+      "headword": "orbited",
+      "ornagai_position": 16324
+    },
+    {
+      "headword": "orbiting",
+      "ornagai_position": 16325
+    },
+    {
+      "headword": "orbits",
+      "ornagai_position": 16326
+    },
+    {
+      "headword": "orchard",
+      "ornagai_position": 16327
+    },
+    {
+      "headword": "orchards",
+      "ornagai_position": 16328
+    },
+    {
+      "headword": "orchestra",
+      "ornagai_position": 16329
+    },
+    {
+      "headword": "orchestral",
+      "ornagai_position": 16330
+    },
+    {
+      "headword": "orchestras",
+      "ornagai_position": 16331
+    },
+    {
+      "headword": "orchestrate",
+      "ornagai_position": 16332
+    },
+    {
+      "headword": "orchid",
+      "ornagai_position": 16333
+    },
+    {
+      "headword": "orchids",
+      "ornagai_position": 16334
+    },
+    {
+      "headword": "ordain",
+      "ornagai_position": 16335
+    },
+    {
+      "headword": "ordeal",
+      "ornagai_position": 16336
+    },
+    {
+      "headword": "ordered",
+      "ornagai_position": 16338
+    },
+    {
+      "headword": "ordering",
+      "ornagai_position": 16339
+    },
+    {
+      "headword": "orderly",
+      "ornagai_position": 16340
+    },
+    {
+      "headword": "orders",
+      "ornagai_position": 16341
+    },
+    {
+      "headword": "ordinal",
+      "ornagai_position": 16342
+    },
+    {
+      "headword": "ordinals",
+      "ornagai_position": 16343
+    },
+    {
+      "headword": "ordinance",
+      "ornagai_position": 16344
+    },
+    {
+      "headword": "ordinances",
+      "ornagai_position": 16345
+    },
+    {
+      "headword": "ordinand",
+      "ornagai_position": 16346
+    },
+    {
+      "headword": "ordinarily",
+      "ornagai_position": 16347
+    },
+    {
+      "headword": "ordination",
+      "ornagai_position": 16349
+    },
+    {
+      "headword": "ordnance",
+      "ornagai_position": 16350
+    },
+    {
+      "headword": "ordure",
+      "ornagai_position": 16351
+    },
+    {
+      "headword": "ore",
+      "ornagai_position": 16352
+    },
+    {
+      "headword": "organ",
+      "ornagai_position": 16353
+    },
+    {
+      "headword": "organism",
+      "ornagai_position": 16355
+    },
+    {
+      "headword": "organisms",
+      "ornagai_position": 16356
+    },
+    {
+      "headword": "organist",
+      "ornagai_position": 16357
+    },
+    {
+      "headword": "organizations",
+      "ornagai_position": 16359
+    },
+    {
+      "headword": "organized",
+      "ornagai_position": 16361
+    },
+    {
+      "headword": "organizing",
+      "ornagai_position": 16362
+    },
+    {
+      "headword": "organs",
+      "ornagai_position": 16363
+    },
+    {
+      "headword": "orgasm",
+      "ornagai_position": 16364
+    },
+    {
+      "headword": "orgiastic",
+      "ornagai_position": 16365
+    },
+    {
+      "headword": "orgy",
+      "ornagai_position": 16366
+    },
+    {
+      "headword": "orient",
+      "ornagai_position": 16367
+    },
+    {
+      "headword": "oriental",
+      "ornagai_position": 16368
+    },
+    {
+      "headword": "orientate",
+      "ornagai_position": 16369
+    },
+    {
+      "headword": "orifice",
+      "ornagai_position": 16370
+    },
+    {
+      "headword": "originals",
+      "ornagai_position": 16374
+    },
+    {
+      "headword": "origins",
+      "ornagai_position": 16375
+    },
+    {
+      "headword": "oriole",
+      "ornagai_position": 16376
+    },
+    {
+      "headword": "orison",
+      "ornagai_position": 16377
+    },
+    {
+      "headword": "ormolu",
+      "ornagai_position": 16378
+    },
+    {
+      "headword": "ornament",
+      "ornagai_position": 16379
+    },
+    {
+      "headword": "ornamental",
+      "ornagai_position": 16380
+    },
+    {
+      "headword": "ornamentation",
+      "ornagai_position": 16381
+    },
+    {
+      "headword": "ornate",
+      "ornagai_position": 16382
+    },
+    {
+      "headword": "ornery",
+      "ornagai_position": 16383
+    },
+    {
+      "headword": "ornithologies",
+      "ornagai_position": 16384
+    },
+    {
+      "headword": "ornithology",
+      "ornagai_position": 16385
+    },
+    {
+      "headword": "orology",
+      "ornagai_position": 16386
+    },
+    {
+      "headword": "orotund",
+      "ornagai_position": 16387
+    },
+    {
+      "headword": "orphan",
+      "ornagai_position": 16388
+    },
+    {
+      "headword": "orphanage",
+      "ornagai_position": 16389
+    },
+    {
+      "headword": "orphanages",
+      "ornagai_position": 16390
+    },
+    {
+      "headword": "orphans",
+      "ornagai_position": 16391
+    },
+    {
+      "headword": "orthodox",
+      "ornagai_position": 16392
+    },
+    {
+      "headword": "orthography",
+      "ornagai_position": 16393
+    },
+    {
+      "headword": "orthopaedic",
+      "ornagai_position": 16394
+    },
+    {
+      "headword": "oryx",
+      "ornagai_position": 16395
+    },
+    {
+      "headword": "Oscar",
+      "ornagai_position": 16396
+    },
+    {
+      "headword": "oscillate",
+      "ornagai_position": 16397
+    },
+    {
+      "headword": "OSD",
+      "ornagai_position": 16398
+    },
+    {
+      "headword": "osier",
+      "ornagai_position": 16399
+    },
+    {
+      "headword": "osprey",
+      "ornagai_position": 16400
+    },
+    {
+      "headword": "osseous",
+      "ornagai_position": 16401
+    },
+    {
+      "headword": "ossify",
+      "ornagai_position": 16402
+    },
+    {
+      "headword": "ostentation",
+      "ornagai_position": 16403
+    },
+    {
+      "headword": "ostentatious",
+      "ornagai_position": 16404
+    },
+    {
+      "headword": "ostler",
+      "ornagai_position": 16405
+    },
+    {
+      "headword": "ostracize",
+      "ornagai_position": 16406
+    },
+    {
+      "headword": "ostrich",
+      "ornagai_position": 16407
+    },
+    {
+      "headword": "ostriches",
+      "ornagai_position": 16408
+    },
+    {
+      "headword": "otiose",
+      "ornagai_position": 16411
+    },
+    {
+      "headword": "OTS",
+      "ornagai_position": 16412
+    },
+    {
+      "headword": "otter",
+      "ornagai_position": 16413
+    },
+    {
+      "headword": "otters",
+      "ornagai_position": 16414
+    },
+    {
+      "headword": "ottoman",
+      "ornagai_position": 16415
+    },
+    {
+      "headword": "ouija",
+      "ornagai_position": 16417
+    },
+    {
+      "headword": "ounce",
+      "ornagai_position": 16418
+    },
+    {
+      "headword": "our",
+      "ornagai_position": 16419
+    },
+    {
+      "headword": "ours",
+      "ornagai_position": 16420
+    },
+    {
+      "headword": "out for the count",
+      "ornagai_position": 16423
+    },
+    {
+      "headword": "out loud",
+      "ornagai_position": 16424
+    },
+    {
+      "headword": "out of action",
+      "ornagai_position": 16425
+    },
+    {
+      "headword": "out of one's depth",
+      "ornagai_position": 16426
+    },
+    {
+      "headword": "out of true",
+      "ornagai_position": 16427
+    },
+    {
+      "headword": "out on a limb",
+      "ornagai_position": 16428
+    },
+    {
+      "headword": "outback",
+      "ornagai_position": 16429
+    },
+    {
+      "headword": "outboard",
+      "ornagai_position": 16430
+    },
+    {
+      "headword": "outbrave",
+      "ornagai_position": 16431
+    },
+    {
+      "headword": "outbreak",
+      "ornagai_position": 16432
+    },
+    {
+      "headword": "outbuilding",
+      "ornagai_position": 16433
+    },
+    {
+      "headword": "outburst",
+      "ornagai_position": 16434
+    },
+    {
+      "headword": "outcast",
+      "ornagai_position": 16435
+    },
+    {
+      "headword": "outcaste",
+      "ornagai_position": 16436
+    },
+    {
+      "headword": "outclass",
+      "ornagai_position": 16437
+    },
+    {
+      "headword": "outcomes",
+      "ornagai_position": 16439
+    },
+    {
+      "headword": "outcrop",
+      "ornagai_position": 16440
+    },
+    {
+      "headword": "outcry",
+      "ornagai_position": 16441
+    },
+    {
+      "headword": "outdated",
+      "ornagai_position": 16442
+    },
+    {
+      "headword": "outdistance",
+      "ornagai_position": 16443
+    },
+    {
+      "headword": "outdo",
+      "ornagai_position": 16444
+    },
+    {
+      "headword": "outdoor",
+      "ornagai_position": 16445
+    },
+    {
+      "headword": "outdoors",
+      "ornagai_position": 16446
+    },
+    {
+      "headword": "outer",
+      "ornagai_position": 16447
+    },
+    {
+      "headword": "outface",
+      "ornagai_position": 16448
+    },
+    {
+      "headword": "outfall",
+      "ornagai_position": 16449
+    },
+    {
+      "headword": "outfield",
+      "ornagai_position": 16450
+    },
+    {
+      "headword": "outfit",
+      "ornagai_position": 16451
+    },
+    {
+      "headword": "outfitter",
+      "ornagai_position": 16452
+    },
+    {
+      "headword": "outflank",
+      "ornagai_position": 16453
+    },
+    {
+      "headword": "outflow",
+      "ornagai_position": 16454
+    },
+    {
+      "headword": "outfox",
+      "ornagai_position": 16455
+    },
+    {
+      "headword": "outgo",
+      "ornagai_position": 16456
+    },
+    {
+      "headword": "outgoing",
+      "ornagai_position": 16457
+    },
+    {
+      "headword": "outgrowth",
+      "ornagai_position": 16458
+    },
+    {
+      "headword": "outhouse",
+      "ornagai_position": 16459
+    },
+    {
+      "headword": "outing",
+      "ornagai_position": 16460
+    },
+    {
+      "headword": "outlandish",
+      "ornagai_position": 16461
+    },
+    {
+      "headword": "outlast",
+      "ornagai_position": 16462
+    },
+    {
+      "headword": "outlaw",
+      "ornagai_position": 16463
+    },
+    {
+      "headword": "outlawry",
+      "ornagai_position": 16464
+    },
+    {
+      "headword": "outlay",
+      "ornagai_position": 16465
+    },
+    {
+      "headword": "outlet",
+      "ornagai_position": 16466
+    },
+    {
+      "headword": "outlined",
+      "ornagai_position": 16468
+    },
+    {
+      "headword": "outlines",
+      "ornagai_position": 16469
+    },
+    {
+      "headword": "outlook",
+      "ornagai_position": 16470
+    },
+    {
+      "headword": "outlying",
+      "ornagai_position": 16471
+    },
+    {
+      "headword": "outmaneuver",
+      "ornagai_position": 16472
+    },
+    {
+      "headword": "outmatch",
+      "ornagai_position": 16473
+    },
+    {
+      "headword": "outmoded",
+      "ornagai_position": 16474
+    },
+    {
+      "headword": "outnumber",
+      "ornagai_position": 16475
+    },
+    {
+      "headword": "outpatient",
+      "ornagai_position": 16476
+    },
+    {
+      "headword": "outplay",
+      "ornagai_position": 16477
+    },
+    {
+      "headword": "outpoint",
+      "ornagai_position": 16478
+    },
+    {
+      "headword": "outpost",
+      "ornagai_position": 16479
+    },
+    {
+      "headword": "outposts",
+      "ornagai_position": 16480
+    },
+    {
+      "headword": "outpouring",
+      "ornagai_position": 16481
+    },
+    {
+      "headword": "outrage",
+      "ornagai_position": 16483
+    },
+    {
+      "headword": "outrageous",
+      "ornagai_position": 16484
+    },
+    {
+      "headword": "outrank",
+      "ornagai_position": 16485
+    },
+    {
+      "headword": "outrider",
+      "ornagai_position": 16486
+    },
+    {
+      "headword": "outright",
+      "ornagai_position": 16487
+    },
+    {
+      "headword": "outrun",
+      "ornagai_position": 16488
+    },
+    {
+      "headword": "outset",
+      "ornagai_position": 16489
+    },
+    {
+      "headword": "outshine",
+      "ornagai_position": 16490
+    },
+    {
+      "headword": "outsider",
+      "ornagai_position": 16492
+    },
+    {
+      "headword": "outsize",
+      "ornagai_position": 16493
+    },
+    {
+      "headword": "outskirts",
+      "ornagai_position": 16494
+    },
+    {
+      "headword": "outsmart",
+      "ornagai_position": 16495
+    },
+    {
+      "headword": "outspoken",
+      "ornagai_position": 16496
+    },
+    {
+      "headword": "outspread",
+      "ornagai_position": 16497
+    },
+    {
+      "headword": "outstanding",
+      "ornagai_position": 16498
+    },
+    {
+      "headword": "outstation",
+      "ornagai_position": 16499
+    },
+    {
+      "headword": "outstay",
+      "ornagai_position": 16500
+    },
+    {
+      "headword": "outstretched",
+      "ornagai_position": 16501
+    },
+    {
+      "headword": "outstrip",
+      "ornagai_position": 16502
+    },
+    {
+      "headword": "outvote",
+      "ornagai_position": 16503
+    },
+    {
+      "headword": "outward",
+      "ornagai_position": 16504
+    },
+    {
+      "headword": "outwardly",
+      "ornagai_position": 16505
+    },
+    {
+      "headword": "outwards",
+      "ornagai_position": 16506
+    },
+    {
+      "headword": "outwear",
+      "ornagai_position": 16507
+    },
+    {
+      "headword": "outweigh",
+      "ornagai_position": 16508
+    },
+    {
+      "headword": "outwit",
+      "ornagai_position": 16509
+    },
+    {
+      "headword": "outwork",
+      "ornagai_position": 16510
+    },
+    {
+      "headword": "ouzel",
+      "ornagai_position": 16511
+    },
+    {
+      "headword": "ova",
+      "ornagai_position": 16512
+    },
+    {
+      "headword": "oval",
+      "ornagai_position": 16513
+    },
+    {
+      "headword": "ovary",
+      "ornagai_position": 16514
+    },
+    {
+      "headword": "ovation",
+      "ornagai_position": 16515
+    },
+    {
+      "headword": "oven",
+      "ornagai_position": 16516
+    },
+    {
+      "headword": "ovens",
+      "ornagai_position": 16517
+    },
+    {
+      "headword": "over and over again",
+      "ornagai_position": 16519
+    },
+    {
+      "headword": "over the moon",
+      "ornagai_position": 16520
+    },
+    {
+      "headword": "over the top",
+      "ornagai_position": 16521
+    },
+    {
+      "headword": "overarm",
+      "ornagai_position": 16523
+    },
+    {
+      "headword": "overawe",
+      "ornagai_position": 16524
+    },
+    {
+      "headword": "overbalance",
+      "ornagai_position": 16525
+    },
+    {
+      "headword": "overbear",
+      "ornagai_position": 16526
+    },
+    {
+      "headword": "overbid",
+      "ornagai_position": 16527
+    },
+    {
+      "headword": "overblown",
+      "ornagai_position": 16528
+    },
+    {
+      "headword": "overboard",
+      "ornagai_position": 16529
+    },
+    {
+      "headword": "overburden",
+      "ornagai_position": 16530
+    },
+    {
+      "headword": "overcast",
+      "ornagai_position": 16531
+    },
+    {
+      "headword": "overcharge",
+      "ornagai_position": 16532
+    },
+    {
+      "headword": "overcloud",
+      "ornagai_position": 16533
+    },
+    {
+      "headword": "overcoat",
+      "ornagai_position": 16534
+    },
+    {
+      "headword": "overcoming",
+      "ornagai_position": 16536
+    },
+    {
+      "headword": "overcrop",
+      "ornagai_position": 16537
+    },
+    {
+      "headword": "overcrowd",
+      "ornagai_position": 16538
+    },
+    {
+      "headword": "overdo",
+      "ornagai_position": 16539
+    },
+    {
+      "headword": "overdose",
+      "ornagai_position": 16540
+    },
+    {
+      "headword": "overdraft",
+      "ornagai_position": 16541
+    },
+    {
+      "headword": "overdraw",
+      "ornagai_position": 16542
+    },
+    {
+      "headword": "overdue",
+      "ornagai_position": 16543
+    },
+    {
+      "headword": "overflow",
+      "ornagai_position": 16544
+    },
+    {
+      "headword": "overgrown",
+      "ornagai_position": 16545
+    },
+    {
+      "headword": "overhang",
+      "ornagai_position": 16546
+    },
+    {
+      "headword": "overhaul",
+      "ornagai_position": 16547
+    },
+    {
+      "headword": "overhead",
+      "ornagai_position": 16548
+    },
+    {
+      "headword": "overhear",
+      "ornagai_position": 16549
+    },
+    {
+      "headword": "overjoyed",
+      "ornagai_position": 16550
+    },
+    {
+      "headword": "overland",
+      "ornagai_position": 16551
+    },
+    {
+      "headword": "overlap",
+      "ornagai_position": 16552
+    },
+    {
+      "headword": "overlay",
+      "ornagai_position": 16553
+    },
+    {
+      "headword": "overleap",
+      "ornagai_position": 16554
+    },
+    {
+      "headword": "overlook",
+      "ornagai_position": 16555
+    },
+    {
+      "headword": "overlord",
+      "ornagai_position": 16556
+    },
+    {
+      "headword": "overly",
+      "ornagai_position": 16557
+    },
+    {
+      "headword": "overmaster",
+      "ornagai_position": 16558
+    },
+    {
+      "headword": "overmuch",
+      "ornagai_position": 16559
+    },
+    {
+      "headword": "overnight",
+      "ornagai_position": 16560
+    },
+    {
+      "headword": "overpay",
+      "ornagai_position": 16561
+    },
+    {
+      "headword": "overpower",
+      "ornagai_position": 16562
+    },
+    {
+      "headword": "overprint",
+      "ornagai_position": 16563
+    },
+    {
+      "headword": "overrate",
+      "ornagai_position": 16564
+    },
+    {
+      "headword": "overreach",
+      "ornagai_position": 16565
+    },
+    {
+      "headword": "override",
+      "ornagai_position": 16566
+    },
+    {
+      "headword": "overrule",
+      "ornagai_position": 16567
+    },
+    {
+      "headword": "overrun",
+      "ornagai_position": 16568
+    },
+    {
+      "headword": "oversea",
+      "ornagai_position": 16569
+    },
+    {
+      "headword": "overseer",
+      "ornagai_position": 16571
+    },
+    {
+      "headword": "oversexed",
+      "ornagai_position": 16572
+    },
+    {
+      "headword": "overshadow",
+      "ornagai_position": 16573
+    },
+    {
+      "headword": "overside",
+      "ornagai_position": 16574
+    },
+    {
+      "headword": "oversight",
+      "ornagai_position": 16575
+    },
+    {
+      "headword": "oversleep",
+      "ornagai_position": 16576
+    },
+    {
+      "headword": "overspill",
+      "ornagai_position": 16577
+    },
+    {
+      "headword": "overstate",
+      "ornagai_position": 16578
+    },
+    {
+      "headword": "overstay",
+      "ornagai_position": 16579
+    },
+    {
+      "headword": "overstep",
+      "ornagai_position": 16580
+    },
+    {
+      "headword": "overstock",
+      "ornagai_position": 16581
+    },
+    {
+      "headword": "overstrung",
+      "ornagai_position": 16582
+    },
+    {
+      "headword": "overt",
+      "ornagai_position": 16583
+    },
+    {
+      "headword": "overtake",
+      "ornagai_position": 16584
+    },
+    {
+      "headword": "overtax",
+      "ornagai_position": 16585
+    },
+    {
+      "headword": "overthrow",
+      "ornagai_position": 16586
+    },
+    {
+      "headword": "overtime",
+      "ornagai_position": 16587
+    },
+    {
+      "headword": "overtone",
+      "ornagai_position": 16588
+    },
+    {
+      "headword": "overture",
+      "ornagai_position": 16589
+    },
+    {
+      "headword": "overturn",
+      "ornagai_position": 16590
+    },
+    {
+      "headword": "overweening",
+      "ornagai_position": 16591
+    },
+    {
+      "headword": "overweight",
+      "ornagai_position": 16592
+    },
+    {
+      "headword": "overwhelm",
+      "ornagai_position": 16593
+    },
+    {
+      "headword": "overwork",
+      "ornagai_position": 16594
+    },
+    {
+      "headword": "overwrought",
+      "ornagai_position": 16595
+    },
+    {
+      "headword": "oviparous",
+      "ornagai_position": 16596
+    },
+    {
+      "headword": "ovoid",
+      "ornagai_position": 16597
+    },
+    {
+      "headword": "ovum",
+      "ornagai_position": 16598
+    },
+    {
+      "headword": "owed",
+      "ornagai_position": 16600
+    },
+    {
+      "headword": "owing",
+      "ornagai_position": 16601
+    },
+    {
+      "headword": "owing to",
+      "ornagai_position": 16602
+    },
+    {
+      "headword": "owl",
+      "ornagai_position": 16603
+    },
+    {
+      "headword": "owlet",
+      "ornagai_position": 16604
+    },
+    {
+      "headword": "owlets",
+      "ornagai_position": 16605
+    },
+    {
+      "headword": "owls",
+      "ornagai_position": 16606
+    },
+    {
+      "headword": "owned",
+      "ornagai_position": 16608
+    },
+    {
+      "headword": "ownerless",
+      "ornagai_position": 16610
+    },
+    {
+      "headword": "ownerships",
+      "ornagai_position": 16612
+    },
+    {
+      "headword": "owning",
+      "ornagai_position": 16613
+    },
+    {
+      "headword": "ox",
+      "ornagai_position": 16614
+    },
+    {
+      "headword": "Oxbridge",
+      "ornagai_position": 16615
+    },
+    {
+      "headword": "oxen",
+      "ornagai_position": 16616
+    },
+    {
+      "headword": "Oxford",
+      "ornagai_position": 16617
+    },
+    {
+      "headword": "oxide",
+      "ornagai_position": 16618
+    },
+    {
+      "headword": "Oxonian",
+      "ornagai_position": 16619
+    },
+    {
+      "headword": "oxyacetylene",
+      "ornagai_position": 16620
+    },
+    {
+      "headword": "oxygen",
+      "ornagai_position": 16621
+    },
+    {
+      "headword": "oyster",
+      "ornagai_position": 16622
+    },
+    {
+      "headword": "oysters",
+      "ornagai_position": 16623
+    },
+    {
+      "headword": "ozone",
+      "ornagai_position": 16624
+    },
+    {
+      "headword": "P",
+      "ornagai_position": 16625
+    },
+    {
+      "headword": "PA",
+      "ornagai_position": 16626
+    },
+    {
+      "headword": "pace off",
+      "ornagai_position": 16628
+    },
+    {
+      "headword": "paced",
+      "ornagai_position": 16629
+    },
+    {
+      "headword": "pacemaker",
+      "ornagai_position": 16630
+    },
+    {
+      "headword": "paces",
+      "ornagai_position": 16631
+    },
+    {
+      "headword": "pachyderm",
+      "ornagai_position": 16632
+    },
+    {
+      "headword": "pacific",
+      "ornagai_position": 16633
+    },
+    {
+      "headword": "pacification",
+      "ornagai_position": 16634
+    },
+    {
+      "headword": "pacifism",
+      "ornagai_position": 16635
+    },
+    {
+      "headword": "pacifist",
+      "ornagai_position": 16636
+    },
+    {
+      "headword": "pacify",
+      "ornagai_position": 16637
+    },
+    {
+      "headword": "pacing",
+      "ornagai_position": 16638
+    },
+    {
+      "headword": "pack away",
+      "ornagai_position": 16640
+    },
+    {
+      "headword": "pack ice",
+      "ornagai_position": 16641
+    },
+    {
+      "headword": "pack in",
+      "ornagai_position": 16642
+    },
+    {
+      "headword": "pack off",
+      "ornagai_position": 16643
+    },
+    {
+      "headword": "pack out",
+      "ornagai_position": 16644
+    },
+    {
+      "headword": "package holiday",
+      "ornagai_position": 16646
+    },
+    {
+      "headword": "packaged",
+      "ornagai_position": 16647
+    },
+    {
+      "headword": "packages",
+      "ornagai_position": 16648
+    },
+    {
+      "headword": "packaging",
+      "ornagai_position": 16649
+    },
+    {
+      "headword": "packed",
+      "ornagai_position": 16650
+    },
+    {
+      "headword": "packed lunch",
+      "ornagai_position": 16651
+    },
+    {
+      "headword": "packer",
+      "ornagai_position": 16652
+    },
+    {
+      "headword": "packet",
+      "ornagai_position": 16653
+    },
+    {
+      "headword": "packets",
+      "ornagai_position": 16654
+    },
+    {
+      "headword": "packing",
+      "ornagai_position": 16655
+    },
+    {
+      "headword": "packing-case",
+      "ornagai_position": 16656
+    },
+    {
+      "headword": "packs",
+      "ornagai_position": 16657
+    },
+    {
+      "headword": "pact",
+      "ornagai_position": 16658
+    },
+    {
+      "headword": "pacy",
+      "ornagai_position": 16659
+    },
+    {
+      "headword": "pad",
+      "ornagai_position": 16660
+    },
+    {
+      "headword": "pad out",
+      "ornagai_position": 16661
+    },
+    {
+      "headword": "padded cell",
+      "ornagai_position": 16662
+    },
+    {
+      "headword": "paddies",
+      "ornagai_position": 16663
+    },
+    {
+      "headword": "padding",
+      "ornagai_position": 16664
+    },
+    {
+      "headword": "paddle",
+      "ornagai_position": 16665
+    },
+    {
+      "headword": "paddling pool",
+      "ornagai_position": 16666
+    },
+    {
+      "headword": "paddock",
+      "ornagai_position": 16667
+    },
+    {
+      "headword": "paddocks",
+      "ornagai_position": 16668
+    },
+    {
+      "headword": "paddy",
+      "ornagai_position": 16669
+    },
+    {
+      "headword": "padlock",
+      "ornagai_position": 16670
+    },
+    {
+      "headword": "padre",
+      "ornagai_position": 16671
+    },
+    {
+      "headword": "paean",
+      "ornagai_position": 16672
+    },
+    {
+      "headword": "paediatric",
+      "ornagai_position": 16673
+    },
+    {
+      "headword": "paediatrician",
+      "ornagai_position": 16674
+    },
+    {
+      "headword": "paediatrics",
+      "ornagai_position": 16675
+    },
+    {
+      "headword": "paedophile",
+      "ornagai_position": 16676
+    },
+    {
+      "headword": "paedophilia",
+      "ornagai_position": 16677
+    },
+    {
+      "headword": "paella",
+      "ornagai_position": 16678
+    },
+    {
+      "headword": "pagan",
+      "ornagai_position": 16679
+    },
+    {
+      "headword": "paganism",
+      "ornagai_position": 16680
+    },
+    {
+      "headword": "pageant",
+      "ornagai_position": 16682
+    },
+    {
+      "headword": "pageantry",
+      "ornagai_position": 16683
+    },
+    {
+      "headword": "paged",
+      "ornagai_position": 16684
+    },
+    {
+      "headword": "pager",
+      "ornagai_position": 16685
+    },
+    {
+      "headword": "pages",
+      "ornagai_position": 16686
+    },
+    {
+      "headword": "paging",
+      "ornagai_position": 16687
+    },
+    {
+      "headword": "pagoda",
+      "ornagai_position": 16688
+    },
+    {
+      "headword": "pagodas",
+      "ornagai_position": 16689
+    },
+    {
+      "headword": "paid",
+      "ornagai_position": 16690
+    },
+    {
+      "headword": "paid-up",
+      "ornagai_position": 16691
+    }
+  ],
+  "english_variety": "en-US",
+  "max_senses": 3,
+  "request_mode": "headword_array_v1",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384"
+}

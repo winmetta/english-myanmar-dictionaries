@@ -1,0 +1,2237 @@
+{
+  "batch_id": "2026-12-06-027",
+  "source": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "waists",
+      "ornagai_position": 23613
+    },
+    {
+      "headword": "wait and see",
+      "ornagai_position": 23615
+    },
+    {
+      "headword": "wait for it",
+      "ornagai_position": 23616
+    },
+    {
+      "headword": "wait up",
+      "ornagai_position": 23617
+    },
+    {
+      "headword": "waited",
+      "ornagai_position": 23618
+    },
+    {
+      "headword": "waiter",
+      "ornagai_position": 23619
+    },
+    {
+      "headword": "waiters",
+      "ornagai_position": 23620
+    },
+    {
+      "headword": "waiting game",
+      "ornagai_position": 23621
+    },
+    {
+      "headword": "waiting-room",
+      "ornagai_position": 23622
+    },
+    {
+      "headword": "waitress",
+      "ornagai_position": 23623
+    },
+    {
+      "headword": "waitresses",
+      "ornagai_position": 23624
+    },
+    {
+      "headword": "waits",
+      "ornagai_position": 23625
+    },
+    {
+      "headword": "waive",
+      "ornagai_position": 23626
+    },
+    {
+      "headword": "waived",
+      "ornagai_position": 23627
+    },
+    {
+      "headword": "waiver",
+      "ornagai_position": 23628
+    },
+    {
+      "headword": "waives",
+      "ornagai_position": 23629
+    },
+    {
+      "headword": "waiving",
+      "ornagai_position": 23630
+    },
+    {
+      "headword": "wake up",
+      "ornagai_position": 23632
+    },
+    {
+      "headword": "wakeful",
+      "ornagai_position": 23633
+    },
+    {
+      "headword": "wakefully",
+      "ornagai_position": 23634
+    },
+    {
+      "headword": "waken",
+      "ornagai_position": 23635
+    },
+    {
+      "headword": "waking",
+      "ornagai_position": 23636
+    },
+    {
+      "headword": "walk on air",
+      "ornagai_position": 23638
+    },
+    {
+      "headword": "walk out",
+      "ornagai_position": 23639
+    },
+    {
+      "headword": "walk tall",
+      "ornagai_position": 23640
+    },
+    {
+      "headword": "walk the plank",
+      "ornagai_position": 23641
+    },
+    {
+      "headword": "walk-in",
+      "ornagai_position": 23642
+    },
+    {
+      "headword": "walk-on",
+      "ornagai_position": 23643
+    },
+    {
+      "headword": "walk-out",
+      "ornagai_position": 23644
+    },
+    {
+      "headword": "walk-over",
+      "ornagai_position": 23645
+    },
+    {
+      "headword": "walk-up",
+      "ornagai_position": 23646
+    },
+    {
+      "headword": "walkabout",
+      "ornagai_position": 23647
+    },
+    {
+      "headword": "walked",
+      "ornagai_position": 23648
+    },
+    {
+      "headword": "walker",
+      "ornagai_position": 23649
+    },
+    {
+      "headword": "walkie-talkie",
+      "ornagai_position": 23650
+    },
+    {
+      "headword": "walking",
+      "ornagai_position": 23651
+    },
+    {
+      "headword": "walking papers",
+      "ornagai_position": 23652
+    },
+    {
+      "headword": "Walkman",
+      "ornagai_position": 23653
+    },
+    {
+      "headword": "walks",
+      "ornagai_position": 23654
+    },
+    {
+      "headword": "walkway",
+      "ornagai_position": 23655
+    },
+    {
+      "headword": "wall of silence",
+      "ornagai_position": 23657
+    },
+    {
+      "headword": "Wall Street",
+      "ornagai_position": 23658
+    },
+    {
+      "headword": "wall-mounted",
+      "ornagai_position": 23659
+    },
+    {
+      "headword": "wall-painting",
+      "ornagai_position": 23660
+    },
+    {
+      "headword": "wall-to-wall",
+      "ornagai_position": 23661
+    },
+    {
+      "headword": "wallaby",
+      "ornagai_position": 23662
+    },
+    {
+      "headword": "wallah",
+      "ornagai_position": 23663
+    },
+    {
+      "headword": "walled",
+      "ornagai_position": 23664
+    },
+    {
+      "headword": "wallet",
+      "ornagai_position": 23665
+    },
+    {
+      "headword": "wallets",
+      "ornagai_position": 23666
+    },
+    {
+      "headword": "wallflower",
+      "ornagai_position": 23667
+    },
+    {
+      "headword": "walling",
+      "ornagai_position": 23668
+    },
+    {
+      "headword": "wallop",
+      "ornagai_position": 23669
+    },
+    {
+      "headword": "walloping",
+      "ornagai_position": 23670
+    },
+    {
+      "headword": "wallow",
+      "ornagai_position": 23671
+    },
+    {
+      "headword": "wallpaper",
+      "ornagai_position": 23672
+    },
+    {
+      "headword": "walls",
+      "ornagai_position": 23673
+    },
+    {
+      "headword": "walls have ears",
+      "ornagai_position": 23674
+    },
+    {
+      "headword": "wally",
+      "ornagai_position": 23675
+    },
+    {
+      "headword": "walnut",
+      "ornagai_position": 23676
+    },
+    {
+      "headword": "walnuts",
+      "ornagai_position": 23677
+    },
+    {
+      "headword": "walrus",
+      "ornagai_position": 23678
+    },
+    {
+      "headword": "walrus moustache",
+      "ornagai_position": 23679
+    },
+    {
+      "headword": "walruses",
+      "ornagai_position": 23680
+    },
+    {
+      "headword": "waltz",
+      "ornagai_position": 23681
+    },
+    {
+      "headword": "Wan",
+      "ornagai_position": 23682
+    },
+    {
+      "headword": "wand",
+      "ornagai_position": 23683
+    },
+    {
+      "headword": "wandered",
+      "ornagai_position": 23685
+    },
+    {
+      "headword": "wanderer",
+      "ornagai_position": 23686
+    },
+    {
+      "headword": "wandering",
+      "ornagai_position": 23687
+    },
+    {
+      "headword": "wanderings",
+      "ornagai_position": 23688
+    },
+    {
+      "headword": "wanderlust",
+      "ornagai_position": 23689
+    },
+    {
+      "headword": "wanders",
+      "ornagai_position": 23690
+    },
+    {
+      "headword": "wanly",
+      "ornagai_position": 23691
+    },
+    {
+      "headword": "wanted",
+      "ornagai_position": 23693
+    },
+    {
+      "headword": "wanting",
+      "ornagai_position": 23694
+    },
+    {
+      "headword": "wants",
+      "ornagai_position": 23695
+    },
+    {
+      "headword": "war cry",
+      "ornagai_position": 23697
+    },
+    {
+      "headword": "ward",
+      "ornagai_position": 23698
+    },
+    {
+      "headword": "warden",
+      "ornagai_position": 23699
+    },
+    {
+      "headword": "wardrobe",
+      "ornagai_position": 23700
+    },
+    {
+      "headword": "wards",
+      "ornagai_position": 23701
+    },
+    {
+      "headword": "warehouse",
+      "ornagai_position": 23702
+    },
+    {
+      "headword": "warmed",
+      "ornagai_position": 23704
+    },
+    {
+      "headword": "warmer",
+      "ornagai_position": 23705
+    },
+    {
+      "headword": "warmest",
+      "ornagai_position": 23706
+    },
+    {
+      "headword": "warming",
+      "ornagai_position": 23707
+    },
+    {
+      "headword": "warms",
+      "ornagai_position": 23708
+    },
+    {
+      "headword": "warmth",
+      "ornagai_position": 23709
+    },
+    {
+      "headword": "warned",
+      "ornagai_position": 23711
+    },
+    {
+      "headword": "warning",
+      "ornagai_position": 23712
+    },
+    {
+      "headword": "warnings",
+      "ornagai_position": 23713
+    },
+    {
+      "headword": "warns",
+      "ornagai_position": 23714
+    },
+    {
+      "headword": "warrant",
+      "ornagai_position": 23715
+    },
+    {
+      "headword": "warranted",
+      "ornagai_position": 23716
+    },
+    {
+      "headword": "warranties",
+      "ornagai_position": 23717
+    },
+    {
+      "headword": "warranting",
+      "ornagai_position": 23718
+    },
+    {
+      "headword": "warrants",
+      "ornagai_position": 23719
+    },
+    {
+      "headword": "warranty",
+      "ornagai_position": 23720
+    },
+    {
+      "headword": "wars",
+      "ornagai_position": 23721
+    },
+    {
+      "headword": "wart",
+      "ornagai_position": 23722
+    },
+    {
+      "headword": "warts",
+      "ornagai_position": 23723
+    },
+    {
+      "headword": "wary",
+      "ornagai_position": 23724
+    },
+    {
+      "headword": "was",
+      "ornagai_position": 23725
+    },
+    {
+      "headword": "wash up",
+      "ornagai_position": 23727
+    },
+    {
+      "headword": "wash-basin",
+      "ornagai_position": 23728
+    },
+    {
+      "headword": "washed",
+      "ornagai_position": 23729
+    },
+    {
+      "headword": "washes",
+      "ornagai_position": 23730
+    },
+    {
+      "headword": "washing",
+      "ornagai_position": 23731
+    },
+    {
+      "headword": "washing machine",
+      "ornagai_position": 23732
+    },
+    {
+      "headword": "wasp",
+      "ornagai_position": 23733
+    },
+    {
+      "headword": "wasps",
+      "ornagai_position": 23734
+    },
+    {
+      "headword": "wasted",
+      "ornagai_position": 23736
+    },
+    {
+      "headword": "wastes",
+      "ornagai_position": 23737
+    },
+    {
+      "headword": "wasting",
+      "ornagai_position": 23738
+    },
+    {
+      "headword": "watch out",
+      "ornagai_position": 23740
+    },
+    {
+      "headword": "watched",
+      "ornagai_position": 23741
+    },
+    {
+      "headword": "watches",
+      "ornagai_position": 23742
+    },
+    {
+      "headword": "watching",
+      "ornagai_position": 23743
+    },
+    {
+      "headword": "water cress",
+      "ornagai_position": 23745
+    },
+    {
+      "headword": "water polo",
+      "ornagai_position": 23746
+    },
+    {
+      "headword": "watered",
+      "ornagai_position": 23747
+    },
+    {
+      "headword": "waterfall",
+      "ornagai_position": 23748
+    },
+    {
+      "headword": "watering",
+      "ornagai_position": 23749
+    },
+    {
+      "headword": "watermelon",
+      "ornagai_position": 23750
+    },
+    {
+      "headword": "watermelons",
+      "ornagai_position": 23751
+    },
+    {
+      "headword": "waterproof",
+      "ornagai_position": 23752
+    },
+    {
+      "headword": "waters",
+      "ornagai_position": 23753
+    },
+    {
+      "headword": "waved",
+      "ornagai_position": 23755
+    },
+    {
+      "headword": "waver",
+      "ornagai_position": 23756
+    },
+    {
+      "headword": "waves",
+      "ornagai_position": 23757
+    },
+    {
+      "headword": "waving",
+      "ornagai_position": 23758
+    },
+    {
+      "headword": "wavy",
+      "ornagai_position": 23759
+    },
+    {
+      "headword": "wax",
+      "ornagai_position": 23760
+    },
+    {
+      "headword": "ways",
+      "ornagai_position": 23762
+    },
+    {
+      "headword": "weaken",
+      "ornagai_position": 23765
+    },
+    {
+      "headword": "weaker",
+      "ornagai_position": 23766
+    },
+    {
+      "headword": "weakest",
+      "ornagai_position": 23767
+    },
+    {
+      "headword": "wean",
+      "ornagai_position": 23771
+    },
+    {
+      "headword": "weapons",
+      "ornagai_position": 23773
+    },
+    {
+      "headword": "wear off",
+      "ornagai_position": 23775
+    },
+    {
+      "headword": "wear out",
+      "ornagai_position": 23776
+    },
+    {
+      "headword": "wearing",
+      "ornagai_position": 23777
+    },
+    {
+      "headword": "wears",
+      "ornagai_position": 23778
+    },
+    {
+      "headword": "weary",
+      "ornagai_position": 23779
+    },
+    {
+      "headword": "weather forecast",
+      "ornagai_position": 23781
+    },
+    {
+      "headword": "weather-vane",
+      "ornagai_position": 23782
+    },
+    {
+      "headword": "weathered",
+      "ornagai_position": 23783
+    },
+    {
+      "headword": "weathering",
+      "ornagai_position": 23784
+    },
+    {
+      "headword": "webs",
+      "ornagai_position": 23786
+    },
+    {
+      "headword": "wedding",
+      "ornagai_position": 23789
+    },
+    {
+      "headword": "wedding ring",
+      "ornagai_position": 23790
+    },
+    {
+      "headword": "weddings",
+      "ornagai_position": 23791
+    },
+    {
+      "headword": "Wednesday",
+      "ornagai_position": 23792
+    },
+    {
+      "headword": "weed",
+      "ornagai_position": 23793
+    },
+    {
+      "headword": "weekday",
+      "ornagai_position": 23795
+    },
+    {
+      "headword": "weekends",
+      "ornagai_position": 23797
+    },
+    {
+      "headword": "weeklies",
+      "ornagai_position": 23798
+    },
+    {
+      "headword": "weeks",
+      "ornagai_position": 23800
+    },
+    {
+      "headword": "weigh down",
+      "ornagai_position": 23802
+    },
+    {
+      "headword": "weighed",
+      "ornagai_position": 23803
+    },
+    {
+      "headword": "weighing",
+      "ornagai_position": 23804
+    },
+    {
+      "headword": "weighs",
+      "ornagai_position": 23805
+    },
+    {
+      "headword": "weightlifting",
+      "ornagai_position": 23807
+    },
+    {
+      "headword": "weld",
+      "ornagai_position": 23810
+    },
+    {
+      "headword": "welder",
+      "ornagai_position": 23811
+    },
+    {
+      "headword": "welkin",
+      "ornagai_position": 23813
+    },
+    {
+      "headword": "well-equipped",
+      "ornagai_position": 23815
+    },
+    {
+      "headword": "well-known",
+      "ornagai_position": 23816
+    },
+    {
+      "headword": "well-off",
+      "ornagai_position": 23817
+    },
+    {
+      "headword": "welled",
+      "ornagai_position": 23818
+    },
+    {
+      "headword": "welling",
+      "ornagai_position": 23819
+    },
+    {
+      "headword": "wells",
+      "ornagai_position": 23820
+    },
+    {
+      "headword": "welsh",
+      "ornagai_position": 23821
+    },
+    {
+      "headword": "wen",
+      "ornagai_position": 23822
+    },
+    {
+      "headword": "wens",
+      "ornagai_position": 23823
+    },
+    {
+      "headword": "went",
+      "ornagai_position": 23824
+    },
+    {
+      "headword": "were",
+      "ornagai_position": 23825
+    },
+    {
+      "headword": "westerns",
+      "ornagai_position": 23828
+    },
+    {
+      "headword": "wets",
+      "ornagai_position": 23830
+    },
+    {
+      "headword": "wetted",
+      "ornagai_position": 23831
+    },
+    {
+      "headword": "wetter",
+      "ornagai_position": 23832
+    },
+    {
+      "headword": "wettest",
+      "ornagai_position": 23833
+    },
+    {
+      "headword": "wetting",
+      "ornagai_position": 23834
+    },
+    {
+      "headword": "whale",
+      "ornagai_position": 23835
+    },
+    {
+      "headword": "whales",
+      "ornagai_position": 23836
+    },
+    {
+      "headword": "whatsoever",
+      "ornagai_position": 23839
+    },
+    {
+      "headword": "wheat",
+      "ornagai_position": 23840
+    },
+    {
+      "headword": "wheelchair",
+      "ornagai_position": 23842
+    },
+    {
+      "headword": "wheeled",
+      "ornagai_position": 23843
+    },
+    {
+      "headword": "wheeling",
+      "ornagai_position": 23844
+    },
+    {
+      "headword": "wheels",
+      "ornagai_position": 23845
+    },
+    {
+      "headword": "wheelwright",
+      "ornagai_position": 23846
+    },
+    {
+      "headword": "wheelwrights",
+      "ornagai_position": 23847
+    },
+    {
+      "headword": "where it's at",
+      "ornagai_position": 23851
+    },
+    {
+      "headword": "whet",
+      "ornagai_position": 23854
+    },
+    {
+      "headword": "whiff",
+      "ornagai_position": 23857
+    },
+    {
+      "headword": "whiles",
+      "ornagai_position": 23859
+    },
+    {
+      "headword": "whip",
+      "ornagai_position": 23861
+    },
+    {
+      "headword": "whipping",
+      "ornagai_position": 23862
+    },
+    {
+      "headword": "whippings",
+      "ornagai_position": 23863
+    },
+    {
+      "headword": "whirlpool",
+      "ornagai_position": 23864
+    },
+    {
+      "headword": "whisker",
+      "ornagai_position": 23865
+    },
+    {
+      "headword": "whiskers",
+      "ornagai_position": 23866
+    },
+    {
+      "headword": "whisky",
+      "ornagai_position": 23867
+    },
+    {
+      "headword": "whispered",
+      "ornagai_position": 23869
+    },
+    {
+      "headword": "whispering",
+      "ornagai_position": 23870
+    },
+    {
+      "headword": "whispers",
+      "ornagai_position": 23871
+    },
+    {
+      "headword": "whistle",
+      "ornagai_position": 23872
+    },
+    {
+      "headword": "whistled",
+      "ornagai_position": 23873
+    },
+    {
+      "headword": "whistles",
+      "ornagai_position": 23874
+    },
+    {
+      "headword": "whistling",
+      "ornagai_position": 23875
+    },
+    {
+      "headword": "white ant",
+      "ornagai_position": 23877
+    },
+    {
+      "headword": "whiter",
+      "ornagai_position": 23878
+    },
+    {
+      "headword": "whites",
+      "ornagai_position": 23879
+    },
+    {
+      "headword": "whitest",
+      "ornagai_position": 23880
+    },
+    {
+      "headword": "whitlow",
+      "ornagai_position": 23881
+    },
+    {
+      "headword": "whoever",
+      "ornagai_position": 23883
+    },
+    {
+      "headword": "whole milk",
+      "ornagai_position": 23885
+    },
+    {
+      "headword": "wholes",
+      "ornagai_position": 23886
+    },
+    {
+      "headword": "whom",
+      "ornagai_position": 23887
+    },
+    {
+      "headword": "whose",
+      "ornagai_position": 23888
+    },
+    {
+      "headword": "whys",
+      "ornagai_position": 23890
+    },
+    {
+      "headword": "wicked",
+      "ornagai_position": 23891
+    },
+    {
+      "headword": "wicket",
+      "ornagai_position": 23892
+    },
+    {
+      "headword": "wickets",
+      "ornagai_position": 23893
+    },
+    {
+      "headword": "widen",
+      "ornagai_position": 23896
+    },
+    {
+      "headword": "wider",
+      "ornagai_position": 23897
+    },
+    {
+      "headword": "wides",
+      "ornagai_position": 23898
+    },
+    {
+      "headword": "widespread",
+      "ornagai_position": 23899
+    },
+    {
+      "headword": "widest",
+      "ornagai_position": 23900
+    },
+    {
+      "headword": "widow",
+      "ornagai_position": 23901
+    },
+    {
+      "headword": "widowed",
+      "ornagai_position": 23902
+    },
+    {
+      "headword": "widower",
+      "ornagai_position": 23903
+    },
+    {
+      "headword": "widowers",
+      "ornagai_position": 23904
+    },
+    {
+      "headword": "widowing",
+      "ornagai_position": 23905
+    },
+    {
+      "headword": "widows",
+      "ornagai_position": 23906
+    },
+    {
+      "headword": "width",
+      "ornagai_position": 23907
+    },
+    {
+      "headword": "widths",
+      "ornagai_position": 23908
+    },
+    {
+      "headword": "wig",
+      "ornagai_position": 23910
+    },
+    {
+      "headword": "wigwam",
+      "ornagai_position": 23911
+    },
+    {
+      "headword": "wigwams",
+      "ornagai_position": 23912
+    },
+    {
+      "headword": "wilder",
+      "ornagai_position": 23914
+    },
+    {
+      "headword": "wildest",
+      "ornagai_position": 23915
+    },
+    {
+      "headword": "wildlife",
+      "ornagai_position": 23916
+    },
+    {
+      "headword": "wildly",
+      "ornagai_position": 23917
+    },
+    {
+      "headword": "wilds",
+      "ornagai_position": 23918
+    },
+    {
+      "headword": "willing",
+      "ornagai_position": 23920
+    },
+    {
+      "headword": "wills",
+      "ornagai_position": 23921
+    },
+    {
+      "headword": "windier",
+      "ornagai_position": 23924
+    },
+    {
+      "headword": "windiest",
+      "ornagai_position": 23925
+    },
+    {
+      "headword": "winding",
+      "ornagai_position": 23926
+    },
+    {
+      "headword": "windows",
+      "ornagai_position": 23928
+    },
+    {
+      "headword": "windpipe",
+      "ornagai_position": 23929
+    },
+    {
+      "headword": "windpipes",
+      "ornagai_position": 23930
+    },
+    {
+      "headword": "winds",
+      "ornagai_position": 23931
+    },
+    {
+      "headword": "windscreen",
+      "ornagai_position": 23932
+    },
+    {
+      "headword": "windy",
+      "ornagai_position": 23933
+    },
+    {
+      "headword": "wines",
+      "ornagai_position": 23935
+    },
+    {
+      "headword": "winged",
+      "ornagai_position": 23937
+    },
+    {
+      "headword": "winged bean",
+      "ornagai_position": 23938
+    },
+    {
+      "headword": "winging",
+      "ornagai_position": 23939
+    },
+    {
+      "headword": "wings",
+      "ornagai_position": 23940
+    },
+    {
+      "headword": "winners",
+      "ornagai_position": 23942
+    },
+    {
+      "headword": "winning",
+      "ornagai_position": 23943
+    },
+    {
+      "headword": "wins",
+      "ornagai_position": 23944
+    },
+    {
+      "headword": "winter melon",
+      "ornagai_position": 23946
+    },
+    {
+      "headword": "wintered",
+      "ornagai_position": 23947
+    },
+    {
+      "headword": "wintering",
+      "ornagai_position": 23948
+    },
+    {
+      "headword": "winters",
+      "ornagai_position": 23949
+    },
+    {
+      "headword": "wired",
+      "ornagai_position": 23952
+    },
+    {
+      "headword": "wires",
+      "ornagai_position": 23953
+    },
+    {
+      "headword": "wiring",
+      "ornagai_position": 23954
+    },
+    {
+      "headword": "wisdom tooth",
+      "ornagai_position": 23955
+    },
+    {
+      "headword": "wiser",
+      "ornagai_position": 23957
+    },
+    {
+      "headword": "wisest",
+      "ornagai_position": 23958
+    },
+    {
+      "headword": "wished",
+      "ornagai_position": 23960
+    },
+    {
+      "headword": "wishes",
+      "ornagai_position": 23961
+    },
+    {
+      "headword": "wishing",
+      "ornagai_position": 23962
+    },
+    {
+      "headword": "wit",
+      "ornagai_position": 23963
+    },
+    {
+      "headword": "witch",
+      "ornagai_position": 23964
+    },
+    {
+      "headword": "witchcraft",
+      "ornagai_position": 23965
+    },
+    {
+      "headword": "with a bang",
+      "ornagai_position": 23967
+    },
+    {
+      "headword": "with one's eyes open",
+      "ornagai_position": 23968
+    },
+    {
+      "headword": "withdrawing",
+      "ornagai_position": 23970
+    },
+    {
+      "headword": "withdrawn",
+      "ornagai_position": 23971
+    },
+    {
+      "headword": "withdraws",
+      "ornagai_position": 23972
+    },
+    {
+      "headword": "withdrew",
+      "ornagai_position": 23973
+    },
+    {
+      "headword": "wither",
+      "ornagai_position": 23974
+    },
+    {
+      "headword": "withered",
+      "ornagai_position": 23975
+    },
+    {
+      "headword": "witless",
+      "ornagai_position": 23978
+    },
+    {
+      "headword": "witnessed",
+      "ornagai_position": 23980
+    },
+    {
+      "headword": "witnesses",
+      "ornagai_position": 23981
+    },
+    {
+      "headword": "witnessing",
+      "ornagai_position": 23982
+    },
+    {
+      "headword": "wits",
+      "ornagai_position": 23983
+    },
+    {
+      "headword": "witticism",
+      "ornagai_position": 23984
+    },
+    {
+      "headword": "witty",
+      "ornagai_position": 23985
+    },
+    {
+      "headword": "wolf",
+      "ornagai_position": 23986
+    },
+    {
+      "headword": "wolfed",
+      "ornagai_position": 23987
+    },
+    {
+      "headword": "wolfing",
+      "ornagai_position": 23988
+    },
+    {
+      "headword": "wolfram",
+      "ornagai_position": 23989
+    },
+    {
+      "headword": "wolfs",
+      "ornagai_position": 23990
+    },
+    {
+      "headword": "wolves",
+      "ornagai_position": 23991
+    },
+    {
+      "headword": "womb",
+      "ornagai_position": 23993
+    },
+    {
+      "headword": "wombat",
+      "ornagai_position": 23994
+    },
+    {
+      "headword": "women",
+      "ornagai_position": 23995
+    },
+    {
+      "headword": "won",
+      "ornagai_position": 23996
+    },
+    {
+      "headword": "wondered",
+      "ornagai_position": 23998
+    },
+    {
+      "headword": "wondering",
+      "ornagai_position": 24000
+    },
+    {
+      "headword": "wonders",
+      "ornagai_position": 24001
+    },
+    {
+      "headword": "woo",
+      "ornagai_position": 24002
+    },
+    {
+      "headword": "woodchuck",
+      "ornagai_position": 24004
+    },
+    {
+      "headword": "woodpecker",
+      "ornagai_position": 24006
+    },
+    {
+      "headword": "woods",
+      "ornagai_position": 24007
+    },
+    {
+      "headword": "woodwinds",
+      "ornagai_position": 24008
+    },
+    {
+      "headword": "wooer",
+      "ornagai_position": 24009
+    },
+    {
+      "headword": "wool",
+      "ornagai_position": 24010
+    },
+    {
+      "headword": "worded",
+      "ornagai_position": 24012
+    },
+    {
+      "headword": "wording",
+      "ornagai_position": 24013
+    },
+    {
+      "headword": "words",
+      "ornagai_position": 24014
+    },
+    {
+      "headword": "wore",
+      "ornagai_position": 24015
+    },
+    {
+      "headword": "work out",
+      "ornagai_position": 24017
+    },
+    {
+      "headword": "workable",
+      "ornagai_position": 24018
+    },
+    {
+      "headword": "workaholic",
+      "ornagai_position": 24019
+    },
+    {
+      "headword": "worked",
+      "ornagai_position": 24020
+    },
+    {
+      "headword": "workers",
+      "ornagai_position": 24022
+    },
+    {
+      "headword": "workforce",
+      "ornagai_position": 24023
+    },
+    {
+      "headword": "working",
+      "ornagai_position": 24024
+    },
+    {
+      "headword": "workings",
+      "ornagai_position": 24025
+    },
+    {
+      "headword": "works",
+      "ornagai_position": 24026
+    },
+    {
+      "headword": "workshop",
+      "ornagai_position": 24027
+    },
+    {
+      "headword": "workshops",
+      "ornagai_position": 24028
+    },
+    {
+      "headword": "world-wide",
+      "ornagai_position": 24030
+    },
+    {
+      "headword": "worlds",
+      "ornagai_position": 24031
+    },
+    {
+      "headword": "worldwide",
+      "ornagai_position": 24032
+    },
+    {
+      "headword": "wormwood",
+      "ornagai_position": 24033
+    },
+    {
+      "headword": "worn",
+      "ornagai_position": 24034
+    },
+    {
+      "headword": "worried",
+      "ornagai_position": 24035
+    },
+    {
+      "headword": "worries",
+      "ornagai_position": 24036
+    },
+    {
+      "headword": "worrying",
+      "ornagai_position": 24038
+    },
+    {
+      "headword": "worse",
+      "ornagai_position": 24039
+    },
+    {
+      "headword": "worship",
+      "ornagai_position": 24040
+    },
+    {
+      "headword": "worshiped",
+      "ornagai_position": 24041
+    },
+    {
+      "headword": "worshiping",
+      "ornagai_position": 24042
+    },
+    {
+      "headword": "worships",
+      "ornagai_position": 24043
+    },
+    {
+      "headword": "worst",
+      "ornagai_position": 24044
+    },
+    {
+      "headword": "worthwhile",
+      "ornagai_position": 24046
+    },
+    {
+      "headword": "wounded",
+      "ornagai_position": 24049
+    },
+    {
+      "headword": "wounding",
+      "ornagai_position": 24050
+    },
+    {
+      "headword": "wounds",
+      "ornagai_position": 24051
+    },
+    {
+      "headword": "wrapped",
+      "ornagai_position": 24053
+    },
+    {
+      "headword": "wrapping",
+      "ornagai_position": 24054
+    },
+    {
+      "headword": "wraps",
+      "ornagai_position": 24055
+    },
+    {
+      "headword": "wreck",
+      "ornagai_position": 24056
+    },
+    {
+      "headword": "wren",
+      "ornagai_position": 24057
+    },
+    {
+      "headword": "wrens",
+      "ornagai_position": 24058
+    },
+    {
+      "headword": "wrestler",
+      "ornagai_position": 24059
+    },
+    {
+      "headword": "wrestlers",
+      "ornagai_position": 24060
+    },
+    {
+      "headword": "wrist",
+      "ornagai_position": 24061
+    },
+    {
+      "headword": "wrists",
+      "ornagai_position": 24062
+    },
+    {
+      "headword": "writers",
+      "ornagai_position": 24065
+    },
+    {
+      "headword": "writes",
+      "ornagai_position": 24066
+    },
+    {
+      "headword": "writing",
+      "ornagai_position": 24067
+    },
+    {
+      "headword": "written",
+      "ornagai_position": 24068
+    },
+    {
+      "headword": "wronged",
+      "ornagai_position": 24070
+    },
+    {
+      "headword": "wronger",
+      "ornagai_position": 24071
+    },
+    {
+      "headword": "wrongest",
+      "ornagai_position": 24072
+    },
+    {
+      "headword": "wronging",
+      "ornagai_position": 24073
+    },
+    {
+      "headword": "wrongs",
+      "ornagai_position": 24074
+    },
+    {
+      "headword": "wrote",
+      "ornagai_position": 24075
+    },
+    {
+      "headword": "X",
+      "ornagai_position": 24076
+    },
+    {
+      "headword": "X-chromosome",
+      "ornagai_position": 24077
+    },
+    {
+      "headword": "X-rated",
+      "ornagai_position": 24078
+    },
+    {
+      "headword": "X-ray",
+      "ornagai_position": 24079
+    },
+    {
+      "headword": "xenophobia",
+      "ornagai_position": 24080
+    },
+    {
+      "headword": "Xerox",
+      "ornagai_position": 24081
+    },
+    {
+      "headword": "Xmas",
+      "ornagai_position": 24082
+    },
+    {
+      "headword": "xylophone",
+      "ornagai_position": 24083
+    },
+    {
+      "headword": "xylophones",
+      "ornagai_position": 24084
+    },
+    {
+      "headword": "y",
+      "ornagai_position": 24085
+    },
+    {
+      "headword": "yacare",
+      "ornagai_position": 24086
+    },
+    {
+      "headword": "yacht",
+      "ornagai_position": 24087
+    },
+    {
+      "headword": "yachting",
+      "ornagai_position": 24088
+    },
+    {
+      "headword": "yachtsman",
+      "ornagai_position": 24089
+    },
+    {
+      "headword": "yahoo",
+      "ornagai_position": 24090
+    },
+    {
+      "headword": "yak",
+      "ornagai_position": 24091
+    },
+    {
+      "headword": "yam",
+      "ornagai_position": 24092
+    },
+    {
+      "headword": "yammer",
+      "ornagai_position": 24093
+    },
+    {
+      "headword": "Yangon",
+      "ornagai_position": 24094
+    },
+    {
+      "headword": "yank",
+      "ornagai_position": 24095
+    },
+    {
+      "headword": "yankee",
+      "ornagai_position": 24096
+    },
+    {
+      "headword": "yap",
+      "ornagai_position": 24097
+    },
+    {
+      "headword": "yards",
+      "ornagai_position": 24099
+    },
+    {
+      "headword": "yarn",
+      "ornagai_position": 24100
+    },
+    {
+      "headword": "yarrow",
+      "ornagai_position": 24101
+    },
+    {
+      "headword": "yashmak",
+      "ornagai_position": 24102
+    },
+    {
+      "headword": "yataghan",
+      "ornagai_position": 24103
+    },
+    {
+      "headword": "yaw",
+      "ornagai_position": 24104
+    },
+    {
+      "headword": "yawl",
+      "ornagai_position": 24105
+    },
+    {
+      "headword": "yawn",
+      "ornagai_position": 24106
+    },
+    {
+      "headword": "yawned",
+      "ornagai_position": 24107
+    },
+    {
+      "headword": "yawning",
+      "ornagai_position": 24108
+    },
+    {
+      "headword": "yawns",
+      "ornagai_position": 24109
+    },
+    {
+      "headword": "yaws",
+      "ornagai_position": 24110
+    },
+    {
+      "headword": "yd",
+      "ornagai_position": 24111
+    },
+    {
+      "headword": "yea",
+      "ornagai_position": 24112
+    },
+    {
+      "headword": "yean",
+      "ornagai_position": 24114
+    },
+    {
+      "headword": "year-book",
+      "ornagai_position": 24116
+    },
+    {
+      "headword": "year-long",
+      "ornagai_position": 24117
+    },
+    {
+      "headword": "yearling",
+      "ornagai_position": 24118
+    },
+    {
+      "headword": "yearly",
+      "ornagai_position": 24119
+    },
+    {
+      "headword": "yearn",
+      "ornagai_position": 24120
+    },
+    {
+      "headword": "yearning",
+      "ornagai_position": 24121
+    },
+    {
+      "headword": "yearningly",
+      "ornagai_position": 24122
+    },
+    {
+      "headword": "years",
+      "ornagai_position": 24123
+    },
+    {
+      "headword": "yeast",
+      "ornagai_position": 24124
+    },
+    {
+      "headword": "yeasty",
+      "ornagai_position": 24125
+    },
+    {
+      "headword": "yegg",
+      "ornagai_position": 24126
+    },
+    {
+      "headword": "yell",
+      "ornagai_position": 24127
+    },
+    {
+      "headword": "yellow fever",
+      "ornagai_position": 24129
+    },
+    {
+      "headword": "yellow jasmine",
+      "ornagai_position": 24130
+    },
+    {
+      "headword": "yellowed",
+      "ornagai_position": 24131
+    },
+    {
+      "headword": "yellower",
+      "ornagai_position": 24132
+    },
+    {
+      "headword": "yellowest",
+      "ornagai_position": 24133
+    },
+    {
+      "headword": "yellowing",
+      "ornagai_position": 24134
+    },
+    {
+      "headword": "yellowish",
+      "ornagai_position": 24135
+    },
+    {
+      "headword": "yellows",
+      "ornagai_position": 24136
+    },
+    {
+      "headword": "yelp",
+      "ornagai_position": 24137
+    },
+    {
+      "headword": "yen",
+      "ornagai_position": 24138
+    },
+    {
+      "headword": "yeoman",
+      "ornagai_position": 24139
+    },
+    {
+      "headword": "yeomanry",
+      "ornagai_position": 24140
+    },
+    {
+      "headword": "yes-man",
+      "ornagai_position": 24142
+    },
+    {
+      "headword": "yesterdays",
+      "ornagai_position": 24144
+    },
+    {
+      "headword": "yeti",
+      "ornagai_position": 24146
+    },
+    {
+      "headword": "yew",
+      "ornagai_position": 24147
+    },
+    {
+      "headword": "Yiddish",
+      "ornagai_position": 24148
+    },
+    {
+      "headword": "yield up the ghost",
+      "ornagai_position": 24150
+    },
+    {
+      "headword": "yielded",
+      "ornagai_position": 24151
+    },
+    {
+      "headword": "yielder",
+      "ornagai_position": 24152
+    },
+    {
+      "headword": "yielding",
+      "ornagai_position": 24153
+    },
+    {
+      "headword": "yields",
+      "ornagai_position": 24154
+    },
+    {
+      "headword": "yippee",
+      "ornagai_position": 24155
+    },
+    {
+      "headword": "YMCA",
+      "ornagai_position": 24156
+    },
+    {
+      "headword": "yo-yo",
+      "ornagai_position": 24157
+    },
+    {
+      "headword": "yob",
+      "ornagai_position": 24158
+    },
+    {
+      "headword": "yobbo",
+      "ornagai_position": 24159
+    },
+    {
+      "headword": "yodel",
+      "ornagai_position": 24160
+    },
+    {
+      "headword": "yoga",
+      "ornagai_position": 24161
+    },
+    {
+      "headword": "yogi",
+      "ornagai_position": 24162
+    },
+    {
+      "headword": "yogurt",
+      "ornagai_position": 24163
+    },
+    {
+      "headword": "yoke",
+      "ornagai_position": 24164
+    },
+    {
+      "headword": "yokel",
+      "ornagai_position": 24165
+    },
+    {
+      "headword": "yolk",
+      "ornagai_position": 24166
+    },
+    {
+      "headword": "yon",
+      "ornagai_position": 24167
+    },
+    {
+      "headword": "yonder",
+      "ornagai_position": 24168
+    },
+    {
+      "headword": "yore",
+      "ornagai_position": 24169
+    },
+    {
+      "headword": "younger",
+      "ornagai_position": 24172
+    },
+    {
+      "headword": "younger brother",
+      "ornagai_position": 24173
+    },
+    {
+      "headword": "younger sister",
+      "ornagai_position": 24174
+    },
+    {
+      "headword": "youngest",
+      "ornagai_position": 24175
+    },
+    {
+      "headword": "youngish",
+      "ornagai_position": 24176
+    },
+    {
+      "headword": "youngster",
+      "ornagai_position": 24177
+    },
+    {
+      "headword": "your",
+      "ornagai_position": 24178
+    },
+    {
+      "headword": "yours",
+      "ornagai_position": 24179
+    },
+    {
+      "headword": "youthful",
+      "ornagai_position": 24182
+    },
+    {
+      "headword": "youths",
+      "ornagai_position": 24183
+    },
+    {
+      "headword": "yowl",
+      "ornagai_position": 24184
+    },
+    {
+      "headword": "yr",
+      "ornagai_position": 24185
+    },
+    {
+      "headword": "yrs",
+      "ornagai_position": 24186
+    },
+    {
+      "headword": "yuan",
+      "ornagai_position": 24187
+    },
+    {
+      "headword": "yule",
+      "ornagai_position": 24188
+    },
+    {
+      "headword": "YWCA",
+      "ornagai_position": 24189
+    },
+    {
+      "headword": "z",
+      "ornagai_position": 24190
+    },
+    {
+      "headword": "zabra",
+      "ornagai_position": 24191
+    },
+    {
+      "headword": "zambo",
+      "ornagai_position": 24192
+    },
+    {
+      "headword": "zamindar",
+      "ornagai_position": 24193
+    },
+    {
+      "headword": "zamouse",
+      "ornagai_position": 24194
+    },
+    {
+      "headword": "zampogna",
+      "ornagai_position": 24195
+    },
+    {
+      "headword": "zanella",
+      "ornagai_position": 24196
+    },
+    {
+      "headword": "zany",
+      "ornagai_position": 24197
+    },
+    {
+      "headword": "zareba",
+      "ornagai_position": 24198
+    },
+    {
+      "headword": "zarf",
+      "ornagai_position": 24199
+    },
+    {
+      "headword": "zeal",
+      "ornagai_position": 24200
+    },
+    {
+      "headword": "zealot",
+      "ornagai_position": 24201
+    },
+    {
+      "headword": "zealous",
+      "ornagai_position": 24202
+    },
+    {
+      "headword": "zealously",
+      "ornagai_position": 24203
+    },
+    {
+      "headword": "zebec",
+      "ornagai_position": 24204
+    },
+    {
+      "headword": "zebra",
+      "ornagai_position": 24205
+    },
+    {
+      "headword": "zebu",
+      "ornagai_position": 24206
+    },
+    {
+      "headword": "zel",
+      "ornagai_position": 24207
+    },
+    {
+      "headword": "Zen",
+      "ornagai_position": 24208
+    },
+    {
+      "headword": "zenana",
+      "ornagai_position": 24209
+    },
+    {
+      "headword": "zenith",
+      "ornagai_position": 24210
+    },
+    {
+      "headword": "zephyr",
+      "ornagai_position": 24211
+    },
+    {
+      "headword": "zeppelin",
+      "ornagai_position": 24212
+    },
+    {
+      "headword": "zero",
+      "ornagai_position": 24213
+    },
+    {
+      "headword": "zero hour",
+      "ornagai_position": 24214
+    },
+    {
+      "headword": "zest",
+      "ornagai_position": 24215
+    },
+    {
+      "headword": "zeta",
+      "ornagai_position": 24216
+    },
+    {
+      "headword": "zigzag",
+      "ornagai_position": 24217
+    },
+    {
+      "headword": "zillion",
+      "ornagai_position": 24218
+    },
+    {
+      "headword": "zinc",
+      "ornagai_position": 24219
+    },
+    {
+      "headword": "zinciferous",
+      "ornagai_position": 24220
+    },
+    {
+      "headword": "zincode",
+      "ornagai_position": 24221
+    },
+    {
+      "headword": "zincograph",
+      "ornagai_position": 24222
+    },
+    {
+      "headword": "zincography",
+      "ornagai_position": 24223
+    },
+    {
+      "headword": "zincoid",
+      "ornagai_position": 24224
+    },
+    {
+      "headword": "zing",
+      "ornagai_position": 24225
+    },
+    {
+      "headword": "zinnia",
+      "ornagai_position": 24226
+    },
+    {
+      "headword": "Zion",
+      "ornagai_position": 24227
+    },
+    {
+      "headword": "Zionism",
+      "ornagai_position": 24228
+    },
+    {
+      "headword": "Zionist",
+      "ornagai_position": 24229
+    },
+    {
+      "headword": "zip",
+      "ornagai_position": 24230
+    },
+    {
+      "headword": "zip code",
+      "ornagai_position": 24231
+    },
+    {
+      "headword": "zipper",
+      "ornagai_position": 24232
+    },
+    {
+      "headword": "zippy",
+      "ornagai_position": 24233
+    },
+    {
+      "headword": "zircon",
+      "ornagai_position": 24234
+    },
+    {
+      "headword": "zither",
+      "ornagai_position": 24235
+    },
+    {
+      "headword": "zodiac",
+      "ornagai_position": 24236
+    },
+    {
+      "headword": "zodiacal",
+      "ornagai_position": 24237
+    },
+    {
+      "headword": "zoetrope",
+      "ornagai_position": 24238
+    },
+    {
+      "headword": "zombie",
+      "ornagai_position": 24239
+    },
+    {
+      "headword": "zonal",
+      "ornagai_position": 24240
+    },
+    {
+      "headword": "zoned",
+      "ornagai_position": 24242
+    },
+    {
+      "headword": "zones",
+      "ornagai_position": 24243
+    },
+    {
+      "headword": "zoning",
+      "ornagai_position": 24244
+    },
+    {
+      "headword": "zonked",
+      "ornagai_position": 24245
+    },
+    {
+      "headword": "zonulet",
+      "ornagai_position": 24246
+    },
+    {
+      "headword": "zoo",
+      "ornagai_position": 24247
+    },
+    {
+      "headword": "zoogeography",
+      "ornagai_position": 24248
+    },
+    {
+      "headword": "zoography",
+      "ornagai_position": 24249
+    },
+    {
+      "headword": "zoolatry",
+      "ornagai_position": 24250
+    },
+    {
+      "headword": "zoological",
+      "ornagai_position": 24251
+    },
+    {
+      "headword": "zoologist",
+      "ornagai_position": 24252
+    },
+    {
+      "headword": "zoology",
+      "ornagai_position": 24253
+    },
+    {
+      "headword": "zoom",
+      "ornagai_position": 24254
+    },
+    {
+      "headword": "zoom lens",
+      "ornagai_position": 24255
+    },
+    {
+      "headword": "Zoomed",
+      "ornagai_position": 24256
+    },
+    {
+      "headword": "Zooming",
+      "ornagai_position": 24257
+    },
+    {
+      "headword": "zoomorphism",
+      "ornagai_position": 24258
+    },
+    {
+      "headword": "Zooms",
+      "ornagai_position": 24259
+    },
+    {
+      "headword": "zoophilist",
+      "ornagai_position": 24260
+    },
+    {
+      "headword": "zoophobia",
+      "ornagai_position": 24261
+    },
+    {
+      "headword": "zootomy",
+      "ornagai_position": 24262
+    },
+    {
+      "headword": "zouave",
+      "ornagai_position": 24263
+    },
+    {
+      "headword": "zounds",
+      "ornagai_position": 24264
+    },
+    {
+      "headword": "zucchini",
+      "ornagai_position": 24265
+    },
+    {
+      "headword": "Zulu",
+      "ornagai_position": 24266
+    },
+    {
+      "headword": "zwieback",
+      "ornagai_position": 24267
+    },
+    {
+      "headword": "zygodactyl",
+      "ornagai_position": 24268
+    },
+    {
+      "headword": "zygoma",
+      "ornagai_position": 24269
+    },
+    {
+      "headword": "zymogen",
+      "ornagai_position": 24270
+    },
+    {
+      "headword": "zymology",
+      "ornagai_position": 24271
+    },
+    {
+      "headword": "zymometer",
+      "ornagai_position": 24272
+    },
+    {
+      "headword": "à la carte",
+      "ornagai_position": 24273
+    },
+    {
+      "headword": "à la mode",
+      "ornagai_position": 24274
+    },
+    {
+      "headword": "éclat",
+      "ornagai_position": 24275
+    }
+  ]
+}

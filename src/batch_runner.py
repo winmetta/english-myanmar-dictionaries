@@ -11,8 +11,11 @@ from pathlib import Path
 from src.generate_senses import run as generate
 from src.import_single import import_batch
 from src.prepare_batch import build as prepare
-from src.progress import archived, generation_lock, identity, local_requests, pending_batches
+from src.progress import archived, excluded_headwords, generation_lock, identity, local_requests, pending_batches
 from src.headword_sources import resolve
+
+
+TIER2_SOURCE = 'Ornagai V2 headwords with an exact Wiktionary match, alphabetical order'
 
 
 def word_key(word):
@@ -32,6 +35,23 @@ def source_words(data):
     return records, wiki
 
 
+def ornagai_words(data):
+    """Tier 2 pool: Ornagai headwords with an exact Wiktionary match, alphabetical."""
+    raw = (data/'candidates'/'ornagai-v2.jsonl').read_bytes()
+    lines = raw.splitlines()
+    metadata = json.loads(lines[0])['metadata']
+    found = {}
+    for line in lines[1:]:
+        item = json.loads(line)
+        if item['wiktionary_exact']:
+            found.setdefault(word_key(item['headword']), item['headword'])
+    words = sorted(found.values(), key=lambda word: (word.casefold(), word))
+    _, wiki_meta, wiki, _ = resolve(data, set(words))
+    if set(words) != wiki:
+        raise ValueError('Ornagai headword lacks an exact Wiktionary match')
+    return [{'headword': word, 'ornagai_position': number} for number, word in enumerate(words, 1)], hashlib.sha256(raw).hexdigest()
+
+
 def selected_words(data):
     words = set()
     for path in sorted((data/'selections').glob('*.json')):
@@ -46,13 +66,18 @@ def progress(data, roots):
     pending = {key[0] for key in pending_batches(data)} - generated
     requested = {key[0] for key in local_requests(roots)} - generated
     reserved = selected_words(data) - generated - pending - requested
-    unavailable = generated | pending | requested | reserved
+    unavailable = generated | pending | requested | reserved | excluded_headwords(data)
     eligible = [r for r in records if r['headword'] in wiki and word_key(r['headword']) not in unavailable]
+    ornagai, _ = ornagai_words(data)
+    eligible_ornagai = [r for r in ornagai if word_key(r['headword']) not in unavailable]
     return {'total':len(records), 'generated_headwords':len({word_key(r['headword']) for r in records} & generated),
             'selected_headwords':len({word_key(r['headword']) for r in records} & (pending | reserved)),
             'local_request_headwords':len({word_key(r['headword']) for r in records} & requested),
             'not_in_wiktionary':sum(r['headword'] not in wiki for r in records),
-            'eligible_headwords':len(eligible), 'eligible':eligible}
+            'generated_all_tiers':len(generated),
+            'eligible_by_tier':{'ngsl':len(eligible), 'ornagai':len(eligible_ornagai)},
+            'eligible_headwords':len(eligible)+len(eligible_ornagai),
+            'eligible':eligible, 'eligible_ornagai':eligible_ornagai}
 
 
 def valid_id(batch_id):
@@ -79,11 +104,16 @@ def select(data, roots, batch_id, count):
         if (data/'batches'/f'{batch_id}.json').exists():
             raise FileExistsError('Batch ID already exists')
         state = progress(data, roots)
-        if len(state['eligible']) < count:
-            raise ValueError(f"Only {len(state['eligible'])} eligible headwords remain")
         ngsl_hash = hashlib.sha256((data/'candidates'/'ngsl-1.2.jsonl').read_bytes()).hexdigest()
-        result = {'batch_id':batch_id, 'source':'NGSL 1.2 SFI rank', 'ngsl_sha256':ngsl_hash,
-                  'headwords':state['eligible'][:count]}
+        # A batch draws from one tier only: NGSL first, Ornagai once NGSL has nothing left.
+        if state['eligible']:
+            pool, extra = state['eligible'], {'source':'NGSL 1.2 SFI rank'}
+        else:
+            pool, ornagai_hash = state['eligible_ornagai'], ornagai_words(data)[1]
+            extra = {'source':TIER2_SOURCE, 'tier':'ornagai', 'ornagai_sha256':ornagai_hash}
+        if len(pool) < count:
+            raise ValueError(f"Only {len(pool)} eligible headwords remain in the current tier")
+        result = {'batch_id':batch_id, **extra, 'ngsl_sha256':ngsl_hash, 'headwords':pool[:count]}
         with path.open('x', encoding='utf-8') as stream:
             json.dump(result, stream, ensure_ascii=False, indent=2)
             stream.write('\n')
@@ -95,9 +125,19 @@ def validate_selection(data, batch_id):
     selection = json.loads(selection_path.read_text(encoding='utf-8'))
     if selection['batch_id'] != batch_id:
         raise ValueError('Selection batch ID mismatch')
+    current_hash = hashlib.sha256((data/'candidates'/'ngsl-1.2.jsonl').read_bytes()).hexdigest()
+    if selection.get('tier') == 'ornagai':
+        pool, ornagai_hash = ornagai_words(data)
+        positions = {(r['headword'], r['ornagai_position']) for r in pool}
+        numbers = [r.get('ornagai_position') for r in selection['headwords']]
+        if (selection['source'] != TIER2_SOURCE or selection['ngsl_sha256'] != current_hash
+                or selection['ornagai_sha256'] != ornagai_hash or not selection['headwords']
+                or any((r['headword'], r['ornagai_position']) not in positions for r in selection['headwords'])
+                or numbers != sorted(set(numbers))):
+            raise ValueError('Selection does not match the source snapshots')
+        return selection
     current, wiki = source_words(data)
     ranks = {(r['headword'], r['rank']) for r in current}
-    current_hash = hashlib.sha256((data/'candidates'/'ngsl-1.2.jsonl').read_bytes()).hexdigest()
     if selection['ngsl_sha256'] != current_hash or not selection['headwords'] or any((r['headword'], r['rank']) not in ranks or r['headword'] not in wiki for r in selection['headwords']):
         raise ValueError('Selection does not match the source snapshots')
     selection_ranks = [r['rank'] for r in selection['headwords']]
@@ -109,7 +149,9 @@ def validate_selection(data, batch_id):
 def batch_content(selection, batch_id, senses_path):
     if senses_path is None:
         return {'batch_id': batch_id, 'selection': selection['source'], 'ngsl_sha256': selection['ngsl_sha256'],
-                'headwords': selection['headwords'], 'english_variety': 'en-US', 'max_senses': 3}
+                'headwords': selection['headwords'], 'english_variety': 'en-US', 'max_senses': 3,
+                'request_mode': 'headword_array_v1',
+                **({'tier': 'ornagai', 'ornagai_sha256': selection['ornagai_sha256']} if selection.get('tier') == 'ornagai' else {})}
     senses = json.loads(Path(senses_path).read_text(encoding='utf-8'))
     if not isinstance(senses, list) or [s.get('headword') for s in senses] != [s['headword'] for s in selection['headwords']]:
         raise ValueError('Senses must cover the selected headwords exactly and in order')
@@ -138,8 +180,12 @@ def make_batch(data, roots, batch_id, senses_path=None):
 
 def run_multisense(data, roots, batch_path, model, run_dir):
     batch_id = batch_path.stem
-    from src.multisense_run import run
     from src.headword_registry import build
+    batch = json.loads(batch_path.read_text(encoding='utf-8'))
+    if batch.get('request_mode') == 'headword_array_v1':
+        from src.multiword_run import run
+    else:
+        from src.multisense_run import run
     archive = data/'entries'/f'{batch_id}.jsonl'
     registry = run_dir/'registry.db'
     if archive.exists() or registry.exists():
@@ -192,7 +238,7 @@ def main():
     args = parser.parse_args()
     roots = [Path('dist'), *(args.run_root or [])]
     if args.command == 'status':
-        state = progress(args.data, roots); state.pop('eligible')
+        state = progress(args.data, roots); state.pop('eligible'); state.pop('eligible_ornagai')
         print(json.dumps(state, indent=2))
     elif args.command == 'select':
         print(select(args.data, roots, args.batch, args.count).stem)

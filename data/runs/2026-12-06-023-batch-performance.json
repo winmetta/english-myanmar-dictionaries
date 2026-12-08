@@ -1,0 +1,21 @@
+{
+  "batch_id": "2026-12-06-023",
+  "requested_model": "gemini-4-hydrogen-low",
+  "headwords": 1000,
+  "excluded_headwords": 0,
+  "senses": 1072,
+  "wall_seconds": 510.417,
+  "started_utc": "2026-12-07T10:49:36.118782+00:00",
+  "agy_duration_seconds": 507.459391,
+  "agy_num_turns": 1,
+  "usage": {
+    "input_tokens": 20467,
+    "output_tokens": 134936,
+    "thinking_tokens": 260,
+    "cache_read_tokens": 0,
+    "total_tokens": 155403
+  },
+  "request_characters": 12670,
+  "response_characters": 376063,
+  "envelope_bytes": 543530
+}

@@ -1,0 +1,4012 @@
+{
+  "batch_id": "2026-12-06-017",
+  "selection": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "in advance",
+      "ornagai_position": 12243
+    },
+    {
+      "headword": "in all",
+      "ornagai_position": 12244
+    },
+    {
+      "headword": "in camera",
+      "ornagai_position": 12245
+    },
+    {
+      "headword": "in chorus",
+      "ornagai_position": 12246
+    },
+    {
+      "headword": "in cold blood",
+      "ornagai_position": 12247
+    },
+    {
+      "headword": "in concert",
+      "ornagai_position": 12248
+    },
+    {
+      "headword": "in depth",
+      "ornagai_position": 12249
+    },
+    {
+      "headword": "in general",
+      "ornagai_position": 12250
+    },
+    {
+      "headword": "in harness",
+      "ornagai_position": 12251
+    },
+    {
+      "headword": "in high dudgeon",
+      "ornagai_position": 12252
+    },
+    {
+      "headword": "in hock",
+      "ornagai_position": 12253
+    },
+    {
+      "headword": "in hot pursuit",
+      "ornagai_position": 12254
+    },
+    {
+      "headword": "in isolation",
+      "ornagai_position": 12255
+    },
+    {
+      "headword": "in itself",
+      "ornagai_position": 12256
+    },
+    {
+      "headword": "in miniature",
+      "ornagai_position": 12257
+    },
+    {
+      "headword": "in pairs",
+      "ornagai_position": 12258
+    },
+    {
+      "headword": "in parallel",
+      "ornagai_position": 12259
+    },
+    {
+      "headword": "in passing",
+      "ornagai_position": 12260
+    },
+    {
+      "headword": "in person",
+      "ornagai_position": 12261
+    },
+    {
+      "headword": "in principle",
+      "ornagai_position": 12262
+    },
+    {
+      "headword": "in progress",
+      "ornagai_position": 12263
+    },
+    {
+      "headword": "in the abstract",
+      "ornagai_position": 12264
+    },
+    {
+      "headword": "in the air",
+      "ornagai_position": 12265
+    },
+    {
+      "headword": "in the altogether",
+      "ornagai_position": 12266
+    },
+    {
+      "headword": "in the bag",
+      "ornagai_position": 12267
+    },
+    {
+      "headword": "in the bargain",
+      "ornagai_position": 12268
+    },
+    {
+      "headword": "in the end",
+      "ornagai_position": 12269
+    },
+    {
+      "headword": "in the extreme",
+      "ornagai_position": 12270
+    },
+    {
+      "headword": "in the heat of the moment",
+      "ornagai_position": 12271
+    },
+    {
+      "headword": "in the line of duty",
+      "ornagai_position": 12272
+    },
+    {
+      "headword": "in the neighbourhood of",
+      "ornagai_position": 12273
+    },
+    {
+      "headword": "in the pink",
+      "ornagai_position": 12274
+    },
+    {
+      "headword": "in the pipeline",
+      "ornagai_position": 12275
+    },
+    {
+      "headword": "in the way",
+      "ornagai_position": 12276
+    },
+    {
+      "headword": "in total",
+      "ornagai_position": 12277
+    },
+    {
+      "headword": "in vain",
+      "ornagai_position": 12278
+    },
+    {
+      "headword": "in-group",
+      "ornagai_position": 12279
+    },
+    {
+      "headword": "in-house",
+      "ornagai_position": 12280
+    },
+    {
+      "headword": "in-joke",
+      "ornagai_position": 12281
+    },
+    {
+      "headword": "inabilities",
+      "ornagai_position": 12282
+    },
+    {
+      "headword": "inability",
+      "ornagai_position": 12283
+    },
+    {
+      "headword": "inbuilt",
+      "ornagai_position": 12284
+    },
+    {
+      "headword": "Inc",
+      "ornagai_position": 12285
+    },
+    {
+      "headword": "incalculable",
+      "ornagai_position": 12286
+    },
+    {
+      "headword": "incandescence",
+      "ornagai_position": 12287
+    },
+    {
+      "headword": "incandescent",
+      "ornagai_position": 12288
+    },
+    {
+      "headword": "incantation",
+      "ornagai_position": 12289
+    },
+    {
+      "headword": "incapable",
+      "ornagai_position": 12290
+    },
+    {
+      "headword": "incapacitate",
+      "ornagai_position": 12291
+    },
+    {
+      "headword": "incapacity",
+      "ornagai_position": 12292
+    },
+    {
+      "headword": "incarcerate",
+      "ornagai_position": 12293
+    },
+    {
+      "headword": "incarceration",
+      "ornagai_position": 12294
+    },
+    {
+      "headword": "incarnate",
+      "ornagai_position": 12295
+    },
+    {
+      "headword": "incarnation",
+      "ornagai_position": 12296
+    },
+    {
+      "headword": "incautious",
+      "ornagai_position": 12297
+    },
+    {
+      "headword": "incautiously",
+      "ornagai_position": 12298
+    },
+    {
+      "headword": "incendiary",
+      "ornagai_position": 12299
+    },
+    {
+      "headword": "incense",
+      "ornagai_position": 12300
+    },
+    {
+      "headword": "incentives",
+      "ornagai_position": 12302
+    },
+    {
+      "headword": "inception",
+      "ornagai_position": 12303
+    },
+    {
+      "headword": "incessant",
+      "ornagai_position": 12304
+    },
+    {
+      "headword": "incessantly",
+      "ornagai_position": 12305
+    },
+    {
+      "headword": "incest",
+      "ornagai_position": 12306
+    },
+    {
+      "headword": "incestuous",
+      "ornagai_position": 12307
+    },
+    {
+      "headword": "incestuously",
+      "ornagai_position": 12308
+    },
+    {
+      "headword": "inch by inch",
+      "ornagai_position": 12310
+    },
+    {
+      "headword": "inch forward",
+      "ornagai_position": 12311
+    },
+    {
+      "headword": "inches",
+      "ornagai_position": 12312
+    },
+    {
+      "headword": "inchoate",
+      "ornagai_position": 12313
+    },
+    {
+      "headword": "incidence",
+      "ornagai_position": 12314
+    },
+    {
+      "headword": "incidences",
+      "ornagai_position": 12315
+    },
+    {
+      "headword": "incidental",
+      "ornagai_position": 12317
+    },
+    {
+      "headword": "incidentally",
+      "ornagai_position": 12318
+    },
+    {
+      "headword": "incidents",
+      "ornagai_position": 12319
+    },
+    {
+      "headword": "incinerate",
+      "ornagai_position": 12320
+    },
+    {
+      "headword": "incineration",
+      "ornagai_position": 12321
+    },
+    {
+      "headword": "incinerator",
+      "ornagai_position": 12322
+    },
+    {
+      "headword": "incinerators",
+      "ornagai_position": 12323
+    },
+    {
+      "headword": "incipient",
+      "ornagai_position": 12324
+    },
+    {
+      "headword": "incise",
+      "ornagai_position": 12325
+    },
+    {
+      "headword": "incision",
+      "ornagai_position": 12326
+    },
+    {
+      "headword": "incisive",
+      "ornagai_position": 12327
+    },
+    {
+      "headword": "incisively",
+      "ornagai_position": 12328
+    },
+    {
+      "headword": "incisiveness",
+      "ornagai_position": 12329
+    },
+    {
+      "headword": "incisor",
+      "ornagai_position": 12330
+    },
+    {
+      "headword": "incisors",
+      "ornagai_position": 12331
+    },
+    {
+      "headword": "incite",
+      "ornagai_position": 12332
+    },
+    {
+      "headword": "incitement",
+      "ornagai_position": 12333
+    },
+    {
+      "headword": "incivility",
+      "ornagai_position": 12334
+    },
+    {
+      "headword": "incl",
+      "ornagai_position": 12335
+    },
+    {
+      "headword": "inclemency",
+      "ornagai_position": 12336
+    },
+    {
+      "headword": "inclement",
+      "ornagai_position": 12337
+    },
+    {
+      "headword": "inclination",
+      "ornagai_position": 12338
+    },
+    {
+      "headword": "incline",
+      "ornagai_position": 12339
+    },
+    {
+      "headword": "inclined",
+      "ornagai_position": 12340
+    },
+    {
+      "headword": "inclose",
+      "ornagai_position": 12341
+    },
+    {
+      "headword": "inclosure",
+      "ornagai_position": 12342
+    },
+    {
+      "headword": "included",
+      "ornagai_position": 12344
+    },
+    {
+      "headword": "includes",
+      "ornagai_position": 12345
+    },
+    {
+      "headword": "including",
+      "ornagai_position": 12346
+    },
+    {
+      "headword": "inclusion",
+      "ornagai_position": 12347
+    },
+    {
+      "headword": "inclusively",
+      "ornagai_position": 12348
+    },
+    {
+      "headword": "incognito",
+      "ornagai_position": 12349
+    },
+    {
+      "headword": "incoherent",
+      "ornagai_position": 12350
+    },
+    {
+      "headword": "income support",
+      "ornagai_position": 12352
+    },
+    {
+      "headword": "income tax",
+      "ornagai_position": 12353
+    },
+    {
+      "headword": "incomes",
+      "ornagai_position": 12354
+    },
+    {
+      "headword": "incoming",
+      "ornagai_position": 12355
+    },
+    {
+      "headword": "incommensurable",
+      "ornagai_position": 12356
+    },
+    {
+      "headword": "incommensurate",
+      "ornagai_position": 12357
+    },
+    {
+      "headword": "incommode",
+      "ornagai_position": 12358
+    },
+    {
+      "headword": "incommunicado",
+      "ornagai_position": 12359
+    },
+    {
+      "headword": "incomparability",
+      "ornagai_position": 12360
+    },
+    {
+      "headword": "incomparable",
+      "ornagai_position": 12361
+    },
+    {
+      "headword": "incomparably",
+      "ornagai_position": 12362
+    },
+    {
+      "headword": "incompatibility",
+      "ornagai_position": 12363
+    },
+    {
+      "headword": "incompatible",
+      "ornagai_position": 12364
+    },
+    {
+      "headword": "incompetence",
+      "ornagai_position": 12365
+    },
+    {
+      "headword": "incompetent",
+      "ornagai_position": 12366
+    },
+    {
+      "headword": "incompetently",
+      "ornagai_position": 12367
+    },
+    {
+      "headword": "incomplete",
+      "ornagai_position": 12368
+    },
+    {
+      "headword": "incomprehensibility",
+      "ornagai_position": 12369
+    },
+    {
+      "headword": "incomprehensible",
+      "ornagai_position": 12370
+    },
+    {
+      "headword": "incomprehensibly",
+      "ornagai_position": 12371
+    },
+    {
+      "headword": "incomprehension",
+      "ornagai_position": 12372
+    },
+    {
+      "headword": "inconceivable",
+      "ornagai_position": 12373
+    },
+    {
+      "headword": "inconceivably",
+      "ornagai_position": 12374
+    },
+    {
+      "headword": "inconclusive",
+      "ornagai_position": 12375
+    },
+    {
+      "headword": "inconclusively",
+      "ornagai_position": 12376
+    },
+    {
+      "headword": "incongruity",
+      "ornagai_position": 12377
+    },
+    {
+      "headword": "incongruous",
+      "ornagai_position": 12378
+    },
+    {
+      "headword": "incongruously",
+      "ornagai_position": 12379
+    },
+    {
+      "headword": "inconsequential",
+      "ornagai_position": 12380
+    },
+    {
+      "headword": "inconsequentially",
+      "ornagai_position": 12381
+    },
+    {
+      "headword": "inconvenience",
+      "ornagai_position": 12382
+    },
+    {
+      "headword": "inconvenient",
+      "ornagai_position": 12383
+    },
+    {
+      "headword": "incorporated",
+      "ornagai_position": 12385
+    },
+    {
+      "headword": "incorporates",
+      "ornagai_position": 12386
+    },
+    {
+      "headword": "incorporating",
+      "ornagai_position": 12387
+    },
+    {
+      "headword": "increased",
+      "ornagai_position": 12389
+    },
+    {
+      "headword": "increases",
+      "ornagai_position": 12390
+    },
+    {
+      "headword": "increasing",
+      "ornagai_position": 12391
+    },
+    {
+      "headword": "incur",
+      "ornagai_position": 12393
+    },
+    {
+      "headword": "incurred",
+      "ornagai_position": 12394
+    },
+    {
+      "headword": "incurring",
+      "ornagai_position": 12395
+    },
+    {
+      "headword": "incurs",
+      "ornagai_position": 12396
+    },
+    {
+      "headword": "indemnity",
+      "ornagai_position": 12398
+    },
+    {
+      "headword": "indenture",
+      "ornagai_position": 12399
+    },
+    {
+      "headword": "indentures",
+      "ornagai_position": 12400
+    },
+    {
+      "headword": "independently",
+      "ornagai_position": 12403
+    },
+    {
+      "headword": "indexed",
+      "ornagai_position": 12405
+    },
+    {
+      "headword": "indexes",
+      "ornagai_position": 12406
+    },
+    {
+      "headword": "indexing",
+      "ornagai_position": 12407
+    },
+    {
+      "headword": "indicated",
+      "ornagai_position": 12409
+    },
+    {
+      "headword": "indicates",
+      "ornagai_position": 12410
+    },
+    {
+      "headword": "indicating",
+      "ornagai_position": 12411
+    },
+    {
+      "headword": "indications",
+      "ornagai_position": 12413
+    },
+    {
+      "headword": "indictment",
+      "ornagai_position": 12414
+    },
+    {
+      "headword": "indictments",
+      "ornagai_position": 12415
+    },
+    {
+      "headword": "indigestion",
+      "ornagai_position": 12416
+    },
+    {
+      "headword": "indignant",
+      "ornagai_position": 12417
+    },
+    {
+      "headword": "indignantly",
+      "ornagai_position": 12418
+    },
+    {
+      "headword": "indignation",
+      "ornagai_position": 12419
+    },
+    {
+      "headword": "indignity",
+      "ornagai_position": 12420
+    },
+    {
+      "headword": "indigo",
+      "ornagai_position": 12421
+    },
+    {
+      "headword": "indirect",
+      "ornagai_position": 12422
+    },
+    {
+      "headword": "indirect object",
+      "ornagai_position": 12423
+    },
+    {
+      "headword": "indirect question",
+      "ornagai_position": 12424
+    },
+    {
+      "headword": "indirect speech",
+      "ornagai_position": 12425
+    },
+    {
+      "headword": "indirect tax",
+      "ornagai_position": 12426
+    },
+    {
+      "headword": "indirectly",
+      "ornagai_position": 12427
+    },
+    {
+      "headword": "indiscernible",
+      "ornagai_position": 12428
+    },
+    {
+      "headword": "indiscipline",
+      "ornagai_position": 12429
+    },
+    {
+      "headword": "indiscreet",
+      "ornagai_position": 12430
+    },
+    {
+      "headword": "indiscreetly",
+      "ornagai_position": 12431
+    },
+    {
+      "headword": "indiscretion",
+      "ornagai_position": 12432
+    },
+    {
+      "headword": "indiscriminate",
+      "ornagai_position": 12433
+    },
+    {
+      "headword": "indiscriminately",
+      "ornagai_position": 12434
+    },
+    {
+      "headword": "indispensable",
+      "ornagai_position": 12435
+    },
+    {
+      "headword": "indisposed",
+      "ornagai_position": 12436
+    },
+    {
+      "headword": "indisposition",
+      "ornagai_position": 12437
+    },
+    {
+      "headword": "indisputable",
+      "ornagai_position": 12438
+    },
+    {
+      "headword": "indisputably",
+      "ornagai_position": 12439
+    },
+    {
+      "headword": "indissoluble",
+      "ornagai_position": 12440
+    },
+    {
+      "headword": "indissolubly",
+      "ornagai_position": 12441
+    },
+    {
+      "headword": "indistinct",
+      "ornagai_position": 12442
+    },
+    {
+      "headword": "indistinctly",
+      "ornagai_position": 12443
+    },
+    {
+      "headword": "indistinguishable",
+      "ornagai_position": 12444
+    },
+    {
+      "headword": "individualised",
+      "ornagai_position": 12446
+    },
+    {
+      "headword": "individualism",
+      "ornagai_position": 12447
+    },
+    {
+      "headword": "individualist",
+      "ornagai_position": 12448
+    },
+    {
+      "headword": "individualistic",
+      "ornagai_position": 12449
+    },
+    {
+      "headword": "individuality",
+      "ornagai_position": 12450
+    },
+    {
+      "headword": "individualized",
+      "ornagai_position": 12451
+    },
+    {
+      "headword": "individually",
+      "ornagai_position": 12452
+    },
+    {
+      "headword": "indivisibility",
+      "ornagai_position": 12453
+    },
+    {
+      "headword": "indivisible",
+      "ornagai_position": 12454
+    },
+    {
+      "headword": "indivisibly",
+      "ornagai_position": 12455
+    },
+    {
+      "headword": "Indo",
+      "ornagai_position": 12456
+    },
+    {
+      "headword": "indoctrinate",
+      "ornagai_position": 12457
+    },
+    {
+      "headword": "indoctrination",
+      "ornagai_position": 12458
+    },
+    {
+      "headword": "indolence",
+      "ornagai_position": 12459
+    },
+    {
+      "headword": "indolent",
+      "ornagai_position": 12460
+    },
+    {
+      "headword": "indomitable",
+      "ornagai_position": 12461
+    },
+    {
+      "headword": "indomitably",
+      "ornagai_position": 12462
+    },
+    {
+      "headword": "indoor",
+      "ornagai_position": 12463
+    },
+    {
+      "headword": "indoors",
+      "ornagai_position": 12464
+    },
+    {
+      "headword": "indrawn",
+      "ornagai_position": 12465
+    },
+    {
+      "headword": "indubitably",
+      "ornagai_position": 12466
+    },
+    {
+      "headword": "induce",
+      "ornagai_position": 12467
+    },
+    {
+      "headword": "induced",
+      "ornagai_position": 12468
+    },
+    {
+      "headword": "inducement",
+      "ornagai_position": 12469
+    },
+    {
+      "headword": "induces",
+      "ornagai_position": 12470
+    },
+    {
+      "headword": "inducing",
+      "ornagai_position": 12471
+    },
+    {
+      "headword": "induct",
+      "ornagai_position": 12472
+    },
+    {
+      "headword": "induction",
+      "ornagai_position": 12473
+    },
+    {
+      "headword": "inductive",
+      "ornagai_position": 12474
+    },
+    {
+      "headword": "indulge",
+      "ornagai_position": 12475
+    },
+    {
+      "headword": "indulgence",
+      "ornagai_position": 12476
+    },
+    {
+      "headword": "indulgently",
+      "ornagai_position": 12477
+    },
+    {
+      "headword": "industrial action",
+      "ornagai_position": 12479
+    },
+    {
+      "headword": "industrial arts",
+      "ornagai_position": 12480
+    },
+    {
+      "headword": "industrial estate",
+      "ornagai_position": 12481
+    },
+    {
+      "headword": "industrial relations",
+      "ornagai_position": 12482
+    },
+    {
+      "headword": "industrial tribunal",
+      "ornagai_position": 12483
+    },
+    {
+      "headword": "industrialisation",
+      "ornagai_position": 12484
+    },
+    {
+      "headword": "industrialise",
+      "ornagai_position": 12485
+    },
+    {
+      "headword": "industrialism",
+      "ornagai_position": 12486
+    },
+    {
+      "headword": "industrialist",
+      "ornagai_position": 12487
+    },
+    {
+      "headword": "industrialization",
+      "ornagai_position": 12488
+    },
+    {
+      "headword": "industrialize",
+      "ornagai_position": 12489
+    },
+    {
+      "headword": "industrially",
+      "ornagai_position": 12490
+    },
+    {
+      "headword": "industrious",
+      "ornagai_position": 12491
+    },
+    {
+      "headword": "industriously",
+      "ornagai_position": 12492
+    },
+    {
+      "headword": "industry-wide",
+      "ornagai_position": 12494
+    },
+    {
+      "headword": "inebriated",
+      "ornagai_position": 12495
+    },
+    {
+      "headword": "inedible",
+      "ornagai_position": 12496
+    },
+    {
+      "headword": "ineffable",
+      "ornagai_position": 12497
+    },
+    {
+      "headword": "ineffably",
+      "ornagai_position": 12498
+    },
+    {
+      "headword": "ineffective",
+      "ornagai_position": 12499
+    },
+    {
+      "headword": "ineffectiveness",
+      "ornagai_position": 12500
+    },
+    {
+      "headword": "ineffectual",
+      "ornagai_position": 12501
+    },
+    {
+      "headword": "ineffectually",
+      "ornagai_position": 12502
+    },
+    {
+      "headword": "inefficiency",
+      "ornagai_position": 12503
+    },
+    {
+      "headword": "inefficient",
+      "ornagai_position": 12504
+    },
+    {
+      "headword": "inefficiently",
+      "ornagai_position": 12505
+    },
+    {
+      "headword": "inelegant",
+      "ornagai_position": 12506
+    },
+    {
+      "headword": "inelegantly",
+      "ornagai_position": 12507
+    },
+    {
+      "headword": "ineligible",
+      "ornagai_position": 12508
+    },
+    {
+      "headword": "ineluctable",
+      "ornagai_position": 12509
+    },
+    {
+      "headword": "ineluctably",
+      "ornagai_position": 12510
+    },
+    {
+      "headword": "inept",
+      "ornagai_position": 12511
+    },
+    {
+      "headword": "ineptitude",
+      "ornagai_position": 12512
+    },
+    {
+      "headword": "ineptly",
+      "ornagai_position": 12513
+    },
+    {
+      "headword": "inequality",
+      "ornagai_position": 12514
+    },
+    {
+      "headword": "inequitable",
+      "ornagai_position": 12515
+    },
+    {
+      "headword": "inequity",
+      "ornagai_position": 12516
+    },
+    {
+      "headword": "ineradicable",
+      "ornagai_position": 12517
+    },
+    {
+      "headword": "inert",
+      "ornagai_position": 12518
+    },
+    {
+      "headword": "inertia",
+      "ornagai_position": 12519
+    },
+    {
+      "headword": "inertia selling",
+      "ornagai_position": 12520
+    },
+    {
+      "headword": "inertial",
+      "ornagai_position": 12521
+    },
+    {
+      "headword": "inescapable",
+      "ornagai_position": 12522
+    },
+    {
+      "headword": "inescapably",
+      "ornagai_position": 12523
+    },
+    {
+      "headword": "inessential",
+      "ornagai_position": 12524
+    },
+    {
+      "headword": "inestimable",
+      "ornagai_position": 12525
+    },
+    {
+      "headword": "inevitability",
+      "ornagai_position": 12526
+    },
+    {
+      "headword": "inevitable",
+      "ornagai_position": 12527
+    },
+    {
+      "headword": "inevitably",
+      "ornagai_position": 12528
+    },
+    {
+      "headword": "infantries",
+      "ornagai_position": 12530
+    },
+    {
+      "headword": "infantry",
+      "ornagai_position": 12531
+    },
+    {
+      "headword": "infect",
+      "ornagai_position": 12532
+    },
+    {
+      "headword": "infected",
+      "ornagai_position": 12533
+    },
+    {
+      "headword": "infecting",
+      "ornagai_position": 12534
+    },
+    {
+      "headword": "infections",
+      "ornagai_position": 12536
+    },
+    {
+      "headword": "infectious",
+      "ornagai_position": 12537
+    },
+    {
+      "headword": "infects",
+      "ornagai_position": 12538
+    },
+    {
+      "headword": "infinities",
+      "ornagai_position": 12539
+    },
+    {
+      "headword": "infinitive",
+      "ornagai_position": 12540
+    },
+    {
+      "headword": "infinity",
+      "ornagai_position": 12541
+    },
+    {
+      "headword": "influenced",
+      "ornagai_position": 12544
+    },
+    {
+      "headword": "influences",
+      "ornagai_position": 12545
+    },
+    {
+      "headword": "influencing",
+      "ornagai_position": 12546
+    },
+    {
+      "headword": "influenza",
+      "ornagai_position": 12547
+    },
+    {
+      "headword": "informal",
+      "ornagai_position": 12549
+    },
+    {
+      "headword": "informed",
+      "ornagai_position": 12550
+    },
+    {
+      "headword": "informing",
+      "ornagai_position": 12551
+    },
+    {
+      "headword": "informs",
+      "ornagai_position": 12552
+    },
+    {
+      "headword": "infra-red",
+      "ornagai_position": 12553
+    },
+    {
+      "headword": "infringe",
+      "ornagai_position": 12554
+    },
+    {
+      "headword": "infringement",
+      "ornagai_position": 12555
+    },
+    {
+      "headword": "infuriate",
+      "ornagai_position": 12556
+    },
+    {
+      "headword": "infuriating",
+      "ornagai_position": 12557
+    },
+    {
+      "headword": "infuriatingly",
+      "ornagai_position": 12558
+    },
+    {
+      "headword": "infuse",
+      "ornagai_position": 12559
+    },
+    {
+      "headword": "infusion",
+      "ornagai_position": 12560
+    },
+    {
+      "headword": "ingenious",
+      "ornagai_position": 12561
+    },
+    {
+      "headword": "ingeniously",
+      "ornagai_position": 12562
+    },
+    {
+      "headword": "ingenuity",
+      "ornagai_position": 12563
+    },
+    {
+      "headword": "ingenuous",
+      "ornagai_position": 12564
+    },
+    {
+      "headword": "ingest",
+      "ornagai_position": 12565
+    },
+    {
+      "headword": "inglenook",
+      "ornagai_position": 12566
+    },
+    {
+      "headword": "inglorious",
+      "ornagai_position": 12567
+    },
+    {
+      "headword": "ingot",
+      "ornagai_position": 12568
+    },
+    {
+      "headword": "ingrained",
+      "ornagai_position": 12569
+    },
+    {
+      "headword": "ingratiate",
+      "ornagai_position": 12570
+    },
+    {
+      "headword": "ingratiating",
+      "ornagai_position": 12571
+    },
+    {
+      "headword": "ingratiatingly",
+      "ornagai_position": 12572
+    },
+    {
+      "headword": "ingratitude",
+      "ornagai_position": 12573
+    },
+    {
+      "headword": "ingredient",
+      "ornagai_position": 12574
+    },
+    {
+      "headword": "ingress",
+      "ornagai_position": 12575
+    },
+    {
+      "headword": "ingrowing",
+      "ornagai_position": 12576
+    },
+    {
+      "headword": "ingénue",
+      "ornagai_position": 12577
+    },
+    {
+      "headword": "inhabit",
+      "ornagai_position": 12578
+    },
+    {
+      "headword": "inhabitant",
+      "ornagai_position": 12579
+    },
+    {
+      "headword": "inhalation",
+      "ornagai_position": 12580
+    },
+    {
+      "headword": "inhale",
+      "ornagai_position": 12581
+    },
+    {
+      "headword": "inhaler",
+      "ornagai_position": 12582
+    },
+    {
+      "headword": "inharmonious",
+      "ornagai_position": 12583
+    },
+    {
+      "headword": "inherent",
+      "ornagai_position": 12584
+    },
+    {
+      "headword": "inherently",
+      "ornagai_position": 12585
+    },
+    {
+      "headword": "inherit",
+      "ornagai_position": 12586
+    },
+    {
+      "headword": "inheritance",
+      "ornagai_position": 12587
+    },
+    {
+      "headword": "inheritances",
+      "ornagai_position": 12588
+    },
+    {
+      "headword": "inheritor",
+      "ornagai_position": 12589
+    },
+    {
+      "headword": "inhibit",
+      "ornagai_position": 12590
+    },
+    {
+      "headword": "inhibited",
+      "ornagai_position": 12591
+    },
+    {
+      "headword": "inhibition",
+      "ornagai_position": 12592
+    },
+    {
+      "headword": "inhospitable",
+      "ornagai_position": 12593
+    },
+    {
+      "headword": "inhuman",
+      "ornagai_position": 12594
+    },
+    {
+      "headword": "inhumane",
+      "ornagai_position": 12595
+    },
+    {
+      "headword": "inhumanely",
+      "ornagai_position": 12596
+    },
+    {
+      "headword": "inimical",
+      "ornagai_position": 12597
+    },
+    {
+      "headword": "inimitable",
+      "ornagai_position": 12598
+    },
+    {
+      "headword": "iniquitous",
+      "ornagai_position": 12599
+    },
+    {
+      "headword": "iniquity",
+      "ornagai_position": 12600
+    },
+    {
+      "headword": "initials",
+      "ornagai_position": 12603
+    },
+    {
+      "headword": "initiate",
+      "ornagai_position": 12604
+    },
+    {
+      "headword": "initiation",
+      "ornagai_position": 12605
+    },
+    {
+      "headword": "initiator",
+      "ornagai_position": 12607
+    },
+    {
+      "headword": "inject",
+      "ornagai_position": 12608
+    },
+    {
+      "headword": "injection",
+      "ornagai_position": 12609
+    },
+    {
+      "headword": "injudicious",
+      "ornagai_position": 12610
+    },
+    {
+      "headword": "injunction",
+      "ornagai_position": 12611
+    },
+    {
+      "headword": "injunctions",
+      "ornagai_position": 12612
+    },
+    {
+      "headword": "injured",
+      "ornagai_position": 12614
+    },
+    {
+      "headword": "injures",
+      "ornagai_position": 12615
+    },
+    {
+      "headword": "injuries",
+      "ornagai_position": 12616
+    },
+    {
+      "headword": "injuring",
+      "ornagai_position": 12617
+    },
+    {
+      "headword": "injurious",
+      "ornagai_position": 12618
+    },
+    {
+      "headword": "injury time",
+      "ornagai_position": 12620
+    },
+    {
+      "headword": "injustice",
+      "ornagai_position": 12621
+    },
+    {
+      "headword": "ink",
+      "ornagai_position": 12622
+    },
+    {
+      "headword": "ink-pad",
+      "ornagai_position": 12623
+    },
+    {
+      "headword": "ink-well",
+      "ornagai_position": 12624
+    },
+    {
+      "headword": "inkling",
+      "ornagai_position": 12625
+    },
+    {
+      "headword": "inks",
+      "ornagai_position": 12626
+    },
+    {
+      "headword": "inky",
+      "ornagai_position": 12627
+    },
+    {
+      "headword": "inland",
+      "ornagai_position": 12628
+    },
+    {
+      "headword": "inn",
+      "ornagai_position": 12629
+    },
+    {
+      "headword": "innovate",
+      "ornagai_position": 12632
+    },
+    {
+      "headword": "inns",
+      "ornagai_position": 12634
+    },
+    {
+      "headword": "inoffensive",
+      "ornagai_position": 12635
+    },
+    {
+      "headword": "inoffensively",
+      "ornagai_position": 12636
+    },
+    {
+      "headword": "inoffensiveness",
+      "ornagai_position": 12637
+    },
+    {
+      "headword": "inoperable",
+      "ornagai_position": 12638
+    },
+    {
+      "headword": "inoperative",
+      "ornagai_position": 12639
+    },
+    {
+      "headword": "inordinate",
+      "ornagai_position": 12640
+    },
+    {
+      "headword": "inputs",
+      "ornagai_position": 12642
+    },
+    {
+      "headword": "insane",
+      "ornagai_position": 12643
+    },
+    {
+      "headword": "insanity",
+      "ornagai_position": 12644
+    },
+    {
+      "headword": "insatiability",
+      "ornagai_position": 12645
+    },
+    {
+      "headword": "insatiable",
+      "ornagai_position": 12646
+    },
+    {
+      "headword": "insatiate",
+      "ornagai_position": 12647
+    },
+    {
+      "headword": "inscribe",
+      "ornagai_position": 12648
+    },
+    {
+      "headword": "inscription",
+      "ornagai_position": 12649
+    },
+    {
+      "headword": "insect",
+      "ornagai_position": 12650
+    },
+    {
+      "headword": "insert",
+      "ornagai_position": 12651
+    },
+    {
+      "headword": "inserted",
+      "ornagai_position": 12652
+    },
+    {
+      "headword": "inserting",
+      "ornagai_position": 12653
+    },
+    {
+      "headword": "inserts",
+      "ornagai_position": 12654
+    },
+    {
+      "headword": "insides",
+      "ornagai_position": 12656
+    },
+    {
+      "headword": "insomnia",
+      "ornagai_position": 12658
+    },
+    {
+      "headword": "inspect",
+      "ornagai_position": 12659
+    },
+    {
+      "headword": "inspected",
+      "ornagai_position": 12660
+    },
+    {
+      "headword": "inspectors",
+      "ornagai_position": 12661
+    },
+    {
+      "headword": "inspiration",
+      "ornagai_position": 12662
+    },
+    {
+      "headword": "inspired",
+      "ornagai_position": 12664
+    },
+    {
+      "headword": "inspires",
+      "ornagai_position": 12665
+    },
+    {
+      "headword": "inspiring",
+      "ornagai_position": 12666
+    },
+    {
+      "headword": "installation",
+      "ornagai_position": 12668
+    },
+    {
+      "headword": "installed",
+      "ornagai_position": 12669
+    },
+    {
+      "headword": "installing",
+      "ornagai_position": 12670
+    },
+    {
+      "headword": "installs",
+      "ornagai_position": 12671
+    },
+    {
+      "headword": "instances",
+      "ornagai_position": 12673
+    },
+    {
+      "headword": "instant",
+      "ornagai_position": 12674
+    },
+    {
+      "headword": "instantaneous",
+      "ornagai_position": 12675
+    },
+    {
+      "headword": "instantaneously",
+      "ornagai_position": 12676
+    },
+    {
+      "headword": "instantly",
+      "ornagai_position": 12677
+    },
+    {
+      "headword": "instead of",
+      "ornagai_position": 12679
+    },
+    {
+      "headword": "instep",
+      "ornagai_position": 12680
+    },
+    {
+      "headword": "insteps",
+      "ornagai_position": 12681
+    },
+    {
+      "headword": "instinct",
+      "ornagai_position": 12682
+    },
+    {
+      "headword": "institute",
+      "ornagai_position": 12683
+    },
+    {
+      "headword": "institutes",
+      "ornagai_position": 12684
+    },
+    {
+      "headword": "instructor",
+      "ornagai_position": 12688
+    },
+    {
+      "headword": "instructors",
+      "ornagai_position": 12689
+    },
+    {
+      "headword": "instrumental",
+      "ornagai_position": 12691
+    },
+    {
+      "headword": "instruments",
+      "ornagai_position": 12692
+    },
+    {
+      "headword": "insult",
+      "ornagai_position": 12693
+    },
+    {
+      "headword": "insulted",
+      "ornagai_position": 12694
+    },
+    {
+      "headword": "insulting",
+      "ornagai_position": 12695
+    },
+    {
+      "headword": "insults",
+      "ornagai_position": 12696
+    },
+    {
+      "headword": "intangible",
+      "ornagai_position": 12698
+    },
+    {
+      "headword": "integrated",
+      "ornagai_position": 12700
+    },
+    {
+      "headword": "integrates",
+      "ornagai_position": 12701
+    },
+    {
+      "headword": "integrating",
+      "ornagai_position": 12702
+    },
+    {
+      "headword": "intelligent",
+      "ornagai_position": 12705
+    },
+    {
+      "headword": "intended",
+      "ornagai_position": 12707
+    },
+    {
+      "headword": "intending",
+      "ornagai_position": 12708
+    },
+    {
+      "headword": "intends",
+      "ornagai_position": 12709
+    },
+    {
+      "headword": "intensity",
+      "ornagai_position": 12711
+    },
+    {
+      "headword": "interested",
+      "ornagai_position": 12715
+    },
+    {
+      "headword": "interesting",
+      "ornagai_position": 12716
+    },
+    {
+      "headword": "interests",
+      "ornagai_position": 12717
+    },
+    {
+      "headword": "interfere",
+      "ornagai_position": 12718
+    },
+    {
+      "headword": "interim",
+      "ornagai_position": 12719
+    },
+    {
+      "headword": "interiors",
+      "ornagai_position": 12721
+    },
+    {
+      "headword": "intermediate",
+      "ornagai_position": 12722
+    },
+    {
+      "headword": "Internet",
+      "ornagai_position": 12725
+    },
+    {
+      "headword": "interpretations",
+      "ornagai_position": 12728
+    },
+    {
+      "headword": "interpreted",
+      "ornagai_position": 12729
+    },
+    {
+      "headword": "interpreting",
+      "ornagai_position": 12730
+    },
+    {
+      "headword": "interprets",
+      "ornagai_position": 12731
+    },
+    {
+      "headword": "interrupt",
+      "ornagai_position": 12732
+    },
+    {
+      "headword": "interrupted",
+      "ornagai_position": 12733
+    },
+    {
+      "headword": "interrupting",
+      "ornagai_position": 12734
+    },
+    {
+      "headword": "interruption",
+      "ornagai_position": 12735
+    },
+    {
+      "headword": "interrupts",
+      "ornagai_position": 12736
+    },
+    {
+      "headword": "interstate",
+      "ornagai_position": 12737
+    },
+    {
+      "headword": "interval",
+      "ornagai_position": 12738
+    },
+    {
+      "headword": "interviewed",
+      "ornagai_position": 12741
+    },
+    {
+      "headword": "interviewing",
+      "ornagai_position": 12742
+    },
+    {
+      "headword": "interviews",
+      "ornagai_position": 12743
+    },
+    {
+      "headword": "intestine",
+      "ornagai_position": 12744
+    },
+    {
+      "headword": "intestines",
+      "ornagai_position": 12745
+    },
+    {
+      "headword": "intimidation",
+      "ornagai_position": 12746
+    },
+    {
+      "headword": "into the bargain",
+      "ornagai_position": 12748
+    },
+    {
+      "headword": "intrenchment",
+      "ornagai_position": 12749
+    },
+    {
+      "headword": "intrigue",
+      "ornagai_position": 12750
+    },
+    {
+      "headword": "intriguing",
+      "ornagai_position": 12751
+    },
+    {
+      "headword": "introduced",
+      "ornagai_position": 12753
+    },
+    {
+      "headword": "introduces",
+      "ornagai_position": 12754
+    },
+    {
+      "headword": "introducing",
+      "ornagai_position": 12755
+    },
+    {
+      "headword": "introductions",
+      "ornagai_position": 12757
+    },
+    {
+      "headword": "introductory",
+      "ornagai_position": 12758
+    },
+    {
+      "headword": "invalid",
+      "ornagai_position": 12759
+    },
+    {
+      "headword": "invented",
+      "ornagai_position": 12761
+    },
+    {
+      "headword": "inventing",
+      "ornagai_position": 12762
+    },
+    {
+      "headword": "invention",
+      "ornagai_position": 12763
+    },
+    {
+      "headword": "inventions",
+      "ornagai_position": 12764
+    },
+    {
+      "headword": "inventory",
+      "ornagai_position": 12765
+    },
+    {
+      "headword": "invents",
+      "ornagai_position": 12766
+    },
+    {
+      "headword": "invested",
+      "ornagai_position": 12768
+    },
+    {
+      "headword": "investigated",
+      "ornagai_position": 12770
+    },
+    {
+      "headword": "investigates",
+      "ornagai_position": 12771
+    },
+    {
+      "headword": "investigating",
+      "ornagai_position": 12772
+    },
+    {
+      "headword": "investigations",
+      "ornagai_position": 12774
+    },
+    {
+      "headword": "investing",
+      "ornagai_position": 12775
+    },
+    {
+      "headword": "investments",
+      "ornagai_position": 12777
+    },
+    {
+      "headword": "investors",
+      "ornagai_position": 12779
+    },
+    {
+      "headword": "invests",
+      "ornagai_position": 12780
+    },
+    {
+      "headword": "invitations",
+      "ornagai_position": 12782
+    },
+    {
+      "headword": "invited",
+      "ornagai_position": 12784
+    },
+    {
+      "headword": "invites",
+      "ornagai_position": 12785
+    },
+    {
+      "headword": "inviting",
+      "ornagai_position": 12786
+    },
+    {
+      "headword": "invoice",
+      "ornagai_position": 12787
+    },
+    {
+      "headword": "invoiced",
+      "ornagai_position": 12788
+    },
+    {
+      "headword": "invoices",
+      "ornagai_position": 12789
+    },
+    {
+      "headword": "invoicing",
+      "ornagai_position": 12790
+    },
+    {
+      "headword": "invoke",
+      "ornagai_position": 12791
+    },
+    {
+      "headword": "involved",
+      "ornagai_position": 12793
+    },
+    {
+      "headword": "involvements",
+      "ornagai_position": 12795
+    },
+    {
+      "headword": "involves",
+      "ornagai_position": 12796
+    },
+    {
+      "headword": "involving",
+      "ornagai_position": 12797
+    },
+    {
+      "headword": "ion",
+      "ornagai_position": 12798
+    },
+    {
+      "headword": "ions",
+      "ornagai_position": 12799
+    },
+    {
+      "headword": "iris",
+      "ornagai_position": 12800
+    },
+    {
+      "headword": "irises",
+      "ornagai_position": 12801
+    },
+    {
+      "headword": "irksome",
+      "ornagai_position": 12802
+    },
+    {
+      "headword": "ironed",
+      "ornagai_position": 12804
+    },
+    {
+      "headword": "ironic",
+      "ornagai_position": 12805
+    },
+    {
+      "headword": "ironing",
+      "ornagai_position": 12806
+    },
+    {
+      "headword": "ironmonger",
+      "ornagai_position": 12807
+    },
+    {
+      "headword": "irons",
+      "ornagai_position": 12808
+    },
+    {
+      "headword": "irony",
+      "ornagai_position": 12809
+    },
+    {
+      "headword": "irregular",
+      "ornagai_position": 12810
+    },
+    {
+      "headword": "irregulars",
+      "ornagai_position": 12811
+    },
+    {
+      "headword": "irreversible",
+      "ornagai_position": 12812
+    },
+    {
+      "headword": "irrigate",
+      "ornagai_position": 12813
+    },
+    {
+      "headword": "irrigation",
+      "ornagai_position": 12814
+    },
+    {
+      "headword": "irritate",
+      "ornagai_position": 12815
+    },
+    {
+      "headword": "irritated",
+      "ornagai_position": 12816
+    },
+    {
+      "headword": "irritates",
+      "ornagai_position": 12817
+    },
+    {
+      "headword": "irritating",
+      "ornagai_position": 12818
+    },
+    {
+      "headword": "irritation",
+      "ornagai_position": 12819
+    },
+    {
+      "headword": "irruption",
+      "ornagai_position": 12820
+    },
+    {
+      "headword": "Is",
+      "ornagai_position": 12821
+    },
+    {
+      "headword": "ISBN",
+      "ornagai_position": 12822
+    },
+    {
+      "headword": "ish",
+      "ornagai_position": 12823
+    },
+    {
+      "headword": "Islam",
+      "ornagai_position": 12824
+    },
+    {
+      "headword": "islander",
+      "ornagai_position": 12826
+    },
+    {
+      "headword": "islands",
+      "ornagai_position": 12827
+    },
+    {
+      "headword": "isle",
+      "ornagai_position": 12828
+    },
+    {
+      "headword": "islet",
+      "ornagai_position": 12829
+    },
+    {
+      "headword": "islets",
+      "ornagai_position": 12830
+    },
+    {
+      "headword": "ism",
+      "ornagai_position": 12831
+    },
+    {
+      "headword": "isobar",
+      "ornagai_position": 12832
+    },
+    {
+      "headword": "isolated",
+      "ornagai_position": 12834
+    },
+    {
+      "headword": "isolates",
+      "ornagai_position": 12835
+    },
+    {
+      "headword": "isolating",
+      "ornagai_position": 12836
+    },
+    {
+      "headword": "isolation",
+      "ornagai_position": 12837
+    },
+    {
+      "headword": "isolationism",
+      "ornagai_position": 12838
+    },
+    {
+      "headword": "isometric",
+      "ornagai_position": 12839
+    },
+    {
+      "headword": "isosceles",
+      "ornagai_position": 12840
+    },
+    {
+      "headword": "isotope",
+      "ornagai_position": 12841
+    },
+    {
+      "headword": "issues",
+      "ornagai_position": 12843
+    },
+    {
+      "headword": "isthmus",
+      "ornagai_position": 12844
+    },
+    {
+      "headword": "isthmuses",
+      "ornagai_position": 12845
+    },
+    {
+      "headword": "italic",
+      "ornagai_position": 12847
+    },
+    {
+      "headword": "italicise",
+      "ornagai_position": 12848
+    },
+    {
+      "headword": "italicize",
+      "ornagai_position": 12849
+    },
+    {
+      "headword": "italics",
+      "ornagai_position": 12850
+    },
+    {
+      "headword": "itch",
+      "ornagai_position": 12851
+    },
+    {
+      "headword": "itches",
+      "ornagai_position": 12852
+    },
+    {
+      "headword": "itchy",
+      "ornagai_position": 12853
+    },
+    {
+      "headword": "itemise",
+      "ornagai_position": 12855
+    },
+    {
+      "headword": "itemize",
+      "ornagai_position": 12856
+    },
+    {
+      "headword": "items",
+      "ornagai_position": 12857
+    },
+    {
+      "headword": "itinerant",
+      "ornagai_position": 12858
+    },
+    {
+      "headword": "itinerary",
+      "ornagai_position": 12859
+    },
+    {
+      "headword": "itis",
+      "ornagai_position": 12860
+    },
+    {
+      "headword": "its",
+      "ornagai_position": 12861
+    },
+    {
+      "headword": "ITV",
+      "ornagai_position": 12863
+    },
+    {
+      "headword": "IUD",
+      "ornagai_position": 12864
+    },
+    {
+      "headword": "ive",
+      "ornagai_position": 12865
+    },
+    {
+      "headword": "ivies",
+      "ornagai_position": 12866
+    },
+    {
+      "headword": "ivories",
+      "ornagai_position": 12867
+    },
+    {
+      "headword": "ivory",
+      "ornagai_position": 12868
+    },
+    {
+      "headword": "ivory tower",
+      "ornagai_position": 12869
+    },
+    {
+      "headword": "ivy",
+      "ornagai_position": 12870
+    },
+    {
+      "headword": "ixora",
+      "ornagai_position": 12871
+    },
+    {
+      "headword": "j",
+      "ornagai_position": 12872
+    },
+    {
+      "headword": "jab",
+      "ornagai_position": 12873
+    },
+    {
+      "headword": "jabber",
+      "ornagai_position": 12874
+    },
+    {
+      "headword": "jack",
+      "ornagai_position": 12875
+    },
+    {
+      "headword": "jack up",
+      "ornagai_position": 12876
+    },
+    {
+      "headword": "jack-in-the-box",
+      "ornagai_position": 12877
+    },
+    {
+      "headword": "jackass",
+      "ornagai_position": 12878
+    },
+    {
+      "headword": "jackboot",
+      "ornagai_position": 12879
+    },
+    {
+      "headword": "jackdaw",
+      "ornagai_position": 12880
+    },
+    {
+      "headword": "jackets",
+      "ornagai_position": 12882
+    },
+    {
+      "headword": "jackfruit",
+      "ornagai_position": 12883
+    },
+    {
+      "headword": "jackknife",
+      "ornagai_position": 12884
+    },
+    {
+      "headword": "jackpot",
+      "ornagai_position": 12885
+    },
+    {
+      "headword": "jacks",
+      "ornagai_position": 12886
+    },
+    {
+      "headword": "jacuzzi",
+      "ornagai_position": 12887
+    },
+    {
+      "headword": "jade",
+      "ornagai_position": 12888
+    },
+    {
+      "headword": "jaded",
+      "ornagai_position": 12889
+    },
+    {
+      "headword": "jagged",
+      "ornagai_position": 12890
+    },
+    {
+      "headword": "jaggedly",
+      "ornagai_position": 12891
+    },
+    {
+      "headword": "jaggedness",
+      "ornagai_position": 12892
+    },
+    {
+      "headword": "jaguar",
+      "ornagai_position": 12893
+    },
+    {
+      "headword": "jailbird",
+      "ornagai_position": 12895
+    },
+    {
+      "headword": "jalopy",
+      "ornagai_position": 12896
+    },
+    {
+      "headword": "jam",
+      "ornagai_position": 12897
+    },
+    {
+      "headword": "jam-packed",
+      "ornagai_position": 12898
+    },
+    {
+      "headword": "jamb",
+      "ornagai_position": 12899
+    },
+    {
+      "headword": "jamboree",
+      "ornagai_position": 12900
+    },
+    {
+      "headword": "jamjar",
+      "ornagai_position": 12901
+    },
+    {
+      "headword": "jams",
+      "ornagai_position": 12902
+    },
+    {
+      "headword": "jan",
+      "ornagai_position": 12903
+    },
+    {
+      "headword": "jangle",
+      "ornagai_position": 12904
+    },
+    {
+      "headword": "janitor",
+      "ornagai_position": 12905
+    },
+    {
+      "headword": "jape",
+      "ornagai_position": 12906
+    },
+    {
+      "headword": "japonica",
+      "ornagai_position": 12907
+    },
+    {
+      "headword": "jar",
+      "ornagai_position": 12908
+    },
+    {
+      "headword": "jargon",
+      "ornagai_position": 12909
+    },
+    {
+      "headword": "jasmine",
+      "ornagai_position": 12910
+    },
+    {
+      "headword": "jasmines",
+      "ornagai_position": 12911
+    },
+    {
+      "headword": "jaundice",
+      "ornagai_position": 12912
+    },
+    {
+      "headword": "jaunt",
+      "ornagai_position": 12913
+    },
+    {
+      "headword": "jaunty",
+      "ornagai_position": 12914
+    },
+    {
+      "headword": "javelin",
+      "ornagai_position": 12915
+    },
+    {
+      "headword": "jaw",
+      "ornagai_position": 12916
+    },
+    {
+      "headword": "jawbone",
+      "ornagai_position": 12917
+    },
+    {
+      "headword": "jaws",
+      "ornagai_position": 12918
+    },
+    {
+      "headword": "jay",
+      "ornagai_position": 12919
+    },
+    {
+      "headword": "jaywalk",
+      "ornagai_position": 12920
+    },
+    {
+      "headword": "jazz",
+      "ornagai_position": 12921
+    },
+    {
+      "headword": "je ne sais quoi",
+      "ornagai_position": 12922
+    },
+    {
+      "headword": "jealous",
+      "ornagai_position": 12923
+    },
+    {
+      "headword": "jeans",
+      "ornagai_position": 12924
+    },
+    {
+      "headword": "jeep",
+      "ornagai_position": 12925
+    },
+    {
+      "headword": "jeer",
+      "ornagai_position": 12926
+    },
+    {
+      "headword": "jejune",
+      "ornagai_position": 12927
+    },
+    {
+      "headword": "jell",
+      "ornagai_position": 12928
+    },
+    {
+      "headword": "jellies",
+      "ornagai_position": 12929
+    },
+    {
+      "headword": "jelly",
+      "ornagai_position": 12930
+    },
+    {
+      "headword": "jellyfish",
+      "ornagai_position": 12931
+    },
+    {
+      "headword": "jelutong",
+      "ornagai_position": 12932
+    },
+    {
+      "headword": "jemmy",
+      "ornagai_position": 12933
+    },
+    {
+      "headword": "jeopardize",
+      "ornagai_position": 12934
+    },
+    {
+      "headword": "jeopardy",
+      "ornagai_position": 12935
+    },
+    {
+      "headword": "jerk",
+      "ornagai_position": 12936
+    },
+    {
+      "headword": "jerkin",
+      "ornagai_position": 12937
+    },
+    {
+      "headword": "jerry-builder",
+      "ornagai_position": 12938
+    },
+    {
+      "headword": "jerrycan",
+      "ornagai_position": 12939
+    },
+    {
+      "headword": "jersey",
+      "ornagai_position": 12940
+    },
+    {
+      "headword": "Jerusalem artichoke",
+      "ornagai_position": 12941
+    },
+    {
+      "headword": "jest",
+      "ornagai_position": 12942
+    },
+    {
+      "headword": "jet",
+      "ornagai_position": 12943
+    },
+    {
+      "headword": "jetsam",
+      "ornagai_position": 12944
+    },
+    {
+      "headword": "jettison",
+      "ornagai_position": 12945
+    },
+    {
+      "headword": "jetty",
+      "ornagai_position": 12946
+    },
+    {
+      "headword": "jew",
+      "ornagai_position": 12947
+    },
+    {
+      "headword": "jewel",
+      "ornagai_position": 12948
+    },
+    {
+      "headword": "jewelleries",
+      "ornagai_position": 12949
+    },
+    {
+      "headword": "jewellery",
+      "ornagai_position": 12950
+    },
+    {
+      "headword": "Jewish",
+      "ornagai_position": 12951
+    },
+    {
+      "headword": "Jewism",
+      "ornagai_position": 12952
+    },
+    {
+      "headword": "jib",
+      "ornagai_position": 12953
+    },
+    {
+      "headword": "jiffy",
+      "ornagai_position": 12954
+    },
+    {
+      "headword": "jiffy bag",
+      "ornagai_position": 12955
+    },
+    {
+      "headword": "jig",
+      "ornagai_position": 12956
+    },
+    {
+      "headword": "jiggered",
+      "ornagai_position": 12957
+    },
+    {
+      "headword": "jiggery-pokery",
+      "ornagai_position": 12958
+    },
+    {
+      "headword": "jiggle",
+      "ornagai_position": 12959
+    },
+    {
+      "headword": "jigsaw",
+      "ornagai_position": 12960
+    },
+    {
+      "headword": "jihad",
+      "ornagai_position": 12961
+    },
+    {
+      "headword": "jilt",
+      "ornagai_position": 12962
+    },
+    {
+      "headword": "jingle",
+      "ornagai_position": 12963
+    },
+    {
+      "headword": "jingoism",
+      "ornagai_position": 12964
+    },
+    {
+      "headword": "jink",
+      "ornagai_position": 12965
+    },
+    {
+      "headword": "jinx",
+      "ornagai_position": 12966
+    },
+    {
+      "headword": "jitters",
+      "ornagai_position": 12967
+    },
+    {
+      "headword": "jittery",
+      "ornagai_position": 12968
+    },
+    {
+      "headword": "jive",
+      "ornagai_position": 12969
+    },
+    {
+      "headword": "jobbing",
+      "ornagai_position": 12971
+    },
+    {
+      "headword": "jobs",
+      "ornagai_position": 12972
+    },
+    {
+      "headword": "jockey",
+      "ornagai_position": 12973
+    },
+    {
+      "headword": "jog",
+      "ornagai_position": 12974
+    },
+    {
+      "headword": "jogging",
+      "ornagai_position": 12975
+    },
+    {
+      "headword": "joined",
+      "ornagai_position": 12977
+    },
+    {
+      "headword": "joiner",
+      "ornagai_position": 12978
+    },
+    {
+      "headword": "joining",
+      "ornagai_position": 12979
+    },
+    {
+      "headword": "joins",
+      "ornagai_position": 12980
+    },
+    {
+      "headword": "jointed",
+      "ornagai_position": 12982
+    },
+    {
+      "headword": "jointing",
+      "ornagai_position": 12983
+    },
+    {
+      "headword": "jointly",
+      "ornagai_position": 12984
+    },
+    {
+      "headword": "joints",
+      "ornagai_position": 12985
+    },
+    {
+      "headword": "joked",
+      "ornagai_position": 12987
+    },
+    {
+      "headword": "jokes",
+      "ornagai_position": 12988
+    },
+    {
+      "headword": "joking",
+      "ornagai_position": 12989
+    },
+    {
+      "headword": "jokingly",
+      "ornagai_position": 12990
+    },
+    {
+      "headword": "jolly",
+      "ornagai_position": 12991
+    },
+    {
+      "headword": "jolt",
+      "ornagai_position": 12992
+    },
+    {
+      "headword": "joss",
+      "ornagai_position": 12993
+    },
+    {
+      "headword": "jostle",
+      "ornagai_position": 12994
+    },
+    {
+      "headword": "jot",
+      "ornagai_position": 12995
+    },
+    {
+      "headword": "jotter",
+      "ornagai_position": 12996
+    },
+    {
+      "headword": "journalism",
+      "ornagai_position": 12998
+    },
+    {
+      "headword": "journalistic",
+      "ornagai_position": 13000
+    },
+    {
+      "headword": "journalists",
+      "ornagai_position": 13001
+    },
+    {
+      "headword": "journals",
+      "ornagai_position": 13002
+    },
+    {
+      "headword": "journeyed",
+      "ornagai_position": 13004
+    },
+    {
+      "headword": "journeying",
+      "ornagai_position": 13005
+    },
+    {
+      "headword": "journeys",
+      "ornagai_position": 13006
+    },
+    {
+      "headword": "jovial",
+      "ornagai_position": 13007
+    },
+    {
+      "headword": "joys",
+      "ornagai_position": 13009
+    },
+    {
+      "headword": "jubilant",
+      "ornagai_position": 13010
+    },
+    {
+      "headword": "jubilee",
+      "ornagai_position": 13011
+    },
+    {
+      "headword": "judged",
+      "ornagai_position": 13013
+    },
+    {
+      "headword": "judgement",
+      "ornagai_position": 13014
+    },
+    {
+      "headword": "judgements",
+      "ornagai_position": 13015
+    },
+    {
+      "headword": "judges",
+      "ornagai_position": 13016
+    },
+    {
+      "headword": "judging",
+      "ornagai_position": 13017
+    },
+    {
+      "headword": "judicial",
+      "ornagai_position": 13018
+    },
+    {
+      "headword": "judiciaries",
+      "ornagai_position": 13019
+    },
+    {
+      "headword": "judiciary",
+      "ornagai_position": 13020
+    },
+    {
+      "headword": "judicious",
+      "ornagai_position": 13021
+    },
+    {
+      "headword": "judo",
+      "ornagai_position": 13022
+    },
+    {
+      "headword": "jug",
+      "ornagai_position": 13023
+    },
+    {
+      "headword": "juggle",
+      "ornagai_position": 13024
+    },
+    {
+      "headword": "jugs",
+      "ornagai_position": 13025
+    },
+    {
+      "headword": "juice",
+      "ornagai_position": 13026
+    },
+    {
+      "headword": "juices",
+      "ornagai_position": 13027
+    },
+    {
+      "headword": "July",
+      "ornagai_position": 13028
+    },
+    {
+      "headword": "jumble",
+      "ornagai_position": 13029
+    },
+    {
+      "headword": "jump on the bandwagon",
+      "ornagai_position": 13031
+    },
+    {
+      "headword": "jumped",
+      "ornagai_position": 13032
+    },
+    {
+      "headword": "jumper",
+      "ornagai_position": 13033
+    },
+    {
+      "headword": "jumping",
+      "ornagai_position": 13034
+    },
+    {
+      "headword": "jumps",
+      "ornagai_position": 13035
+    },
+    {
+      "headword": "jumpy",
+      "ornagai_position": 13036
+    },
+    {
+      "headword": "junction",
+      "ornagai_position": 13037
+    },
+    {
+      "headword": "juncture",
+      "ornagai_position": 13038
+    },
+    {
+      "headword": "june",
+      "ornagai_position": 13039
+    },
+    {
+      "headword": "jungle",
+      "ornagai_position": 13040
+    },
+    {
+      "headword": "junior",
+      "ornagai_position": 13041
+    },
+    {
+      "headword": "juniors",
+      "ornagai_position": 13042
+    },
+    {
+      "headword": "juniper",
+      "ornagai_position": 13043
+    },
+    {
+      "headword": "junk",
+      "ornagai_position": 13044
+    },
+    {
+      "headword": "junket",
+      "ornagai_position": 13045
+    },
+    {
+      "headword": "junkie",
+      "ornagai_position": 13046
+    },
+    {
+      "headword": "junta",
+      "ornagai_position": 13047
+    },
+    {
+      "headword": "jupiter",
+      "ornagai_position": 13048
+    },
+    {
+      "headword": "juridical",
+      "ornagai_position": 13049
+    },
+    {
+      "headword": "jurisdiction",
+      "ornagai_position": 13050
+    },
+    {
+      "headword": "jurisprudence",
+      "ornagai_position": 13051
+    },
+    {
+      "headword": "jurist",
+      "ornagai_position": 13052
+    },
+    {
+      "headword": "juror",
+      "ornagai_position": 13053
+    },
+    {
+      "headword": "juster",
+      "ornagai_position": 13056
+    },
+    {
+      "headword": "justest",
+      "ornagai_position": 13057
+    },
+    {
+      "headword": "justices",
+      "ornagai_position": 13059
+    },
+    {
+      "headword": "justified",
+      "ornagai_position": 13060
+    },
+    {
+      "headword": "justifies",
+      "ornagai_position": 13061
+    },
+    {
+      "headword": "justifying",
+      "ornagai_position": 13063
+    },
+    {
+      "headword": "jut",
+      "ornagai_position": 13064
+    },
+    {
+      "headword": "jute",
+      "ornagai_position": 13065
+    },
+    {
+      "headword": "juvenile",
+      "ornagai_position": 13066
+    },
+    {
+      "headword": "juveniles",
+      "ornagai_position": 13067
+    },
+    {
+      "headword": "juxtapose",
+      "ornagai_position": 13068
+    },
+    {
+      "headword": "K",
+      "ornagai_position": 13069
+    },
+    {
+      "headword": "kaffir",
+      "ornagai_position": 13070
+    },
+    {
+      "headword": "Kaiser",
+      "ornagai_position": 13071
+    },
+    {
+      "headword": "kakemono",
+      "ornagai_position": 13072
+    },
+    {
+      "headword": "kale",
+      "ornagai_position": 13073
+    },
+    {
+      "headword": "kaleidoscope",
+      "ornagai_position": 13074
+    },
+    {
+      "headword": "kaleidoscopic",
+      "ornagai_position": 13075
+    },
+    {
+      "headword": "kalends",
+      "ornagai_position": 13076
+    },
+    {
+      "headword": "kamikaze",
+      "ornagai_position": 13077
+    },
+    {
+      "headword": "kampong",
+      "ornagai_position": 13078
+    },
+    {
+      "headword": "kangaroo",
+      "ornagai_position": 13079
+    },
+    {
+      "headword": "kangaroo court",
+      "ornagai_position": 13080
+    },
+    {
+      "headword": "kangaroos",
+      "ornagai_position": 13081
+    },
+    {
+      "headword": "kaolin",
+      "ornagai_position": 13082
+    },
+    {
+      "headword": "kapok",
+      "ornagai_position": 13083
+    },
+    {
+      "headword": "kaput",
+      "ornagai_position": 13084
+    },
+    {
+      "headword": "karat",
+      "ornagai_position": 13085
+    },
+    {
+      "headword": "karate",
+      "ornagai_position": 13086
+    },
+    {
+      "headword": "karma",
+      "ornagai_position": 13087
+    },
+    {
+      "headword": "kava",
+      "ornagai_position": 13088
+    },
+    {
+      "headword": "kayak",
+      "ornagai_position": 13089
+    },
+    {
+      "headword": "kebab",
+      "ornagai_position": 13090
+    },
+    {
+      "headword": "kedgeree",
+      "ornagai_position": 13091
+    },
+    {
+      "headword": "keel",
+      "ornagai_position": 13092
+    },
+    {
+      "headword": "keel over",
+      "ornagai_position": 13093
+    },
+    {
+      "headword": "keener",
+      "ornagai_position": 13095
+    },
+    {
+      "headword": "keenest",
+      "ornagai_position": 13096
+    },
+    {
+      "headword": "keenly",
+      "ornagai_position": 13097
+    },
+    {
+      "headword": "keenness",
+      "ornagai_position": 13098
+    },
+    {
+      "headword": "keep count",
+      "ornagai_position": 13100
+    },
+    {
+      "headword": "keep house",
+      "ornagai_position": 13101
+    },
+    {
+      "headword": "keep one's cool",
+      "ornagai_position": 13102
+    },
+    {
+      "headword": "keep one's end up",
+      "ornagai_position": 13103
+    },
+    {
+      "headword": "keep one's mouth shut",
+      "ornagai_position": 13104
+    },
+    {
+      "headword": "keep one's nose clean",
+      "ornagai_position": 13105
+    },
+    {
+      "headword": "keep pace",
+      "ornagai_position": 13106
+    },
+    {
+      "headword": "keep tabs on",
+      "ornagai_position": 13107
+    },
+    {
+      "headword": "keep the pot boiling",
+      "ornagai_position": 13108
+    },
+    {
+      "headword": "keeper",
+      "ornagai_position": 13109
+    },
+    {
+      "headword": "keepers",
+      "ornagai_position": 13110
+    },
+    {
+      "headword": "keeping",
+      "ornagai_position": 13111
+    },
+    {
+      "headword": "keeping up appearances",
+      "ornagai_position": 13112
+    },
+    {
+      "headword": "keeps",
+      "ornagai_position": 13113
+    },
+    {
+      "headword": "keepsake",
+      "ornagai_position": 13114
+    },
+    {
+      "headword": "keg",
+      "ornagai_position": 13115
+    },
+    {
+      "headword": "kelp",
+      "ornagai_position": 13116
+    },
+    {
+      "headword": "kendo",
+      "ornagai_position": 13117
+    },
+    {
+      "headword": "kennel",
+      "ornagai_position": 13118
+    },
+    {
+      "headword": "kennels",
+      "ornagai_position": 13119
+    },
+    {
+      "headword": "kepi",
+      "ornagai_position": 13120
+    },
+    {
+      "headword": "kept",
+      "ornagai_position": 13121
+    },
+    {
+      "headword": "kerb",
+      "ornagai_position": 13122
+    },
+    {
+      "headword": "kerbstone",
+      "ornagai_position": 13123
+    },
+    {
+      "headword": "kerchief",
+      "ornagai_position": 13124
+    },
+    {
+      "headword": "kernei",
+      "ornagai_position": 13125
+    },
+    {
+      "headword": "kerosene",
+      "ornagai_position": 13126
+    },
+    {
+      "headword": "kestrel",
+      "ornagai_position": 13127
+    },
+    {
+      "headword": "ketchup",
+      "ornagai_position": 13128
+    },
+    {
+      "headword": "kettle",
+      "ornagai_position": 13129
+    },
+    {
+      "headword": "kettledrum",
+      "ornagai_position": 13130
+    },
+    {
+      "headword": "kettles",
+      "ornagai_position": 13131
+    },
+    {
+      "headword": "keyboard",
+      "ornagai_position": 13133
+    },
+    {
+      "headword": "keyboards",
+      "ornagai_position": 13134
+    },
+    {
+      "headword": "keynote",
+      "ornagai_position": 13135
+    },
+    {
+      "headword": "keys",
+      "ornagai_position": 13136
+    },
+    {
+      "headword": "keystone",
+      "ornagai_position": 13137
+    },
+    {
+      "headword": "khaki",
+      "ornagai_position": 13138
+    },
+    {
+      "headword": "khakis",
+      "ornagai_position": 13139
+    },
+    {
+      "headword": "Khan",
+      "ornagai_position": 13140
+    },
+    {
+      "headword": "kibbutz",
+      "ornagai_position": 13141
+    },
+    {
+      "headword": "kibbutznik",
+      "ornagai_position": 13142
+    },
+    {
+      "headword": "kick off",
+      "ornagai_position": 13144
+    },
+    {
+      "headword": "kicked",
+      "ornagai_position": 13145
+    },
+    {
+      "headword": "kicking",
+      "ornagai_position": 13146
+    },
+    {
+      "headword": "kicks",
+      "ornagai_position": 13147
+    },
+    {
+      "headword": "kid gloves",
+      "ornagai_position": 13149
+    },
+    {
+      "headword": "kiddy",
+      "ornagai_position": 13150
+    },
+    {
+      "headword": "kidnap",
+      "ornagai_position": 13151
+    },
+    {
+      "headword": "kidnapper",
+      "ornagai_position": 13152
+    },
+    {
+      "headword": "kidnapping",
+      "ornagai_position": 13153
+    },
+    {
+      "headword": "kidnappings",
+      "ornagai_position": 13154
+    },
+    {
+      "headword": "kidney",
+      "ornagai_position": 13155
+    },
+    {
+      "headword": "kidney machine",
+      "ornagai_position": 13156
+    },
+    {
+      "headword": "kidneys",
+      "ornagai_position": 13157
+    },
+    {
+      "headword": "kids",
+      "ornagai_position": 13158
+    },
+    {
+      "headword": "killed",
+      "ornagai_position": 13160
+    },
+    {
+      "headword": "killer",
+      "ornagai_position": 13161
+    },
+    {
+      "headword": "killing",
+      "ornagai_position": 13162
+    },
+    {
+      "headword": "killingly",
+      "ornagai_position": 13163
+    },
+    {
+      "headword": "killings",
+      "ornagai_position": 13164
+    },
+    {
+      "headword": "killjoy",
+      "ornagai_position": 13165
+    },
+    {
+      "headword": "kills",
+      "ornagai_position": 13166
+    },
+    {
+      "headword": "kiln",
+      "ornagai_position": 13167
+    },
+    {
+      "headword": "kilo",
+      "ornagai_position": 13168
+    },
+    {
+      "headword": "kilogram",
+      "ornagai_position": 13169
+    },
+    {
+      "headword": "kilometre",
+      "ornagai_position": 13170
+    },
+    {
+      "headword": "kilometres",
+      "ornagai_position": 13171
+    },
+    {
+      "headword": "kilt",
+      "ornagai_position": 13172
+    },
+    {
+      "headword": "kimono",
+      "ornagai_position": 13173
+    },
+    {
+      "headword": "kin",
+      "ornagai_position": 13174
+    },
+    {
+      "headword": "kinda",
+      "ornagai_position": 13176
+    },
+    {
+      "headword": "kinder",
+      "ornagai_position": 13177
+    },
+    {
+      "headword": "kindergarten",
+      "ornagai_position": 13178
+    },
+    {
+      "headword": "kindergartens",
+      "ornagai_position": 13179
+    },
+    {
+      "headword": "kindest",
+      "ornagai_position": 13180
+    },
+    {
+      "headword": "kindle",
+      "ornagai_position": 13181
+    },
+    {
+      "headword": "kindly",
+      "ornagai_position": 13182
+    },
+    {
+      "headword": "kindness",
+      "ornagai_position": 13183
+    },
+    {
+      "headword": "kindnesses",
+      "ornagai_position": 13184
+    },
+    {
+      "headword": "kindred",
+      "ornagai_position": 13185
+    },
+    {
+      "headword": "kinds",
+      "ornagai_position": 13186
+    },
+    {
+      "headword": "kine",
+      "ornagai_position": 13187
+    },
+    {
+      "headword": "kinetic",
+      "ornagai_position": 13188
+    },
+    {
+      "headword": "kinetics",
+      "ornagai_position": 13189
+    },
+    {
+      "headword": "king crab",
+      "ornagai_position": 13191
+    },
+    {
+      "headword": "king of beasts",
+      "ornagai_position": 13192
+    },
+    {
+      "headword": "king's evil",
+      "ornagai_position": 13193
+    },
+    {
+      "headword": "kingdom",
+      "ornagai_position": 13194
+    },
+    {
+      "headword": "kingfisher",
+      "ornagai_position": 13195
+    },
+    {
+      "headword": "kingpin",
+      "ornagai_position": 13196
+    },
+    {
+      "headword": "kings",
+      "ornagai_position": 13197
+    },
+    {
+      "headword": "kingship",
+      "ornagai_position": 13198
+    },
+    {
+      "headword": "kink",
+      "ornagai_position": 13199
+    },
+    {
+      "headword": "kinky",
+      "ornagai_position": 13200
+    },
+    {
+      "headword": "kinship",
+      "ornagai_position": 13201
+    },
+    {
+      "headword": "kinsman",
+      "ornagai_position": 13202
+    },
+    {
+      "headword": "kiosk",
+      "ornagai_position": 13203
+    },
+    {
+      "headword": "kip",
+      "ornagai_position": 13204
+    },
+    {
+      "headword": "kipper",
+      "ornagai_position": 13205
+    },
+    {
+      "headword": "kirk",
+      "ornagai_position": 13206
+    },
+    {
+      "headword": "kirsch",
+      "ornagai_position": 13207
+    },
+    {
+      "headword": "kirtle",
+      "ornagai_position": 13208
+    },
+    {
+      "headword": "kismet",
+      "ornagai_position": 13209
+    },
+    {
+      "headword": "kiss of life",
+      "ornagai_position": 13211
+    },
+    {
+      "headword": "kiss the dust",
+      "ornagai_position": 13212
+    },
+    {
+      "headword": "kiss the rod",
+      "ornagai_position": 13213
+    },
+    {
+      "headword": "kissed",
+      "ornagai_position": 13214
+    },
+    {
+      "headword": "kisser",
+      "ornagai_position": 13215
+    },
+    {
+      "headword": "kisses",
+      "ornagai_position": 13216
+    },
+    {
+      "headword": "kissing",
+      "ornagai_position": 13217
+    },
+    {
+      "headword": "kit",
+      "ornagai_position": 13218
+    },
+    {
+      "headword": "kitchen garden",
+      "ornagai_position": 13220
+    },
+    {
+      "headword": "kitchenette",
+      "ornagai_position": 13221
+    },
+    {
+      "headword": "kitchenmaid",
+      "ornagai_position": 13222
+    },
+    {
+      "headword": "kitchens",
+      "ornagai_position": 13223
+    },
+    {
+      "headword": "kite",
+      "ornagai_position": 13224
+    },
+    {
+      "headword": "kites",
+      "ornagai_position": 13225
+    },
+    {
+      "headword": "kith",
+      "ornagai_position": 13226
+    },
+    {
+      "headword": "kitsch",
+      "ornagai_position": 13227
+    },
+    {
+      "headword": "kitten",
+      "ornagai_position": 13228
+    },
+    {
+      "headword": "kittens",
+      "ornagai_position": 13229
+    },
+    {
+      "headword": "kitty",
+      "ornagai_position": 13230
+    },
+    {
+      "headword": "kiwi",
+      "ornagai_position": 13231
+    },
+    {
+      "headword": "kiwis",
+      "ornagai_position": 13232
+    },
+    {
+      "headword": "klaxon",
+      "ornagai_position": 13233
+    },
+    {
+      "headword": "kleenex",
+      "ornagai_position": 13234
+    },
+    {
+      "headword": "kleptomania",
+      "ornagai_position": 13235
+    },
+    {
+      "headword": "knack",
+      "ornagai_position": 13236
+    },
+    {
+      "headword": "knacker",
+      "ornagai_position": 13237
+    },
+    {
+      "headword": "knap",
+      "ornagai_position": 13238
+    },
+    {
+      "headword": "knapsack",
+      "ornagai_position": 13239
+    },
+    {
+      "headword": "knapsacks",
+      "ornagai_position": 13240
+    },
+    {
+      "headword": "knave",
+      "ornagai_position": 13241
+    },
+    {
+      "headword": "knavery",
+      "ornagai_position": 13242
+    },
+    {
+      "headword": "knavish",
+      "ornagai_position": 13243
+    },
+    {
+      "headword": "knavishly",
+      "ornagai_position": 13244
+    },
+    {
+      "headword": "knead",
+      "ornagai_position": 13245
+    },
+    {
+      "headword": "knee-high",
+      "ornagai_position": 13247
+    },
+    {
+      "headword": "kneecap",
+      "ornagai_position": 13248
+    },
+    {
+      "headword": "kneecaps",
+      "ornagai_position": 13249
+    },
+    {
+      "headword": "knees",
+      "ornagai_position": 13250
+    },
+    {
+      "headword": "knell",
+      "ornagai_position": 13251
+    },
+    {
+      "headword": "knew",
+      "ornagai_position": 13252
+    },
+    {
+      "headword": "knickers",
+      "ornagai_position": 13253
+    },
+    {
+      "headword": "knife-edge",
+      "ornagai_position": 13255
+    },
+    {
+      "headword": "knight",
+      "ornagai_position": 13256
+    },
+    {
+      "headword": "knight-errant",
+      "ornagai_position": 13257
+    },
+    {
+      "headword": "knighthood",
+      "ornagai_position": 13258
+    },
+    {
+      "headword": "knightly",
+      "ornagai_position": 13259
+    },
+    {
+      "headword": "knit",
+      "ornagai_position": 13260
+    },
+    {
+      "headword": "knits",
+      "ornagai_position": 13261
+    },
+    {
+      "headword": "knitted",
+      "ornagai_position": 13262
+    },
+    {
+      "headword": "knitter",
+      "ornagai_position": 13263
+    },
+    {
+      "headword": "knitting",
+      "ornagai_position": 13264
+    },
+    {
+      "headword": "knitting-needle",
+      "ornagai_position": 13265
+    },
+    {
+      "headword": "knitwear",
+      "ornagai_position": 13266
+    },
+    {
+      "headword": "knives",
+      "ornagai_position": 13267
+    },
+    {
+      "headword": "knob",
+      "ornagai_position": 13268
+    },
+    {
+      "headword": "knobble",
+      "ornagai_position": 13269
+    },
+    {
+      "headword": "knobbly",
+      "ornagai_position": 13270
+    },
+    {
+      "headword": "knobkerrie",
+      "ornagai_position": 13271
+    },
+    {
+      "headword": "knock-about",
+      "ornagai_position": 13273
+    },
+    {
+      "headword": "knock-kneed",
+      "ornagai_position": 13274
+    },
+    {
+      "headword": "knock-out",
+      "ornagai_position": 13275
+    },
+    {
+      "headword": "knocked",
+      "ornagai_position": 13276
+    },
+    {
+      "headword": "knocker",
+      "ornagai_position": 13277
+    },
+    {
+      "headword": "knocking",
+      "ornagai_position": 13278
+    },
+    {
+      "headword": "knocks",
+      "ornagai_position": 13279
+    },
+    {
+      "headword": "knoll",
+      "ornagai_position": 13280
+    },
+    {
+      "headword": "knot",
+      "ornagai_position": 13281
+    },
+    {
+      "headword": "knot-hole",
+      "ornagai_position": 13282
+    },
+    {
+      "headword": "knots",
+      "ornagai_position": 13283
+    },
+    {
+      "headword": "knotty",
+      "ornagai_position": 13284
+    },
+    {
+      "headword": "knout",
+      "ornagai_position": 13285
+    },
+    {
+      "headword": "know-all",
+      "ornagai_position": 13287
+    },
+    {
+      "headword": "know-how",
+      "ornagai_position": 13288
+    },
+    {
+      "headword": "knowing",
+      "ornagai_position": 13289
+    },
+    {
+      "headword": "knowingly",
+      "ornagai_position": 13290
+    },
+    {
+      "headword": "knowledgeable",
+      "ornagai_position": 13292
+    },
+    {
+      "headword": "known",
+      "ornagai_position": 13293
+    },
+    {
+      "headword": "knows",
+      "ornagai_position": 13294
+    },
+    {
+      "headword": "knuckle",
+      "ornagai_position": 13295
+    },
+    {
+      "headword": "knuckle under",
+      "ornagai_position": 13296
+    },
+    {
+      "headword": "knucklebone",
+      "ornagai_position": 13297
+    },
+    {
+      "headword": "koala",
+      "ornagai_position": 13298
+    },
+    {
+      "headword": "koala bear",
+      "ornagai_position": 13299
+    },
+    {
+      "headword": "kohl",
+      "ornagai_position": 13300
+    },
+    {
+      "headword": "kookaburra",
+      "ornagai_position": 13301
+    },
+    {
+      "headword": "kop",
+      "ornagai_position": 13302
+    },
+    {
+      "headword": "kopeck",
+      "ornagai_position": 13303
+    },
+    {
+      "headword": "koranic",
+      "ornagai_position": 13304
+    },
+    {
+      "headword": "kosher",
+      "ornagai_position": 13305
+    },
+    {
+      "headword": "koto",
+      "ornagai_position": 13306
+    },
+    {
+      "headword": "kraal",
+      "ornagai_position": 13307
+    },
+    {
+      "headword": "kremlin",
+      "ornagai_position": 13308
+    },
+    {
+      "headword": "kris",
+      "ornagai_position": 13309
+    },
+    {
+      "headword": "krona",
+      "ornagai_position": 13310
+    },
+    {
+      "headword": "krone",
+      "ornagai_position": 13311
+    },
+    {
+      "headword": "kudos",
+      "ornagai_position": 13312
+    },
+    {
+      "headword": "kummel",
+      "ornagai_position": 13313
+    },
+    {
+      "headword": "kung fu",
+      "ornagai_position": 13314
+    },
+    {
+      "headword": "kwela",
+      "ornagai_position": 13315
+    },
+    {
+      "headword": "L",
+      "ornagai_position": 13316
+    },
+    {
+      "headword": "L-plate",
+      "ornagai_position": 13317
+    },
+    {
+      "headword": "LA",
+      "ornagai_position": 13318
+    },
+    {
+      "headword": "la-di-da",
+      "ornagai_position": 13319
+    },
+    {
+      "headword": "Lab",
+      "ornagai_position": 13320
+    },
+    {
+      "headword": "labels",
+      "ornagai_position": 13322
+    },
+    {
+      "headword": "labia",
+      "ornagai_position": 13323
+    },
+    {
+      "headword": "labial",
+      "ornagai_position": 13324
+    },
+    {
+      "headword": "labium",
+      "ornagai_position": 13325
+    },
+    {
+      "headword": "laboratories",
+      "ornagai_position": 13326
+    },
+    {
+      "headword": "laborious",
+      "ornagai_position": 13328
+    },
+    {
+      "headword": "laboriously",
+      "ornagai_position": 13329
+    },
+    {
+      "headword": "Labour",
+      "ornagai_position": 13330
+    },
+    {
+      "headword": "Labour Day",
+      "ornagai_position": 13331
+    },
+    {
+      "headword": "labour force",
+      "ornagai_position": 13332
+    },
+    {
+      "headword": "labour the point",
+      "ornagai_position": 13333
+    },
+    {
+      "headword": "labour-saving",
+      "ornagai_position": 13334
+    },
+    {
+      "headword": "laboured",
+      "ornagai_position": 13335
+    },
+    {
+      "headword": "labourer",
+      "ornagai_position": 13336
+    },
+    {
+      "headword": "labouring",
+      "ornagai_position": 13337
+    },
+    {
+      "headword": "labours",
+      "ornagai_position": 13338
+    },
+    {
+      "headword": "Labrador",
+      "ornagai_position": 13339
+    },
+    {
+      "headword": "laburnum",
+      "ornagai_position": 13340
+    },
+    {
+      "headword": "laburnums",
+      "ornagai_position": 13341
+    },
+    {
+      "headword": "labyrinth",
+      "ornagai_position": 13342
+    },
+    {
+      "headword": "labyrinthine",
+      "ornagai_position": 13343
+    },
+    {
+      "headword": "lac",
+      "ornagai_position": 13344
+    },
+    {
+      "headword": "lace",
+      "ornagai_position": 13345
+    },
+    {
+      "headword": "lace-up",
+      "ornagai_position": 13346
+    },
+    {
+      "headword": "lacerate",
+      "ornagai_position": 13347
+    },
+    {
+      "headword": "laceration",
+      "ornagai_position": 13348
+    },
+    {
+      "headword": "laces",
+      "ornagai_position": 13349
+    },
+    {
+      "headword": "lachrymose",
+      "ornagai_position": 13350
+    },
+    {
+      "headword": "lackadaisical",
+      "ornagai_position": 13352
+    },
+    {
+      "headword": "lacked",
+      "ornagai_position": 13353
+    }
+  ],
+  "english_variety": "en-US",
+  "max_senses": 3,
+  "request_mode": "headword_array_v1",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384"
+}

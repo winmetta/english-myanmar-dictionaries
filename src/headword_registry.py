@@ -7,6 +7,7 @@ import json
 import sqlite3
 from pathlib import Path
 from src.build_dictionary import load_records, source_digest
+from src.progress import excluded_headwords, identity
 
 
 def add_ngsl(db, ngsl_path, ngsl_metadata):
@@ -87,14 +88,16 @@ def add_records(db, records):
     return lookup
 
 
-def add_batches(db, batches, lookup):
+def add_batches(db, batches, lookup, data=None):
     for batch in batches:
         batch_id = batch['batch_id']
+        skipped = excluded_headwords(data, batch_id) if data else set()
         for item in batch.get('headwords', []):
             word = item['headword']
             db.execute('INSERT OR IGNORE INTO headwords VALUES (?)', (word,))
             count = db.execute('SELECT count(*) FROM senses WHERE headword=? AND batch_id=?', (word, batch_id)).fetchone()[0]
-            db.execute('INSERT INTO batch_headwords VALUES (?,?,?,?)', (batch_id, word, 'generated' if count else 'selected', count))
+            state = 'generated' if count else 'excluded' if identity(word, '', '')[0] in skipped else 'selected'
+            db.execute('INSERT INTO batch_headwords VALUES (?,?,?,?)', (batch_id, word, state, count))
         for sense in batch.get('senses', []):
             word, pos, meaning = (sense[k] for k in ('headword', 'part_of_speech', 'english_sense'))
             db.execute('INSERT OR IGNORE INTO headwords VALUES (?)', (word,))
@@ -152,7 +155,7 @@ def build(data, output):
             add_pilot(db, data, pilot)
             add_wiktionary(db, wiktionary_path, wiktionary_metadata, metadata)
             add_ngsl(db, ngsl_path, ngsl_metadata)
-            add_batches(db, batches, add_records(db, records))
+            add_batches(db, batches, add_records(db, records), data)
     except BaseException:
         output.unlink(missing_ok=True)
         raise

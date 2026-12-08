@@ -3,6 +3,7 @@ import argparse
 from contextlib import closing
 import hashlib
 import json
+import shutil
 import sqlite3
 import subprocess
 from pathlib import Path
@@ -27,17 +28,20 @@ def package(database, directory):
     manifest = {'format':'english-myanmar-pilot-v1', 'database_sha256':digest(database),
                 'archive':archive.name,'archive_sha256':digest(archive), 'entries':count,
                 'explanations':explanations,'review_status':'unreviewed; native-speaker review required',
-                'data_license':'not yet determined; do not treat as a public release', 'metadata':metadata}
+                'data_license':'CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)', 'metadata':metadata}
     (directory/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (directory/'RELEASE_NOTES.md').write_text('''# English–Myanmar pilot: local review candidate
 
 This is unreviewed AI-generated data, not a publication-ready dictionary.
 The input headwords were selected from English Wiktionary via Wiktextract / Kaikki;
 entry-specific attribution and source metadata are retained in the database.
-Burmese accuracy and distribution terms require review before publication.
+Burmese accuracy requires native-speaker review before publication.
+The data is licensed under CC BY-SA 4.0; see LICENSE-DATA.md for the license and
+suggested attribution.
 See manifest.json and SHA256SUMS for counts and integrity information.
 ''',encoding='utf-8')
-    (directory/'SHA256SUMS').write_text(''.join(f'{digest(directory/name)}  {name}\n' for name in (archive.name,'manifest.json','RELEASE_NOTES.md')),encoding='utf-8')
+    shutil.copyfile(Path(__file__).resolve().parent.parent/'LICENSE-DATA.md', directory/'LICENSE-DATA.md')
+    (directory/'SHA256SUMS').write_text(''.join(f'{digest(directory/name)}  {name}\n' for name in (archive.name,'manifest.json','RELEASE_NOTES.md','LICENSE-DATA.md')),encoding='utf-8')
 
 
 def main():

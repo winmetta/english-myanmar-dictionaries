@@ -1,0 +1,407 @@
+{
+  "batch_id": "2026-12-06-001",
+  "source": "NGSL 1.2 SFI rank",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "the",
+      "rank": 1
+    },
+    {
+      "headword": "be",
+      "rank": 2
+    },
+    {
+      "headword": "and",
+      "rank": 3
+    },
+    {
+      "headword": "of",
+      "rank": 4
+    },
+    {
+      "headword": "to",
+      "rank": 5
+    },
+    {
+      "headword": "a",
+      "rank": 6
+    },
+    {
+      "headword": "in",
+      "rank": 7
+    },
+    {
+      "headword": "have",
+      "rank": 8
+    },
+    {
+      "headword": "it",
+      "rank": 9
+    },
+    {
+      "headword": "you",
+      "rank": 10
+    },
+    {
+      "headword": "he",
+      "rank": 11
+    },
+    {
+      "headword": "for",
+      "rank": 12
+    },
+    {
+      "headword": "they",
+      "rank": 13
+    },
+    {
+      "headword": "not",
+      "rank": 14
+    },
+    {
+      "headword": "that",
+      "rank": 15
+    },
+    {
+      "headword": "we",
+      "rank": 16
+    },
+    {
+      "headword": "on",
+      "rank": 17
+    },
+    {
+      "headword": "with",
+      "rank": 18
+    },
+    {
+      "headword": "this",
+      "rank": 19
+    },
+    {
+      "headword": "I",
+      "rank": 20
+    },
+    {
+      "headword": "do",
+      "rank": 21
+    },
+    {
+      "headword": "as",
+      "rank": 22
+    },
+    {
+      "headword": "at",
+      "rank": 23
+    },
+    {
+      "headword": "she",
+      "rank": 24
+    },
+    {
+      "headword": "but",
+      "rank": 25
+    },
+    {
+      "headword": "from",
+      "rank": 26
+    },
+    {
+      "headword": "by",
+      "rank": 27
+    },
+    {
+      "headword": "will",
+      "rank": 28
+    },
+    {
+      "headword": "or",
+      "rank": 29
+    },
+    {
+      "headword": "say",
+      "rank": 30
+    },
+    {
+      "headword": "so",
+      "rank": 32
+    },
+    {
+      "headword": "all",
+      "rank": 33
+    },
+    {
+      "headword": "if",
+      "rank": 34
+    },
+    {
+      "headword": "one",
+      "rank": 35
+    },
+    {
+      "headword": "would",
+      "rank": 36
+    },
+    {
+      "headword": "about",
+      "rank": 37
+    },
+    {
+      "headword": "can",
+      "rank": 38
+    },
+    {
+      "headword": "which",
+      "rank": 39
+    },
+    {
+      "headword": "there",
+      "rank": 40
+    },
+    {
+      "headword": "know",
+      "rank": 41
+    },
+    {
+      "headword": "more",
+      "rank": 42
+    },
+    {
+      "headword": "get",
+      "rank": 43
+    },
+    {
+      "headword": "who",
+      "rank": 44
+    },
+    {
+      "headword": "like",
+      "rank": 45
+    },
+    {
+      "headword": "when",
+      "rank": 46
+    },
+    {
+      "headword": "think",
+      "rank": 47
+    },
+    {
+      "headword": "make",
+      "rank": 48
+    },
+    {
+      "headword": "see",
+      "rank": 50
+    },
+    {
+      "headword": "what",
+      "rank": 51
+    },
+    {
+      "headword": "up",
+      "rank": 52
+    },
+    {
+      "headword": "some",
+      "rank": 53
+    },
+    {
+      "headword": "other",
+      "rank": 54
+    },
+    {
+      "headword": "out",
+      "rank": 55
+    },
+    {
+      "headword": "people",
+      "rank": 57
+    },
+    {
+      "headword": "year",
+      "rank": 58
+    },
+    {
+      "headword": "take",
+      "rank": 59
+    },
+    {
+      "headword": "well",
+      "rank": 61
+    },
+    {
+      "headword": "because",
+      "rank": 62
+    },
+    {
+      "headword": "very",
+      "rank": 63
+    },
+    {
+      "headword": "just",
+      "rank": 64
+    },
+    {
+      "headword": "could",
+      "rank": 66
+    },
+    {
+      "headword": "use",
+      "rank": 68
+    },
+    {
+      "headword": "than",
+      "rank": 69
+    },
+    {
+      "headword": "now",
+      "rank": 70
+    },
+    {
+      "headword": "then",
+      "rank": 71
+    },
+    {
+      "headword": "also",
+      "rank": 72
+    },
+    {
+      "headword": "into",
+      "rank": 73
+    },
+    {
+      "headword": "only",
+      "rank": 74
+    },
+    {
+      "headword": "look",
+      "rank": 75
+    },
+    {
+      "headword": "want",
+      "rank": 76
+    },
+    {
+      "headword": "give",
+      "rank": 77
+    },
+    {
+      "headword": "first",
+      "rank": 78
+    },
+    {
+      "headword": "new",
+      "rank": 79
+    },
+    {
+      "headword": "way",
+      "rank": 80
+    },
+    {
+      "headword": "find",
+      "rank": 81
+    },
+    {
+      "headword": "over",
+      "rank": 82
+    },
+    {
+      "headword": "any",
+      "rank": 83
+    },
+    {
+      "headword": "after",
+      "rank": 84
+    },
+    {
+      "headword": "thing",
+      "rank": 87
+    },
+    {
+      "headword": "most",
+      "rank": 88
+    },
+    {
+      "headword": "should",
+      "rank": 89
+    },
+    {
+      "headword": "need",
+      "rank": 90
+    },
+    {
+      "headword": "much",
+      "rank": 91
+    },
+    {
+      "headword": "right",
+      "rank": 92
+    },
+    {
+      "headword": "how",
+      "rank": 93
+    },
+    {
+      "headword": "back",
+      "rank": 94
+    },
+    {
+      "headword": "mean",
+      "rank": 95
+    },
+    {
+      "headword": "even",
+      "rank": 96
+    },
+    {
+      "headword": "may",
+      "rank": 97
+    },
+    {
+      "headword": "here",
+      "rank": 98
+    },
+    {
+      "headword": "many",
+      "rank": 99
+    },
+    {
+      "headword": "such",
+      "rank": 100
+    },
+    {
+      "headword": "last",
+      "rank": 101
+    },
+    {
+      "headword": "child",
+      "rank": 102
+    },
+    {
+      "headword": "tell",
+      "rank": 103
+    },
+    {
+      "headword": "really",
+      "rank": 104
+    },
+    {
+      "headword": "call",
+      "rank": 105
+    },
+    {
+      "headword": "before",
+      "rank": 106
+    },
+    {
+      "headword": "company",
+      "rank": 107
+    },
+    {
+      "headword": "through",
+      "rank": 108
+    }
+  ]
+}

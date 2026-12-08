@@ -1,0 +1,4009 @@
+{
+  "batch_id": "2026-12-06-015",
+  "source": "Ornagai V2 headwords with an exact Wiktionary match, alphabetical order",
+  "tier": "ornagai",
+  "ornagai_sha256": "c5b85c4422cc2808bcad53474e58bd19c4ac194c9a107f7da1818a4eced6b384",
+  "ngsl_sha256": "89d85c1321e2c7c8e0518823b71f4e721cb59d8c5b83e0fb9e7982949757d013",
+  "headwords": [
+    {
+      "headword": "galactic",
+      "ornagai_position": 10061
+    },
+    {
+      "headword": "galaxies",
+      "ornagai_position": 10062
+    },
+    {
+      "headword": "galaxy",
+      "ornagai_position": 10063
+    },
+    {
+      "headword": "gale",
+      "ornagai_position": 10064
+    },
+    {
+      "headword": "gales",
+      "ornagai_position": 10065
+    },
+    {
+      "headword": "gall",
+      "ornagai_position": 10066
+    },
+    {
+      "headword": "gallant",
+      "ornagai_position": 10067
+    },
+    {
+      "headword": "gallantry",
+      "ornagai_position": 10068
+    },
+    {
+      "headword": "galleon",
+      "ornagai_position": 10069
+    },
+    {
+      "headword": "galleried",
+      "ornagai_position": 10070
+    },
+    {
+      "headword": "galley",
+      "ornagai_position": 10072
+    },
+    {
+      "headword": "galleys",
+      "ornagai_position": 10073
+    },
+    {
+      "headword": "Gallic",
+      "ornagai_position": 10074
+    },
+    {
+      "headword": "galling",
+      "ornagai_position": 10075
+    },
+    {
+      "headword": "gallivant",
+      "ornagai_position": 10076
+    },
+    {
+      "headword": "gallon",
+      "ornagai_position": 10077
+    },
+    {
+      "headword": "gallons",
+      "ornagai_position": 10078
+    },
+    {
+      "headword": "gallop",
+      "ornagai_position": 10079
+    },
+    {
+      "headword": "gallows",
+      "ornagai_position": 10080
+    },
+    {
+      "headword": "gallows humour",
+      "ornagai_position": 10081
+    },
+    {
+      "headword": "gallstone",
+      "ornagai_position": 10082
+    },
+    {
+      "headword": "Gallup poll",
+      "ornagai_position": 10083
+    },
+    {
+      "headword": "galore",
+      "ornagai_position": 10084
+    },
+    {
+      "headword": "galoshes",
+      "ornagai_position": 10085
+    },
+    {
+      "headword": "galvanic",
+      "ornagai_position": 10086
+    },
+    {
+      "headword": "gambit",
+      "ornagai_position": 10087
+    },
+    {
+      "headword": "gamble",
+      "ornagai_position": 10088
+    },
+    {
+      "headword": "gambles",
+      "ornagai_position": 10089
+    },
+    {
+      "headword": "gambling",
+      "ornagai_position": 10090
+    },
+    {
+      "headword": "gambol",
+      "ornagai_position": 10091
+    },
+    {
+      "headword": "game bird",
+      "ornagai_position": 10093
+    },
+    {
+      "headword": "game plan",
+      "ornagai_position": 10094
+    },
+    {
+      "headword": "game reserve",
+      "ornagai_position": 10095
+    },
+    {
+      "headword": "game show",
+      "ornagai_position": 10096
+    },
+    {
+      "headword": "gamekeeper",
+      "ornagai_position": 10097
+    },
+    {
+      "headword": "games",
+      "ornagai_position": 10098
+    },
+    {
+      "headword": "gamesmanship",
+      "ornagai_position": 10099
+    },
+    {
+      "headword": "gaming",
+      "ornagai_position": 10100
+    },
+    {
+      "headword": "gamma",
+      "ornagai_position": 10101
+    },
+    {
+      "headword": "gamma radiation",
+      "ornagai_position": 10102
+    },
+    {
+      "headword": "gammon",
+      "ornagai_position": 10103
+    },
+    {
+      "headword": "gammy",
+      "ornagai_position": 10104
+    },
+    {
+      "headword": "gang",
+      "ornagai_position": 10105
+    },
+    {
+      "headword": "gangster",
+      "ornagai_position": 10106
+    },
+    {
+      "headword": "gangsters",
+      "ornagai_position": 10107
+    },
+    {
+      "headword": "gangway",
+      "ornagai_position": 10108
+    },
+    {
+      "headword": "gaol",
+      "ornagai_position": 10109
+    },
+    {
+      "headword": "gaoler",
+      "ornagai_position": 10110
+    },
+    {
+      "headword": "gaps",
+      "ornagai_position": 10112
+    },
+    {
+      "headword": "garage",
+      "ornagai_position": 10113
+    },
+    {
+      "headword": "garages",
+      "ornagai_position": 10114
+    },
+    {
+      "headword": "garb",
+      "ornagai_position": 10115
+    },
+    {
+      "headword": "garbage",
+      "ornagai_position": 10116
+    },
+    {
+      "headword": "garbages",
+      "ornagai_position": 10117
+    },
+    {
+      "headword": "gardener",
+      "ornagai_position": 10119
+    },
+    {
+      "headword": "gardeners",
+      "ornagai_position": 10120
+    },
+    {
+      "headword": "gardenia",
+      "ornagai_position": 10121
+    },
+    {
+      "headword": "gardenias",
+      "ornagai_position": 10122
+    },
+    {
+      "headword": "gardening",
+      "ornagai_position": 10123
+    },
+    {
+      "headword": "gardens",
+      "ornagai_position": 10124
+    },
+    {
+      "headword": "gargle",
+      "ornagai_position": 10125
+    },
+    {
+      "headword": "garland",
+      "ornagai_position": 10126
+    },
+    {
+      "headword": "garlic",
+      "ornagai_position": 10127
+    },
+    {
+      "headword": "garlics",
+      "ornagai_position": 10128
+    },
+    {
+      "headword": "garment",
+      "ornagai_position": 10129
+    },
+    {
+      "headword": "garner",
+      "ornagai_position": 10130
+    },
+    {
+      "headword": "garnet",
+      "ornagai_position": 10131
+    },
+    {
+      "headword": "garret",
+      "ornagai_position": 10132
+    },
+    {
+      "headword": "garrison",
+      "ornagai_position": 10133
+    },
+    {
+      "headword": "garrisons",
+      "ornagai_position": 10134
+    },
+    {
+      "headword": "garter",
+      "ornagai_position": 10135
+    },
+    {
+      "headword": "gases",
+      "ornagai_position": 10137
+    },
+    {
+      "headword": "gash",
+      "ornagai_position": 10138
+    },
+    {
+      "headword": "gasp",
+      "ornagai_position": 10139
+    },
+    {
+      "headword": "gasper",
+      "ornagai_position": 10140
+    },
+    {
+      "headword": "gassy",
+      "ornagai_position": 10141
+    },
+    {
+      "headword": "gastric",
+      "ornagai_position": 10142
+    },
+    {
+      "headword": "gastritis",
+      "ornagai_position": 10143
+    },
+    {
+      "headword": "gatecrash",
+      "ornagai_position": 10145
+    },
+    {
+      "headword": "gates",
+      "ornagai_position": 10146
+    },
+    {
+      "headword": "gateway",
+      "ornagai_position": 10147
+    },
+    {
+      "headword": "gathered",
+      "ornagai_position": 10149
+    },
+    {
+      "headword": "gathering",
+      "ornagai_position": 10150
+    },
+    {
+      "headword": "gathers",
+      "ornagai_position": 10151
+    },
+    {
+      "headword": "gaudy",
+      "ornagai_position": 10152
+    },
+    {
+      "headword": "gauge",
+      "ornagai_position": 10153
+    },
+    {
+      "headword": "gauntlet",
+      "ornagai_position": 10154
+    },
+    {
+      "headword": "gauze",
+      "ornagai_position": 10155
+    },
+    {
+      "headword": "gauzy",
+      "ornagai_position": 10156
+    },
+    {
+      "headword": "gave",
+      "ornagai_position": 10157
+    },
+    {
+      "headword": "gavel",
+      "ornagai_position": 10158
+    },
+    {
+      "headword": "gavotte",
+      "ornagai_position": 10159
+    },
+    {
+      "headword": "Gawd",
+      "ornagai_position": 10160
+    },
+    {
+      "headword": "gawk",
+      "ornagai_position": 10161
+    },
+    {
+      "headword": "gawkily",
+      "ornagai_position": 10162
+    },
+    {
+      "headword": "gawkiness",
+      "ornagai_position": 10163
+    },
+    {
+      "headword": "gawky",
+      "ornagai_position": 10164
+    },
+    {
+      "headword": "gawp",
+      "ornagai_position": 10165
+    },
+    {
+      "headword": "gayer",
+      "ornagai_position": 10167
+    },
+    {
+      "headword": "gayest",
+      "ornagai_position": 10168
+    },
+    {
+      "headword": "gayness",
+      "ornagai_position": 10169
+    },
+    {
+      "headword": "gays",
+      "ornagai_position": 10170
+    },
+    {
+      "headword": "gazebo",
+      "ornagai_position": 10172
+    },
+    {
+      "headword": "gazelle",
+      "ornagai_position": 10173
+    },
+    {
+      "headword": "gazette",
+      "ornagai_position": 10174
+    },
+    {
+      "headword": "gazetteer",
+      "ornagai_position": 10175
+    },
+    {
+      "headword": "gazump",
+      "ornagai_position": 10176
+    },
+    {
+      "headword": "gazumping",
+      "ornagai_position": 10177
+    },
+    {
+      "headword": "GB",
+      "ornagai_position": 10178
+    },
+    {
+      "headword": "GCE",
+      "ornagai_position": 10179
+    },
+    {
+      "headword": "GCSE",
+      "ornagai_position": 10180
+    },
+    {
+      "headword": "GDP",
+      "ornagai_position": 10181
+    },
+    {
+      "headword": "GDR",
+      "ornagai_position": 10182
+    },
+    {
+      "headword": "gearbox",
+      "ornagai_position": 10184
+    },
+    {
+      "headword": "gearing",
+      "ornagai_position": 10185
+    },
+    {
+      "headword": "gears",
+      "ornagai_position": 10186
+    },
+    {
+      "headword": "gecko",
+      "ornagai_position": 10187
+    },
+    {
+      "headword": "gee",
+      "ornagai_position": 10188
+    },
+    {
+      "headword": "gee-gee",
+      "ornagai_position": 10189
+    },
+    {
+      "headword": "geese",
+      "ornagai_position": 10190
+    },
+    {
+      "headword": "geezer",
+      "ornagai_position": 10191
+    },
+    {
+      "headword": "Geiger counter",
+      "ornagai_position": 10192
+    },
+    {
+      "headword": "geisha",
+      "ornagai_position": 10193
+    },
+    {
+      "headword": "gel",
+      "ornagai_position": 10194
+    },
+    {
+      "headword": "gelatine",
+      "ornagai_position": 10195
+    },
+    {
+      "headword": "gelatinous",
+      "ornagai_position": 10196
+    },
+    {
+      "headword": "geld",
+      "ornagai_position": 10197
+    },
+    {
+      "headword": "gelding",
+      "ornagai_position": 10198
+    },
+    {
+      "headword": "gelignite",
+      "ornagai_position": 10199
+    },
+    {
+      "headword": "gem",
+      "ornagai_position": 10200
+    },
+    {
+      "headword": "Gemini",
+      "ornagai_position": 10201
+    },
+    {
+      "headword": "gemstone",
+      "ornagai_position": 10202
+    },
+    {
+      "headword": "Gen",
+      "ornagai_position": 10203
+    },
+    {
+      "headword": "gendarme",
+      "ornagai_position": 10204
+    },
+    {
+      "headword": "gendarmerie",
+      "ornagai_position": 10205
+    },
+    {
+      "headword": "genders",
+      "ornagai_position": 10207
+    },
+    {
+      "headword": "genealogical",
+      "ornagai_position": 10209
+    },
+    {
+      "headword": "genealogies",
+      "ornagai_position": 10210
+    },
+    {
+      "headword": "genealogist",
+      "ornagai_position": 10211
+    },
+    {
+      "headword": "genealogy",
+      "ornagai_position": 10212
+    },
+    {
+      "headword": "General Assembly",
+      "ornagai_position": 10214
+    },
+    {
+      "headword": "General Certificate of Secondary Education",
+      "ornagai_position": 10215
+    },
+    {
+      "headword": "general headquarters",
+      "ornagai_position": 10216
+    },
+    {
+      "headword": "general practice",
+      "ornagai_position": 10217
+    },
+    {
+      "headword": "generalissimo",
+      "ornagai_position": 10218
+    },
+    {
+      "headword": "generalist",
+      "ornagai_position": 10219
+    },
+    {
+      "headword": "generality",
+      "ornagai_position": 10220
+    },
+    {
+      "headword": "generalize",
+      "ornagai_position": 10221
+    },
+    {
+      "headword": "generals",
+      "ornagai_position": 10223
+    },
+    {
+      "headword": "generalship",
+      "ornagai_position": 10224
+    },
+    {
+      "headword": "generated",
+      "ornagai_position": 10226
+    },
+    {
+      "headword": "generates",
+      "ornagai_position": 10227
+    },
+    {
+      "headword": "generating",
+      "ornagai_position": 10228
+    },
+    {
+      "headword": "generations",
+      "ornagai_position": 10230
+    },
+    {
+      "headword": "generative",
+      "ornagai_position": 10231
+    },
+    {
+      "headword": "generator",
+      "ornagai_position": 10232
+    },
+    {
+      "headword": "generic",
+      "ornagai_position": 10233
+    },
+    {
+      "headword": "generically",
+      "ornagai_position": 10234
+    },
+    {
+      "headword": "generosity",
+      "ornagai_position": 10235
+    },
+    {
+      "headword": "generous",
+      "ornagai_position": 10236
+    },
+    {
+      "headword": "generously",
+      "ornagai_position": 10237
+    },
+    {
+      "headword": "genes",
+      "ornagai_position": 10238
+    },
+    {
+      "headword": "genetically",
+      "ornagai_position": 10240
+    },
+    {
+      "headword": "genetics",
+      "ornagai_position": 10241
+    },
+    {
+      "headword": "genial",
+      "ornagai_position": 10242
+    },
+    {
+      "headword": "genic",
+      "ornagai_position": 10243
+    },
+    {
+      "headword": "genius",
+      "ornagai_position": 10244
+    },
+    {
+      "headword": "geniuses",
+      "ornagai_position": 10245
+    },
+    {
+      "headword": "genre",
+      "ornagai_position": 10246
+    },
+    {
+      "headword": "genres",
+      "ornagai_position": 10247
+    },
+    {
+      "headword": "gentlemanly",
+      "ornagai_position": 10250
+    },
+    {
+      "headword": "gentlemen",
+      "ornagai_position": 10251
+    },
+    {
+      "headword": "gentleness",
+      "ornagai_position": 10252
+    },
+    {
+      "headword": "gentler",
+      "ornagai_position": 10253
+    },
+    {
+      "headword": "gentlest",
+      "ornagai_position": 10254
+    },
+    {
+      "headword": "gentry",
+      "ornagai_position": 10256
+    },
+    {
+      "headword": "genuflect",
+      "ornagai_position": 10257
+    },
+    {
+      "headword": "genuinely",
+      "ornagai_position": 10259
+    },
+    {
+      "headword": "genuineness",
+      "ornagai_position": 10260
+    },
+    {
+      "headword": "geographer",
+      "ornagai_position": 10261
+    },
+    {
+      "headword": "geographical",
+      "ornagai_position": 10262
+    },
+    {
+      "headword": "geographically",
+      "ornagai_position": 10263
+    },
+    {
+      "headword": "geographies",
+      "ornagai_position": 10264
+    },
+    {
+      "headword": "geography",
+      "ornagai_position": 10265
+    },
+    {
+      "headword": "geological",
+      "ornagai_position": 10266
+    },
+    {
+      "headword": "geologies",
+      "ornagai_position": 10267
+    },
+    {
+      "headword": "geologist",
+      "ornagai_position": 10268
+    },
+    {
+      "headword": "geology",
+      "ornagai_position": 10269
+    },
+    {
+      "headword": "geometric",
+      "ornagai_position": 10270
+    },
+    {
+      "headword": "geometrical",
+      "ornagai_position": 10271
+    },
+    {
+      "headword": "geometrically",
+      "ornagai_position": 10272
+    },
+    {
+      "headword": "geometries",
+      "ornagai_position": 10273
+    },
+    {
+      "headword": "geometry",
+      "ornagai_position": 10274
+    },
+    {
+      "headword": "George",
+      "ornagai_position": 10275
+    },
+    {
+      "headword": "geranium",
+      "ornagai_position": 10276
+    },
+    {
+      "headword": "geriatric",
+      "ornagai_position": 10277
+    },
+    {
+      "headword": "geriatrician",
+      "ornagai_position": 10278
+    },
+    {
+      "headword": "geriatrics",
+      "ornagai_position": 10279
+    },
+    {
+      "headword": "germ",
+      "ornagai_position": 10280
+    },
+    {
+      "headword": "gerontology",
+      "ornagai_position": 10281
+    },
+    {
+      "headword": "Gestapo",
+      "ornagai_position": 10282
+    },
+    {
+      "headword": "gestured",
+      "ornagai_position": 10284
+    },
+    {
+      "headword": "gestures",
+      "ornagai_position": 10285
+    },
+    {
+      "headword": "gesturing",
+      "ornagai_position": 10286
+    },
+    {
+      "headword": "get a move on",
+      "ornagai_position": 10288
+    },
+    {
+      "headword": "get lost",
+      "ornagai_position": 10289
+    },
+    {
+      "headword": "get moving",
+      "ornagai_position": 10290
+    },
+    {
+      "headword": "get on like a house on fire",
+      "ornagai_position": 10291
+    },
+    {
+      "headword": "get one's eye in",
+      "ornagai_position": 10292
+    },
+    {
+      "headword": "get the better of",
+      "ornagai_position": 10293
+    },
+    {
+      "headword": "gets",
+      "ornagai_position": 10294
+    },
+    {
+      "headword": "getting",
+      "ornagai_position": 10295
+    },
+    {
+      "headword": "geyser",
+      "ornagai_position": 10296
+    },
+    {
+      "headword": "ghetto",
+      "ornagai_position": 10297
+    },
+    {
+      "headword": "ghost",
+      "ornagai_position": 10298
+    },
+    {
+      "headword": "ghost writer",
+      "ornagai_position": 10299
+    },
+    {
+      "headword": "giants",
+      "ornagai_position": 10301
+    },
+    {
+      "headword": "gibbet",
+      "ornagai_position": 10302
+    },
+    {
+      "headword": "giddy",
+      "ornagai_position": 10303
+    },
+    {
+      "headword": "gifted",
+      "ornagai_position": 10305
+    },
+    {
+      "headword": "gifts",
+      "ornagai_position": 10306
+    },
+    {
+      "headword": "gig",
+      "ornagai_position": 10307
+    },
+    {
+      "headword": "gigantic",
+      "ornagai_position": 10308
+    },
+    {
+      "headword": "giggle",
+      "ornagai_position": 10309
+    },
+    {
+      "headword": "gigolo",
+      "ornagai_position": 10310
+    },
+    {
+      "headword": "gigs",
+      "ornagai_position": 10311
+    },
+    {
+      "headword": "gild",
+      "ornagai_position": 10312
+    },
+    {
+      "headword": "gild the lily",
+      "ornagai_position": 10313
+    },
+    {
+      "headword": "gilded",
+      "ornagai_position": 10314
+    },
+    {
+      "headword": "gilding",
+      "ornagai_position": 10315
+    },
+    {
+      "headword": "gill",
+      "ornagai_position": 10316
+    },
+    {
+      "headword": "gillie",
+      "ornagai_position": 10317
+    },
+    {
+      "headword": "gilt",
+      "ornagai_position": 10318
+    },
+    {
+      "headword": "gilt-edged",
+      "ornagai_position": 10319
+    },
+    {
+      "headword": "gimcrack",
+      "ornagai_position": 10320
+    },
+    {
+      "headword": "gimlet",
+      "ornagai_position": 10321
+    },
+    {
+      "headword": "gimmick",
+      "ornagai_position": 10322
+    },
+    {
+      "headword": "gimmickry",
+      "ornagai_position": 10323
+    },
+    {
+      "headword": "gimmicky",
+      "ornagai_position": 10324
+    },
+    {
+      "headword": "gin",
+      "ornagai_position": 10325
+    },
+    {
+      "headword": "ginger",
+      "ornagai_position": 10326
+    },
+    {
+      "headword": "ginger ale",
+      "ornagai_position": 10327
+    },
+    {
+      "headword": "ginger beer",
+      "ornagai_position": 10328
+    },
+    {
+      "headword": "ginger group",
+      "ornagai_position": 10329
+    },
+    {
+      "headword": "ginger nut",
+      "ornagai_position": 10330
+    },
+    {
+      "headword": "gingerbread",
+      "ornagai_position": 10331
+    },
+    {
+      "headword": "gingerly",
+      "ornagai_position": 10332
+    },
+    {
+      "headword": "gingery",
+      "ornagai_position": 10333
+    },
+    {
+      "headword": "gingham",
+      "ornagai_position": 10334
+    },
+    {
+      "headword": "ginseng",
+      "ornagai_position": 10335
+    },
+    {
+      "headword": "gipsy",
+      "ornagai_position": 10336
+    },
+    {
+      "headword": "giraffe",
+      "ornagai_position": 10337
+    },
+    {
+      "headword": "giraffes",
+      "ornagai_position": 10338
+    },
+    {
+      "headword": "gird one's loins",
+      "ornagai_position": 10339
+    },
+    {
+      "headword": "girder",
+      "ornagai_position": 10340
+    },
+    {
+      "headword": "girdle",
+      "ornagai_position": 10341
+    },
+    {
+      "headword": "girdles",
+      "ornagai_position": 10342
+    },
+    {
+      "headword": "girl Friday",
+      "ornagai_position": 10344
+    },
+    {
+      "headword": "girlfriend",
+      "ornagai_position": 10345
+    },
+    {
+      "headword": "girlfriends",
+      "ornagai_position": 10346
+    },
+    {
+      "headword": "girlhood",
+      "ornagai_position": 10347
+    },
+    {
+      "headword": "girlie",
+      "ornagai_position": 10348
+    },
+    {
+      "headword": "girlish",
+      "ornagai_position": 10349
+    },
+    {
+      "headword": "girls",
+      "ornagai_position": 10350
+    },
+    {
+      "headword": "giro",
+      "ornagai_position": 10351
+    },
+    {
+      "headword": "girth",
+      "ornagai_position": 10352
+    },
+    {
+      "headword": "gist",
+      "ornagai_position": 10353
+    },
+    {
+      "headword": "give an inch",
+      "ornagai_position": 10355
+    },
+    {
+      "headword": "give and take",
+      "ornagai_position": 10356
+    },
+    {
+      "headword": "give as good as one gets",
+      "ornagai_position": 10357
+    },
+    {
+      "headword": "give chase",
+      "ornagai_position": 10358
+    },
+    {
+      "headword": "give in",
+      "ornagai_position": 10359
+    },
+    {
+      "headword": "give or take",
+      "ornagai_position": 10360
+    },
+    {
+      "headword": "give out",
+      "ornagai_position": 10361
+    },
+    {
+      "headword": "give over",
+      "ornagai_position": 10362
+    },
+    {
+      "headword": "give up",
+      "ornagai_position": 10363
+    },
+    {
+      "headword": "give-away",
+      "ornagai_position": 10364
+    },
+    {
+      "headword": "given",
+      "ornagai_position": 10365
+    },
+    {
+      "headword": "giver",
+      "ornagai_position": 10366
+    },
+    {
+      "headword": "gives",
+      "ornagai_position": 10367
+    },
+    {
+      "headword": "giving",
+      "ornagai_position": 10368
+    },
+    {
+      "headword": "gizzard",
+      "ornagai_position": 10369
+    },
+    {
+      "headword": "glacial",
+      "ornagai_position": 10370
+    },
+    {
+      "headword": "glacier",
+      "ornagai_position": 10371
+    },
+    {
+      "headword": "glaciers",
+      "ornagai_position": 10372
+    },
+    {
+      "headword": "glacé",
+      "ornagai_position": 10373
+    },
+    {
+      "headword": "glad rags",
+      "ornagai_position": 10375
+    },
+    {
+      "headword": "gladden",
+      "ornagai_position": 10376
+    },
+    {
+      "headword": "gladder",
+      "ornagai_position": 10377
+    },
+    {
+      "headword": "gladdest",
+      "ornagai_position": 10378
+    },
+    {
+      "headword": "glade",
+      "ornagai_position": 10379
+    },
+    {
+      "headword": "gladiator",
+      "ornagai_position": 10380
+    },
+    {
+      "headword": "gladiatorial",
+      "ornagai_position": 10381
+    },
+    {
+      "headword": "gladiolus",
+      "ornagai_position": 10382
+    },
+    {
+      "headword": "gladly",
+      "ornagai_position": 10383
+    },
+    {
+      "headword": "gladness",
+      "ornagai_position": 10384
+    },
+    {
+      "headword": "glamorous",
+      "ornagai_position": 10385
+    },
+    {
+      "headword": "glamorously",
+      "ornagai_position": 10386
+    },
+    {
+      "headword": "glamour",
+      "ornagai_position": 10387
+    },
+    {
+      "headword": "glance off",
+      "ornagai_position": 10389
+    },
+    {
+      "headword": "glancing",
+      "ornagai_position": 10390
+    },
+    {
+      "headword": "gland",
+      "ornagai_position": 10391
+    },
+    {
+      "headword": "glands",
+      "ornagai_position": 10392
+    },
+    {
+      "headword": "glandular",
+      "ornagai_position": 10393
+    },
+    {
+      "headword": "glandular fever",
+      "ornagai_position": 10394
+    },
+    {
+      "headword": "glare",
+      "ornagai_position": 10395
+    },
+    {
+      "headword": "glaring",
+      "ornagai_position": 10396
+    },
+    {
+      "headword": "glaringly",
+      "ornagai_position": 10397
+    },
+    {
+      "headword": "glasnost",
+      "ornagai_position": 10398
+    },
+    {
+      "headword": "glasses",
+      "ornagai_position": 10400
+    },
+    {
+      "headword": "glassful",
+      "ornagai_position": 10401
+    },
+    {
+      "headword": "glasshouse",
+      "ornagai_position": 10402
+    },
+    {
+      "headword": "glassware",
+      "ornagai_position": 10403
+    },
+    {
+      "headword": "glassy",
+      "ornagai_position": 10404
+    },
+    {
+      "headword": "glaucoma",
+      "ornagai_position": 10405
+    },
+    {
+      "headword": "glaze",
+      "ornagai_position": 10406
+    },
+    {
+      "headword": "glaze over",
+      "ornagai_position": 10407
+    },
+    {
+      "headword": "glazed",
+      "ornagai_position": 10408
+    },
+    {
+      "headword": "glazier",
+      "ornagai_position": 10409
+    },
+    {
+      "headword": "glaziers",
+      "ornagai_position": 10410
+    },
+    {
+      "headword": "gleam",
+      "ornagai_position": 10411
+    },
+    {
+      "headword": "glean",
+      "ornagai_position": 10412
+    },
+    {
+      "headword": "gleanings",
+      "ornagai_position": 10413
+    },
+    {
+      "headword": "glebe",
+      "ornagai_position": 10414
+    },
+    {
+      "headword": "glee",
+      "ornagai_position": 10415
+    },
+    {
+      "headword": "gleeful",
+      "ornagai_position": 10416
+    },
+    {
+      "headword": "gleefully",
+      "ornagai_position": 10417
+    },
+    {
+      "headword": "glen",
+      "ornagai_position": 10418
+    },
+    {
+      "headword": "glib",
+      "ornagai_position": 10419
+    },
+    {
+      "headword": "glibly",
+      "ornagai_position": 10420
+    },
+    {
+      "headword": "glide",
+      "ornagai_position": 10421
+    },
+    {
+      "headword": "glider",
+      "ornagai_position": 10422
+    },
+    {
+      "headword": "gliders",
+      "ornagai_position": 10423
+    },
+    {
+      "headword": "gliding",
+      "ornagai_position": 10424
+    },
+    {
+      "headword": "glimmer",
+      "ornagai_position": 10425
+    },
+    {
+      "headword": "glimmering",
+      "ornagai_position": 10426
+    },
+    {
+      "headword": "glimpse",
+      "ornagai_position": 10427
+    },
+    {
+      "headword": "glint",
+      "ornagai_position": 10428
+    },
+    {
+      "headword": "glisten",
+      "ornagai_position": 10429
+    },
+    {
+      "headword": "glister",
+      "ornagai_position": 10430
+    },
+    {
+      "headword": "glitter",
+      "ornagai_position": 10431
+    },
+    {
+      "headword": "glittering",
+      "ornagai_position": 10432
+    },
+    {
+      "headword": "gloat",
+      "ornagai_position": 10433
+    },
+    {
+      "headword": "globalization",
+      "ornagai_position": 10435
+    },
+    {
+      "headword": "globe",
+      "ornagai_position": 10436
+    },
+    {
+      "headword": "globes",
+      "ornagai_position": 10437
+    },
+    {
+      "headword": "globular",
+      "ornagai_position": 10438
+    },
+    {
+      "headword": "globule",
+      "ornagai_position": 10439
+    },
+    {
+      "headword": "glockenspiel",
+      "ornagai_position": 10440
+    },
+    {
+      "headword": "gloom",
+      "ornagai_position": 10441
+    },
+    {
+      "headword": "gloomily",
+      "ornagai_position": 10442
+    },
+    {
+      "headword": "gloomy",
+      "ornagai_position": 10443
+    },
+    {
+      "headword": "glories",
+      "ornagai_position": 10444
+    },
+    {
+      "headword": "glorify",
+      "ornagai_position": 10445
+    },
+    {
+      "headword": "glorious",
+      "ornagai_position": 10446
+    },
+    {
+      "headword": "gloriously",
+      "ornagai_position": 10447
+    },
+    {
+      "headword": "glory",
+      "ornagai_position": 10448
+    },
+    {
+      "headword": "gloss",
+      "ornagai_position": 10449
+    },
+    {
+      "headword": "glossaries",
+      "ornagai_position": 10450
+    },
+    {
+      "headword": "glossary",
+      "ornagai_position": 10451
+    },
+    {
+      "headword": "glossy",
+      "ornagai_position": 10452
+    },
+    {
+      "headword": "glove",
+      "ornagai_position": 10453
+    },
+    {
+      "headword": "gloves",
+      "ornagai_position": 10454
+    },
+    {
+      "headword": "glow",
+      "ornagai_position": 10455
+    },
+    {
+      "headword": "glow-worm",
+      "ornagai_position": 10456
+    },
+    {
+      "headword": "glower",
+      "ornagai_position": 10457
+    },
+    {
+      "headword": "gloweringly",
+      "ornagai_position": 10458
+    },
+    {
+      "headword": "glowing",
+      "ornagai_position": 10459
+    },
+    {
+      "headword": "glowingly",
+      "ornagai_position": 10460
+    },
+    {
+      "headword": "glue",
+      "ornagai_position": 10461
+    },
+    {
+      "headword": "glued",
+      "ornagai_position": 10462
+    },
+    {
+      "headword": "glues",
+      "ornagai_position": 10463
+    },
+    {
+      "headword": "gluey",
+      "ornagai_position": 10464
+    },
+    {
+      "headword": "gluing",
+      "ornagai_position": 10465
+    },
+    {
+      "headword": "glum",
+      "ornagai_position": 10466
+    },
+    {
+      "headword": "glut",
+      "ornagai_position": 10467
+    },
+    {
+      "headword": "glutton",
+      "ornagai_position": 10468
+    },
+    {
+      "headword": "glycerine",
+      "ornagai_position": 10469
+    },
+    {
+      "headword": "GM",
+      "ornagai_position": 10470
+    },
+    {
+      "headword": "gnarled",
+      "ornagai_position": 10471
+    },
+    {
+      "headword": "gnash",
+      "ornagai_position": 10472
+    },
+    {
+      "headword": "gnat",
+      "ornagai_position": 10473
+    },
+    {
+      "headword": "gnats",
+      "ornagai_position": 10474
+    },
+    {
+      "headword": "gnaw",
+      "ornagai_position": 10475
+    },
+    {
+      "headword": "gnu",
+      "ornagai_position": 10476
+    },
+    {
+      "headword": "go astray",
+      "ornagai_position": 10478
+    },
+    {
+      "headword": "go bad",
+      "ornagai_position": 10479
+    },
+    {
+      "headword": "go begging",
+      "ornagai_position": 10480
+    },
+    {
+      "headword": "go in one ear and out the other",
+      "ornagai_position": 10481
+    },
+    {
+      "headword": "go it alone",
+      "ornagai_position": 10482
+    },
+    {
+      "headword": "go native",
+      "ornagai_position": 10483
+    },
+    {
+      "headword": "go off at half cock",
+      "ornagai_position": 10484
+    },
+    {
+      "headword": "go round in circles",
+      "ornagai_position": 10485
+    },
+    {
+      "headword": "go to bed",
+      "ornagai_position": 10486
+    },
+    {
+      "headword": "go to the devil",
+      "ornagai_position": 10487
+    },
+    {
+      "headword": "go-between",
+      "ornagai_position": 10488
+    },
+    {
+      "headword": "go-getter",
+      "ornagai_position": 10489
+    },
+    {
+      "headword": "go-kart",
+      "ornagai_position": 10490
+    },
+    {
+      "headword": "go-slow",
+      "ornagai_position": 10491
+    },
+    {
+      "headword": "goad",
+      "ornagai_position": 10492
+    },
+    {
+      "headword": "goalkeeper",
+      "ornagai_position": 10494
+    },
+    {
+      "headword": "goals",
+      "ornagai_position": 10495
+    },
+    {
+      "headword": "goat",
+      "ornagai_position": 10496
+    },
+    {
+      "headword": "goatee",
+      "ornagai_position": 10497
+    },
+    {
+      "headword": "goats",
+      "ornagai_position": 10498
+    },
+    {
+      "headword": "goatskin",
+      "ornagai_position": 10499
+    },
+    {
+      "headword": "gob",
+      "ornagai_position": 10500
+    },
+    {
+      "headword": "gobble",
+      "ornagai_position": 10501
+    },
+    {
+      "headword": "goblin",
+      "ornagai_position": 10502
+    },
+    {
+      "headword": "godless",
+      "ornagai_position": 10504
+    },
+    {
+      "headword": "godlessness",
+      "ornagai_position": 10505
+    },
+    {
+      "headword": "gods",
+      "ornagai_position": 10506
+    },
+    {
+      "headword": "godsend",
+      "ornagai_position": 10507
+    },
+    {
+      "headword": "goes",
+      "ornagai_position": 10508
+    },
+    {
+      "headword": "goggle",
+      "ornagai_position": 10509
+    },
+    {
+      "headword": "goggles",
+      "ornagai_position": 10510
+    },
+    {
+      "headword": "going",
+      "ornagai_position": 10511
+    },
+    {
+      "headword": "going-over",
+      "ornagai_position": 10512
+    },
+    {
+      "headword": "goings-on",
+      "ornagai_position": 10513
+    },
+    {
+      "headword": "goitre",
+      "ornagai_position": 10514
+    },
+    {
+      "headword": "gold card",
+      "ornagai_position": 10516
+    },
+    {
+      "headword": "gold foil",
+      "ornagai_position": 10517
+    },
+    {
+      "headword": "gold medal",
+      "ornagai_position": 10518
+    },
+    {
+      "headword": "gold medallist",
+      "ornagai_position": 10519
+    },
+    {
+      "headword": "gold mine",
+      "ornagai_position": 10520
+    },
+    {
+      "headword": "gold plate",
+      "ornagai_position": 10521
+    },
+    {
+      "headword": "gold plated",
+      "ornagai_position": 10522
+    },
+    {
+      "headword": "gold standard",
+      "ornagai_position": 10523
+    },
+    {
+      "headword": "gold-digger",
+      "ornagai_position": 10524
+    },
+    {
+      "headword": "gold-dust",
+      "ornagai_position": 10525
+    },
+    {
+      "headword": "gold-field",
+      "ornagai_position": 10526
+    },
+    {
+      "headword": "gold-rush",
+      "ornagai_position": 10527
+    },
+    {
+      "headword": "golden age",
+      "ornagai_position": 10529
+    },
+    {
+      "headword": "golden eagle",
+      "ornagai_position": 10530
+    },
+    {
+      "headword": "golden handshake",
+      "ornagai_position": 10531
+    },
+    {
+      "headword": "golden jubilee",
+      "ornagai_position": 10532
+    },
+    {
+      "headword": "golden rule",
+      "ornagai_position": 10533
+    },
+    {
+      "headword": "golden syrup",
+      "ornagai_position": 10534
+    },
+    {
+      "headword": "golden wedding",
+      "ornagai_position": 10535
+    },
+    {
+      "headword": "goldener",
+      "ornagai_position": 10536
+    },
+    {
+      "headword": "goldenest",
+      "ornagai_position": 10537
+    },
+    {
+      "headword": "goldfinch",
+      "ornagai_position": 10538
+    },
+    {
+      "headword": "goldfish",
+      "ornagai_position": 10539
+    },
+    {
+      "headword": "golds",
+      "ornagai_position": 10540
+    },
+    {
+      "headword": "goldsmith",
+      "ornagai_position": 10541
+    },
+    {
+      "headword": "golf club",
+      "ornagai_position": 10543
+    },
+    {
+      "headword": "golfer",
+      "ornagai_position": 10544
+    },
+    {
+      "headword": "golfing",
+      "ornagai_position": 10545
+    },
+    {
+      "headword": "Goliath",
+      "ornagai_position": 10546
+    },
+    {
+      "headword": "golliwog",
+      "ornagai_position": 10547
+    },
+    {
+      "headword": "golly",
+      "ornagai_position": 10548
+    },
+    {
+      "headword": "gonad",
+      "ornagai_position": 10549
+    },
+    {
+      "headword": "gondola",
+      "ornagai_position": 10550
+    },
+    {
+      "headword": "gondolier",
+      "ornagai_position": 10551
+    },
+    {
+      "headword": "gone",
+      "ornagai_position": 10552
+    },
+    {
+      "headword": "goner",
+      "ornagai_position": 10553
+    },
+    {
+      "headword": "gong",
+      "ornagai_position": 10554
+    },
+    {
+      "headword": "gongs",
+      "ornagai_position": 10555
+    },
+    {
+      "headword": "gonna",
+      "ornagai_position": 10556
+    },
+    {
+      "headword": "gonorrhoea",
+      "ornagai_position": 10557
+    },
+    {
+      "headword": "goo",
+      "ornagai_position": 10558
+    },
+    {
+      "headword": "good as gold",
+      "ornagai_position": 10560
+    },
+    {
+      "headword": "good faith",
+      "ornagai_position": 10561
+    },
+    {
+      "headword": "Good Friday",
+      "ornagai_position": 10562
+    },
+    {
+      "headword": "good humour",
+      "ornagai_position": 10563
+    },
+    {
+      "headword": "good looks",
+      "ornagai_position": 10564
+    },
+    {
+      "headword": "good money",
+      "ornagai_position": 10565
+    },
+    {
+      "headword": "good nature",
+      "ornagai_position": 10566
+    },
+    {
+      "headword": "good sense",
+      "ornagai_position": 10567
+    },
+    {
+      "headword": "good-hearted",
+      "ornagai_position": 10568
+    },
+    {
+      "headword": "good-humoured",
+      "ornagai_position": 10569
+    },
+    {
+      "headword": "good-looking",
+      "ornagai_position": 10570
+    },
+    {
+      "headword": "good-natured",
+      "ornagai_position": 10571
+    },
+    {
+      "headword": "good-naturedly",
+      "ornagai_position": 10572
+    },
+    {
+      "headword": "good-neighbourliness",
+      "ornagai_position": 10573
+    },
+    {
+      "headword": "goodbye",
+      "ornagai_position": 10574
+    },
+    {
+      "headword": "goodish",
+      "ornagai_position": 10575
+    },
+    {
+      "headword": "goodly",
+      "ornagai_position": 10576
+    },
+    {
+      "headword": "goodness",
+      "ornagai_position": 10577
+    },
+    {
+      "headword": "goods",
+      "ornagai_position": 10578
+    },
+    {
+      "headword": "goodwill",
+      "ornagai_position": 10579
+    },
+    {
+      "headword": "goody",
+      "ornagai_position": 10580
+    },
+    {
+      "headword": "goody-goody",
+      "ornagai_position": 10581
+    },
+    {
+      "headword": "gooey",
+      "ornagai_position": 10582
+    },
+    {
+      "headword": "goof",
+      "ornagai_position": 10583
+    },
+    {
+      "headword": "goofy",
+      "ornagai_position": 10584
+    },
+    {
+      "headword": "google",
+      "ornagai_position": 10585
+    },
+    {
+      "headword": "googly",
+      "ornagai_position": 10586
+    },
+    {
+      "headword": "goon",
+      "ornagai_position": 10587
+    },
+    {
+      "headword": "goose",
+      "ornagai_position": 10588
+    },
+    {
+      "headword": "goose-step",
+      "ornagai_position": 10589
+    },
+    {
+      "headword": "gooseberry",
+      "ornagai_position": 10590
+    },
+    {
+      "headword": "gopher",
+      "ornagai_position": 10591
+    },
+    {
+      "headword": "Gordian knot",
+      "ornagai_position": 10592
+    },
+    {
+      "headword": "gore",
+      "ornagai_position": 10593
+    },
+    {
+      "headword": "gorge",
+      "ornagai_position": 10594
+    },
+    {
+      "headword": "gorgeous",
+      "ornagai_position": 10595
+    },
+    {
+      "headword": "gorgeously",
+      "ornagai_position": 10596
+    },
+    {
+      "headword": "gorgon",
+      "ornagai_position": 10597
+    },
+    {
+      "headword": "Gorgonzola",
+      "ornagai_position": 10598
+    },
+    {
+      "headword": "gorilla",
+      "ornagai_position": 10599
+    },
+    {
+      "headword": "gorillas",
+      "ornagai_position": 10600
+    },
+    {
+      "headword": "gormless",
+      "ornagai_position": 10601
+    },
+    {
+      "headword": "gorse",
+      "ornagai_position": 10602
+    },
+    {
+      "headword": "gory",
+      "ornagai_position": 10603
+    },
+    {
+      "headword": "gosh",
+      "ornagai_position": 10604
+    },
+    {
+      "headword": "gosling",
+      "ornagai_position": 10605
+    },
+    {
+      "headword": "goslings",
+      "ornagai_position": 10606
+    },
+    {
+      "headword": "gospel",
+      "ornagai_position": 10607
+    },
+    {
+      "headword": "gossamer",
+      "ornagai_position": 10608
+    },
+    {
+      "headword": "gossip",
+      "ornagai_position": 10609
+    },
+    {
+      "headword": "got",
+      "ornagai_position": 10610
+    },
+    {
+      "headword": "gotten",
+      "ornagai_position": 10611
+    },
+    {
+      "headword": "gourd",
+      "ornagai_position": 10612
+    },
+    {
+      "headword": "gourds",
+      "ornagai_position": 10613
+    },
+    {
+      "headword": "gout",
+      "ornagai_position": 10614
+    },
+    {
+      "headword": "governed",
+      "ornagai_position": 10616
+    },
+    {
+      "headword": "governess",
+      "ornagai_position": 10617
+    },
+    {
+      "headword": "governing",
+      "ornagai_position": 10618
+    },
+    {
+      "headword": "governmental",
+      "ornagai_position": 10620
+    },
+    {
+      "headword": "governments",
+      "ornagai_position": 10621
+    },
+    {
+      "headword": "governor-general",
+      "ornagai_position": 10623
+    },
+    {
+      "headword": "governors",
+      "ornagai_position": 10624
+    },
+    {
+      "headword": "governs",
+      "ornagai_position": 10625
+    },
+    {
+      "headword": "gown",
+      "ornagai_position": 10626
+    },
+    {
+      "headword": "gowns",
+      "ornagai_position": 10627
+    },
+    {
+      "headword": "GPO",
+      "ornagai_position": 10628
+    },
+    {
+      "headword": "grabber",
+      "ornagai_position": 10630
+    },
+    {
+      "headword": "grace",
+      "ornagai_position": 10631
+    },
+    {
+      "headword": "graceful",
+      "ornagai_position": 10632
+    },
+    {
+      "headword": "graceless",
+      "ornagai_position": 10633
+    },
+    {
+      "headword": "gracelessly",
+      "ornagai_position": 10634
+    },
+    {
+      "headword": "gracious",
+      "ornagai_position": 10635
+    },
+    {
+      "headword": "graciously",
+      "ornagai_position": 10636
+    },
+    {
+      "headword": "graciousness",
+      "ornagai_position": 10637
+    },
+    {
+      "headword": "grackle",
+      "ornagai_position": 10638
+    },
+    {
+      "headword": "grackles",
+      "ornagai_position": 10639
+    },
+    {
+      "headword": "graded",
+      "ornagai_position": 10641
+    },
+    {
+      "headword": "grades",
+      "ornagai_position": 10642
+    },
+    {
+      "headword": "gradient",
+      "ornagai_position": 10643
+    },
+    {
+      "headword": "grading",
+      "ornagai_position": 10644
+    },
+    {
+      "headword": "gradual",
+      "ornagai_position": 10645
+    },
+    {
+      "headword": "graduated",
+      "ornagai_position": 10648
+    },
+    {
+      "headword": "graduates",
+      "ornagai_position": 10649
+    },
+    {
+      "headword": "graduating",
+      "ornagai_position": 10650
+    },
+    {
+      "headword": "graduation",
+      "ornagai_position": 10651
+    },
+    {
+      "headword": "graduations",
+      "ornagai_position": 10652
+    },
+    {
+      "headword": "graft",
+      "ornagai_position": 10653
+    },
+    {
+      "headword": "grains",
+      "ornagai_position": 10655
+    },
+    {
+      "headword": "gram",
+      "ornagai_position": 10656
+    },
+    {
+      "headword": "grammarian",
+      "ornagai_position": 10658
+    },
+    {
+      "headword": "grammars",
+      "ornagai_position": 10659
+    },
+    {
+      "headword": "grammer",
+      "ornagai_position": 10660
+    },
+    {
+      "headword": "gramophone",
+      "ornagai_position": 10661
+    },
+    {
+      "headword": "grams",
+      "ornagai_position": 10662
+    },
+    {
+      "headword": "granaries",
+      "ornagai_position": 10663
+    },
+    {
+      "headword": "granary",
+      "ornagai_position": 10664
+    },
+    {
+      "headword": "grandchild",
+      "ornagai_position": 10666
+    },
+    {
+      "headword": "granddaughter",
+      "ornagai_position": 10667
+    },
+    {
+      "headword": "grander",
+      "ornagai_position": 10668
+    },
+    {
+      "headword": "grandeur",
+      "ornagai_position": 10669
+    },
+    {
+      "headword": "grandfather",
+      "ornagai_position": 10670
+    },
+    {
+      "headword": "grandfathers",
+      "ornagai_position": 10671
+    },
+    {
+      "headword": "grandma",
+      "ornagai_position": 10672
+    },
+    {
+      "headword": "grandmothers",
+      "ornagai_position": 10674
+    },
+    {
+      "headword": "grandpa",
+      "ornagai_position": 10675
+    },
+    {
+      "headword": "grandparent",
+      "ornagai_position": 10676
+    },
+    {
+      "headword": "grandparents",
+      "ornagai_position": 10677
+    },
+    {
+      "headword": "grandpas",
+      "ornagai_position": 10678
+    },
+    {
+      "headword": "grandson",
+      "ornagai_position": 10679
+    },
+    {
+      "headword": "grandsons",
+      "ornagai_position": 10680
+    },
+    {
+      "headword": "grandstand",
+      "ornagai_position": 10681
+    },
+    {
+      "headword": "grange",
+      "ornagai_position": 10682
+    },
+    {
+      "headword": "granite",
+      "ornagai_position": 10683
+    },
+    {
+      "headword": "granted",
+      "ornagai_position": 10685
+    },
+    {
+      "headword": "granting",
+      "ornagai_position": 10686
+    },
+    {
+      "headword": "grantor",
+      "ornagai_position": 10687
+    },
+    {
+      "headword": "grants",
+      "ornagai_position": 10688
+    },
+    {
+      "headword": "granular",
+      "ornagai_position": 10689
+    },
+    {
+      "headword": "granulated sugar",
+      "ornagai_position": 10690
+    },
+    {
+      "headword": "granule",
+      "ornagai_position": 10691
+    },
+    {
+      "headword": "grape",
+      "ornagai_position": 10692
+    },
+    {
+      "headword": "grape vine",
+      "ornagai_position": 10693
+    },
+    {
+      "headword": "grapefruit",
+      "ornagai_position": 10694
+    },
+    {
+      "headword": "grapes",
+      "ornagai_position": 10695
+    },
+    {
+      "headword": "grapeshot",
+      "ornagai_position": 10696
+    },
+    {
+      "headword": "grapevine",
+      "ornagai_position": 10697
+    },
+    {
+      "headword": "graph",
+      "ornagai_position": 10698
+    },
+    {
+      "headword": "graphic",
+      "ornagai_position": 10699
+    },
+    {
+      "headword": "graphically",
+      "ornagai_position": 10700
+    },
+    {
+      "headword": "graphics",
+      "ornagai_position": 10701
+    },
+    {
+      "headword": "graphite",
+      "ornagai_position": 10702
+    },
+    {
+      "headword": "graphs",
+      "ornagai_position": 10703
+    },
+    {
+      "headword": "grapnel",
+      "ornagai_position": 10704
+    },
+    {
+      "headword": "grapple",
+      "ornagai_position": 10705
+    },
+    {
+      "headword": "grasp",
+      "ornagai_position": 10706
+    },
+    {
+      "headword": "grasping",
+      "ornagai_position": 10707
+    },
+    {
+      "headword": "grass court",
+      "ornagai_position": 10709
+    },
+    {
+      "headword": "grass roots",
+      "ornagai_position": 10710
+    },
+    {
+      "headword": "grass snake",
+      "ornagai_position": 10711
+    },
+    {
+      "headword": "grass widow",
+      "ornagai_position": 10712
+    },
+    {
+      "headword": "grassed",
+      "ornagai_position": 10713
+    },
+    {
+      "headword": "grasses",
+      "ornagai_position": 10714
+    },
+    {
+      "headword": "grasshopper",
+      "ornagai_position": 10715
+    },
+    {
+      "headword": "grassing",
+      "ornagai_position": 10716
+    },
+    {
+      "headword": "grassland",
+      "ornagai_position": 10717
+    },
+    {
+      "headword": "grassy",
+      "ornagai_position": 10718
+    },
+    {
+      "headword": "grate",
+      "ornagai_position": 10719
+    },
+    {
+      "headword": "gratefully",
+      "ornagai_position": 10721
+    },
+    {
+      "headword": "grater",
+      "ornagai_position": 10722
+    },
+    {
+      "headword": "gratification",
+      "ornagai_position": 10723
+    },
+    {
+      "headword": "gratify",
+      "ornagai_position": 10724
+    },
+    {
+      "headword": "gratifying",
+      "ornagai_position": 10725
+    },
+    {
+      "headword": "grating",
+      "ornagai_position": 10726
+    },
+    {
+      "headword": "gratis",
+      "ornagai_position": 10727
+    },
+    {
+      "headword": "gratitude",
+      "ornagai_position": 10728
+    },
+    {
+      "headword": "gratuitous",
+      "ornagai_position": 10729
+    },
+    {
+      "headword": "gratuitously",
+      "ornagai_position": 10730
+    },
+    {
+      "headword": "gratuity",
+      "ornagai_position": 10731
+    },
+    {
+      "headword": "graunt",
+      "ornagai_position": 10732
+    },
+    {
+      "headword": "grave",
+      "ornagai_position": 10733
+    },
+    {
+      "headword": "gravedigger",
+      "ornagai_position": 10734
+    },
+    {
+      "headword": "gravel",
+      "ornagai_position": 10735
+    },
+    {
+      "headword": "gravelled",
+      "ornagai_position": 10736
+    },
+    {
+      "headword": "gravelly",
+      "ornagai_position": 10737
+    },
+    {
+      "headword": "gravely",
+      "ornagai_position": 10738
+    },
+    {
+      "headword": "graver",
+      "ornagai_position": 10739
+    },
+    {
+      "headword": "graves",
+      "ornagai_position": 10740
+    },
+    {
+      "headword": "gravest",
+      "ornagai_position": 10741
+    },
+    {
+      "headword": "gravestone",
+      "ornagai_position": 10742
+    },
+    {
+      "headword": "graveyard",
+      "ornagai_position": 10743
+    },
+    {
+      "headword": "gravitation",
+      "ornagai_position": 10744
+    },
+    {
+      "headword": "gravitational",
+      "ornagai_position": 10745
+    },
+    {
+      "headword": "gravity",
+      "ornagai_position": 10746
+    },
+    {
+      "headword": "gravy",
+      "ornagai_position": 10747
+    },
+    {
+      "headword": "gravy train",
+      "ornagai_position": 10748
+    },
+    {
+      "headword": "graybeard",
+      "ornagai_position": 10749
+    },
+    {
+      "headword": "graze",
+      "ornagai_position": 10750
+    },
+    {
+      "headword": "grazier",
+      "ornagai_position": 10751
+    },
+    {
+      "headword": "grazing",
+      "ornagai_position": 10752
+    },
+    {
+      "headword": "grease",
+      "ornagai_position": 10753
+    },
+    {
+      "headword": "greasepaint",
+      "ornagai_position": 10754
+    },
+    {
+      "headword": "greaseproof paper",
+      "ornagai_position": 10755
+    },
+    {
+      "headword": "greasy",
+      "ornagai_position": 10756
+    },
+    {
+      "headword": "greasy spoon",
+      "ornagai_position": 10757
+    },
+    {
+      "headword": "Great Britain",
+      "ornagai_position": 10759
+    },
+    {
+      "headword": "Great Dane",
+      "ornagai_position": 10760
+    },
+    {
+      "headword": "greatcoat",
+      "ornagai_position": 10761
+    },
+    {
+      "headword": "greater",
+      "ornagai_position": 10762
+    },
+    {
+      "headword": "greatest",
+      "ornagai_position": 10763
+    },
+    {
+      "headword": "greatness",
+      "ornagai_position": 10765
+    },
+    {
+      "headword": "grebe",
+      "ornagai_position": 10766
+    },
+    {
+      "headword": "Grecian",
+      "ornagai_position": 10767
+    },
+    {
+      "headword": "greed",
+      "ornagai_position": 10768
+    },
+    {
+      "headword": "greedily",
+      "ornagai_position": 10769
+    },
+    {
+      "headword": "greedy",
+      "ornagai_position": 10770
+    },
+    {
+      "headword": "Greek",
+      "ornagai_position": 10771
+    },
+    {
+      "headword": "green belt",
+      "ornagai_position": 10773
+    },
+    {
+      "headword": "green fingers",
+      "ornagai_position": 10774
+    },
+    {
+      "headword": "green light",
+      "ornagai_position": 10775
+    },
+    {
+      "headword": "green manure",
+      "ornagai_position": 10776
+    },
+    {
+      "headword": "green salad",
+      "ornagai_position": 10777
+    },
+    {
+      "headword": "green tea",
+      "ornagai_position": 10778
+    },
+    {
+      "headword": "greenback",
+      "ornagai_position": 10779
+    },
+    {
+      "headword": "greener",
+      "ornagai_position": 10780
+    },
+    {
+      "headword": "greenery",
+      "ornagai_position": 10781
+    },
+    {
+      "headword": "greenest",
+      "ornagai_position": 10782
+    },
+    {
+      "headword": "greenfield",
+      "ornagai_position": 10783
+    },
+    {
+      "headword": "greenfly",
+      "ornagai_position": 10784
+    },
+    {
+      "headword": "greengage",
+      "ornagai_position": 10785
+    },
+    {
+      "headword": "greengrocer",
+      "ornagai_position": 10786
+    },
+    {
+      "headword": "greenhouse",
+      "ornagai_position": 10787
+    },
+    {
+      "headword": "greenish",
+      "ornagai_position": 10788
+    },
+    {
+      "headword": "greenness",
+      "ornagai_position": 10789
+    },
+    {
+      "headword": "greens",
+      "ornagai_position": 10790
+    },
+    {
+      "headword": "greeting",
+      "ornagai_position": 10792
+    },
+    {
+      "headword": "grenade",
+      "ornagai_position": 10793
+    },
+    {
+      "headword": "grew",
+      "ornagai_position": 10794
+    },
+    {
+      "headword": "grey",
+      "ornagai_position": 10795
+    },
+    {
+      "headword": "greyer",
+      "ornagai_position": 10796
+    },
+    {
+      "headword": "greyest",
+      "ornagai_position": 10797
+    },
+    {
+      "headword": "greyhound",
+      "ornagai_position": 10798
+    },
+    {
+      "headword": "greyhounds",
+      "ornagai_position": 10799
+    },
+    {
+      "headword": "grid",
+      "ornagai_position": 10800
+    },
+    {
+      "headword": "grief",
+      "ornagai_position": 10801
+    },
+    {
+      "headword": "grievous",
+      "ornagai_position": 10802
+    },
+    {
+      "headword": "grievously",
+      "ornagai_position": 10803
+    },
+    {
+      "headword": "grill",
+      "ornagai_position": 10804
+    },
+    {
+      "headword": "grille",
+      "ornagai_position": 10805
+    },
+    {
+      "headword": "grilles",
+      "ornagai_position": 10806
+    },
+    {
+      "headword": "grim",
+      "ornagai_position": 10807
+    },
+    {
+      "headword": "grimace",
+      "ornagai_position": 10808
+    },
+    {
+      "headword": "grime",
+      "ornagai_position": 10809
+    },
+    {
+      "headword": "grimly",
+      "ornagai_position": 10810
+    },
+    {
+      "headword": "grimness",
+      "ornagai_position": 10811
+    },
+    {
+      "headword": "grimy",
+      "ornagai_position": 10812
+    },
+    {
+      "headword": "grind",
+      "ornagai_position": 10814
+    },
+    {
+      "headword": "grindstone",
+      "ornagai_position": 10815
+    },
+    {
+      "headword": "grip",
+      "ornagai_position": 10816
+    },
+    {
+      "headword": "gristle",
+      "ornagai_position": 10817
+    },
+    {
+      "headword": "grit",
+      "ornagai_position": 10818
+    },
+    {
+      "headword": "grizzly",
+      "ornagai_position": 10819
+    },
+    {
+      "headword": "groan",
+      "ornagai_position": 10820
+    },
+    {
+      "headword": "grocer",
+      "ornagai_position": 10821
+    },
+    {
+      "headword": "groceries",
+      "ornagai_position": 10822
+    },
+    {
+      "headword": "grocery",
+      "ornagai_position": 10823
+    },
+    {
+      "headword": "groom",
+      "ornagai_position": 10824
+    },
+    {
+      "headword": "groomsman",
+      "ornagai_position": 10825
+    },
+    {
+      "headword": "groomsmen",
+      "ornagai_position": 10826
+    },
+    {
+      "headword": "groove",
+      "ornagai_position": 10827
+    },
+    {
+      "headword": "grope",
+      "ornagai_position": 10828
+    },
+    {
+      "headword": "gross",
+      "ornagai_position": 10829
+    },
+    {
+      "headword": "grossed",
+      "ornagai_position": 10830
+    },
+    {
+      "headword": "grosser",
+      "ornagai_position": 10831
+    },
+    {
+      "headword": "grosses",
+      "ornagai_position": 10832
+    },
+    {
+      "headword": "grossest",
+      "ornagai_position": 10833
+    },
+    {
+      "headword": "grossing",
+      "ornagai_position": 10834
+    },
+    {
+      "headword": "grossly",
+      "ornagai_position": 10835
+    },
+    {
+      "headword": "grossness",
+      "ornagai_position": 10836
+    },
+    {
+      "headword": "ground swell",
+      "ornagai_position": 10838
+    },
+    {
+      "headword": "ground-plan",
+      "ornagai_position": 10839
+    },
+    {
+      "headword": "grounding",
+      "ornagai_position": 10840
+    },
+    {
+      "headword": "groundless",
+      "ornagai_position": 10841
+    },
+    {
+      "headword": "groundnut",
+      "ornagai_position": 10842
+    },
+    {
+      "headword": "grounds",
+      "ornagai_position": 10843
+    },
+    {
+      "headword": "groundwork",
+      "ornagai_position": 10844
+    },
+    {
+      "headword": "groups",
+      "ornagai_position": 10846
+    },
+    {
+      "headword": "grouse",
+      "ornagai_position": 10847
+    },
+    {
+      "headword": "grouses",
+      "ornagai_position": 10848
+    },
+    {
+      "headword": "grout",
+      "ornagai_position": 10849
+    },
+    {
+      "headword": "grouting",
+      "ornagai_position": 10850
+    },
+    {
+      "headword": "grove",
+      "ornagai_position": 10851
+    },
+    {
+      "headword": "grovel",
+      "ornagai_position": 10852
+    },
+    {
+      "headword": "grovelling",
+      "ornagai_position": 10853
+    },
+    {
+      "headword": "grow apart",
+      "ornagai_position": 10855
+    },
+    {
+      "headword": "grow up",
+      "ornagai_position": 10856
+    },
+    {
+      "headword": "grower",
+      "ornagai_position": 10857
+    },
+    {
+      "headword": "growing",
+      "ornagai_position": 10858
+    },
+    {
+      "headword": "growing pains",
+      "ornagai_position": 10859
+    },
+    {
+      "headword": "growl",
+      "ornagai_position": 10860
+    },
+    {
+      "headword": "grown",
+      "ornagai_position": 10861
+    },
+    {
+      "headword": "grown-up",
+      "ornagai_position": 10862
+    },
+    {
+      "headword": "grows",
+      "ornagai_position": 10863
+    },
+    {
+      "headword": "growths",
+      "ornagai_position": 10865
+    },
+    {
+      "headword": "groyne",
+      "ornagai_position": 10866
+    },
+    {
+      "headword": "grub",
+      "ornagai_position": 10867
+    },
+    {
+      "headword": "grubby",
+      "ornagai_position": 10868
+    },
+    {
+      "headword": "grudge",
+      "ornagai_position": 10869
+    },
+    {
+      "headword": "grudging",
+      "ornagai_position": 10870
+    },
+    {
+      "headword": "grudgingly",
+      "ornagai_position": 10871
+    },
+    {
+      "headword": "gruel",
+      "ornagai_position": 10872
+    },
+    {
+      "headword": "gruelling",
+      "ornagai_position": 10873
+    },
+    {
+      "headword": "gruesome",
+      "ornagai_position": 10874
+    },
+    {
+      "headword": "gruff",
+      "ornagai_position": 10875
+    },
+    {
+      "headword": "gruffly",
+      "ornagai_position": 10876
+    },
+    {
+      "headword": "grumble",
+      "ornagai_position": 10877
+    },
+    {
+      "headword": "grump",
+      "ornagai_position": 10878
+    },
+    {
+      "headword": "grumpy",
+      "ornagai_position": 10879
+    },
+    {
+      "headword": "grunt",
+      "ornagai_position": 10880
+    },
+    {
+      "headword": "GT",
+      "ornagai_position": 10881
+    },
+    {
+      "headword": "guano",
+      "ornagai_position": 10882
+    },
+    {
+      "headword": "guaranteed",
+      "ornagai_position": 10884
+    },
+    {
+      "headword": "guaranteeing",
+      "ornagai_position": 10885
+    },
+    {
+      "headword": "guarantees",
+      "ornagai_position": 10886
+    },
+    {
+      "headword": "guarantor",
+      "ornagai_position": 10887
+    },
+    {
+      "headword": "guarded",
+      "ornagai_position": 10889
+    },
+    {
+      "headword": "guardedly",
+      "ornagai_position": 10890
+    },
+    {
+      "headword": "guardhouse",
+      "ornagai_position": 10891
+    },
+    {
+      "headword": "guardian",
+      "ornagai_position": 10892
+    },
+    {
+      "headword": "guardianship",
+      "ornagai_position": 10893
+    },
+    {
+      "headword": "guarding",
+      "ornagai_position": 10894
+    },
+    {
+      "headword": "guardroom",
+      "ornagai_position": 10895
+    },
+    {
+      "headword": "guards",
+      "ornagai_position": 10896
+    },
+    {
+      "headword": "guardsman",
+      "ornagai_position": 10897
+    },
+    {
+      "headword": "guava",
+      "ornagai_position": 10898
+    },
+    {
+      "headword": "gubernatorial",
+      "ornagai_position": 10899
+    },
+    {
+      "headword": "gudgeon",
+      "ornagai_position": 10900
+    },
+    {
+      "headword": "guerrilla",
+      "ornagai_position": 10901
+    },
+    {
+      "headword": "guessed",
+      "ornagai_position": 10903
+    },
+    {
+      "headword": "guesses",
+      "ornagai_position": 10904
+    },
+    {
+      "headword": "guessing",
+      "ornagai_position": 10905
+    },
+    {
+      "headword": "guesstimate",
+      "ornagai_position": 10906
+    },
+    {
+      "headword": "guesswork",
+      "ornagai_position": 10907
+    },
+    {
+      "headword": "guest beer",
+      "ornagai_position": 10909
+    },
+    {
+      "headword": "guest worker",
+      "ornagai_position": 10910
+    },
+    {
+      "headword": "guest-house",
+      "ornagai_position": 10911
+    },
+    {
+      "headword": "guest-room",
+      "ornagai_position": 10912
+    },
+    {
+      "headword": "guests",
+      "ornagai_position": 10913
+    },
+    {
+      "headword": "guff",
+      "ornagai_position": 10914
+    },
+    {
+      "headword": "guffaw",
+      "ornagai_position": 10915
+    },
+    {
+      "headword": "guidance",
+      "ornagai_position": 10916
+    },
+    {
+      "headword": "guided",
+      "ornagai_position": 10918
+    },
+    {
+      "headword": "guided missile",
+      "ornagai_position": 10919
+    },
+    {
+      "headword": "guidelines",
+      "ornagai_position": 10921
+    },
+    {
+      "headword": "guides",
+      "ornagai_position": 10922
+    },
+    {
+      "headword": "guiding",
+      "ornagai_position": 10923
+    },
+    {
+      "headword": "guild",
+      "ornagai_position": 10924
+    },
+    {
+      "headword": "guilder",
+      "ornagai_position": 10925
+    },
+    {
+      "headword": "guildhall",
+      "ornagai_position": 10926
+    },
+    {
+      "headword": "guile",
+      "ornagai_position": 10927
+    },
+    {
+      "headword": "guileful",
+      "ornagai_position": 10928
+    },
+    {
+      "headword": "guileless",
+      "ornagai_position": 10929
+    },
+    {
+      "headword": "guillemot",
+      "ornagai_position": 10930
+    },
+    {
+      "headword": "guillotine",
+      "ornagai_position": 10931
+    },
+    {
+      "headword": "guilt",
+      "ornagai_position": 10932
+    },
+    {
+      "headword": "guiltier",
+      "ornagai_position": 10933
+    },
+    {
+      "headword": "guiltiest",
+      "ornagai_position": 10934
+    },
+    {
+      "headword": "guiltily",
+      "ornagai_position": 10935
+    },
+    {
+      "headword": "guiltiness",
+      "ornagai_position": 10936
+    },
+    {
+      "headword": "guiltless",
+      "ornagai_position": 10937
+    },
+    {
+      "headword": "guinea",
+      "ornagai_position": 10939
+    },
+    {
+      "headword": "guinea-fowl",
+      "ornagai_position": 10940
+    },
+    {
+      "headword": "guinea-pig",
+      "ornagai_position": 10941
+    },
+    {
+      "headword": "guise",
+      "ornagai_position": 10942
+    },
+    {
+      "headword": "guitarist",
+      "ornagai_position": 10944
+    },
+    {
+      "headword": "guitarists",
+      "ornagai_position": 10945
+    },
+    {
+      "headword": "guitars",
+      "ornagai_position": 10946
+    },
+    {
+      "headword": "gulch",
+      "ornagai_position": 10947
+    },
+    {
+      "headword": "gulf",
+      "ornagai_position": 10948
+    },
+    {
+      "headword": "gulfs",
+      "ornagai_position": 10949
+    },
+    {
+      "headword": "gull",
+      "ornagai_position": 10950
+    },
+    {
+      "headword": "gulls",
+      "ornagai_position": 10951
+    },
+    {
+      "headword": "gulp",
+      "ornagai_position": 10952
+    },
+    {
+      "headword": "gum",
+      "ornagai_position": 10953
+    },
+    {
+      "headword": "gummy",
+      "ornagai_position": 10954
+    },
+    {
+      "headword": "gums",
+      "ornagai_position": 10955
+    },
+    {
+      "headword": "gunboat",
+      "ornagai_position": 10957
+    },
+    {
+      "headword": "gunman",
+      "ornagai_position": 10958
+    },
+    {
+      "headword": "gunner",
+      "ornagai_position": 10959
+    },
+    {
+      "headword": "gunners",
+      "ornagai_position": 10960
+    },
+    {
+      "headword": "gunnery",
+      "ornagai_position": 10961
+    },
+    {
+      "headword": "gunpowder",
+      "ornagai_position": 10962
+    },
+    {
+      "headword": "guns",
+      "ornagai_position": 10963
+    },
+    {
+      "headword": "gunshot",
+      "ornagai_position": 10964
+    },
+    {
+      "headword": "gurgle",
+      "ornagai_position": 10965
+    },
+    {
+      "headword": "gush",
+      "ornagai_position": 10966
+    },
+    {
+      "headword": "gusher",
+      "ornagai_position": 10967
+    },
+    {
+      "headword": "gushing",
+      "ornagai_position": 10968
+    },
+    {
+      "headword": "gushingly",
+      "ornagai_position": 10969
+    },
+    {
+      "headword": "gust",
+      "ornagai_position": 10970
+    },
+    {
+      "headword": "gutter",
+      "ornagai_position": 10971
+    },
+    {
+      "headword": "guvnor",
+      "ornagai_position": 10972
+    },
+    {
+      "headword": "guys",
+      "ornagai_position": 10974
+    },
+    {
+      "headword": "guzzle",
+      "ornagai_position": 10975
+    },
+    {
+      "headword": "gymnasium",
+      "ornagai_position": 10976
+    },
+    {
+      "headword": "gymnasiums",
+      "ornagai_position": 10977
+    },
+    {
+      "headword": "gymnast",
+      "ornagai_position": 10978
+    },
+    {
+      "headword": "gymnastic",
+      "ornagai_position": 10979
+    },
+    {
+      "headword": "gymnastics",
+      "ornagai_position": 10980
+    },
+    {
+      "headword": "gypsum",
+      "ornagai_position": 10981
+    },
+    {
+      "headword": "gypsy",
+      "ornagai_position": 10982
+    },
+    {
+      "headword": "gyrate",
+      "ornagai_position": 10983
+    },
+    {
+      "headword": "gyroscope",
+      "ornagai_position": 10984
+    },
+    {
+      "headword": "gyroscopes",
+      "ornagai_position": 10985
+    },
+    {
+      "headword": "gyroscopic",
+      "ornagai_position": 10986
+    },
+    {
+      "headword": "H",
+      "ornagai_position": 10987
+    },
+    {
+      "headword": "ha",
+      "ornagai_position": 10988
+    },
+    {
+      "headword": "habeas corpus",
+      "ornagai_position": 10989
+    },
+    {
+      "headword": "haberdasher",
+      "ornagai_position": 10990
+    },
+    {
+      "headword": "habitable",
+      "ornagai_position": 10992
+    },
+    {
+      "headword": "habitat",
+      "ornagai_position": 10993
+    },
+    {
+      "headword": "habitation",
+      "ornagai_position": 10994
+    },
+    {
+      "headword": "habitual",
+      "ornagai_position": 10995
+    },
+    {
+      "headword": "habituate",
+      "ornagai_position": 10996
+    },
+    {
+      "headword": "hack",
+      "ornagai_position": 10997
+    },
+    {
+      "headword": "hackles",
+      "ornagai_position": 10998
+    },
+    {
+      "headword": "hackney",
+      "ornagai_position": 10999
+    },
+    {
+      "headword": "hackney cab",
+      "ornagai_position": 11000
+    },
+    {
+      "headword": "hackney carriage",
+      "ornagai_position": 11001
+    },
+    {
+      "headword": "hackneyed",
+      "ornagai_position": 11002
+    },
+    {
+      "headword": "hackneys",
+      "ornagai_position": 11003
+    },
+    {
+      "headword": "had",
+      "ornagai_position": 11004
+    },
+    {
+      "headword": "haddock",
+      "ornagai_position": 11005
+    },
+    {
+      "headword": "hadn't",
+      "ornagai_position": 11006
+    },
+    {
+      "headword": "haemoglobin",
+      "ornagai_position": 11007
+    },
+    {
+      "headword": "haemophilia",
+      "ornagai_position": 11008
+    },
+    {
+      "headword": "haft",
+      "ornagai_position": 11009
+    },
+    {
+      "headword": "hag",
+      "ornagai_position": 11010
+    },
+    {
+      "headword": "haggard",
+      "ornagai_position": 11011
+    },
+    {
+      "headword": "haggle",
+      "ornagai_position": 11012
+    },
+    {
+      "headword": "hagiography",
+      "ornagai_position": 11013
+    },
+    {
+      "headword": "hail",
+      "ornagai_position": 11014
+    },
+    {
+      "headword": "hails",
+      "ornagai_position": 11015
+    },
+    {
+      "headword": "hair's breadth",
+      "ornagai_position": 11017
+    },
+    {
+      "headword": "hair-splitting",
+      "ornagai_position": 11018
+    },
+    {
+      "headword": "hairbrush",
+      "ornagai_position": 11019
+    },
+    {
+      "headword": "haircut",
+      "ornagai_position": 11020
+    },
+    {
+      "headword": "hairdo",
+      "ornagai_position": 11021
+    },
+    {
+      "headword": "hairless",
+      "ornagai_position": 11022
+    },
+    {
+      "headword": "hairline",
+      "ornagai_position": 11023
+    },
+    {
+      "headword": "hairnet",
+      "ornagai_position": 11024
+    },
+    {
+      "headword": "hairpin",
+      "ornagai_position": 11025
+    },
+    {
+      "headword": "hairpin bend",
+      "ornagai_position": 11026
+    },
+    {
+      "headword": "hairpins",
+      "ornagai_position": 11027
+    },
+    {
+      "headword": "hairstyle",
+      "ornagai_position": 11028
+    },
+    {
+      "headword": "hairy",
+      "ornagai_position": 11029
+    },
+    {
+      "headword": "haj",
+      "ornagai_position": 11030
+    },
+    {
+      "headword": "hake",
+      "ornagai_position": 11031
+    },
+    {
+      "headword": "halal",
+      "ornagai_position": 11032
+    },
+    {
+      "headword": "halcyon",
+      "ornagai_position": 11033
+    },
+    {
+      "headword": "hale",
+      "ornagai_position": 11034
+    },
+    {
+      "headword": "half board",
+      "ornagai_position": 11036
+    },
+    {
+      "headword": "half day",
+      "ornagai_position": 11037
+    },
+    {
+      "headword": "half moon",
+      "ornagai_position": 11038
+    },
+    {
+      "headword": "half the battle",
+      "ornagai_position": 11039
+    },
+    {
+      "headword": "half-back",
+      "ornagai_position": 11040
+    },
+    {
+      "headword": "half-brother",
+      "ornagai_position": 11041
+    },
+    {
+      "headword": "half-caste",
+      "ornagai_position": 11042
+    },
+    {
+      "headword": "half-crown",
+      "ornagai_position": 11043
+    },
+    {
+      "headword": "half-hearted",
+      "ornagai_position": 11044
+    },
+    {
+      "headword": "half-heartedly",
+      "ornagai_position": 11045
+    },
+    {
+      "headword": "half-hour",
+      "ornagai_position": 11046
+    },
+    {
+      "headword": "half-life",
+      "ornagai_position": 11047
+    },
+    {
+      "headword": "half-price",
+      "ornagai_position": 11048
+    },
+    {
+      "headword": "half-sister",
+      "ornagai_position": 11049
+    },
+    {
+      "headword": "half-time",
+      "ornagai_position": 11050
+    },
+    {
+      "headword": "half-truth",
+      "ornagai_position": 11051
+    },
+    {
+      "headword": "halfpenny",
+      "ornagai_position": 11052
+    },
+    {
+      "headword": "hallow",
+      "ornagai_position": 11054
+    },
+    {
+      "headword": "halls",
+      "ornagai_position": 11055
+    },
+    {
+      "headword": "halo",
+      "ornagai_position": 11056
+    },
+    {
+      "headword": "halt",
+      "ornagai_position": 11057
+    },
+    {
+      "headword": "halter",
+      "ornagai_position": 11058
+    },
+    {
+      "headword": "halves",
+      "ornagai_position": 11059
+    },
+    {
+      "headword": "ham",
+      "ornagai_position": 11060
+    },
+    {
+      "headword": "hamburger",
+      "ornagai_position": 11061
+    },
+    {
+      "headword": "hamburgers",
+      "ornagai_position": 11062
+    },
+    {
+      "headword": "hamlet",
+      "ornagai_position": 11063
+    },
+    {
+      "headword": "hammer",
+      "ornagai_position": 11064
+    },
+    {
+      "headword": "hammers",
+      "ornagai_position": 11065
+    },
+    {
+      "headword": "hammock",
+      "ornagai_position": 11066
+    },
+    {
+      "headword": "hamper",
+      "ornagai_position": 11067
+    },
+    {
+      "headword": "hams",
+      "ornagai_position": 11068
+    },
+    {
+      "headword": "hamster",
+      "ornagai_position": 11069
+    },
+    {
+      "headword": "hamsters",
+      "ornagai_position": 11070
+    },
+    {
+      "headword": "hand-grenade",
+      "ornagai_position": 11072
+    },
+    {
+      "headword": "handbag",
+      "ornagai_position": 11073
+    },
+    {
+      "headword": "handball",
+      "ornagai_position": 11074
+    },
+    {
+      "headword": "handballs",
+      "ornagai_position": 11075
+    },
+    {
+      "headword": "handbill",
+      "ornagai_position": 11076
+    },
+    {
+      "headword": "handbook",
+      "ornagai_position": 11077
+    },
+    {
+      "headword": "handcart",
+      "ornagai_position": 11078
+    },
+    {
+      "headword": "handclap",
+      "ornagai_position": 11079
+    },
+    {
+      "headword": "handcuff",
+      "ornagai_position": 11080
+    },
+    {
+      "headword": "handed",
+      "ornagai_position": 11081
+    },
+    {
+      "headword": "handicap",
+      "ornagai_position": 11082
+    },
+    {
+      "headword": "handicraft",
+      "ornagai_position": 11083
+    },
+    {
+      "headword": "handily",
+      "ornagai_position": 11084
+    },
+    {
+      "headword": "handiness",
+      "ornagai_position": 11085
+    },
+    {
+      "headword": "handing",
+      "ornagai_position": 11086
+    },
+    {
+      "headword": "handkerchief",
+      "ornagai_position": 11087
+    },
+    {
+      "headword": "handkerchiefs",
+      "ornagai_position": 11088
+    },
+    {
+      "headword": "handled",
+      "ornagai_position": 11090
+    },
+    {
+      "headword": "handler",
+      "ornagai_position": 11091
+    },
+    {
+      "headword": "handles",
+      "ornagai_position": 11092
+    },
+    {
+      "headword": "handling",
+      "ornagai_position": 11093
+    },
+    {
+      "headword": "hands",
+      "ornagai_position": 11094
+    },
+    {
+      "headword": "handsome",
+      "ornagai_position": 11095
+    },
+    {
+      "headword": "handsomely",
+      "ornagai_position": 11096
+    },
+    {
+      "headword": "handwriting",
+      "ornagai_position": 11097
+    },
+    {
+      "headword": "handy",
+      "ornagai_position": 11098
+    },
+    {
+      "headword": "handyman",
+      "ornagai_position": 11099
+    },
+    {
+      "headword": "hang-up",
+      "ornagai_position": 11101
+    },
+    {
+      "headword": "hangar",
+      "ornagai_position": 11102
+    },
+    {
+      "headword": "hanged",
+      "ornagai_position": 11103
+    },
+    {
+      "headword": "hanger",
+      "ornagai_position": 11104
+    },
+    {
+      "headword": "hangers",
+      "ornagai_position": 11105
+    },
+    {
+      "headword": "hanging",
+      "ornagai_position": 11106
+    },
+    {
+      "headword": "hangman",
+      "ornagai_position": 11107
+    },
+    {
+      "headword": "hangs",
+      "ornagai_position": 11108
+    },
+    {
+      "headword": "hank",
+      "ornagai_position": 11109
+    },
+    {
+      "headword": "hanker",
+      "ornagai_position": 11110
+    },
+    {
+      "headword": "hanky",
+      "ornagai_position": 11111
+    },
+    {
+      "headword": "hanky-panky",
+      "ornagai_position": 11112
+    },
+    {
+      "headword": "Hansard",
+      "ornagai_position": 11113
+    },
+    {
+      "headword": "hansom",
+      "ornagai_position": 11114
+    },
+    {
+      "headword": "haphazard",
+      "ornagai_position": 11115
+    },
+    {
+      "headword": "hapless",
+      "ornagai_position": 11116
+    },
+    {
+      "headword": "happened",
+      "ornagai_position": 11118
+    },
+    {
+      "headword": "happening",
+      "ornagai_position": 11119
+    },
+    {
+      "headword": "happens",
+      "ornagai_position": 11120
+    },
+    {
+      "headword": "happenstance",
+      "ornagai_position": 11121
+    },
+    {
+      "headword": "happier",
+      "ornagai_position": 11122
+    },
+    {
+      "headword": "happiest",
+      "ornagai_position": 11123
+    },
+    {
+      "headword": "happily",
+      "ornagai_position": 11124
+    },
+    {
+      "headword": "happy medium",
+      "ornagai_position": 11127
+    },
+    {
+      "headword": "hara-kiri",
+      "ornagai_position": 11128
+    },
+    {
+      "headword": "harangue",
+      "ornagai_position": 11129
+    },
+    {
+      "headword": "harass",
+      "ornagai_position": 11130
+    },
+    {
+      "headword": "harbinger",
+      "ornagai_position": 11131
+    },
+    {
+      "headword": "harbour",
+      "ornagai_position": 11132
+    },
+    {
+      "headword": "harbourside",
+      "ornagai_position": 11133
+    },
+    {
+      "headword": "hard and fast",
+      "ornagai_position": 11135
+    },
+    {
+      "headword": "hard as nails",
+      "ornagai_position": 11136
+    },
+    {
+      "headword": "hard at it",
+      "ornagai_position": 11137
+    },
+    {
+      "headword": "hard cash",
+      "ornagai_position": 11138
+    },
+    {
+      "headword": "hard court",
+      "ornagai_position": 11139
+    },
+    {
+      "headword": "hard currency",
+      "ornagai_position": 11140
+    },
+    {
+      "headword": "hard disk",
+      "ornagai_position": 11141
+    },
+    {
+      "headword": "hard done by",
+      "ornagai_position": 11142
+    }
+  ]
+}
