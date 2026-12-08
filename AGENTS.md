@@ -18,7 +18,7 @@ CI runs `checks`; Dependabot checks GitHub Actions monthly.
 
 ## Gemini dictionary generation
 
-- Use Antigravity CLI (`agy`) for requested Gemini generation. Before a run,
+- Use the `agy` command-line tool for requested Gemini generation. Before a run,
   check the signed-in account and service, available models with `agy models`,
   and remaining quota with `agy usage`. Check the applicable plan, overage
   settings and estimated cost; quota percentages do not prove a zero charge.
