@@ -3,7 +3,7 @@
 The [`english-myanmar-dictionary-data`](https://github.com/winmetta/english-myanmar-dictionary-data)
 repository builds a source-attributed English-to-Burmese dictionary drafted with
 Gemini for human review. The first pilot has 30 English headwords and 53 senses. It is unreviewed
-and is not ready for learners or publication. The requested English variety is
+and is not ready for learners; review is a separate process from publishing. The requested English variety is
 American English (`en-US`); neither that label nor the Burmese text has been
 independently verified.
 
@@ -395,7 +395,9 @@ python3 -m src.package_release --database dist/dictionary.db \
 
 The package includes a manifest with counts and checksums, the data license
 ([CC BY-SA 4.0](LICENSE-DATA.md)) and its attribution notice. The current candidate
-is unreviewed; it must not be published as a verified dictionary. Publishing a GitHub Release is a production
+is unreviewed; a release must label it as unreviewed machine output, not a
+verified dictionary. Human review is a separate process and is not a condition
+of publishing. Publishing a GitHub Release is a production
 change and requires explicit approval for the concrete release.
 
 ## Verify

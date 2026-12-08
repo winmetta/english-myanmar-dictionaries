@@ -12,9 +12,11 @@ adaptations of them. Share-alike applies: any adaptation of the data must be
 released under CC BY-SA 4.0 or a compatible license, with attribution and a
 notice of changes.
 
-This choice covers the dictionary data, not publication. Records stay
-`unreviewed` until a native speaker reviews them, and the open points below must be
-settled before a release is published.
+This choice covers the dictionary data, not publication. Readiness to publish
+does not include human review: reviewing the AI-generated words is a separate
+process. Records stay `unreviewed` until a native speaker reviews them, and a
+published release must say so. The open points below must be settled before a
+release is published.
 
 ## Upstream sources
 
