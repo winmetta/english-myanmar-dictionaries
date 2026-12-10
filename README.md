@@ -406,6 +406,35 @@ verified dictionary. Human review is a separate process and is not a condition
 of publishing. Publishing a GitHub Release is a production
 change and requires explicit approval for the concrete release.
 
+## Build the web page's letter files
+
+The English–Myanmar Dictionary page in
+[winmetta-platform](https://github.com/winmetta/winmetta-platform)
+(`docs/english-myanmar-dictionary.md` §6) reads slim JSON files, not the
+database. Build them from a release database into a new folder; the command
+refuses to overwrite one:
+
+```sh
+python3 -m src.web_files --database dist/dictionary.db \
+  --output dist/web-v0.1.0 --archive
+```
+
+The folder holds `manifest.json` (format version `1`, the release tag from
+`VERSION`, the files with their sense counts), one file per first letter
+(`a.json` … `z.json`, `other.json`), `LICENSE-DATA.md` and, with `--archive`,
+`SHA256SUMS` plus a reproducible `dist/web-v0.1.0.tar.gz`. A letter whose file
+would pass `--max-bytes` (default 800,000) is split by its second letter
+(`sa.json`; `s-rest.json` for headwords with no letter second). Each sense keeps
+its own `review_status` as `status`; the builder never marks anything reviewed.
+The sense ID is the lowercase hexadecimal of the headword's UTF-8 bytes, a dash
+and the sense index, and the builder refuses an empty required field or a
+duplicate ID. The file shapes are what the page's `contract.ts` reads. Build
+from a database built with `src.build_dictionary` from the checked-in records,
+and say so in the release notes.
+
+Measured on the 0.1.0 records (28,106 senses, 2026-12-10): 96 files, 10.7 MB
+unpacked, 1.9 MB as `.tar.gz`, the largest file about 600 KB.
+
 ## Verify
 
 ```sh

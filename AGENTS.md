@@ -14,6 +14,9 @@ The dictionary data is licensed CC BY-SA 4.0 (LICENSE-DATA.md); code is MIT.
 Do not add non-commercial or otherwise incompatible data, and keep upstream
 attribution (DATA-LICENSES.md).
 
+The web page's letter files come from a release database with `python3 -m src.web_files`
+(README, "Build the web page's letter files"); they keep each record's own review status.
+
 CI runs `checks`; Dependabot checks GitHub Actions monthly.
 
 ## Gemini dictionary generation
