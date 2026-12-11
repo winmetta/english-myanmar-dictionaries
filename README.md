@@ -435,6 +435,32 @@ and say so in the release notes.
 Measured on the 0.1.0 records (28,106 senses, 2026-12-10): 96 files, 10.7 MB
 unpacked, 1.9 MB as `.tar.gz`, the largest file about 600 KB.
 
+## Build the web page's Burmese → English files
+
+The same page can look a word up by its Burmese meaning (`docs/english-myanmar-dictionary.md` §13).
+`src.reverse_files` indexes each Burmese gloss by a match key (`src/match_key.py`: canonical mark
+order, NFC, ဥ folded to ဉ, digits folded, spaces removed; the page computes the same key and both
+are tested against `tests/vectors/match-key.json`) and writes shards named by a prefix of that key.
+A shard splits by the next code point while it is over `--max-bytes` (default 300,000). Build it
+from the same release database as the letter files:
+
+```sh
+python3 -m src.reverse_files --database dist/dictionary.db \
+  --output dist/web-reverse-v0.1.0 --archive
+```
+
+The folder holds `manifest.json` (format version `1`, `keyVersion`, the release tag, the files
+with their prefixes and sense counts), `u<hex code points>.json` shards, `LICENSE-DATA.md` and,
+with `--archive`, `SHA256SUMS` plus a reproducible `.tar.gz`. A shard holds complete sense
+records, the same as the letter files (same ID, same `status`), each with `m`: its
+`[key, stem, kind]` entries in that shard (kind 0 is a gloss alternative, 1 a word inside it). A
+sense with several alternatives is in every shard one of them falls in. Senses without a gloss are
+only in the letter files. The folder is published under the release folder as `reverse/`.
+
+Measured on the 0.1.0 records (2026-12-11): 430 files, 14.8 MB unpacked, 2.4 MB as `.tar.gz`, the
+largest file 295 KB, every one of the 28,085 senses that has a gloss present, and the sense IDs
+equal to the letter files'.
+
 ## Verify
 
 ```sh
