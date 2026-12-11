@@ -20,8 +20,8 @@ from src.match_key import KEY_VERSION, match_key, stem_of
 from src.package_release import ROOT, read_version
 from src.web_files import FORMAT_VERSION, archive, encode, read_senses
 
-# A shard above this many bytes is split by the next code point of the key (measured on 0.1.0: 340
-# files, the largest 234 KB, two code points deep at most, 9.5 MB in all).
+# A shard above this many bytes is split by the next code point of the key (measurements on the 0.1.0
+# records are in the README, so they cannot drift here).
 DEFAULT_MAX_BYTES = 300_000
 # The page only looks a word up when it has at least this many code points, so a shard is one file.
 MIN_QUERY = 2
