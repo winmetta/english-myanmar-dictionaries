@@ -15,7 +15,9 @@ Do not add non-commercial or otherwise incompatible data, and keep upstream
 attribution (DATA-LICENSES.md).
 
 The web page's letter files come from a release database with `python3 -m src.web_files`
-(README, "Build the web page's letter files"); they keep each record's own review status.
+(README, "Build the web page's letter files"); they keep each record's own review status. The Burmese → English files come from `python3 -m src.reverse_files`
+(README, "Build the web page's Burmese → English files"); their match key in `src/match_key.py` is
+shared with the page and tested against `tests/vectors/match-key.json`, so change both together.
 
 CI runs `checks`; Dependabot checks GitHub Actions monthly.
 
